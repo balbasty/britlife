@@ -109,7 +109,8 @@
           "lat": 50.0662,
           "lon": -5.7148
         }
-      ]
+      ],
+      "image": {"file":"uk-today.length.svg","alt":"A map of the island of Britain on a yellow sea. A giant walking boot stands beside it, and its long red lace runs from a flag on the northern tip all the way down to a flag at the south-western toe.","look":"One bootlace laid from John O’Groats to Land’s End: 87 red dashes of ten miles each make 870."}
     },
     {
       "id": "uk-today.town-country",
@@ -117,7 +118,8 @@
       "text": "**Countryside** still covers much of Britain and is popular for walking, camping and fishing. Even so, most people in the UK live in **towns and cities**.",
       "hook": "People are packed like commuters on a train, while the view from the window is mostly green fields.",
       "emoji": "🌳",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"uk-today.town-country.svg","alt":"A red train crosses a huge empty green landscape. Every window is jammed with faces, while outside there are only fields, one tent, one walker with a rucksack and one angler by a pond.","look":"Nearly everybody is squeezed into the train, which is the town. Outside, room to walk, camp and fish."}
     },
     {
       "id": "uk-today.capitals",
@@ -152,7 +154,8 @@
           "lat": 54.5973,
           "lon": -5.9301
         }
-      ]
+      ],
+      "image": {"file":"uk-today.capitals.svg","alt":"A great clock with a map of the United Kingdom for a face. Four round badges sit on it: a castle on a rock at the top, a clock tower with two stars at the lower right, a castle with a daffodil at the lower left, and a green-domed hall with a shamrock across the water on the left.","look":"Read it like a clock: Edinburgh at twelve, London at four, with two stars for England and the UK, Cardiff at seven, Belfast across the water at nine."}
     },
     {
       "id": "uk-today.cities-celtic",
@@ -202,7 +205,8 @@
           "lat": 57.1497,
           "lon": -2.0943
         }
-      ]
+      ],
+      "image": {"file":"uk-today.cities-celtic.svg","alt":"Two bead necklaces. The upper one, on red, has a daffodil clasp and three glass beads: a swan on the sea, a castle and a ship in a new harbour. The lower one, on blue, has a thistle and four beads: a castle on a rock, a shipyard crane, a fruit cake and an oil rig.","look":"Wales, three beads from west to east: Swansea’s swan, Cardiff Castle, Newport’s port. Scotland, four: Edinburgh’s rock, Glasgow’s crane, Dundee cake, Aberdeen’s oil rig."}
     },
     {
       "id": "uk-today.cities-england",
@@ -277,7 +281,8 @@
           "lat": 50.3755,
           "lon": -4.1427
         }
-      ]
+      ],
+      "image": {"file":"uk-today.cities-england.svg","alt":"England seen from above on a dark night, with a clock tower in the south-east and eleven lit houses: one red house in the far north-east, five yellow in a cluster below it, two pink across the middle and three green along the south and west.","look":"Count down the map, 1, 5, 2, 3: Newcastle; the northern five; Birmingham and Norwich; then Bristol, Southampton and Plymouth."}
     },
     {
       "id": "uk-today.pop-2010",
@@ -333,7 +338,8 @@
       "text": "People in the UK are **living longer** than before, thanks to better living standards and health care. There are record numbers of people aged **85 and over**.",
       "hook": "Picture a birthday cake that needs more candles each generation: 85 of them, and counting. That means more to spend on pensions and care.",
       "emoji": "👵",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"uk-today.ageing.svg","alt":"A towering pink birthday cake in five tiers bristles with 85 lit candles. An old lady with white hair has climbed a ladder beside it to add one more.","look":"Five tiers hold 9, 13, 17, 21 and 25 candles, 85 in all, and she is still adding: record numbers now reach 85 and over."}
     },
     {
       "id": "uk-today.ethnic-diversity",
@@ -353,7 +359,8 @@
       "text": "English has many **accents and dialects** across the UK, so the same language can sound quite different from one region to the next.",
       "hook": "A bread roll may be a bap, a barm or a cob, depending on the town whose bakery you walk into.",
       "emoji": "🗣️",
-      "importance": 1
+      "importance": 1,
+      "image": {"file":"uk-today.english-accents.svg","alt":"Four people in a bakery all talk about the same big floury bread roll. Each speech bubble has a different colour and a different line in it: a zigzag, a soft wave, loops and square steps.","look":"One bread roll, four voices: a bap, a barm, a cob or a bun. Same language, very different sound."}
     },
     {
       "id": "uk-today.welsh",
@@ -366,7 +373,8 @@
         "name": "Aberystwyth, Wales",
         "lat": 52.415,
         "lon": -4.083
-      }
+      },
+      "image": {"file":"uk-today.welsh.svg","alt":"A red dragon works as a school crossing patrol, holding up a round sign with a daffodil. A big white snail is painted on the road. Beside it a two-part signpost shows a rose with straight strokes on one half and a daffodil with curly scrolls on the other.","look":"The two halves of the sign look nothing alike: Welsh is its own language, taught at school. The painted snail means ARAF, slow."}
     },
     {
       "id": "uk-today.gaelic",
@@ -393,7 +401,8 @@
           "lon": -5.9301,
           "match": "Northern Ireland"
         }
-      ]
+      ],
+      "image": {"file":"uk-today.gaelic.svg","alt":"A small ferry crosses a narrow sea carrying one enormous speech bubble with a triple spiral in it. A golden harp stands on the green shore it left; purple mountains and a thistle rise on the shore ahead. People on both shores have the same spiral in their own bubbles.","look":"Related languages on both shores: Gaelic in the Highlands and Islands, Irish Gaelic in Northern Ireland, a short ferry ride apart."}
     },
     {
       "id": "uk-today.currency",
@@ -401,7 +410,8 @@
       "text": "The currency is the **pound sterling (£)**, with **100 pence** in a pound. Notes are **£5, £10, £20 and £50**; coins run from **1p to £2**.",
       "hook": "Open the till: four notes in the tray, 5, 10, 20, 50. The £2 is the biggest everyday coin.",
       "emoji": "💷",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"uk-today.currency.svg","alt":"An open shop till. In the top tray lie four banknotes, blue-green, orange, purple and red, each bigger than the last. Below are eight coin cups from a tiny copper coin to a large two-coloured one. The till’s screen shows a hundred copper dots beside one gold coin.","look":"Four notes, £5, £10, £20 and £50; eight coins from 1p to £2, the biggest round one. On the screen, 100 pence make one pound."}
     },
     {
       "id": "uk-today.scottish-notes",
@@ -428,7 +438,8 @@
           "lon": -5.9301,
           "match": "Northern Ireland"
         }
-      ]
+      ],
+      "image": {"file":"uk-today.scottish-notes.svg","alt":"A shop cashier with one eyebrow raised holds a blue banknote with a big thistle up to a bright lamp. A green banknote with a shamrock waits on the counter, next to a till.","look":"The thistle note and the shamrock note are real money everywhere in the UK, but the shop may still say no."}
     },
     {
       "id": "uk-today.women-work",
@@ -436,7 +447,8 @@
       "text": "Women make up about **half of the workforce**. More women than men study at university, and women now work in all sectors and in more senior jobs than before.",
       "hook": "Picture an office with two rows of desks, one row for women and one for men: the rows are the same length.",
       "emoji": "👩‍💼",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"uk-today.women-work.svg","alt":"Two rows of desks, six women in front and six men behind, exactly the same length. The workers wear all sorts of hats: hard hats, chef’s hats, a pilot’s cap. Four of the women and three of the men have a graduation cap by their computer.","look":"Six and six: the two rows are equally long, because women are about half the workforce. Count the graduation caps: four for the women, three for the men."}
     },
     {
       "id": "uk-today.home-equality",
@@ -444,7 +456,8 @@
       "text": "Men and women have **equal rights** at home, work and in law. Many women with children do **paid work**, and many fathers share **childcare and housework**.",
       "hook": "Picture two people at one sink: one washes, one dries, both have a work lanyard round their neck.",
       "emoji": "🏠",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"uk-today.home-equality.svg","alt":"A woman and a man stand side by side at one enormous kitchen sink full of bubbles. She scrubs a plate, he dries one with a striped towel. Both wear a work pass on a ribbon, and a baby peeps out of the carrier on his chest.","look":"One washes, one dries, both wear a work pass: jobs, childcare and housework are shared."}
     },
     {
       "id": "uk-today.religion-freedom",
@@ -452,7 +465,8 @@
       "text": "By law, you are free to **follow any religion**, or **none at all**. The UK is historically a **Christian** country.",
       "hook": "Picture a row of doors, church, mosque, temple, and one that leads straight out to the park. All are unlocked.",
       "emoji": "🕊️",
-      "importance": 3
+      "importance": 3,
+      "image": {"file":"uk-today.religion-freedom.svg","alt":"Four doorways in a coral wall, all standing wide open: a big old stone church arch, a mosque arch with a hanging lamp, a carved temple doorway with a row of little lamps, and a plain garden door that leads out to a sunny park. A different person walks through each. An open padlock lies on the ground.","look":"Every door is unlocked, and so is the last one, into the park: any religion, or none. The church door is the oldest and biggest."}
     },
     {
       "id": "uk-today.christian-share",
@@ -499,7 +513,8 @@
       "text": "Muslims worship in **mosques**, Hindus in **temples**, Sikhs in **gurdwaras**, Jews in **synagogues** and Buddhists in **temples**.",
       "hook": "Gurdwara means door to the Guru: picture a Sikh door with an orange flag flying above it.",
       "emoji": "🛕",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"uk-today.worship-places.svg","alt":"A folding card with five bright panels, each showing one doorway: a green dome with a crescent, a pink stepped tower, a gold-domed door with a tall orange flag in the middle, a door under a six-pointed star, and a red curved roof with an eight-spoked wheel.","look":"From the left: mosque, Hindu temple, Sikh gurdwara with its orange flag, synagogue, Buddhist temple."}
     },
     {
       "id": "uk-today.cofe",
@@ -509,7 +524,8 @@
       "emoji": "🏛️",
       "importance": 3,
       "year": 1534,
-      "yearLabel": "1530s"
+      "yearLabel": "1530s",
+      "image": {"file":"uk-today.cofe.svg","alt":"Two enormous hands clasp in a firm handshake over the rooftops. The left sleeve is a bishop’s white linen with a red band and comes from a parish church; the right sleeve is dark and pinstriped and comes from the Houses of Parliament. A red rose blooms above them.","look":"Church and state shake hands in England, under the English rose: the Church of England is the official state Church."}
     },
     {
       "id": "uk-today.church-head",
@@ -517,7 +533,8 @@
       "text": "Whoever is **monarch** also heads the Church of England.",
       "hook": "Henry VIII wanted to be the boss instead of the Pope, and kings and queens have kept the job. The crown sits on top of the church spire.",
       "emoji": "👑",
-      "importance": 3
+      "importance": 3,
+      "image": {"file":"uk-today.church-head.svg","alt":"A village church under a pink dawn sky. Instead of a weathercock, a huge jewelled royal crown sits on the very tip of its spire. Tiny villagers look up.","look":"The crown is on top of the spire: whoever is monarch also heads the Church of England."}
     },
     {
       "id": "uk-today.archbishop",
@@ -530,7 +547,8 @@
         "name": "Canterbury Cathedral",
         "lat": 51.2798,
         "lon": 1.0829
-      }
+      },
+      "image": {"file":"uk-today.archbishop.svg","alt":"A black front door with a fanlight stands ajar, and an arm in a dark suit reaches out of it to lower a tall white and gold pointed hat onto a church leader’s head. He wears a gold cope and holds a shepherd’s crook. Through the arched window behind him rise the towers of a cathedral.","look":"The hand from the black door is the Prime Minister’s; the pointed hat, the mitre, makes the Archbishop of Canterbury, the spiritual leader."}
     },
     {
       "id": "uk-today.kirk",
@@ -543,7 +561,8 @@
         "name": "General Assembly Hall, Edinburgh",
         "lat": 55.9497,
         "lon": -3.1957
-      }
+      },
+      "image": {"file":"uk-today.kirk.svg","alt":"Men and women sit as equals around a big round table on a blue background with a white diagonal cross. The table top is a ring of twelve coloured slices, from winter white through green and gold. One person in black with white lace has just stood up from the tallest chair. A crown and a bishop’s hat hang unused on pegs behind.","look":"No king and no bishop on top, just elders and ministers round a table. After twelve slices, one year, the Moderator gets up from the chair."}
     },
     {
       "id": "uk-today.no-established",
@@ -551,7 +570,8 @@
       "text": "Neither **Wales nor Northern Ireland** has an **established Church**.",
       "hook": "Of the four nations, two have an official church and two have an empty plinth: Wales and Northern Ireland.",
       "emoji": "🚫",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"uk-today.no-established.svg","alt":"Four stone plinths in a dim museum hall. Two carry a model church under a bright spotlight, one marked with a rose and one with a thistle. The two marked with a daffodil and a shamrock are empty, with only a cobweb and dust.","look":"England and Scotland each have a church on the plinth. The daffodil and the shamrock, Wales and Northern Ireland, have none."}
     },
     {
       "id": "uk-today.other-christians",
@@ -559,7 +579,8 @@
       "text": "Other Protestant groups include **Baptists, Methodists, Presbyterians and Quakers**. Other Christian groups include **Roman Catholics**, the biggest of them.",
       "hook": "Baptists: picture a splash of water. Quakers: picture a silent room.",
       "emoji": "✝️",
-      "importance": 1
+      "importance": 1,
+      "image": {"file":"uk-today.other-christians.svg","alt":"A stained-glass window with one very large middle light and four small ones. The large one shows a great church dome above crossed keys and a string of prayer beads. The small ones show a splash of water, a songbook with notes, a round table with chairs, and a ring of empty chairs in a quiet blue room.","look":"The biggest pane is the Roman Catholics. Around it: water for Baptists, hymns for Methodists, a table of elders for Presbyterians, a silent circle for Quakers."}
     },
     {
       "id": "uk-today.saint-david",

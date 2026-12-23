@@ -113,7 +113,8 @@
    "text": "The law gives **equal treatment** to every person in the UK. It applies to all, **whoever they are** and **wherever they come from**.",
    "hook": "The same speed camera flashes at the lorry, the limousine and the tourist's hire car.",
    "emoji": "📸",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.law-for-all.svg","alt":"A big yellow speed camera flashes three times. The same white flash lands on a dusty lorry, a long black limousine and a small hire car with suitcases on its roof.","look":"Three very different drivers, one camera, exactly the same flash for each: the law treats everyone alike."}
   },
   {
    "id": "law.criminal-law",
@@ -121,7 +122,8 @@
    "text": "**Criminal law** is about **crimes**. They are usually investigated by the **police** (sometimes by a council or other authority), and the **courts punish** them.",
    "hook": "Criminal = the state against you: a siren, a uniform, a dock.",
    "emoji": "🚓",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"law.criminal-law.svg","alt":"An enormous blue police light glows over a wooden courtroom dock. In the dock stands a man in a striped jumper and eye mask with a sack beside him, and a police officer in a tall helmet stands on each side.","look":"Siren, uniform, dock: in criminal law the state itself is against you, and the court can punish you."}
   },
   {
    "id": "law.civil-law",
@@ -129,7 +131,8 @@
    "text": "**Civil law** settles **disputes** between people or groups. Examples are **debt, housing, consumer rights** and **employment** problems.",
    "hook": "Civil = person against person: a tenant, a landlord, a leaking roof and a folder of letters. No siren.",
    "emoji": "📁",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"law.civil-law.svg","alt":"Rain drips through a hole in a ceiling. A tenant sits indoors under a yellow umbrella on one side of a table; the landlord with a big bunch of keys sits on the other. Between them stand a bucket and a tall stack of letters.","look":"Tenant against landlord, a leaking roof and a heap of letters: a dispute between people, and no police."}
   },
   {
    "id": "law.weapons-drugs",
@@ -137,7 +140,8 @@
    "text": "It is a crime to **carry a weapon** of any kind, **even for self-defence**. Selling or buying **illegal drugs** is a crime, and so is causing **harassment or alarm** because of someone's **religion or ethnic origin**.",
    "hook": "\"It's only for protection\" does not work: the officer still puts the knife in the evidence bag.",
    "emoji": "🔪",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"law.weapons-drugs.svg","alt":"Three clear evidence bags with red seals hang in a row on an orange wall. The first holds a pocket knife, the second some pills, the third a jagged black speech bubble. A hand in a blue glove is hanging up the knife.","look":"Three bags, three crimes: carrying a knife even “for protection”, dealing in drugs, and abuse about race or religion."}
   },
   {
    "id": "law.smoking-alcohol",
@@ -157,7 +161,8 @@
    "text": "The police **protect life and property**, **prevent disturbances** (keep the peace), and **prevent and detect crime**.",
    "hook": "Shield, calming hand, magnifying glass: protect, keep the peace, detect.",
    "emoji": "👮",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"law.police-role.svg","alt":"A smiling police officer in a tall helmet has three arms. One holds a round shield over a little house and a child, one is raised palm down to calm things, and one holds a big magnifying glass over a trail of footprints.","look":"Three arms for three jobs: shield life and property, calm trouble, and look for clues to crime."}
   },
   {
    "id": "law.police-forces",
@@ -165,7 +170,8 @@
    "text": "The police are organised into **separate forces**, each led by a **Chief Constable**. They are **independent of the government**.",
    "hook": "A minister may phone, but cannot order an arrest: the Chief Constable holds the radio.",
    "emoji": "📻",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.police-forces.svg","alt":"A map of Britain hangs on a red wall, cut into four big coloured pieces, each with its own small police cap. A senior officer with silver braid on his cap speaks into a radio. On his desk a telephone rings, but its cord has been cut.","look":"Each piece of the map has its own force and its own chief. The minister’s phone line is cut: government cannot give the orders."}
   },
   {
    "id": "law.pcc",
@@ -175,7 +181,8 @@
    "emoji": "🗳️",
    "importance": 2,
    "year": 2012,
-   "note": "In November 2025 the government announced that PCCs will be abolished when their term ends in May 2028."
+   "note": "In November 2025 the government announced that PCCs will be abolished when their term ends in May 2028.",
+   "image": {"file":"law.pcc.svg","alt":"Ballot papers rain down on a green background. A woman wearing a red rose and a yellow daffodil holds an open wallet full of banknotes in one hand; with the other she lowers a cap with silver braid onto a waiting police officer’s head.","look":"Voted in by the public of England and Wales, she holds the wallet and crowns the Chief Constable."}
   },
   {
    "id": "law.pcso",
@@ -183,7 +190,8 @@
    "text": "**Police community support officers (PCSOs)** **patrol the streets**, deal with the public and back up police at **crime scenes and major events**.",
    "hook": "S for Support and Street: the friendly blue-and-white figure you meet outside the school gate.",
    "emoji": "🚶",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.pcso.svg","alt":"Outside a red brick school a cheerful support officer in a yellow waistcoat and a flat cap with a bright blue band waves. Two children with satchels wave back from the school gate, and a dog trots by on the pavement.","look":"A blue band on the cap, a yellow waistcoat and a wave: the support officer walks the streets and knows everybody."}
   },
   {
    "id": "law.police-complaints",
@@ -192,7 +200,8 @@
    "hook": "Who guards the guards? They too can be written up: there is a form for the person in the uniform.",
    "emoji": "📝",
    "importance": 2,
-   "note": "The handbook's names for some bodies are out of date. In England and Wales it is now the Independent Office for Police Conduct (IOPC). In Northern Ireland it is still the Police Ombudsman."
+   "note": "The handbook's names for some bodies are out of date. In England and Wales it is now the Independent Office for Police Conduct (IOPC). In Northern Ireland it is still the Police Ombudsman.",
+   "image": {"file":"law.police-complaints.svg","alt":"A giant pink clipboard fills the picture. The form on it shows a police helmet and three boxes beside a blue station lamp, an envelope and a watching eye. A hand ticks a box with a big pen while a worried officer peeps over the top.","look":"The form is about the officer. Three ways to complain: at the station, by letter to the chief, or to an independent body."}
   },
   {
    "id": "law.arrest",
@@ -200,7 +209,8 @@
    "text": "If the police arrest you and take you to a station, an officer must **tell you the reason**, and you can **get legal advice**.",
    "hook": "Two words at the desk: \"Why?\" gets an answer, \"Lawyer\" gets a phone call.",
    "emoji": "🚓",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.arrest.svg","alt":"At a police station desk an arrested woman faces an officer. The officer’s speech bubble holds a picture of a bicycle. The woman already has a telephone at her ear, and its long curly cord leads up to a lawyer with a briefcase in a circle of light.","look":"Two rights at the desk: the officer tells her why (the bicycle), and the phone gets her a lawyer."}
   },
   {
    "id": "law.judiciary",
@@ -325,7 +335,8 @@
    "hook": "No wigs: a judge and two people with receipts, either side of a table in an ordinary room.",
    "emoji": "🧾",
    "importance": 2,
-   "note": "In Scotland (where it is now called \"simple procedure\") and Northern Ireland the limit is £5,000. Older handbook printings say £3,000."
+   "note": "In Scotland (where it is now called \"simple procedure\") and Northern Ireland the limit is £5,000. Older handbook printings say £3,000.",
+   "image": {"file":"law.small-claims.svg","alt":"An ordinary room with a peach wall. A judge in a cardigan sits at a table between two people waving long receipts, with a broken toaster in the middle. Three white wigs hang unused on pegs. Along the table stand nine stacks of coins and one dotted outline.","look":"The wigs stay on their pegs and nobody brings a lawyer. Nine full stacks: the claim must stay under ten thousand."}
   },
   {
    "id": "law.solicitors",
@@ -333,7 +344,8 @@
    "text": "**Solicitors** are **trained lawyers** who give **legal advice**, take action for clients and **represent them in court**. Ask about **charges** first.",
    "hook": "You solicit (ask for) help: a desk, a stack of files, and a clock that costs money.",
    "emoji": "💼",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.solicitors.svg","alt":"A solicitor with glasses leans over a desk between two swaying towers of paper files, offering an open hand. Behind her an enormous clock pours a stream of gold coins out of its face.","look":"You ask, she advises and speaks for you in court. But the clock pours out money, so ask what it costs first."}
   },
   {
    "id": "law.rights-roots",
@@ -341,7 +353,8 @@
    "text": "Rights in Britain have deep roots in **Magna Carta** (1215), the **Habeas Corpus Act** (1679) and the **Bill of Rights** (1689).",
    "hook": "A tree with three old roots, and the European Convention and Human Rights Act as its newest branches.",
    "emoji": "🌳",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.rights-roots.svg","alt":"A tree seen with the earth cut away. Three thick old roots each hold something: a scroll with a red seal, a pair of opened handcuffs, and a crown. High up, two bright new branches carry a white dove with an olive branch and a blue book.","look":"Three old roots: Magna Carta, Habeas Corpus (no locking up without a judge) and the Bill of Rights over the crown. The newest branches: the dove of the European Convention and the book of the Human Rights Act."}
   },
   {
    "id": "law.echr-1950",
@@ -350,7 +363,8 @@
    "hook": "Five years after the war, a British pen helps to write the promise \"never again\".",
    "emoji": "✒️",
    "importance": 3,
-   "year": 1950
+   "year": 1950,
+   "image": {"file":"law.echr-1950.svg","alt":"Dawn breaks behind a bombed city. A colossal fountain pen in red, white and blue writes on a long parchment, and its ink line rises into a white dove carrying a green sprig. Other pens wait in a queue behind it.","look":"Out of the ruins of war a British pen is among the first to sign the promise, and helps to write it."}
   },
   {
    "id": "law.echr-rights",
@@ -358,7 +372,8 @@
    "text": "Its rights include the **right to life**, freedom from **torture** and **slavery**, a **fair trial**, freedom of **thought and religion**, and freedom of **expression**.",
    "hook": "Travel up the body: heart beating (life), wrists unchained (no slavery), mouth open (expression), mind free (thought).",
    "emoji": "🧠",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.echr-rights.svg","alt":"A woman lifts both arms with broken chains falling from her wrists. Her heart glows red, her mouth is open and a bubble of music notes and shapes flies out, and birds stream out of the top of her head into a violet sky.","look":"Read the body: heart beating (life), chains broken (no slavery), mouth open (free speech), birds from the mind (free thought and religion)."}
   },
   {
    "id": "law.human-rights-act",
@@ -367,7 +382,8 @@
    "hook": "For 48 years the promise sat in a frame on the wall. In 1998 it was taken down and put into the law book.",
    "emoji": "📘",
    "importance": 3,
-   "year": 1998
+   "year": 1998,
+   "image": {"file":"law.human-rights-act.svg","alt":"An ornate gold picture frame on a turquoise wall hangs empty, with a pale patch inside. Two hands press the parchment from it, marked with a white dove and olive branch, into a giant dark blue law book. A police helmet, a judge’s wig and a black front door stand in line below.","look":"The dove’s promise, the European Convention, came off the wall and into the law book. Police, courts and government all have to stand by it."}
   },
   {
    "id": "law.equality-law",
@@ -375,7 +391,8 @@
    "text": "UK law protects people from unfair treatment because of **age, disability, sex, pregnancy, race, religion, sexuality** or **marital status**, for example **at work**.",
    "hook": "Nine or so labels go into the bin before the job interview starts. Only the skills are left on the table.",
    "emoji": "🟰",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"law.equality-law.svg","alt":"Eight luggage labels tumble into a big red bin. They show a candle, a wheelchair, the male and female signs, a baby’s bottle, three faces in different skin tones, a church window, a rainbow heart and a wedding ring. On the table beside it a smiling job seeker sees only a spanner, a paintbrush and a laptop.","look":"All the labels go in the bin before the interview starts. Only what the person can do stays on the table."}
   },
   {
    "id": "law.domestic-violence",
@@ -383,7 +400,8 @@
    "text": "**Domestic violence** is a **serious crime**. Violent partners can be prosecuted, **men or women, married or not**. A man who forces any woman, **including his wife**, to have sex can be charged with **rape**.",
    "hook": "The front door is not a border: the law walks straight through it.",
    "emoji": "🏠",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"law.domestic-violence.svg","alt":"Seen from a dark plum-coloured hallway, a front door stands wide open and warm light pours in. A police officer steps over the doorstep holding out a hand to a woman wrapped in a blanket. A wedding photo with cracked glass hangs on the wall.","look":"The law walks straight through the front door. A wedding photo on the wall is no protection for a violent partner."}
   },
   {
    "id": "law.refuge",
@@ -391,7 +409,8 @@
    "text": "A person facing violence at home can stay in a safe place called a **refuge**. There is also a free **24-hour national helpline**, and the **police** can help.",
    "hook": "A house whose address is kept quiet, with a light on all night and a phone that is always answered.",
    "emoji": "☎️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.refuge.svg","alt":"At night a small house glows among dark trees. Its roof is a gigantic red telephone receiver. One window is lit, a woman and child stand safe in the open doorway, and an arch of twenty-four stars curves over it.","look":"A hidden house with a phone for a roof, and twenty-four stars: a safe place, and a helpline that answers at every hour."}
   },
   {
    "id": "law.fgm",
@@ -399,7 +418,8 @@
    "text": "**Female genital mutilation (FGM)** is **illegal** in the UK. It is also a crime to **take a girl abroad** for it to be done.",
    "hook": "The law travels in the suitcase: buying a plane ticket does not get around it.",
    "emoji": "🛑",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"law.fgm.svg","alt":"At an airport a red and white barrier has come down in front of a waiting aeroplane, and a boarding pass lies torn in two on a suitcase. A woman officer stands with one arm round a schoolgirl and her other palm raised to say stop.","look":"The barrier is down and the ticket is torn: the law protects her here, and it protects her from being taken abroad."}
   },
   {
    "id": "law.forced-marriage",
@@ -408,7 +428,8 @@
    "hook": "Two weddings side by side. In both, parents made the introduction, but in only one did the couple say \"yes\" freely.",
    "emoji": "💍",
    "importance": 3,
-   "year": 2008
+   "year": 2008,
+   "image": {"file":"law.forced-marriage.svg","alt":"Two weddings side by side. On the sunny left a bride and groom raise joined hands, each with a heart in a speech bubble, while two parents smile behind them. On the grey right a bride has turned her back on an empty flower arch; a police officer stands beside her and a huge sealed document blocks the way.","look":"Left: parents introduced them, and both said yes. Right: she did not agree, and a protection order stands in the way like a shield."}
   },
   {
    "id": "law.extremism",
@@ -416,7 +437,8 @@
    "text": "The handbook names **Al Qa'ida** and similar groups as the most serious **terrorist threat**, and also mentions **Northern Ireland-related terrorism**. If anyone tries to recruit you to an **extremist** cause, tell your **local police**.",
    "hook": "A stranger offers you a cause and asks you to keep it secret. The secrecy is the alarm bell: pick up the phone to the police.",
    "emoji": "🚨",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.extremism.svg","alt":"A faceless grey stranger puts a finger to where his lips would be and holds out a leaflet; above him a big red alarm bell is ringing. A young woman turns away from him and speaks into her phone, and a police car stands ready behind her.","look":"He says “keep it secret”, and that is the alarm bell. Do not take the leaflet: call the local police."}
   },
   {
    "id": "law.income-tax",
@@ -424,7 +446,8 @@
    "text": "People pay tax on income: **wages, self-employment profits, taxable benefits, pensions**, and income from **property, savings and dividends**.",
    "hook": "Wherever money flows in, whether from a boss, a tenant or a bank, there is a small tap on the pipe.",
    "emoji": "🚰",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.income-tax.svg","alt":"Seven copper pipes run down a teal wall into one tank of gold coins. Each starts at a different source: a briefcase, a set of tools, a company car, a walking stick with grey glasses, a house to let, a piggy bank and a pie of shares. A small red tap on every pipe drips one coin.","look":"Seven ways money flows in: wages, self-employed profits, benefits, pensions, property, savings, dividends. Each pipe has a little tax tap."}
   },
   {
    "id": "law.tax-spending",
@@ -432,7 +455,8 @@
    "text": "Income tax helps to pay for **roads, education, the police** and the **armed forces**.",
    "hook": "Your walk to school: you tread on tax, are taught by tax and are kept safe by tax.",
    "emoji": "🛣️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.tax-spending.svg","alt":"A child with a satchel walks along a road paved with gold coins towards a school. A police officer stands on one side of the road and a soldier on the other.","look":"Your walk to school on tax money: the road, the school, the police and the soldier are all paid from it."}
   },
   {
    "id": "law.paye",
@@ -440,7 +464,8 @@
    "text": "**HM Revenue and Customs (HMRC)** collects tax. Under **Pay As You Earn (PAYE)** the **employer** takes it from wages. **Self-employed** people pay their own through **self-assessment**.",
    "hook": "PAYE: the slice is gone before the cake reaches you. Self-employed: you get the whole cake and must cut the slice yourself.",
    "emoji": "🍰",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"law.paye.svg","alt":"Two round cakes seen from above. On the left, on mint green, a hand in a business suit has already pulled a slice out of the cake as it reaches the worker’s waiting hands. On the right, on pink, a hand in a checked sleeve cuts a slice from a whole cake. A blue box with a gold crown and a slot waits for both slices.","look":"PAYE: the boss takes the tax slice before the cake reaches you. Self-employed: you cut the slice yourself. HMRC gets both."}
   },
   {
    "id": "law.national-insurance",
@@ -448,7 +473,8 @@
    "text": "**National Insurance Contributions** are paid by almost everyone in **paid work**. They help to fund the **state retirement pension** and the **NHS**.",
    "hook": "Two piggy banks: one labelled \"when I am old\", the other \"when I am ill\".",
    "emoji": "🐷",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"law.national-insurance.svg","alt":"Two china pigs with coin slots stand nose to nose, and a gold coin drops towards each. The purple one has a white bun of hair, glasses, a shawl and a walking stick; the turquoise one has a bandaged head, a thermometer in its mouth and a hot-water bottle.","look":"One pig for when you are old (the state pension), one for when you are ill (the NHS). National Insurance feeds both."}
   },
   {
    "id": "law.ni-number",
@@ -478,7 +504,8 @@
    "text": "You need a **provisional licence** to learn. To get a **full licence** you must pass a **theory test** and then a **practical test**.",
    "hook": "Three gates in a row: provisional card, computer screen, examiner with a clipboard.",
    "emoji": "🚗",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.driving-test.svg","alt":"A little red car sets off along a road through three tall gates in a row. The first gate carries a card with a photo, the second a computer screen, the third a clipboard with a pen. Beyond the last gate the sun rises over open road.","look":"Three gates in order: the provisional card, the theory test on a screen, the practical test with an examiner. Then the open road."}
   },
   {
    "id": "law.r-plate",
@@ -486,7 +513,8 @@
    "text": "In **Northern Ireland** new drivers must show an **\"R\" plate** (restricted driver) for the first **year** after they pass their test.",
    "hook": "L for Learner everywhere, then R for Restricted in Northern Ireland: one full lap round the calendar.",
    "emoji": "🔰",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.r-plate.svg","alt":"The back of a small white car fills a ring of twelve calendar pages coloured like the seasons. On its boot is a big square white plate with an orange-red letter R, and a green shamrock sits on its roof.","look":"The shamrock says Northern Ireland, the R plate says restricted driver. Once round the ring of twelve months, and off it comes."}
   },
   {
    "id": "law.licence-70",
@@ -506,7 +534,8 @@
    "hook": "A European licence keeps rolling. Any other is a 12-month calendar: tear off the last page and you need the UK card.",
    "emoji": "🌐",
    "importance": 2,
-   "note": "This is the handbook's rule. The details depend on the country, your age and the vehicle, so check GOV.UK before you drive."
+   "note": "This is the handbook's rule. The details depend on the country, your age and the vehicle, so check GOV.UK before you drive.",
+   "image": {"file":"law.foreign-licence.svg","alt":"Two licence cards on wheels. On the blue left, a card with a ring of gold stars rolls along an endless road under the flags of Iceland, Liechtenstein and Norway. On the orange right, a card with a globe has stopped at a barrier beneath a calendar with twelve squares, eleven of them crossed out, and a hand holds out a pink card with a crown.","look":"A European card just keeps rolling. Any other card gets twelve months, then you need the UK one."}
   },
   {
    "id": "law.tax-insurance",
@@ -520,7 +549,8 @@
     "lat": 51.6788,
     "lon": -3.9075
    },
-   "note": "The handbook mentions a paper tax disc on the windscreen. It was abolished in October 2014 and the tax is now recorded electronically."
+   "note": "The handbook mentions a paper tax disc on the windscreen. It was abolished in October 2014 and the tax is now recorded electronically.",
+   "image": {"file":"law.tax-insurance.svg","alt":"An enormous wooden filing cabinet towers up on the left. Its open drawer is packed with cards, and each card shows a car of a different colour; a hand drops a coin in. On the right a tow truck’s hook lifts a sulky purple car into the air.","look":"Every car has its card in the DVLA drawer, with tax paid each year. No insurance? The hook takes the car away."}
   },
   {
    "id": "law.mot",
@@ -528,7 +558,8 @@
    "text": "If a vehicle is **over three years old**, it must pass an **MOT test every year**. In **Northern Ireland** the first MOT is at **four years**.",
    "hook": "Triple the letters, triple the years: M-O-T, 1-2-3. Without the certificate the insurance may not count either.",
    "emoji": "🔧",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"law.mot.svg","alt":"An orange car stands on a workshop lift with three birthday candles burning on its roof. A mechanic in blue overalls shines a torch underneath and holds a spanner. In the corner waits a small green car with a shamrock and four candles.","look":"Three candles on the roof: from its third birthday the car needs a check-up every year. In Northern Ireland, four candles."}
   },
   {
    "id": "law.seat-belts",
@@ -536,7 +567,8 @@
    "text": "Everybody in a car should wear a **seat belt**, and motorcyclists must wear a **crash helmet**. **Sikh men wearing a turban** are exempt from the helmet rule. Drivers must not use a **hand-held phone**.",
    "hook": "Click the belt, buckle the helmet, bury the phone in the glovebox.",
    "emoji": "🪖",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.seat-belts.svg","alt":"A driver looks through a windscreen with a huge red seat belt across his chest, and a phone lies shut in the open glovebox. Beside the car ride two motorcyclists: one in a shiny yellow crash helmet, the other a bearded Sikh man in an orange turban.","look":"Click the belt, buckle the helmet, bury the phone in the glovebox. The turban is the one exception to the helmet rule."}
   },
   {
    "id": "law.speed-limits",
@@ -545,7 +577,8 @@
    "hook": "30 past the houses. Double it to 60 once the fields start. Add 10 when the road gets a barrier down the middle.",
    "emoji": "🛣️",
    "importance": 3,
-   "note": "These are the handbook's figures for cars. In Wales, most roads that were 30 mph have been 20 mph since September 2023."
+   "note": "These are the handbook's figures for cars. In Wales, most roads that were 30 mph have been 20 mph since September 2023.",
+   "image": {"file":"law.speed-limits.svg","alt":"Three strips of road, one above the other. On the lowest strip a car passes three houses. On the middle one it runs past six trees. On the top one, with a barrier down the middle, it streaks past seven tall lamp posts.","look":"Count in tens: three houses, 30 in town. Six trees, 60 out in the country. Seven lamps along the barrier, 70 on the motorway."}
   },
   {
    "id": "law.drink-drive",
@@ -553,7 +586,8 @@
    "text": "It is a crime to drive over the **alcohol limit** or while affected by **drugs**. After an accident you must **stop** and give your **name, address and other details** to the others involved.",
    "hook": "Driving off after a bump is \"hit and run\". Stop, swap papers, take photos, and ring 999 if anyone is hurt.",
    "emoji": "🍺",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"law.drink-drive.svg","alt":"A giant glass of beer stands in front, with a set of car keys sunk to the bottom of it. Behind it two cars have bumped nose to nose on a night road, and the two drivers have stopped to swap papers.","look":"Keys in the beer: no driving over the limit. After a bump, stop and swap your details."}
   }
  ],
  "questions": [

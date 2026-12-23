@@ -42,9 +42,11 @@
    "id": "world-role.commonwealth-what",
    "title": "What the Commonwealth is",
    "text": "The **Commonwealth** is a group of countries that **support one another** and share goals in **democracy and development**. Most were once in the **British Empire**, though a few were not.",
-   "hook": "Think of a family reunion where the grown-up children come back by choice, and a few friends have joined the party.",
+   "contrast": "world-bodies", "hook": "Think of a family reunion where the grown-up children come back by choice, and a few friends have joined the party.",
    "emoji": "🤝",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"world-role.commonwealth-what.svg","alt":"A sunny garden party seen from straight above. Ten people in bright clothes stand round a big round table full of food, arms across each other’s shoulders. A leafy young plant grows from a pot in the middle. Two more guests come in through the open gate carrying presents.","look":"A family reunion by choice: everyone holds everyone up, and a few friends who were never family have joined the party.","quiz":true},
+   "cue": "Mostly former Empire countries"
   },
   {
    "id": "world-role.commonwealth-head",
@@ -53,7 +55,8 @@
    "hook": "He sits at the top of the family table and proposes the toast, but gives no orders.",
    "emoji": "👑",
    "importance": 3,
-   "note": "The handbook was written under Queen Elizabeth II. King Charles III has been head since September 2022."
+   "note": "The handbook was written under Queen Elizabeth II. King Charles III has been head since September 2022.",
+   "image": {"file":"world-role.commonwealth-head.svg","alt":"A long banquet table in a purple hall, seen from behind the person at its head. All we see is a jewelled crown, a white fur collar and a red cloak, and one hand lifting a golden goblet. Along both sides guests raise their own goblets in reply. An unused megaphone, tied up with a bow, hangs on the wall.","look":"The King sits at the top of the table and proposes the toast. The megaphone stays tied up: he gives no orders."}
   },
   {
    "id": "world-role.commonwealth-members",
@@ -62,7 +65,8 @@
    "hook": "56 flags on parade every other year's big meeting, and nobody was forced to march.",
    "emoji": "🚩",
    "importance": 2,
-   "note": "Older printings of the handbook say 54. Gabon and Togo joined in 2022, taking the total to 56."
+   "note": "Older printings of the handbook say 54. Gabon and Togo joined in 2022, taking the total to 56.",
+   "image": {"file":"world-role.commonwealth-members.svg","alt":"A big green field on a bright day. Fifty-six little people in seven rows of eight march with fifty-six flags, a different bright pattern for every row. At the back a white gate stands wide open with nobody guarding it.","look":"Seven rows of eight: 56 flags for 56 member states. The gate is open, because joining is voluntary."}
   },
   {
    "id": "world-role.commonwealth-power",
@@ -70,13 +74,14 @@
    "text": "The Commonwealth has **no power over its members**, but it can **suspend** them. Its values are **democracy, good government** and the **rule of law**.",
    "hook": "It cannot tell you how to run your house, but it can ask you to leave the party for a while.",
    "emoji": "⏸️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"world-role.commonwealth-power.svg","alt":"In a rosy pink room a row of chairs with cheerful emblems stands at a long table held up by three sturdy columns. One chair, with a golden sun on its back, has been hoisted high into the air on a rope and hook and dangles over its empty place.","look":"The table has no power over the chairs, but it can suspend one. Three columns carry it: democracy, good government, rule of law."}
   },
   {
    "id": "world-role.eec-rome",
    "title": "The Treaty of Rome",
    "text": "The EU began as the **European Economic Community (EEC)**, set up by the **Treaty of Rome**, signed on **25 March 1957**.",
-   "hook": "Six leaders in Rome sign a trade deal: all roads lead to Rome, and the EU's road starts there.",
+   "contrast": "world-bodies", "hook": "Six leaders in Rome sign a trade deal: all roads lead to Rome, and the EU's road starts there.",
    "emoji": "🖋️",
    "importance": 1,
    "year": 1957,
@@ -84,7 +89,9 @@
     "name": "Rome",
     "lat": 41.8933,
     "lon": 12.4828
-   }
+   },
+   "image": {"file":"world-role.eec-rome.svg","alt":"Under a terracotta sky a long white sheet of parchment rolls out of a huge ruined stone arena with rows of arches and comes towards us like a road. Six squiggled signatures cross it, one beside each of six giant fountain pens that stand along its edges like milestones.","look":"All roads lead to Rome, and this one starts there: a treaty as a road, with six pens for the six who signed.","quiz":true},
+   "cue": "Became the EU"
   },
   {
    "id": "world-role.eec-six",
@@ -135,7 +142,8 @@
      "lon": 4.9041,
      "match": "Netherlands"
     }
-   ]
+   ],
+   "image": {"file":"world-role.eec-six.svg","alt":"Six tall houses stand wall to wall on a harbour, each painted in the stripes of a flag: black, yellow and red; green, white and red; black, red and gold; blue, white and red; red, white and pale blue; red, white and blue. Washing lines join them. Across the water, on a white cliff, a man with a bowler hat and umbrella has turned his back.","look":"Six next-door neighbours, BIG FLN: Belgium, Italy, Germany, France, Luxembourg, Netherlands. Britain stays on its own side of the water."}
   },
   {
    "id": "world-role.uk-joined-left",
@@ -146,13 +154,14 @@
    "importance": 2,
    "year": 1973,
    "yearEnd": 2020,
-   "note": "Early printings describe the UK as an EU member and later ones have dropped much of the EU section. Today the UK is not a member."
+   "note": "Early printings describe the UK as an EU member and later ones have dropped much of the EU section. Today the UK is not a member.",
+   "image": {"file":"world-role.uk-joined-left.svg","alt":"A blue room scattered with gold stars has two open doors. From the sunny door on the left, forty-seven footprints wind across the floor to the door on the right, where a man in a bowler hat with a suitcase and a red, white and blue umbrella steps out into a snowy January night.","look":"In by the sunny door in 1973, out by the snowy one on 31 January 2020: 47 footprints for 47 years."}
   },
   {
    "id": "world-role.council-europe",
    "title": "The Council of Europe",
    "text": "The **Council of Europe** protects and promotes **human rights**. It is **separate from the EU**, and the UK is a member.",
-   "hook": "The names sound like twins. Think: Council = conscience. The EU was about trade, the Council is about rights.",
+   "contrast": "world-bodies", "hook": "The names sound like twins. Think: Council = conscience. The EU was about trade, the Council is about rights.",
    "emoji": "🕊️",
    "importance": 3,
    "place": {
@@ -160,7 +169,9 @@
     "lat": 48.5973,
     "lon": 7.7683
    },
-   "note": "Older handbooks give 47 members. Russia was expelled in 2022, leaving 46, and the latest printing has updated its number."
+   "note": "Older handbooks give 47 members. Russia was expelled in 2022, leaving 46, and the latest printing has updated its number.",
+   "image": {"file":"world-role.council-europe.svg","alt":"Two identical twin sisters stand back to back. On the glowing magenta side one twin shelters a little crowd of very different people inside her wide open coat, with a candle held high. On the dull grey side the other twin looks away and carries a crate full of goods and coins.","look":"Twins, but not the same: the Council of Europe is the conscience, sheltering people and their rights. The EU was the one with the trade.","quiz":true},
+   "cue": "Human rights, not the EU"
   },
   {
    "id": "world-role.council-no-laws",
@@ -168,13 +179,14 @@
    "text": "The Council of Europe **cannot make laws**. Instead it writes **conventions and charters**. The best known is the **European Convention on Human Rights**.",
    "hook": "It writes the promise card and countries sign it. It holds a pen, not a gavel.",
    "emoji": "✍️",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"world-role.council-no-laws.svg","alt":"On a turquoise desk a giant hand with a fountain pen signs a big cream card. A chain of little paper people holding hands runs across the card, above a crowd of signatures in different coloured inks. Behind it a wooden judge’s hammer sits unused under a glass dome, covered with a cobweb.","look":"It writes the promise card and countries sign it. The hammer stays under glass: a pen, not a gavel."}
   },
   {
    "id": "world-role.un",
    "title": "The United Nations",
    "text": "The **United Nations (UN)** was founded **after the Second World War**. With more than **190 member countries**, it works to prevent war and keep **international peace and security**.",
-   "hook": "From the rubble of 1945, nations gather in one hall. The flags outside its New York headquarters stand in a long row.",
+   "contrast": "world-bodies", "hook": "From the rubble of 1945, nations gather in one hall. The flags outside its New York headquarters stand in a long row.",
    "emoji": "🇺🇳",
    "importance": 3,
    "year": 1945,
@@ -182,7 +194,9 @@
     "name": "UN Headquarters, New York",
     "lat": 40.7489,
     "lon": -73.968
-   }
+   },
+   "image": {"file":"world-role.un.svg","alt":"Out of grey wartime rubble, with a broken wall and an old helmet, rises a tall slab of a building shining pale blue in the sunrise, with a low curved hall beside it. A long row of different coloured flags runs out to both sides, and a white dove with an olive twig flies over.","look":"From the ruins of the Second World War the nations raise one tall hall and a long, long row of flags.","quiz":true},
+   "cue": "World peace, 190+ countries"
   },
   {
    "id": "world-role.security-council",
@@ -190,13 +204,14 @@
    "text": "The UN **Security Council** has **15 members** and recommends action in crises. The UK is one of its **five permanent members**.",
    "hook": "A horseshoe table with 15 chairs: 5 are bolted to the floor, and one of those has a Union Flag on it.",
    "emoji": "🪑",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"world-role.security-council.svg","alt":"A deep red hall seen from above with a big horseshoe-shaped table. Fifteen chairs stand round it: ten are light and plain, five are heavy golden armchairs held to the floor by big bolts. One of the golden ones wears the British flag. In the middle of the horseshoe a small fire is burning.","look":"Count 15 chairs round the crisis: five are bolted to the floor for good, and one of those is the UK’s."}
   },
   {
    "id": "world-role.nato",
    "title": "NATO",
    "text": "**NATO** links **European and North American** countries that have promised to **help each other if attacked**. It also aims to keep peace between its own members.",
-   "hook": "N for North Atlantic: picture a rope stretched over that ocean. Pull one end and everybody comes running.",
+   "contrast": "world-bodies", "hook": "N for North Atlantic: picture a rope stretched over that ocean. Pull one end and everybody comes running.",
    "emoji": "🛡️",
    "importance": 3,
    "year": 1949,
@@ -204,7 +219,9 @@
     "name": "NATO headquarters, Brussels",
     "lat": 50.8794,
     "lon": 4.4262
-   }
+   },
+   "image": {"file":"world-role.nato.svg","alt":"A thick rope is stretched right across a stormy dark ocean, from a shore of skyscrapers and pine trees on the left to a shore with a castle and a windmill on the right. Under a black thundercloud one small person on the right shore tugs the rope, and a whole line of people with bright shields comes running along it to help.","look":"North Atlantic: one tug on the rope across the ocean and everybody comes running. An attack on one is an attack on all.","quiz":true},
+   "cue": "Help each other if attacked"
   }
  ],
  "questions": [

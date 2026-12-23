@@ -129,7 +129,8 @@
       "text": "Many people love **gardening**. Those without enough space can rent an **allotment**, a piece of land where they grow fruit and vegetables.",
       "hook": "A patchwork of tiny plots beside the railway line, each with a shed and a row of beans.",
       "emoji": "🪴",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"leisure-places.gardening.svg","alt":"Tiny garden plots lie side by side like a stitched patchwork quilt, each with rows of plants or a little shed, between blocks of flats and a passing train. In the front patch a small gardener heaves an enormous carrot out of the soil.","look":"No garden at the flat? Rent one square of the patchwork, an allotment, and pull up your own carrot."}
     },
     {
       "id": "leisure-places.gardens-england",
@@ -272,53 +273,61 @@
       "id": "leisure-places.food-england",
       "title": "Roast beef and Yorkshire pudding",
       "text": "**Roast beef** with potatoes, vegetables and **Yorkshire puddings** is a traditional dish of **England**. **Fish and chips** are also popular.",
-      "hook": "A Yorkshire pudding is a crisp cup of batter: pour the gravy in, no custard.",
+      "contrast": "foods", "hook": "A Yorkshire pudding is a crisp cup of batter: pour the gravy in, no custard.",
       "emoji": "🍖",
       "importance": 3,
       "place": {
         "name": "Yorkshire",
         "lat": 53.96,
         "lon": -1.08
-      }
+      },
+      "image": {"file":"leisure-places.food-england.svg","alt":"Brown gravy pours from a silver jug into an enormous crisp golden cup of batter, filling it like a swimming pool. A little white flag with a red cross stands on its rim. Around it lie pink slices of beef, roast potatoes, carrots and peas, with a paper cone of fish and chips behind.","look":"Roast beef with a Yorkshire pudding big enough to swim in, gravy not custard, and England’s flag on the rim.","quiz":true},
+      "cue": "Roast beef, Yorkshire pudding"
     },
     {
       "id": "leisure-places.food-wales",
       "title": "Welsh cakes",
       "text": "**Welsh cakes** are a traditional snack from **Wales**, made from flour, dried fruit and spices, and served **hot or cold**.",
-      "hook": "Little round cakes hissing on a flat iron pan while it rains in the valley.",
+      "contrast": "foods", "hook": "Little round cakes hissing on a flat iron pan while it rains in the valley.",
       "emoji": "🍪",
       "importance": 2,
       "place": {
         "name": "Cardiff, Wales",
         "lat": 51.481,
         "lon": -3.179
-      }
+      },
+      "image": {"file":"leisure-places.food-wales.svg","alt":"In a rainy green valley a red dragon breathes fire under a flat iron pan. Little round cakes dotted with raisins sit on top: over some rises steam, over the others fall snowflakes.","look":"The Welsh dragon does the baking. Steam on one side, snowflakes on the other: good hot or cold.","quiz":true},
+      "cue": "Welsh cakes, hot or cold"
     },
     {
       "id": "leisure-places.food-scotland",
       "title": "Haggis",
       "text": "**Haggis** is a traditional food of **Scotland**. The filling of **oatmeal, onions, suet and offal** is packed into a sheep's **stomach**.",
-      "hook": "A round, steaming parcel piped to the table by a man in a kilt.",
+      "contrast": "foods", "hook": "A round, steaming parcel piped to the table by a man in a kilt.",
       "emoji": "🐑",
       "importance": 3,
       "place": {
         "name": "Edinburgh",
         "lat": 55.953,
         "lon": -3.189
-      }
+      },
+      "image": {"file":"leisure-places.food-scotland.svg","alt":"Against a wall of blue and green tartan, a man in a kilt holds a silver dish above his head. On it a gigantic round steaming parcel, tied at both ends, has been cut open to show the oaty filling. Onions and oats lie beside it, and a sheep looks up in surprise.","look":"The haggis arrives like a king: oats and onions inside, and the sheep would rather not know about the outside.","quiz":true},
+      "cue": "Haggis"
     },
     {
       "id": "leisure-places.food-ni",
       "title": "Ulster fry",
       "text": "The **Ulster fry** is a traditional fried meal from **Northern Ireland**. On the plate: **eggs, bacon and sausage**, **black and white pudding**, **mushrooms and tomatoes**, plus two breads, **potato and soda**.",
-      "hook": "A frying pan so full that even the bread is fried.",
+      "contrast": "foods", "hook": "A frying pan so full that even the bread is fried.",
       "emoji": "🍳",
       "importance": 2,
       "place": {
         "name": "Belfast",
         "lat": 54.597,
         "lon": -5.93
-      }
+      },
+      "image": {"file":"leisure-places.food-ni.svg","alt":"A giant black frying pan seen from above, crammed to the edge: two fried eggs, two sausages, two rashers of bacon, slices of black and white pudding, mushrooms, tomato halves and two pieces of fried bread, one golden and round-edged, one flat and pale. It lies on a green checked cloth with shamrocks.","look":"A full pan from Northern Ireland: two eggs, two puddings, black and white, and two breads, potato and soda.","quiz":true},
+      "cue": "Ulster fry, two breads"
     },
     {
       "id": "leisure-places.shopping",
@@ -326,7 +335,8 @@
       "text": "Most shops open **seven days a week**, with shorter hours on **Sundays and public holidays**. Many towns also have a **market** on one or more days.",
       "hook": "On Sunday the shutters come up late and go down early.",
       "emoji": "🛍️",
-      "importance": 1
+      "importance": 1,
+      "image": {"file":"leisure-places.shopping.svg","alt":"A street of seven little shops in a row. Six have bright awnings and open doors. The seventh is still half hidden behind its metal shutter, with a small, low sun above it. In front, a striped market stall is piled with fruit.","look":"Seven shops for seven days. The last one is Sunday: shutter up late, down early."}
     },
     {
       "id": "leisure-places.first-films",
@@ -340,7 +350,8 @@
         "name": "Regent Street Cinema, London",
         "lat": 51.5171,
         "lon": -0.1434
-      }
+      },
+      "image": {"file":"leisure-places.first-films.svg","alt":"A dark hall lit by one bright sheet. On it a black and white steam train rushes straight at the audience, who throw up their arms in top hats and feathered bonnets. A portrait of a crowned old lady hangs on the wall.","look":"Victoria is still on the wall when a train of pure light makes the first film audience jump."}
     },
     {
       "id": "leisure-places.chaplin",
@@ -350,7 +361,8 @@
       "emoji": "🎩",
       "importance": 3,
       "year": 1914,
-      "yearLabel": "1910s onwards"
+      "yearLabel": "1910s onwards",
+      "image": {"file":"leisure-places.chaplin.svg","alt":"An old black and white picture closing in a circle. A little man seen from behind waddles away down an empty road in a bowler hat, tight jacket, baggy trousers and huge turned-out shoes, twirling a cane. Palm trees and a sunny hill wait at the end of the road. Film holes run down both sides.","look":"Bowler, cane and wobbly walk, all in black and white and not one word: the tramp sets off for Hollywood."}
     },
     {
       "id": "leisure-places.ealing",
@@ -376,7 +388,8 @@
       "hook": "Thirty-nine steps down into the dark, one creak each: that is suspense.",
       "emoji": "🔪",
       "importance": 2,
-      "year": 1935
+      "year": 1935,
+      "image": {"file":"leisure-places.hitchcock.svg","alt":"A spiral staircase seen from the very top, turning down and down through sickly green light into blackness. It has exactly thirty-nine steps. A man in a hat stands on the top step, his long shadow falling ahead of him, and far below one small door glows.","look":"Count them if you dare: 39 steps winding down into the dark, one creak each."}
     },
     {
       "id": "leisure-places.lean",
@@ -386,7 +399,8 @@
       "emoji": "🐪",
       "importance": 2,
       "year": 1945,
-      "yearEnd": 1962
+      "yearEnd": 1962,
+      "image": {"file":"leisure-places.lean.svg","alt":"A small grey station tea room, all in black and white, with two teacups on a table, a clock and a train at the window. Its big door stands open on to a blazing orange desert in full colour, where one rider on a camel crosses the horizon under a giant sun.","look":"One director, two films: open the door of a grey station tea room and walk out into the endless desert with a camel."}
     },
     {
       "id": "leisure-places.film-titles",
@@ -396,7 +410,8 @@
       "emoji": "🍿",
       "importance": 1,
       "year": 1981,
-      "yearEnd": 2003
+      "yearEnd": 2003,
+      "image": {"file":"leisure-places.film-titles.svg","alt":"Four frames of film. Three runners in white splash along a beach. Tiny figures with bundles cross rice fields under a smoky red sky. Four wedding cakes stand beside one black top hat. A climber hangs from a rope over an icy drop.","look":"Run on a beach, flee through the fields, four weddings and one funeral, dangle over the void."}
     },
     {
       "id": "leisure-places.film-franchises",
@@ -411,7 +426,8 @@
         "name": "Leavesden Studios, near Watford",
         "lat": 51.691,
         "lon": -0.419
-      }
+      },
+      "image": {"file":"leisure-places.film-franchises.svg","alt":"Two raised arms meet in the middle, side by side. One, in a wide black robe with a striped cuff, holds a wand that throws golden sparks into a starry purple sky. The other, in a dinner jacket and white cuff, lifts a martini glass with an olive. Below them lies a hill of gold coins.","look":"A wand in one hand and a martini in the other: the boy wizard and Ian Fleming’s spy, sitting on a pile of ticket money."}
     },
     {
       "id": "leisure-places.nick-park",
@@ -422,7 +438,8 @@
       "importance": 3,
       "year": 1990,
       "yearEnd": 2005,
-      "yearLabel": "1990–2005"
+      "yearLabel": "1990–2005",
+      "image": {"file":"leisure-places.nick-park.svg","alt":"On a film-maker’s table under a lamp, a clay man in a bobble hat and a clay dog with a clever look sit on a giant wedge of yellow cheese. A real hand reaches in to adjust the dog’s ear. Four gold prizes stand in a row, and three of them each have their own piece of cheese.","look":"Clay, patience and cheese: four Oscars, and the three with cheese are for Wallace and Gromit."}
     },
     {
       "id": "leisure-places.bafta",
@@ -435,17 +452,19 @@
         "name": "BAFTA, Piccadilly",
         "lat": 51.5087,
         "lon": -0.1384
-      }
+      },
+      "image": {"file":"leisure-places.bafta.svg","alt":"Searchlights cross a midnight blue sky. On the left, on a plinth draped with a British flag, shines a gigantic golden theatre mask. On the right, across a stretch of water, a small golden man stands on an equal plinth beside a palm tree.","look":"Britain gives a golden mask where Hollywood gives a golden man: the BAFTAs are our Oscars."}
     },
     {
       "id": "leisure-places.oscar-actors",
       "title": "British Oscar winners",
       "text": "**Kate Winslet, Tilda Swinton, Dame Judi Dench, Colin Firth** and **Sir Anthony Hopkins** are all British actors with an Oscar.",
-      "hook": "A stammering king, a cannibal, a queen, a woman from the Titanic and an ice-cool lawyer walk down one red carpet.",
+      "note": "The Titanic is only a memory aid for Kate Winslet. Her Oscar was for The Reader.", "hook": "A stammering king, a cannibal, a queen, a woman from the Titanic and an ice-cool lawyer walk down one red carpet.",
       "emoji": "🏆",
       "importance": 2,
       "year": 1991,
-      "yearEnd": 2010
+      "yearEnd": 2010,
+      "image": {"file":"leisure-places.oscar-actors.svg","alt":"Five actors seen from behind walk up a long red carpet between flashing cameras, each holding up a small gold prize: a king in crown and fur cape, a man in white overalls holding up a fork, a queen in a red wig and wide ruff, a lady in a huge Edwardian hat, and a lawyer in a sharp grey suit with a briefcase.","look":"Five backs, five gold prizes: a stammering king, a cannibal, a queen, the woman from the Titanic and an ice-cool lawyer."}
     },
     {
       "id": "leisure-places.satire",
@@ -455,7 +474,8 @@
       "emoji": "🃏",
       "importance": 2,
       "year": 1841,
-      "yearLabel": "1840s"
+      "yearLabel": "1840s",
+      "image": {"file":"leisure-places.satire.svg","alt":"A giant eye peers through the keyhole of a turquoise door, and a jester’s cap with bells sits on top of the brass plate. On the left a little king on his throne blushes, eyes shut, as his crown slips. On the right a hook-nosed puppet with a hump shakes with laughter and waves a stick.","look":"Three ways to laugh at a king: the jester’s bells, Mr Punch, and a private eye at the keyhole."}
     },
     {
       "id": "leisure-places.music-hall",
@@ -466,7 +486,8 @@
       "importance": 2,
       "year": 1850,
       "yearEnd": 1950,
-      "yearLabel": "19th to mid-20th century"
+      "yearLabel": "19th to mid-20th century",
+      "image": {"file":"leisure-places.music-hall.svg","alt":"A gaslit theatre stage with magenta curtains. In the spotlight stands an enormous television set taking the applause, while a comedian in a loud checked suit is dragged off sideways by a hooked stick round his middle, his little round hat flying off.","look":"The comic made them laugh for a century, then the television walked on and stole the show."}
     },
     {
       "id": "leisure-places.python",
@@ -475,7 +496,8 @@
       "hook": "A giant foot comes down and squashes everything. Same year as the Moon landing.",
       "emoji": "🦶",
       "importance": 3,
-      "year": 1969
+      "year": 1969,
+      "image": {"file":"leisure-places.python.svg","alt":"An enormous bare pink foot comes down out of a cloud and squashes a television studio desk flat. Papers fly; a little man in a bowler hat jumps clear with his umbrella. In the pale sky behind hangs a big moon with a footprint on it.","look":"Splat! A silly giant foot lands on the desk in 1969, the same year as that other foot on the Moon."}
     },
     {
       "id": "leisure-places.double-acts",
@@ -485,7 +507,8 @@
       "emoji": "👓",
       "importance": 2,
       "year": 1968,
-      "yearLabel": "1960s–1980s"
+      "yearLabel": "1960s–1980s",
+      "image": {"file":"leisure-places.double-acts.svg","alt":"Inside a big orange television two men in matching suits skip in step, arms and legs in the air, one with his big glasses sitting crooked. Beside the set, on a bare dark stage, one single woman stands at a microphone in a spotlight.","look":"Two on the telly, one at the mike: a double act skips out of the set, and stand-up needs just one."}
     },
     {
       "id": "leisure-places.bbc",
@@ -499,7 +522,8 @@
         "name": "Broadcasting House, London",
         "lat": 51.5189,
         "lon": -0.1437
-      }
+      },
+      "image": {"file":"leisure-places.bbc.svg","alt":"A giant golden 1920s microphone glows in a deep blue room and sends rings of sound out in every direction. A big suited arm with a crown on its sleeve holds the door open, but a red velvet rope keeps it from the microphone. Coins stream towards it from the rooftops of three little houses.","look":"The state holds the door open but may not touch the mike. The money comes from the viewers’ homes."}
     },
     {
       "id": "leisure-places.soaps",
@@ -510,7 +534,8 @@
       "importance": 1,
       "year": 1960,
       "yearEnd": 1985,
-      "yearLabel": "from 1960 and 1985"
+      "yearLabel": "from 1960 and 1985",
+      "image": {"file":"leisure-places.soaps.svg","alt":"Foam spills out of a pink television and two huge soap bubbles float up from it. In one is a straight cobbled street of brick terraced houses under a grey sky; in the other a city square of tall houses round a green garden with railings. In the foam below stand two half-full beer glasses, with angry zigzags flying between them.","look":"Two soap bubbles: one street in the north, one square in east London, and always a row in the pub."}
     },
     {
       "id": "leisure-places.tv-licence",
@@ -518,7 +543,8 @@
       "text": "Everyone with a TV, computer or other device used to **watch TV** needs a **television licence**. One licence covers **all equipment in one home**, but people renting **separate rooms** in a shared house must **each** buy one. Watching without one can bring a fine of up to **£1,000**.",
       "hook": "Count front doors, not televisions. A bedroom with its own tenancy counts as a front door.",
       "emoji": "📄",
-      "importance": 3
+      "importance": 3,
+      "image": {"file":"leisure-places.tv-licence.svg","alt":"Two houses cut open like dolls’ houses. The left one has a single front door and four rooms with four televisions, and just one golden paper pinned up by the door. In the right one each of the four rooms has its own door and lock, its own television, and its own golden paper.","look":"Count front doors, not televisions: one home, four sets, one licence. Four rented rooms, four licences."}
     },
     {
       "id": "leisure-places.tv-concessions",
@@ -538,7 +564,8 @@
       "text": "**Pubs** (public houses) are an important part of UK **social life**. Many hold a **pub quiz**, and **pool** and **darts** are traditional pub games. They usually open from **11 am**, or **12 noon on Sundays**.",
       "hook": "Two pints, one pencil, and an argument over question seven.",
       "emoji": "🍺",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"leisure-places.pubs.svg","alt":"A huge dartboard hangs on a burgundy pub wall like a clock. Two darts stick out of it as clock hands, pointing to eleven o’clock. On the bar below stand two foaming pints, a quiz sheet with ticks and one stubby pencil, and coloured pool balls.","look":"The darts are clock hands: eleven o’clock, the pub is open. Two pints, one pencil, let the quiz begin."}
     },
     {
       "id": "leisure-places.alcohol-18",
@@ -592,7 +619,8 @@
       "text": "Many people keep **pets** such as cats and dogs. Being **cruel** to a pet, or **neglecting** it, is **against the law**.",
       "hook": "A judge in a wig frowning over an empty food bowl.",
       "emoji": "🐱",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"leisure-places.pet-cruelty.svg","alt":"A stern judge in a curled white wig and red robe leans over a high bench and frowns down at an empty red food bowl. In front of the bench, seen from behind, a thin cat and a small dog wait side by side.","look":"An empty bowl lands you in front of the judge: being cruel to a pet, or neglecting it, is a crime."}
     },
     {
       "id": "leisure-places.dog-collar",
@@ -600,7 +628,8 @@
       "text": "A dog out in a **public place** must wear a **collar** that gives its **owner's name and address**.",
       "hook": "The tag says who I belong to and where I sleep. The law cares about the owner's name, not the dog's.",
       "emoji": "🐕",
-      "importance": 3
+      "importance": 3,
+      "image": {"file":"leisure-places.dog-collar.svg","alt":"A big friendly brown dog looks straight at us, tongue out. From its red collar hangs an oversized shiny gold disc engraved with a little person and a house with a front door.","look":"Read the tag: who I belong to, and where I live. The dog’s own name is not what the law asks for."}
     },
     {
       "id": "leisure-places.dog-control",
@@ -608,7 +637,8 @@
       "text": "Owners must keep their dog **under control** in public and **clean up** after it.",
       "hook": "A lead in one hand, a little bag in the other.",
       "emoji": "💩",
-      "importance": 3
+      "importance": 3,
+      "image": {"file":"leisure-places.dog-control.svg","alt":"A gigantic grey dog sits perfectly still on a park path, taller than the trees. Beside it stands its tiny owner, a woman in a pink coat, holding the tight red lead in one hand and a little tied-up bag in the other. A bin waits next to her.","look":"However big the dog: lead in one hand, little bag in the other."}
     },
     {
       "id": "leisure-places.vets",
@@ -616,7 +646,8 @@
       "text": "**Vaccinations** and medical treatment for pets come from **veterinary surgeons (vets)**. **Charities** can help people who cannot pay a vet.",
       "hook": "The NHS is for people: the hamster has to pay.",
       "emoji": "💉",
-      "importance": 1
+      "importance": 1,
+      "image": {"file":"leisure-places.vets.svg","alt":"On a mint green treatment table sits a giant hamster with a bandaged ear, bravely holding out one coin. A gloved hand in a white sleeve brings a syringe from the right. On the left a stethoscope hangs, and a kind hand drops coins into a charity tin with a paw print on it.","look":"No NHS for hamsters: the vet has to be paid. If you cannot, a charity’s tin may help."}
     },
     {
       "id": "leisure-places.national-parks",
@@ -635,7 +666,8 @@
       "text": "The UK countryside is crossed by a wide network of **public footpaths**. **Hill walking, mountaineering and mountain biking** are widely available too.",
       "hook": "A little yellow arrow on a gate says: yes, you may walk through this field.",
       "emoji": "🥾",
-      "importance": 1
+      "importance": 1,
+      "image": {"file":"leisure-places.footpaths.svg","alt":"A wooden waymark post stands large in front with a round disc and a big yellow arrow. Behind it an open gate lets a sandy path wind through green fields, past a walker with a stick and a mountain biker, up to grey crags where a small climber hangs on a rope.","look":"The yellow arrow says yes, you may walk through this field: on foot, on a mountain bike, or up a rope."}
     },
     {
       "id": "leisure-places.national-trust",
@@ -645,7 +677,8 @@
       "emoji": "🌳",
       "importance": 3,
       "year": 1895,
-      "note": "In Scotland there is a separate National Trust for Scotland."
+      "note": "In Scotland there is a separate National Trust for Scotland.",
+      "image": {"file":"leisure-places.national-trust.svg","alt":"Three small Victorian figures, two women and a man, gather round a glowing acorn in the ground, one with a spade and one with a watering can. Above them grows a gigantic golden-green oak whose crown is thick with thousands of leaves, sheltering a stately house on one side and white sea cliffs on the other.","look":"Three friends plant one acorn; today the oak has leaves by the thousand, like the 61,000 volunteers, and shelters coast and country houses."}
     },
     {
       "id": "leisure-places.big-ben",

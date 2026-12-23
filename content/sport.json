@@ -111,7 +111,8 @@
         "name": "London",
         "lat": 51.507,
         "lon": -0.128
-      }
+      },
+      "image": {"file":"sport.olympics-host.svg","alt":"Three giant torches burn beside a river at dusk, with a cathedral dome behind them. The first is old brass, the second plain and simple, the third a tall modern gold one. Rows of glowing beads lie between them, a short stretch and then a longer one.","look":"London lit the flame three times: 1908, then 40 beads on to 1948, then 64 beads on to 2012."}
     },
     {
       "id": "sport.london-2012",
@@ -125,7 +126,8 @@
         "name": "Olympic Park, Stratford",
         "lat": 51.5386,
         "lon": -0.0166
-      }
+      },
+      "image": {"file":"sport.london-2012.svg","alt":"A giant bronze medal hangs on a ribbon over a city. Inside it, instead of a head, is a white stadium with a flame. Rusty chimneys and a gasholder stand in the shadows on the left. A wheelchair racer speeds past below.","look":"Old industry in Stratford turned into a stadium, a bronze medal for third place, and a racer for the Paralympics."}
     },
     {
       "id": "sport.guttmann",
@@ -140,7 +142,8 @@
         "name": "Stoke Mandeville Hospital",
         "lat": 51.798,
         "lon": -0.802
-      }
+      },
+      "image": {"file":"sport.guttmann.svg","alt":"On a hospital lawn two archers in old-fashioned wheelchairs draw their bows, watched by a doctor in a white coat. The target they aim at is a stadium seen from above, its outer ring filled with spectators.","look":"Dr Guttmann’s patients at Stoke Mandeville aim at a target that is already a stadium: the start of the Paralympics."}
     },
     {
       "id": "sport.famous-exports",
@@ -148,7 +151,8 @@
       "text": "**Cricket, football, lawn tennis, golf and rugby** all began in Britain.",
       "hook": "Britain packed a trunk for the world: a bat, two balls, a racket and a club.",
       "emoji": "🎽",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"sport.famous-exports.svg","alt":"An open sea trunk on a quay, its lid lined with the Union Flag. Out of it stick a cricket bat, a wooden tennis racket, a golf club, a football and a rugby ball. A steamship waits behind.","look":"Britain packed a trunk for the world: cricket, tennis, golf, football and rugby."}
     },
     {
       "id": "sport.cricket",
@@ -156,7 +160,8 @@
       "text": "**Cricket** began in **England**. Some matches last up to **five days** and can still end in a **draw**. It is linked with fair play, as in the phrase “it's just not cricket”.",
       "hook": "Five days of white clothes, tea breaks and rain, then a handshake with no winner.",
       "emoji": "🏏",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"sport.cricket.svg","alt":"Two cricketers in white shake hands in the middle of the pitch. Behind them the sky is cut into five upright strips: sun, sun, cloud, rain and sun. Five cups of tea stand along the front.","look":"Five strips and five teas for five days, then a friendly handshake and no winner: a draw, and fair play."}
     },
     {
       "id": "sport.ashes",
@@ -164,7 +169,8 @@
       "text": "**The Ashes** is the famous series of cricket **Test matches** between **England and Australia**.",
       "hook": "A tiny urn of ashes, claimed by two teams on opposite sides of the planet.",
       "emoji": "🏺",
-      "importance": 3
+      "importance": 3,
+      "image": {"file":"sport.ashes.svg","alt":"A picture that reads the same way up both ways, like a playing card. A small brown urn sits in the middle. In the blue upper half stands a batsman in a navy cap beside a rose; in the golden lower half, upside down, one in a baggy green cap beside a kangaroo.","look":"One tiny urn between two sides of the planet: England above, Australia down under."}
     },
     {
       "id": "sport.football",
@@ -174,7 +180,8 @@
       "emoji": "⚽",
       "importance": 2,
       "year": 1880,
-      "yearLabel": "late 19th century"
+      "yearLabel": "late 19th century",
+      "image": {"file":"sport.football.svg","alt":"Four football shirts dry on a washing line over smoky Victorian rooftops: a white one with a rose, a navy one with a thistle, a red one with a daffodil and a green one with a shamrock. One enormous old football rests between the chimneys below.","look":"One ball, four shirts: England, Scotland, Wales and Northern Ireland each have their own team. The first professional clubs are as old as the chimneys."}
     },
     {
       "id": "sport.premier-league",
@@ -182,7 +189,8 @@
       "text": "People all over the world watch the **English Premier League**, and many of the best players on the planet play in it.",
       "hook": "A pub in Lagos, a café in Bangkok, a flat in Leeds: all watching the same match.",
       "emoji": "🏆",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"sport.premier-league.svg","alt":"Three rooms side by side: a warm bar with a palm tree outside, a café with paper lanterns, and a flat with rain on the window. In each one a screen shows the very same moment of the same match, a ball flying into the net, and people throw up their arms.","look":"A pub in Lagos, a café in Bangkok, a flat in Leeds: the same goal at the same second, all over the world."}
     },
     {
       "id": "sport.world-cup-1966",
@@ -215,7 +223,8 @@
         "name": "Rugby, Warwickshire",
         "lat": 52.371,
         "lon": -1.265
-      }
+      },
+      "image": {"file":"sport.rugby.svg","alt":"Two red-headed brothers who look exactly alike, one in a green shirt and one in a purple one, lean back and tug at one huge egg-shaped ball between them. In front of each lies his own open rule book, one with curly lines and one with zigzags. Rugby posts stand behind.","look":"Two brothers, one egg-shaped ball, two rule books: rugby union and rugby league."}
     },
     {
       "id": "sport.six-nations",
@@ -266,7 +275,8 @@
           "lon": 12.4547,
           "match": "Italy"
         }
-      ]
+      ],
+      "image": {"file":"sport.six-nations.svg","alt":"Six coloured strips, each with a set of tall rugby posts. A ball bounces through them all in one long dotted line. The first four carry a rose, a shamrock, a thistle and a daffodil; then comes a strip of sea; the last two show the Eiffel Tower and the Leaning Tower of Pisa.","look":"Four home teams, England, Ireland, Scotland and Wales, then a hop over the Channel to France and on to Italy."}
     },
     {
       "id": "sport.horse-racing",
@@ -325,7 +335,8 @@
         "name": "Newmarket, Suffolk",
         "lat": 52.244,
         "lon": 0.408
-      }
+      },
+      "image": {"file":"sport.newmarket.svg","alt":"A grand crimson museum gallery with a red rope. An elderly grey racehorse with spectacles and a white beard leans right out of its gold picture frame. Beside it hang two jockeys’ jackets in a glass case, and a horseshoe and a cup stand on a plinth.","look":"New market, old horses: the national horse racing museum is in Newmarket, Suffolk."}
     },
     {
       "id": "sport.golf",
@@ -340,7 +351,8 @@
         "name": "St Andrews, Fife",
         "lat": 56.343,
         "lon": -2.803
-      }
+      },
+      "image": {"file":"sport.golf.svg","alt":"A shepherd in medieval hood and tunic swings his crook at a pebble on a grassy cliff by a cold sea. The pebble flies towards a rabbit hole marked with a blue flag with a white diagonal cross. Sheep nibble the turf, and ruined cathedral towers stand behind.","look":"Sheep-cropped grass, a stick and a pebble: Scotland in the 1400s. The ruins and St Andrew’s flag mark St Andrews, the home of golf."}
     },
     {
       "id": "sport.open",
@@ -348,7 +360,8 @@
       "text": "**The Open Championship** is the only golf “Major” played **outside the United States**. A **different course** hosts it each year.",
       "hook": "Three majors stay in America. The fourth is Open to travel, moving along the British coast.",
       "emoji": "🏌️",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"sport.open.svg","alt":"A small vintage car tows a caravan along a British cliff-top road, but the caravan is a whole golf green with a hole and a yellow flag, and a silver jug on the front. Far across the sea three more golf flags stay put beside a green statue with a torch.","look":"Three majors stay in America. The fourth, the Open, travels round the coast to a different course each year."}
     },
     {
       "id": "sport.tennis-origin",
@@ -362,7 +375,8 @@
         "name": "Leamington Spa",
         "lat": 52.29,
         "lon": -1.536
-      }
+      },
+      "image": {"file":"sport.tennis-origin.svg","alt":"A Victorian lady in a high-collared plum dress and a little flowered hat puts down a glass of spa water with one hand and lifts a wooden tennis racket with the other. A white ball flies past; behind her a fountain plays in front of the pillars of a spa.","look":"At Leamington Spa the visitors put down the water glass and picked up a racket: the first tennis club, 1872."}
     },
     {
       "id": "sport.wimbledon",
@@ -392,7 +406,8 @@
         "name": "Hillend, near Edinburgh",
         "lat": 55.888,
         "lon": -3.206
-      }
+      },
+      "image": {"file":"sport.skiing.svg","alt":"A skier races down the back of a gigantic scrubbing brush whose stiff white bristles make the slope. A castle on a rock rises behind it, and in the distance stand five snowy mountains, each with its own little ski lift hut.","look":"Skiing without snow: a long bristly brush of a slope outside Edinburgh. The five snowy peaks are Scotland’s five ski centres."}
     },
     {
       "id": "sport.chichester",
@@ -478,7 +493,8 @@
           "lat": 52.2053,
           "lon": 0.1218
         }
-      ]
+      ],
+      "image": {"file":"sport.boat-race.svg","alt":"Looking straight down on a green river. Two long narrow boats race side by side, each with eight rowers, eight oars and someone steering. One crew is in dark blue, the other in light blue. A stone bridge crowded with cheering people crosses at one side.","look":"Dark blue against light blue, eight oars each: Oxford and Cambridge on the River Thames, seen from above a bridge."}
     },
     {
       "id": "sport.motor-racing",

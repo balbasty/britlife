@@ -62,7 +62,8 @@
    "text": "Shared values include behaving **responsibly**, **helping and protecting your family**, **respecting and preserving the environment**, treating everybody **equally**, and **working** to provide for yourself and your family.",
    "hook": "Pack a bag for the new street: house key, family photo, recycling bin, work boots, and one smile that is the same size for everybody.",
    "emoji": "🎒",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.shared-values.svg","alt":"A huge teal bag stands open and full on an orange background. Out of it stick a house key, a framed family photo, a green recycling bin with leaves and a pair of work boots. On its front are three badges in different skin colours, all with exactly the same smile.","look":"Pack for the new street: key, family, recycling, work boots, and the same smile for everybody."}
   },
   {
    "id": "community.good-neighbour",
@@ -70,7 +71,8 @@
    "text": "When you move in, **introduce yourself** to your neighbours. Knowing them helps you to **settle into the community** and make friends. Respect their **privacy** and **limit your noise**.",
    "hook": "A plate of biscuits, a doorbell and \"Hello, I've just moved in\": the cheapest burglar alarm and babysitter in the street.",
    "emoji": "🍪",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.good-neighbour.svg","alt":"Seen through the newcomer’s eyes: one hand holds a plate of biscuits up to an open yellow front door and a finger of the other presses the bell. A smiling neighbour in a cardigan stands in the doorway. A removal van full of boxes is parked in the road.","look":"New in the street? Ring the bell with a plate of biscuits and say hello."}
   },
   {
    "id": "community.keep-tidy",
@@ -78,7 +80,8 @@
    "text": "Keep your **garden tidy**, and put **refuse bags and bins** out **only on collection days**.",
    "hook": "Bins left out all week are breakfast for foxes. Picture an urban fox dragging a chicken bone down the pavement.",
    "emoji": "🦊",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.keep-tidy.svg","alt":"At night a big orange fox trots down the pavement with a chicken bone in its jaws. Behind it a knocked-over wheelie bin spills torn bags and a fish skeleton. In the next garden the hedge is neatly clipped and there is no bin in sight.","look":"Put the bin out on the wrong day and the fox gets breakfast; next door is clipped, tidy and bin-free."}
   },
   {
    "id": "community.jury-selection",
@@ -109,7 +112,8 @@
    "text": "Parents can help in **classrooms**, for example by listening to children read, or raise money at events run by **parent-teacher associations (PTAs)**.",
    "hook": "A parent on a tiny chair, knees by the ears, while a five-year-old reads about a dragon. Outside, a cake stall.",
    "emoji": "🧁",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.school-help.svg","alt":"In a sunny yellow classroom a grown man squeezes on to a tiny red chair with his knees up by his ears. A small girl beside him reads from an open book and a green dragon rises out of its pages. Through the window there is a stall of cakes.","look":"Knees by his ears on a tiny chair, a parent listens to a child read; outside, cakes raise money for the school."}
   },
   {
    "id": "community.school-governors",
@@ -118,7 +122,8 @@
    "hook": "The head teacher rows the boat. The governors hold the map, read the speedometer and ask why it is leaking.",
    "emoji": "🧭",
    "importance": 3,
-   "note": "In Scotland, school boards have since been replaced by parent councils."
+   "note": "In Scotland, school boards have since been replaced by parent councils.",
+   "image": {"file":"community.school-governors.svg","alt":"A wooden boat with a little school on its stern crosses a blue sea. The head teacher in cap and gown pulls the oars. Two people from the town stand beside her: one holds up a big map and the other looks ahead through a telescope. A huge speed dial is fixed to the hull.","look":"The head teacher rows; the governors hold the map, look ahead and check the speed."}
   },
   {
    "id": "community.free-schools",
@@ -126,7 +131,8 @@
    "text": "In **England** a **free school** can be started by **parents** or other **community groups**, who apply for permission to open one.",
    "hook": "Free here means free to start one, not only free of charge: picture parents holding the key to a new front door.",
    "emoji": "🏫",
-   "importance": 1
+   "importance": 1,
+   "image": {"file":"community.free-schools.svg","alt":"A mother, a father, a cook and a nurse carry one enormous golden key on their shoulders towards the keyhole of a brand new school. The building has a red and white rose above its door and a ribbon across the front steps.","look":"Parents and neighbours hold the key: in England they can ask to open a school of their own."}
   },
   {
    "id": "community.governor-age",
@@ -145,7 +151,8 @@
    "text": "You can **join a political party** to support its views. At election time members **hand out leaflets** or **knock on doors** to ask for support, which is called **canvassing**.",
    "hook": "A knock, a rosette and a leaflet. You never have to tell a canvasser how you will vote.",
    "emoji": "🚪",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.party-support.svg","alt":"A smiling man in a grey coat wears a giant brown and cream rosette. He knocks on a green front door with one hand and holds a fan of leaflets in the other. A leaflet pokes through the letterbox and a woman at the window keeps a finger to her lips.","look":"Knock, rosette, leaflet: that is canvassing. The voter indoors need not say a word about her choice."}
   },
   {
    "id": "community.local-services",
@@ -153,7 +160,8 @@
    "text": "You can help local services by being a **volunteer police officer** (**special constable**), a **lay representative** working with the police, or a **magistrate**.",
    "hook": "A special constable is a plumber on Friday afternoon and a real police officer on Friday night.",
    "emoji": "👮‍♀️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.local-services.svg","alt":"One person split down the middle. The left half, in daylight, is a plumber in a yellow cap and blue overalls with a spanner and a water pipe. The right half, at night, is a police officer in a tall helmet with a torch and a flashing blue light.","look":"Plumber by day, police officer by night: a special constable is a volunteer with a real uniform."}
   },
   {
    "id": "community.blood",
@@ -161,7 +169,8 @@
    "text": "**Donated blood** is used by hospitals for a wide range of illnesses and injuries. Giving blood takes about **an hour**.",
    "hook": "One episode of a TV drama, a biscuit and a cup of tea: an hour of your day may give someone years.",
    "emoji": "🩸",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.blood.svg","alt":"A giant hourglass of red drops stands on a pale pink background. Next to it an arm rests on a cushion with a heart-shaped plaster in the crook of the elbow. A steaming cup of tea and two biscuits wait on the table.","look":"One turn of the hourglass, then tea and a biscuit: an hour of your time gives blood for many patients."}
   },
   {
    "id": "community.organs",
@@ -170,7 +179,8 @@
    "hook": "You have two kidneys and need one: a spare that can save a brother, or even a stranger.",
    "emoji": "🫘",
    "importance": 2,
-   "note": "The law has moved to an opt-out system: Wales in 2015, England in 2020, Scotland in 2021 and Northern Ireland in 2023. Most adults are now treated as willing unless they say no."
+   "note": "The law has moved to an opt-out system: Wales in 2015, England in 2020, Scotland in 2021 and Northern Ireland in 2023. Most adults are now treated as willing unless they say no.",
+   "image": {"file":"community.organs.svg","alt":"Two brothers stand side by side against deep blue. On the first one’s chest one kidney glows beside an empty dotted outline. His hand passes the other kidney, tied with a gold ribbon like a present, across to his brother.","look":"You have two kidneys and need one: a living person can give the spare, wrapped like a present."}
   },
   {
    "id": "community.volunteering",
@@ -178,7 +188,8 @@
    "text": "**Volunteering** means working for a good cause **without payment**. It lets you **meet people**, **practise your English** and gain **work experience**.",
    "hook": "No wage, but three things in your pocket at the end of the day: a friend, new words and a line on your CV.",
    "emoji": "🙌",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"community.volunteering.svg","alt":"Close up of a person in blue dungarees with a red checked shirt. One pocket is pulled inside out and empty. The other, giant pocket is stuffed with three things: a smiling hand puppet of a friend, a speech bubble and a certificate with a gold star.","look":"No money in one pocket, but three rewards in the other: a friend, new words and work experience."}
   },
   {
    "id": "community.charities-people",
@@ -186,7 +197,8 @@
    "text": "**NSPCC**: children. **Age UK**: older people. **Crisis** and **Shelter**: homeless people. **Samaritans** and the **British Red Cross** also support people in need.",
    "hook": "A life in charities: the NSPCC for the child, Shelter for the roof, Age UK for the walking stick.",
    "emoji": "❤️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.charities-people.svg","alt":"Two giant hands meet at the fingertips and make a roof in the evening. Under it, side by side, are a small child with a teddy bear, a man wrapped in a blanket beside his rucksack, and an old woman with a walking stick and a telephone at her ear.","look":"One roof of helping hands: over the child, the person without a home, and the old lady with her stick and a friendly voice on the phone."}
   },
   {
    "id": "community.charities-other",
@@ -194,7 +206,8 @@
    "text": "The **PDSA** helps **animals**, the **National Trust** looks after **places**, **Friends of the Earth** works for the **environment**, and medical charities include **Cancer Research UK**.",
    "hook": "A poorly dog (PDSA), a stately home (National Trust), a green globe (Friends of the Earth): three collecting tins on one counter.",
    "emoji": "🐕",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.charities-other.svg","alt":"Four fat collecting tins with coin slots stand in a row on a shop counter. A dog with a bandaged ear sits on the first, a stately home on the second, a green globe on the third and a scientist’s flask on the fourth. A gold coin is dropping in.","look":"Four tins on one counter: the animal, the old house, the green Earth and the medical research."}
   },
   {
    "id": "community.ncs",
@@ -214,7 +227,8 @@
    "text": "**Recycle** as much waste as you can. It uses **less energy** and fewer raw materials than making things **from new**, and it puts less rubbish into **landfill**.",
    "hook": "A drinks can goes in the bin, melts, and comes back as another can: a circle instead of a hole in the ground.",
    "emoji": "♻️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.recycling.svg","alt":"Three thick pale arrows make a circle on a green background. A crushed drinks can drops into a recycling bin, runs out of a small furnace as glowing metal and comes back as a shiny new can. In a corner a gull sits on a grey rubbish heap with nothing to do.","look":"Can, melt, can again: a circle instead of a hole in the ground."}
   },
   {
    "id": "community.shop-local",
@@ -222,7 +236,8 @@
    "text": "Buying products made **locally** helps **businesses and farmers** in your area. It also reduces your **carbon footprint**, because goods travel less far.",
    "hook": "Two apples on a shelf: one came by tractor from the next village, the other has a longer flight history than you.",
    "emoji": "🍎",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.shop-local.svg","alt":"Two rosy apples sit on a shop shelf. One rides in a small green tractor with a bit of hedge and a farmhouse just behind it. The other wears sunglasses and has aeroplane wings, a suitcase and a long smoke trail that loops round the world.","look":"One apple came by tractor from the next village; the other flew round the world and left a trail of smoke."}
   },
   {
    "id": "community.walk-transport",
@@ -230,7 +245,8 @@
    "text": "**Walking** and using **public transport** help to protect the environment, because they create **less pollution** than a **car**.",
    "hook": "Fifty people on one bus, or fifty cars nose to tail down the high street, each with its own exhaust pipe.",
    "emoji": "🚌",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"community.walk-transport.svg","alt":"A big red double-decker bus with twelve passengers rolls along a clear green street next to a cheerful walker. Above it, on a grey road, twelve cars with one driver each stand nose to tail in a cloud of brown smoke.","look":"Count them: twelve people share one bus, or fill twelve smoking cars. Walking makes no smoke at all."}
   }
  ],
  "questions": [

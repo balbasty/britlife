@@ -133,7 +133,8 @@
    "text": "**Democracy** is a system in which the **whole adult population** gets a say, either by voting directly or by **choosing representatives**.",
    "hook": "Two ways to order dinner for a crowd: everyone shouts their choice, or everyone picks one friend to go to the counter.",
    "emoji": "🙋",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.what-is-democracy.svg","alt":"A crowd seen from behind, every hand in the air. One of them has walked ahead to a food stall with a striped awning and holds out a long list of orders to the cook.","look":"Everyone raises a hand, and one friend they have picked carries the whole order to the counter."}
   },
   {
    "id": "democracy.early-vote",
@@ -204,7 +205,8 @@
    "text": "The British constitution is **not written down in a single document**, so it is called **\"unwritten\"**. The UK has never had a revolution that permanently replaced its whole system of government.",
    "hook": "The US has one framed sheet of parchment. The UK has a crowded attic: laws, habits and agreements piled up over centuries.",
    "emoji": "📚",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"democracy.constitution.svg","alt":"A dusty attic under a pointed roof, piled high with scrolls, old books, chests and bundles of letters. In the middle a grand gold picture frame leans there completely empty, with a cobweb in its corner.","look":"The frame for one single document hangs empty: the UK’s rules lie in a heap of laws, habits and agreements."}
   },
   {
    "id": "democracy.constitutional-monarchy",
@@ -234,7 +236,8 @@
     "name": "Buckingham Palace",
     "lat": 51.5014,
     "lon": -0.1419
-   }
+   },
+   "image": {"file":"democracy.king-appoints.svg","alt":"A splendid blue teapot with a golden crown for a lid stands on a white tablecloth. The steam from three cups of tea forms a speech bubble, a red warning triangle and a thumbs-up. A hand in a dark suit reaches for the last cup.","look":"Tea with the King, three cups and no orders: advise, warn, encourage."}
   },
   {
    "id": "democracy.king-ceremony",
@@ -247,7 +250,8 @@
     "name": "Palace of Westminster",
     "lat": 51.4995,
     "lon": -0.1248
-   }
+   },
+   "image": {"file":"democracy.king-ceremony.svg","alt":"On a golden throne someone in a red and white fur robe and a great crown holds up a long paper that hides the face. It is a list with tick boxes, and at the bottom end a hand in an ordinary suit sleeve is still writing it.","look":"The crown reads the speech aloud, but the government writes the list."}
   },
   {
    "id": "democracy.elizabeth-ii",
@@ -268,7 +272,8 @@
    "text": "The heir to the throne is the King's elder son, **William, Prince of Wales**. His children come next, eldest first: **George, Charlotte** and **Louis**.",
    "hook": "Picture a family queue in order of age: William in front, then George, Charlotte and little Louis at the back.",
    "emoji": "👑",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.heir.svg","alt":"Four pairs of rubber boots stand in a line on a red carpet, from very big down to very small. The biggest pair, marked with three white feathers, stands nearest to an empty golden throne with a crown on its seat.","look":"The queue for the throne in order of size: William’s boots first, then George, Charlotte and little Louis."}
   },
   {
    "id": "democracy.anthem",
@@ -277,7 +282,8 @@
    "hook": "Before a football or rugby final, the crowd rises: the first words tell you what it is, a prayer for the monarch.",
    "emoji": "🎶",
    "importance": 2,
-   "note": "It was \"God Save the Queen\" until September 2022, and older material uses that title."
+   "note": "It was \"God Save the Queen\" until September 2022, and older material uses that title.",
+   "image": {"file":"democracy.anthem.svg","alt":"Under stadium floodlights three players in white shirts stand arm in arm and sing with wide open mouths. Five golden lines wave out over the night sky like sheet music, and the biggest note on them is a crown.","look":"Before the match everyone sings, and the main note of the tune is a crown: God Save the King."}
   },
   {
    "id": "democracy.parliamentary-democracy",
@@ -290,7 +296,8 @@
     "name": "Palace of Westminster",
     "lat": 51.4995,
     "lon": -0.1248
-   }
+   },
+   "image": {"file":"democracy.parliamentary-democracy.svg","alt":"A map of Britain made of big coloured jigsaw pieces, with exactly one little person standing on each piece. A hand brings the last piece, Northern Ireland, with one person on it too.","look":"Cut the country into pieces, and every piece sends exactly one person: one constituency, one MP."}
   },
   {
    "id": "democracy.forming-government",
@@ -298,7 +305,8 @@
    "text": "The party with a **majority** of MPs forms the **government**. If no party has one, two or more may join in a **coalition**.",
    "hook": "Rowing boat with too few rowers? Two crews climb into the same boat: that is a coalition.",
    "emoji": "🚣",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"democracy.forming-government.svg","alt":"A long rowing boat on blue water. Its crew of four in teal has been joined by three rowers in pink stripes, who have left their own small boat empty behind. On the bank ahead stands a shiny black front door.","look":"One crew was too small to reach the door, so two crews climbed into the same boat: a coalition."}
   },
   {
    "id": "democracy.by-election",
@@ -306,7 +314,8 @@
    "text": "There must be a **general election** **at least every five years**. When an MP **dies or resigns**, only that constituency votes again, in a **by-election**.",
    "hook": "Five fingers, five years. A by-election is a side-road (\"byway\"): just one constituency votes while the rest drive on.",
    "emoji": "🖐️",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"democracy.by-election.svg","alt":"A wide motorway full of cars sweeps past golden fields. A narrow side road leaves it for one small village with a giant ballot box in the middle. A tall road sign shows an open hand with five spread fingers.","look":"Five fingers for the big vote at least every five years. The side road is a by-election: only one place votes, the rest drive on."}
   },
   {
    "id": "democracy.first-past-post",
@@ -314,7 +323,8 @@
    "text": "MPs are elected by **\"first past the post\"**: the candidate with the **most votes** wins the seat.",
    "hook": "A horse race: the nose in front wins, even if most of the crowd backed other horses. There is no prize for second.",
    "emoji": "🐎",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"democracy.first-past-post.svg","alt":"Three horses gallop neck and neck past a red and white winning post, and the front one wins only by its nose. In the stand behind, four flags match the winner’s orange, but three are blue and three are white.","look":"The nose in front takes the whole prize, though most of the crowd backed the other horses."}
   },
   {
    "id": "democracy.commons",
@@ -338,7 +348,8 @@
    "text": "MPs **represent everyone in their constituency**, help **create new laws**, **scrutinise** the government and **debate** national issues.",
    "hook": "Four hats on one peg: messenger, law-maker, inspector, debater. They serve even those who voted against them.",
    "emoji": "🎩",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.mp-duties.svg","alt":"A person wears four hats stacked on top of one another: a postman’s cap, a builder’s hard hat, a checked detective’s hat and a black top hat. One hand holds a letter, the other a magnifying glass.","look":"One MP, four hats: messenger for the voters, builder of laws, inspector of the government and debater."}
   },
   {
    "id": "democracy.lords",
@@ -363,7 +374,8 @@
    "hook": "Three hats on the red benches: a family crown, a judge's wig and a bishop's mitre.",
    "emoji": "🎩",
    "importance": 2,
-   "year": 1958
+   "year": 1958,
+   "image": {"file":"democracy.peers-before-1958.svg","alt":"A hat shop window lined with red velvet. Three stands show just three hats: a small crown with silver balls, a judge’s curled white wig and a bishop’s tall pointed hat.","look":"Before 1958 this shop had only three hats: a family crown, a judge’s wig and a bishop’s mitre."}
   },
   {
    "id": "democracy.life-peers",
@@ -372,7 +384,8 @@
    "hook": "A life peerage is like a railcard in your name: valid as long as you are, and your children cannot use it.",
    "emoji": "🎖️",
    "importance": 2,
-   "year": 1958
+   "year": 1958,
+   "image": {"file":"democracy.life-peers.svg","alt":"At a station ticket gate an older woman in a red robe with white fur shows a huge travel card with her own portrait on it, and her gate stands open. The child behind her holds the same card, but that gate stays shut with a red cross.","look":"A life peerage is a railcard in one name: it works as long as you live, and your children cannot use it."}
   },
   {
    "id": "democracy.hereditary-peers",
@@ -382,7 +395,8 @@
    "emoji": "🗝️",
    "importance": 2,
    "year": 1999,
-   "note": "The handbook says that hereditary peers elect a few of their number. The House of Lords (Hereditary Peers) Act 2026 ended that as well, so nobody now sits there through an inherited title alone."
+   "note": "The handbook says that hereditary peers elect a few of their number. The House of Lords (Hereditary Peers) Act 2026 ended that as well, so nobody now sits there through an inherited title alone.",
+   "image": {"file":"democracy.hereditary-peers.svg","alt":"Fireworks burst over a midnight sky beside a heavy red door. A hand with a white fur cuff holds an ornate old key with a small crown on it, but the key has snapped in two in front of the big keyhole.","look":"On the eve of the new millennium the old family key to the Lords stopped working: no more automatic right to a seat."}
   },
   {
    "id": "democracy.lords-role",
@@ -390,7 +404,8 @@
    "text": "The Lords **check laws** passed by the Commons, **suggest amendments** and **propose new laws**. The Commons can **overrule** them, but rarely does.",
    "hook": "Think of a careful editor with a red pen: useful corrections, but the author has the last word.",
    "emoji": "🖍️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.lords-role.svg","alt":"A big sheet of paper lies on a green desk. A hand with a white fur cuff corrects its lines with an enormous red pencil. Below, a second hand in a plain green sleeve holds a rubber stamp and has the last word with a big tick.","look":"The Lords are the careful editor with a red pencil. The author, the Commons, still stamps the final version."}
   },
   {
    "id": "democracy.speaker",
@@ -403,7 +418,8 @@
     "name": "Palace of Westminster",
     "lat": 51.4995,
     "lon": -0.1248
-   }
+   },
+   "image": {"file":"democracy.speaker.svg","alt":"Someone in a plain black gown leans back with both heels skidding on the floor. Two colleagues drag and push this person towards a tall carved green chair, while papers fly.","look":"A new Speaker is by tradition dragged to the chair: the hard job of keeping order without taking sides."}
   },
   {
    "id": "democracy.speaker-mp",
@@ -411,7 +427,8 @@
    "text": "The Speaker remains an **MP** and **helps constituents**, but does **not represent a political party**. The Speaker makes sure that the **Opposition gets time** to debate.",
    "hook": "The referee still lives on the same street and helps the neighbours, but has taken off the team shirt.",
    "emoji": "🦓",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.speaker-mp.svg","alt":"On a sunny street of brick houses a referee in a black and white striped shirt, with a stopwatch round the neck, hands a bag of shopping to an elderly neighbour. A red and a blue team shirt hang unused on the washing line above.","look":"The referee still helps the neighbours but has taken off the team shirt: the Speaker is an MP without a party."}
   },
   {
    "id": "democracy.opposition",
@@ -419,7 +436,8 @@
    "text": "The **second-largest party** in the Commons forms the **Opposition**. Its leader appoints a **shadow cabinet** to challenge the government's ministers.",
    "hook": "Each minister has a shadow on the opposite bench, matching every move.",
    "emoji": "👥",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"democracy.opposition.svg","alt":"The picture is split into a bright yellow half and a dark violet half. On the left three ministers stand one behind the other and point across. On the right their three dark shadows point straight back at them, in exactly the same pose.","look":"Every minister has a shadow on the opposite bench: the shadow cabinet of the second-largest party."}
   },
   {
    "id": "democracy.pmqs",
@@ -427,7 +445,8 @@
    "text": "**Prime Minister's Questions** is held **every week** that Parliament is sitting. The **Leader of the Opposition** usually leads the challenge.",
    "hook": "A weekly duel across two wooden boxes, with a wall of cheers and jeers on each side.",
    "emoji": "🤺",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.pmqs.svg","alt":"Two fencers in white masks lean over two brass-bound wooden boxes and cross swords; the tip of one blade curls like a question mark. Shouting crowds rise behind each of them. Above hang seven little lamps, and one of them is lit.","look":"A duel across two wooden boxes with cheers and jeers on both sides, on one day of every week: the lit lamp."}
   },
   {
    "id": "democracy.prime-minister",
@@ -464,7 +483,8 @@
      "lon": -0.7822,
      "match": "Chequers"
     }
-   ]
+   ],
+   "image": {"file":"democracy.pm-homes.svg","alt":"A big green and cream chequered board. At one end stands a tall shiny black front door, at the other a red-brick country house with trees. Round playing pieces lie on the squares between them, one with a small suitcase on it.","look":"The black door of 10 Downing Street for the working week, and a game of Chequers in the country at weekends."}
   },
   {
    "id": "democracy.cabinet",
@@ -477,7 +497,8 @@
     "name": "10 Downing Street",
     "lat": 51.5034,
     "lon": -0.1276
-   }
+   },
+   "image": {"file":"democracy.cabinet.svg","alt":"A huge polished wooden cupboard with its two doors wide open. Inside, on four shelves, sit twenty people in smart clothes, five on each shelf, all with papers.","look":"The cabinet really is a cabinet: four shelves of five make about 20 senior ministers, meeting every week."}
   },
   {
    "id": "democracy.ministers",
@@ -485,7 +506,8 @@
    "text": "The **Chancellor of the Exchequer** runs the **economy**. The **Home Secretary** handles **crime, policing and immigration**. The **Foreign Secretary** manages **relations with other countries**.",
    "hook": "Chancellor: red Budget box full of money. Home: the front door and who comes through it. Foreign: a suitcase and passport.",
    "emoji": "💼",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"democracy.ministers.svg","alt":"Three tall coloured panels. In the first a red case overflows with gold coins. In the second a police helmet and handcuffs hang on a blue front door. In the third a globe with a small aeroplane sits on a travel suitcase.","look":"Three great jobs: red box of money for the Chancellor, front door for the Home Secretary, suitcase and globe for the Foreign Secretary."}
   },
   {
    "id": "democracy.civil-service",
@@ -493,7 +515,8 @@
    "text": "**Civil servants** support the government in developing and carrying out its policies. They are **politically neutral** and are not political appointees. Their values are **integrity, honesty, objectivity** and **impartiality**.",
    "hook": "Ministers are actors who change with each show. Civil servants are the stage crew who stay, whichever play is on.",
    "emoji": "🗂️",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"democracy.civil-service.svg","alt":"Backstage in a theatre. One costumed actor leaves the bright spotlight while another walks in. On both sides four stagehands in plain grey keep pulling the ropes that hold up the scenery.","look":"Ministers are actors who come and go. The civil servants in grey stay and work the ropes, whichever show is on."}
   },
   {
    "id": "democracy.standing-mp",
@@ -512,7 +535,8 @@
    "text": "The major parties include the **Conservatives**, **Labour** and the **Liberal Democrats**, plus parties for **Scottish, Welsh or Northern Irish** interests. A few MPs are **independents**, with no party.",
    "hook": "Blue, red and orange-yellow rosettes at the count, and at the end one candidate with a plain white shirt: the independent.",
    "emoji": "🏵️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.parties.svg","alt":"Six big rosettes: blue, red and yellow-orange in front, and three smaller ones behind with a thistle, a daffodil and a shamrock. At the end of the row stands one person in a plain white shirt with no rosette at all.","look":"Blue, red and yellow-orange for the major parties, three emblems for the nations’ parties, and a plain white shirt for the independent."}
   },
   {
    "id": "democracy.pressure-groups",
@@ -520,7 +544,8 @@
    "text": "**Pressure and lobby groups** try to **influence government policy**. Examples are the **CBI** (business), **Greenpeace** (environment) and **Liberty** (human rights).",
    "hook": "They do not sit in the car's driving seat: they lean in at the window and shout directions.",
    "emoji": "📢",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.pressure-groups.svg","alt":"A driver sits at the wheel of a yellow car. Three people crowd round it from outside and shout through megaphones: one megaphone has a cogwheel on it, one a green leaf and one a burning candle.","look":"They are not in the driving seat, they shout directions at the driver: business, the environment and human rights."}
   },
   {
    "id": "democracy.local-government",
@@ -528,7 +553,8 @@
    "text": "Towns, cities and rural areas are run by elected **councils**, or **local authorities**. They are paid for by **central government** and by **local taxes**.",
    "hook": "Your bin, your library, your street: two purses pay for them, a big one from London and a small one from your letterbox.",
    "emoji": "🏘️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.local-government.svg","alt":"Two purses pour coins over a little town: a very big blue one held by a hand from above, and a small red one leaning out of a letterbox. The coins land on a street with a library full of books, a wheelie bin and a lamp post.","look":"Your bin, your library, your street: a big purse from central government and a small one from your letterbox pay for them."}
   },
   {
    "id": "democracy.mayors-elections",
@@ -541,7 +567,8 @@
     "name": "City Hall, London",
     "lat": 51.5077,
     "lon": 0.0165
-   }
+   },
+   "image": {"file":"democracy.mayors-elections.svg","alt":"Under trees thick with pink blossom stands a mayor in a red robe with fur edging, a black three-cornered hat and a heavy gold chain. The mayor holds gigantic scissors open around a wide yellow ribbon, and petals float down.","look":"Blossom means May, the month of council elections. The gold chain and the ribbon belong to a ceremonial mayor."}
   },
   {
    "id": "democracy.london-councils",
@@ -554,7 +581,8 @@
     "name": "City Hall, London",
     "lat": 51.5077,
     "lon": 0.0165
-   }
+   },
+   "image": {"file":"democracy.london-councils.svg","alt":"A concert at night. Thirty-three small musicians in black sit in three curved rows of nine, eleven and thirteen. In front, seen from behind, one large conductor lifts a white baton. The dome of St Paul’s shows against the moon.","look":"Count 33 players, one for each local authority, and a single conductor: the Mayor of London."}
   },
   {
    "id": "democracy.devolution",
@@ -606,7 +634,8 @@
    "hook": "Anything facing outwards (tanks, embassies, borders) stays in London. The school at the end of your road is run closer to home.",
    "emoji": "🛂",
    "importance": 3,
-   "note": "The handbook also lists taxation and social security as kept by the UK government. Scotland and Wales now have some powers over tax, and Scotland over some benefits."
+   "note": "The handbook also lists taxation and social security as kept by the UK government. Scotland and Wales now have some powers over tax, and Scotland over some benefits.",
+   "image": {"file":"democracy.reserved.svg","alt":"A clock tower with arms and a watchful face hugs three toys tightly to its chest: a green tank, a blue globe and a passport. With its other hand it gives a little schoolhouse away to a child’s hand.","look":"The London clock tower keeps the tank, the globe and the passport (defence, foreign affairs, immigration) but hands over the school."}
   },
   {
    "id": "democracy.scottish-parliament",
@@ -636,7 +665,8 @@
     "name": "Scottish Parliament, Holyrood",
     "lat": 55.952,
     "lon": -3.1752
-   }
+   },
+   "image": {"file":"democracy.scottish-powers.svg","alt":"A shaggy orange Highland cow stands in purple heather. She wears a judge’s curled white wig, has a stethoscope round her neck, an open school book in front of her and a purse of coins at her side.","look":"Scotland’s own list on one cow: a wig for law, a book for education, a stethoscope for health and a purse for some taxes."}
   },
   {
    "id": "democracy.welsh-senedd",
@@ -668,7 +698,8 @@
     "name": "Senedd, Cardiff Bay",
     "lat": 51.4639,
     "lon": -3.1621
-   }
+   },
+   "image": {"file":"democracy.welsh-powers.svg","alt":"A red dragon breathes fire on a big paper form and burns it up. Next to it, on the green hillside, stand a school, a block with a white medical cross, a new house and a cogwheel.","look":"In 2011 the dragon burned the permission slip: Wales makes its own laws on schools, health, housing and jobs."}
   },
   {
    "id": "democracy.ni-parliament",
@@ -734,7 +765,8 @@
     "name": "Palace of Westminster",
     "lat": 51.4995,
     "lon": -0.1248
-   }
+   },
+   "image": {"file":"democracy.hansard.svg","alt":"A worn-out man with drooping eyes writes with a feather pen, and his writing hand has swollen to an enormous size and glows red. Four speech bubbles crowd in on him, while the finished paper runs off the desk in long waves. A television camera stands at the side.","look":"Hans has a very tired hand: he writes down every word said in Parliament, and the camera films it too."}
   },
   {
    "id": "democracy.media-balance",
@@ -742,7 +774,8 @@
    "text": "The UK has a **free press**: what newspapers print is **free from government control**. By law, **radio and TV** coverage of political parties must be **balanced**.",
    "hook": "The newspaper wears its team's scarf. The TV newsreader must wear a plain grey suit and give both sides equal time.",
    "emoji": "📰",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.media-balance.svg","alt":"On the left a newspaper with arms and legs wears a striped football scarf, shouts and waves a flag. On the right a television in a plain grey suit and tie stands quite still and holds up two speech bubbles of exactly the same size.","look":"The newspaper may wear its team’s scarf. The television must wear a grey suit and give both sides equal time."}
   },
   {
    "id": "democracy.who-can-vote",
@@ -763,7 +796,8 @@
    "hook": "No name on the list, no ballot paper: the clerk with the ruler runs down the page and stops at yours.",
    "emoji": "🖊️",
    "importance": 2,
-   "note": "Individual registration is now used across the UK, and you can register online on GOV.UK."
+   "note": "Individual registration is now used across the UK, and you can register online on GOV.UK.",
+   "image": {"file":"democracy.registering.svg","alt":"A giant open register covers the desk. A clerk’s hand holds a wooden ruler under one line, and from exactly that line a little person pops up like a paper figure and waves a voting slip. The people on the other lines are still flat outlines.","look":"The clerk’s ruler stops at your line. Only a person who is on the list gets a ballot paper."}
   },
   {
    "id": "democracy.poll-card",
@@ -771,7 +805,8 @@
    "text": "Before an election you are sent a **poll card**. It tells you **when** the election is and **where** to vote: a **polling station**, called a **polling place** in **Scotland**.",
    "hook": "Think of it as a party invitation: date, address, and your name on the envelope.",
    "emoji": "💌",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.poll-card.svg","alt":"A bright pink envelope decorated with balloons and confetti opens like a party invitation. The card rising from it shows a calendar with one day ringed in red and a small hall with a map pin above it.","look":"Your invitation to vote: the ringed day says when, the map pin says where."}
   },
   {
    "id": "democracy.polling-station",
@@ -780,7 +815,8 @@
    "hook": "Breakfast at 7, bedtime at 10: the doors stay open for the whole waking day. Many are in schools and church halls.",
    "emoji": "🏫",
    "importance": 2,
-   "note": "The handbook says that only voters in Northern Ireland must show photo ID. Since 2023 voters in Great Britain also need it for UK general elections and for some others."
+   "note": "The handbook says that only voters in Northern Ireland must show photo ID. Since 2023 voters in Great Britain also need it for UK general elections and for some others.",
+   "image": {"file":"democracy.polling-station.svg","alt":"A school hall with its double doors wide open, light and a voting booth inside. On its left it is morning, with a rising sun, a clock at seven and a boiled egg for breakfast. On its right it is night, with a moon, a clock at ten and a pair of slippers.","look":"Open from breakfast at seven until bedtime at ten: the doors stay open the whole day."}
   },
   {
    "id": "democracy.contact-mp",
@@ -788,7 +824,8 @@
    "text": "You can contact elected members by **letter, phone or email**, or at **surgeries**: regular local sessions where you can talk to them **in person**.",
    "hook": "An MP's surgery has no stethoscope: you bring a problem rather than a cough.",
    "emoji": "✉️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"democracy.contact-mp.svg","alt":"In a bright consulting room a woman sits at a desk with a letter, a telephone and a laptop on it. Across from her a visitor has brought a sick little house: it has a sad face, a plaster over a crack and a thermometer in its mouth.","look":"At an MP’s surgery you bring a problem, not a cough. Letter, phone and email work too."}
   },
   {
    "id": "democracy.visit-parliament",
@@ -801,7 +838,8 @@
     "name": "Palace of Westminster",
     "lat": 51.4995,
     "lon": -0.1248
-   }
+   },
+   "image": {"file":"democracy.visit-parliament.svg","alt":"Three spectators, seen from behind, sit at the red velvet rail of a theatre balcony. Far below, two rows of people on green benches wave their arms at each other. One spectator holds up a big golden ticket with a crossed-out coin on it.","look":"A balcony seat above the noisiest theatre in London, and the ticket costs nothing."}
   }
  ],
  "questions": [

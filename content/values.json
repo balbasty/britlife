@@ -54,7 +54,8 @@
    "text": "British life rests on **five** principles: **democracy**, **individual liberty**, the **rule of law**, **tolerance** of other faiths and beliefs, and **participation in community life**.",
    "hook": "Count them on one hand. Thumb: a ballot. First finger: a judge's gavel. Middle: a bird flying free. Ring: hands of different faiths clasped. Little finger: neighbours at a street party.",
    "emoji": "🖐️",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"values.five-principles.svg","alt":"A giant open hand rises in front of green rays. A round badge sits on each of its five fingertips: a voting paper with a cross, a judge’s hammer, a white bird in flight, two clasped hands of different skin colours, and a party cake under bunting.","look":"Five principles, five fingers: vote on the thumb, then the law’s hammer, a free bird, clasped hands for tolerance, and a street party cake."}
   },
   {
    "id": "values.no-extremism",
@@ -62,7 +63,8 @@
    "text": "**Extremism** and **intolerance** have no place in British society.",
    "hook": "Picture the shared house with a sign on the door: every faith welcome in, hatred left outside.",
    "emoji": "🚫",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.no-extremism.svg","alt":"A woman in the doorway of a bright house swings a giant broom and sweeps a heap of spiky black balls with angry eyes off the step. Neighbours of different ages and faiths watch from the lit windows.","look":"Everyone in the house belongs; hatred, the spiky black burrs, is swept off the step."}
   },
   {
    "id": "values.rule-of-law",
@@ -70,7 +72,8 @@
    "text": "Everyone must follow the law, and it applies **equally to everyone**, whoever they are. It is one of the five principles.",
    "hook": "Lady Justice above London's Old Bailey holds level scales: a duke and a dustman weigh the same.",
    "emoji": "⚖️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.rule-of-law.svg","alt":"A golden coach with a coronet on its roof and a duke at the window waits beside a green dustcart driven by a dustman. Both have stopped at the same huge red traffic light, which has a small golden Lady Justice with level scales on top.","look":"The duke’s golden coach and the dustman’s lorry must stop at the same red light."}
   },
   {
    "id": "values.community-life",
@@ -78,7 +81,8 @@
    "text": "Taking **part in the community**, such as volunteering or voting, is a fundamental principle, not just a hobby.",
    "hook": "Four of the principles protect you. This one needs you out of the armchair: roll up your sleeves and join the street party.",
    "emoji": "🧑‍🤝‍🧑",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.community-life.svg","alt":"A big purple armchair stands empty with its slippers left behind. The person who sat there has rolled up her sleeves and is carrying a cake to a long table in the street, where neighbours wave under rows of bunting.","look":"The armchair is empty: she has rolled up her sleeves and joined the street party."}
   },
   {
    "id": "values.respect-law",
@@ -86,7 +90,8 @@
    "text": "Everybody living here should **obey the law** and respect **other people's rights**, including their right to hold their **own opinions**.",
    "hook": "Two people argue over a pub table, then shake hands: you may dislike the opinion, but not the right to hold it.",
    "emoji": "📜",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.respect-law.svg","alt":"In a dark green pub two people face each other across a table with two glasses of beer. Their speech bubbles clash, red triangles against blue dots, but below them their hands are clasped in a big handshake.","look":"The opinions in the bubbles clash, but the hands still shake: everyone has the right to their own."}
   },
   {
    "id": "values.fairness",
@@ -94,7 +99,8 @@
    "text": "One of your responsibilities is to **treat others with fairness**.",
    "hook": "Think of the British queue: no pushing in, the same turn for everybody.",
    "emoji": "🧍",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.fairness.svg","alt":"A tidy queue at a pink and mint ice cream van. A tiny girl is at the front and gets her cone first. A very tall guardsman in a bearskin hat waits behind her, then an old lady with a stick, a man in a suit, a cook and, last of all, a corgi.","look":"The smallest is first in the queue, so even the giant guardsman waits his turn."}
   },
   {
    "id": "values.family",
@@ -102,7 +108,8 @@
    "text": "You are expected to **look after yourself and your family**.",
    "hook": "The aeroplane oxygen-mask rule: see to yourself and those beside you, so that others need not.",
    "emoji": "👨‍👩‍👧",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.family.svg","alt":"Inside an aeroplane yellow oxygen masks hang from the ceiling. A father already has his own mask on and is holding a second mask to the face of the little girl beside him, while her grandmother wears a third.","look":"His own mask first, then his family’s: look after yourself and those beside you."}
   },
   {
    "id": "values.area",
@@ -110,7 +117,8 @@
    "text": "You should look after **the area where you live** and **the environment**.",
    "hook": "Rings growing outwards: self, family, street, planet. This one is the street and the planet.",
    "emoji": "🌳",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.area.svg","alt":"A small green and blue planet with a whole street wrapped round the top: houses, trees and a lamp post. A neighbour sweeps the pavement, another picks up litter, and a giant hand waters it all from a red watering can.","look":"Care for your street and you care for the planet it stands on."}
   },
   {
    "id": "values.belief-speech",
@@ -123,7 +131,8 @@
     "name": "Speakers' Corner, Hyde Park",
     "lat": 51.5131,
     "lon": -0.1589
-   }
+   },
+   "image": {"file":"values.belief-speech.svg","alt":"At sunset in a park a woman stands on a wooden soapbox and speaks to a listening crowd. Her giant speech bubble holds a church, a mosque, a temple, a synagogue and, last, a plain bench under a tree with someone reading.","look":"One soapbox, one huge bubble: say what you like, and believe in any faith or none, like the reader on the bench."}
   },
   {
    "id": "values.no-discrimination",
@@ -131,7 +140,8 @@
    "text": "People in the UK have **freedom from unfair discrimination**.",
    "hook": "Imagine a blindfold on the person handing out jobs and homes: they see the application, not the applicant's race or sex.",
    "emoji": "🙈",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.no-discrimination.svg","alt":"A person with a white blindfold sits at a desk against a purple wall, holding out a house key in one hand and a briefcase in the other. Five hands of different skin colours reach up with five identical envelopes.","look":"Blindfolded, you see only the envelope, never the person: jobs and homes must be handed out fairly."}
   },
   {
    "id": "values.fair-trial",
@@ -139,7 +149,8 @@
    "text": "Everyone has the right to a **fair trial**.",
    "hook": "Freedom from discrimination guards you in the street; a fair trial guards you in the courtroom.",
    "emoji": "👩‍⚖️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.fair-trial.svg","alt":"A judge in a white wig and red robe sits at a high bench with a hand cupped behind each enormous ear. Two barristers in wigs, one on either side, speak at the same time with speech bubbles of the same size. A small figure waits in the dock between them.","look":"The judge cups an ear to each side: both are heard equally before anyone decides."}
   },
   {
    "id": "values.join-election",
@@ -147,7 +158,8 @@
    "text": "People in the UK have a right to **take part in electing a government**.",
    "hook": "Of all the freedoms, this one fits in your hand: a stubby pencil in a polling booth.",
    "emoji": "🗳️",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.join-election.svg","alt":"A giant hand with a very short pencil on a string marks a bold cross in the box on a voting paper. The paper runs away into the distance like a road and ends at a shiny black front door with a fanlight.","look":"Your cross is the first step on the road to the black door: voters choose the government with a stubby pencil."}
   },
   {
    "id": "values.test-format",
@@ -155,7 +167,8 @@
    "text": "The test has **24 questions** in **45 minutes**. You need **75%** (**18** right) to pass.",
    "hook": "24 is the hours in a day, 45 minutes is one half of a football match, and 18 is the age you come of age: \"18 to be an adult citizen\".",
    "emoji": "📝",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"values.test-format.svg","alt":"A football pitch seen from above with twenty-four balls laid out in four rows of six. Three whole rows, eighteen balls, are gold with ticks and the last row of six is plain. A huge stopwatch beside them is shaded three quarters of the way round.","look":"24 balls, 18 of them ticked, and a half-time watch at 45 minutes: three quarters of the balls, three quarters of the clock."}
   },
   {
    "id": "values.english",
@@ -164,7 +177,8 @@
    "hook": "Two tickets at the barrier: one stamped \"language\", the other \"life\". You need both.",
    "emoji": "🔤",
    "importance": 2,
-   "note": "The usual minimum has been level B1 in speaking and listening. On many routes it rises to B2 for settlement applications made from 26 March 2027, so check GOV.UK before you apply."
+   "note": "The usual minimum has been level B1 in speaking and listening. On many routes it rises to B2 for settlement applications made from 26 March 2027, so check GOV.UK before you apply.",
+   "image": {"file":"values.english.svg","alt":"Two hands push two big tickets into the two sides of a station barrier. The blue ticket shows a speech bubble and an open book, the red one a cup of tea and a red pillar box. The glass gates swing open on to a sunny street with a house.","look":"Two tickets open the gate: one for speaking and reading English, one for knowing life in the UK."}
   },
   {
    "id": "values.test-language",
@@ -172,7 +186,8 @@
    "text": "The test is normally taken in **English**. Special arrangements can be made to take it in **Welsh** or **Scottish Gaelic**.",
    "hook": "Three voices in the exam room: English by default, plus the two Celtic languages of Britain's west and north.",
    "emoji": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.test-language.svg","alt":"Three animals sit a computer test wearing headsets. A big golden lion with a rose in its speech bubble sits in front. Behind it a red dragon has a daffodil in its bubble and a white unicorn has a thistle.","look":"The lion’s English is the usual voice; the Welsh dragon and Scottish unicorn may use Welsh or Scottish Gaelic by arrangement."}
   },
   {
    "id": "values.ceremony",
@@ -181,7 +196,8 @@
    "hook": "You stand in a local hall, say the promise aloud, and the word \"applicant\" drops away.",
    "emoji": "👑",
    "importance": 3,
-   "note": "The handbook was written under Queen Elizabeth II. Since September 2022 the monarch has been King Charles III."
+   "note": "The handbook was written under Queen Elizabeth II. Since September 2022 the monarch has been King Charles III.",
+   "image": {"file":"values.ceremony.svg","alt":"Three new citizens stand in a hall with red curtains, their hands raised. Speech bubbles rise from them, each with a small crown inside, towards one enormous golden crown. An old luggage-style label has dropped to the floor.","look":"Hands up, the promise rises to the crown: loyalty to the King, and the old applicant’s label falls away."}
   },
   {
    "id": "values.pledge",
@@ -189,7 +205,8 @@
    "text": "At the ceremony new citizens also make a **pledge**: to be loyal to the **UK**, respect its **rights and freedoms**, uphold its **democratic values** and **obey its laws**.",
    "hook": "Two promises in one morning: the first is to a person (the King), the second to a place (the UK).",
    "emoji": "🤝",
-   "importance": 2
+   "importance": 2,
+   "image": {"file":"values.pledge.svg","alt":"A large hand rests flat on a golden map of the United Kingdom, as if swearing an oath on it. Down the left side are four round seals: a heart, a flying bird, a voting paper and a judge’s hammer.","look":"Hand on the map, not the crown: this promise is to the country, with four seals for loyalty, freedoms, democracy and law."}
   }
  ],
  "questions": [

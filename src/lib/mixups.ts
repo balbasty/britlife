@@ -9,6 +9,7 @@ export const SET_NAMES: Record<string, string> = {
   'sports-people': 'Sporting heroes', festivals: 'Festivals', parliaments: 'Parliaments', courts: 'Courts', ages: 'Ages and eras', 'voting-rights': 'Winning the vote',
   wars: 'Wars', landmarks: 'Landmarks', population: 'Population figures', invaders: 'Invaders and settlers', reformers: 'Reformers', 'prime-ministers': 'Prime ministers',
   explorers: 'Explorers', 'emergency-money': 'Money and numbers to know',
+  'henry-wives': 'Henry VIII’s wives', capitals: 'Capital cities', foods: 'Traditional foods', 'world-bodies': 'International bodies',
 };
 export const setName = (id: string) => SET_NAMES[id] ?? id.replace(/-/g, ' ').replace(/^./, s => s.toUpperCase());
 

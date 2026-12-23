@@ -43,7 +43,8 @@ from different angles (e.g. person→deed and deed→person). A stem must not gi
 
 `contrast` sets: patron-saints, national-flowers, battles, monarchs, civil-war-side, inventors, scientists, authors, poets,
 composers, artists, architects, sports-people, festivals, parliaments, courts, ages, voting-rights, wars, landmarks,
-population, invaders, reformers, prime-ministers, explorers, emergency-money.
+population, invaders, reformers, prime-ministers, explorers, emergency-money,
+henry-wives, capitals, foods, world-bodies.
 
 | Topic id | Ch | Order | Scope |
 |---|---|---|---|
@@ -86,7 +87,7 @@ cue?: string;         // 2-5 words that set this fact apart in its contrast set:
 ```
 
 - One idea per picture: exaggerate the single thing that separates it from its look-alikes. Then at most two supporting details.
-- Encode the fact in things you can see and count (six rings, nine candles), never in written words, numbers, dates or names.
+- Encode the fact in things you can see and count (six rings, nine candles), never in written words, numbers, dates or names (one exception: the "R" plate, where the letter is the fact).
 - `look` and the picture agree with the fact's `hook` wherever the hook is visual.
 - People are stylised, faces plain, told apart by silhouette, dress, props and setting. No attempt at the likeness of living people.
 - A picture may echo a very well-known painting or print (its pose, dress, composition, colours), redrawn in our style and still carrying the fact's own cue: Holbein's Henry VIII with six rings. Only when the original is widely recognised and the echo does not make two pictures more alike. Only works long out of copyright (artist dead 70 years or more); never modern photographs, film stills, album covers, stamps, coins or banknotes. Name the work in `look` only if it helps and you are sure of the artist.

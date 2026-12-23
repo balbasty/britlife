@@ -93,7 +93,8 @@
       "text": "A traditional Christmas meal is **roast turkey, Christmas pudding and mince pies**. People also give presents, send cards and decorate their homes.",
       "hook": "The trick is the mince pie: today it is filled with dried fruit, not meat.",
       "emoji": "🦃",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"customs.christmas-meal.svg","alt":"A huge golden roast turkey steams on a table with a red cloth. On one side stands a round dark pudding with white sauce, holly and a blue flame; on the other a plate of two little pies with star tops, the nearer one cut open to show fruit.","look":"Turkey, a flaming Christmas pudding and mince pies. Look inside the cut pie: raisins and fruit, no meat."}
     },
     {
       "id": "customs.father-christmas",
@@ -101,7 +102,8 @@
       "text": "Young children believe that **Father Christmas**, also called **Santa Claus**, brings presents in the **night before** Christmas Day.",
       "hook": "A stocking hangs empty on the 24th and is lumpy by the morning of the 25th.",
       "emoji": "🎅",
-      "importance": 1
+      "importance": 1,
+      "image": {"file":"customs.father-christmas.svg","alt":"By firelight, a white-bearded man in a red suit and fur-trimmed hat slips a wrapped present into an enormous striped stocking hanging from a mantelpiece. The stocking is already lumpy. Outside the window are a moon and stars, and a child is fast asleep.","look":"Night before Christmas: while the child sleeps, Father Christmas fills the empty stocking until it is lumpy."}
     },
     {
       "id": "customs.boxing-day",
@@ -180,7 +182,8 @@
       "text": "People give each other **chocolate Easter eggs**, a symbol of **new life**.",
       "hook": "Crack: a chick steps out of the shell. New life, new spring.",
       "emoji": "🥚",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"customs.easter-eggs.svg","alt":"A yellow chick bursts out of a giant chocolate egg, throwing up its wings, while pieces of chocolate fly away. Torn pink foil lies round the bottom of the egg among spring flowers and new grass.","look":"Crack! A chick steps out of the chocolate shell: new life in spring."}
     },
     {
       "id": "customs.diwali",
@@ -343,7 +346,8 @@
       "text": "At **11.00 am** on Remembrance Day there is a **two-minute silence**.",
       "hook": "Two minutes, like the two straight 1s in 11.",
       "emoji": "🤫",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"customs.silence.svg","alt":"A great clock face fills a pale gold sky, its hands at eleven, with a thin red slice of two minutes marked beside the top. To its left two people stand straight and still side by side with bowed heads, a poppy on each coat. A red bus has stopped behind.","look":"Eleven o’clock, and a red slice of two minutes. Two people stand as straight as the ones in 11, and even the bus stops."}
     },
     {
       "id": "customs.poppies",
@@ -352,7 +356,8 @@
       "hook": "Red petals growing out of churned mud where soldiers fell.",
       "emoji": "🌺",
       "importance": 3,
-      "year": 1918
+      "year": 1918,
+      "image": {"file":"customs.poppies.svg","alt":"A huge scarlet poppy is pinned to the lapel of a dark blue coat. Its green stem runs down out of the buttonhole and roots itself in a strip of churned brown mud, where small poppies grow round a rusting coil of wire and a soldier’s helmet.","look":"The poppy on the coat grows out of the battlefield: red flowers sprang up where the soldiers fell."}
     },
     {
       "id": "customs.cenotaph",
@@ -378,7 +383,8 @@
       "hook": "The bank's shutters come down and deckchairs go up: two near May, one in August.",
       "emoji": "🏦",
       "importance": 2,
-      "note": "In Scotland the August bank holiday is at the start of the month, not the end."
+      "note": "In Scotland the August bank holiday is at the start of the month, not the end.",
+      "image": {"file":"customs.bank-holidays.svg","alt":"A grand bank with columns has its metal shutter pulled down. On its steps, turned into a beach, stand three empty striped deckchairs: two green ones under a blossoming tree and one orange one under a blazing sun. A bowler hat and a bucket and spade lie in the sand.","look":"The bank is shut, so out come the deckchairs: two in spring, by the blossom, and one under the August sun."}
     },
     {
       "id": "customs.ni-boyne",
@@ -418,7 +424,8 @@
       "hook": "The holidays are the bookends, Friday and Monday, holding up the weekend.",
       "emoji": "🗓️",
       "importance": 2,
-      "note": "Easter Monday is not a statutory bank holiday in Scotland, but the handbook lists both days as public holidays."
+      "note": "Easter Monday is not a statutory bank holiday in Scotland, but the handbook lists both days as public holidays.",
+      "image": {"file":"customs.public-hol-easter.svg","alt":"Two books stand on a lilac shelf, held up between two heavy bookends. The left bookend is a dark stone hill with a cross on it; the right one is a bright painted egg with a rabbit. One book has a crescent moon on its spine and the other a rising sun.","look":"The bookends are the holidays: Good Friday on the left, Easter Monday on the right, with the two weekend days between them."}
     },
     {
       "id": "customs.lights-compare",

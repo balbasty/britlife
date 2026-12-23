@@ -275,7 +275,8 @@
       "emoji": "🎸",
       "importance": 3,
       "year": 1960,
-      "yearLabel": "1960s"
+      "yearLabel": "1960s",
+      "image": {"file":"arts.pop-1960s.svg","alt":"Three big posters on a teenager's bedroom wall. The first shows four identical mop-top haircuts, the second a giant safety pin through ripped tartan, the third five dancers in matching silver outfits. Below them a record spins on a red record player.","look":"Read the wall from left to right: 1960s mop-tops, 1970s punk safety pin, 1990s bands in matching outfits."}
     },
     {
       "id": "arts.music-festivals",
@@ -348,7 +349,8 @@
       "text": "Each year the **Mercury Music Prize** picks the **best album** made in the UK and Ireland. The **Brit Awards**, also yearly, have categories such as best British group and solo artist.",
       "hook": "Mercury is one planet, one winner: a single album. The Brits hand out a whole shelf of statuettes.",
       "emoji": "🏆",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"arts.music-awards.svg","alt":"On a glowing stage one single planet, wearing a small winged helmet and circled by a black vinyl record like a ring, stands on a tall gold plinth. To the right is a shelf crowded with eight small golden statuettes holding shields.","look":"Mercury is one planet: one best album wins. The Brits hand out a whole shelf of statuettes."}
     },
     {
       "id": "arts.mousetrap",
@@ -363,7 +365,8 @@
         "lat": 51.5128,
         "lon": -0.1277
       },
-      "note": "Performances paused in 2020-21 because of the pandemic, then resumed. The answer has not changed."
+      "note": "Performances paused in 2020-21 because of the pandemic, then resumed. The answer has not changed.",
+      "image": {"file":"arts.mousetrap.svg","alt":"A giant wooden mousetrap forms a theatre stage with red curtains and footlights. Its steel bar has snapped shut. On the boards is a chalk outline in the shape of a mouse, with a magnifying glass over a trail of tiny paw prints and a piece of cheese wearing a little crown.","look":"Whodunnit on a mousetrap stage. The crown on the cheese: it snapped shut in 1952, the year Elizabeth II became Queen."}
     },
     {
       "id": "arts.west-end",
@@ -376,7 +379,8 @@
         "name": "Shaftesbury Avenue",
         "lat": 51.5119,
         "lon": -0.1323
-      }
+      },
+      "image": {"file":"arts.west-end.svg","alt":"A street at sunset with five theatres squeezed shoulder to shoulder, each a different colour, all covered in glowing light bulbs. Their signs show pictures only: laughing and crying masks, a dancing shoe, a top hat and cane, a musical note and a star. A weathervane on a roof points to the setting sun at the left.","look":"Theatre after theatre, shoulder to shoulder, at the end of town where the sun sets: the West End."}
     },
     {
       "id": "arts.gilbert-sullivan",
@@ -411,7 +415,8 @@
       "text": "**Pantomimes** are light-hearted plays based on **fairy stories**, put on at **Christmas**. The **Dame** is a woman played by a **man**, and two actors may play a pantomime horse or cow.",
       "hook": "Oh no it isn't! Oh yes it is! A man in a huge frock, and a horse with four human feet.",
       "emoji": "🐴",
-      "importance": 3
+      "importance": 3,
+      "image": {"file":"arts.pantomime.svg","alt":"On a snowy Christmas stage stands a pantomime Dame: a man with a stubbly chin and moustache in an enormous pink frilly dress, a towering orange wig and huge spotted bow. Beside her a spotted pantomime horse grins; its four legs are baggy trousers ending in human shoes.","look":"Oh yes it is! A man in a huge frock, and a horse with two people's feet: panto at Christmas."}
     },
     {
       "id": "arts.fringe",
@@ -435,7 +440,8 @@
       "text": "The **Laurence Olivier Awards** are yearly prizes for **theatre** in London. They are named after a British actor best known for his roles in **Shakespeare** plays.",
       "hook": "Olivier as Hamlet, staring at a trophy in place of the skull.",
       "emoji": "🎭",
-      "importance": 2
+      "importance": 2,
+      "image": {"file":"arts.olivier-awards.svg","alt":"On a castle wall under a huge full moon a fair-haired prince in black velvet and a white collar holds out his hand and stares at it, but instead of a skull a shining gold theatre trophy stands there. The skull lies forgotten on the ground.","look":"Hamlet stares at a trophy instead of the skull: Olivier, the great Shakespeare actor, gave his name to the theatre prize."}
     },
     {
       "id": "arts.art-foreign",
@@ -649,7 +655,8 @@
       "hook": "Old Turner's name on very new art: Hirst's shark in a tank would have puzzled him.",
       "emoji": "🖌️",
       "importance": 3,
-      "year": 1984
+      "year": 1984,
+      "image": {"file":"arts.turner-prize.svg","alt":"An old-time painter in a tall top hat and tailcoat, holding his palette, scratches his head in a bright white modern gallery. In front of him stand exactly four strange artworks on plinths: a chair with very long legs, a goldfish bowl with an umbrella, a traffic cone balancing a teacup, and a tangle of pink neon light.","look":"Old Turner is baffled: the prize with his name is for brand-new art, four works on show each year."}
     },
     {
       "id": "arts.medieval-buildings",
@@ -892,7 +899,8 @@
       "emoji": "🌸",
       "importance": 2,
       "year": 1843,
-      "yearEnd": 1932
+      "yearEnd": 1932,
+      "image": {"file":"arts.jekyll.svg","alt":"A sheet of drawing paper. One hand with a pencil draws a grand country house in thin blue lines. Another hand with a wide paintbrush sweeps thick bands of bright flowers, pink, orange, yellow, blue and purple, all around it.","look":"Lutyens draws the house in pencil; Jekyll paints the garden round it in flowers."}
     },
     {
       "id": "arts.chelsea",
@@ -919,7 +927,8 @@
       "importance": 2,
       "year": 1754,
       "yearEnd": 1964,
-      "yearLabel": "18th–20th centuries"
+      "yearLabel": "18th–20th centuries",
+      "image": {"file":"arts.designers.svg","alt":"In a sleek modern room with a white globe lamp, a low orange sofa and a big window stands an oversized carved mahogany chair. On its seat sits a cone-shaped teacup with a triangle handle, painted in bold orange, yellow and black zigzags.","look":"Chippendale's carved chair, Clarice Cliff's zigzag cup on the seat, Conran's modern room around them."}
     },
     {
       "id": "arts.fashion",
@@ -929,7 +938,8 @@
       "emoji": "👗",
       "importance": 2,
       "year": 1965,
-      "yearLabel": "1960s onwards"
+      "yearLabel": "1960s onwards",
+      "image": {"file":"arts.fashion.svg","alt":"Three spotlit tailor's dummies stand on a glossy black catwalk. The first wears a tiny yellow minidress with big white daisies and tall boots. The second wears punk tartan trousers with straps and a ripped shirt full of safety pins. The third wears a giant sweeping red gown of feathers with a headdress of butterflies.","look":"Quant's mini, Westwood's punk tartan, McQueen's catwalk theatre, side by side."}
     },
     {
       "id": "arts.austen",
@@ -1099,7 +1109,8 @@
       "year": 1983,
       "yearEnd": 2005,
       "yearLabel": "1983, 1995, 2005",
-      "note": "The handbook counts Heaney, who was born in Northern Ireland, as a British winner. He himself identified as Irish."
+      "note": "The handbook counts Heaney, who was born in Northern Ireland, as a British winner. He himself identified as Irish.",
+      "image": {"file":"arts.nobel.svg","alt":"A golden podium with three places, in front of a giant gold medal. On the first stands a pink conch shell on a thick novel. On the second a garden spade with a pen nib for its blade digs into an open notebook. On the third is a tiny theatre stage with red curtains and two empty chairs.","look":"A novel, a poem and a play on one podium: Golding's shell, Heaney's digging pen, Pinter's stage."}
     },
     {
       "id": "arts.booker",
@@ -1109,7 +1120,8 @@
       "emoji": "📚",
       "importance": 3,
       "year": 1968,
-      "note": "Older handbooks call it the Man Booker Prize. Since 2014 any novel in English published in the UK or Ireland can win. The prize was set up in 1968 and first awarded in 1969."
+      "note": "Older handbooks call it the Man Booker Prize. Since 2014 any novel in English published in the UK or Ireland can win. The prize was set up in 1968 and first awarded in 1969.",
+      "image": {"file":"arts.booker.svg","alt":"A formal dinner table by candlelight. A waiter's gloved hand lifts a silver dome off a plate, and on the plate, instead of food, lies one single book with a laurel wreath and a gold rosette. Little table flags beside it show a green shamrock, a golden bird and a globe.","look":"One dinner, one winner: a single novel served on a plate, from Ireland, Zimbabwe or the Commonwealth."}
     },
     {
       "id": "arts.poets-corner",

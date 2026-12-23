@@ -43,7 +43,8 @@
    "text": "The UK has **four** countries: **England, Scotland, Wales** and **Northern Ireland**.",
    "hook": "Four corners of the map: Scotland on top, England below, Wales tucked in the west, Northern Ireland across the water. First letters: \"SEWN\" together.",
    "emoji": "🧵",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"uk-countries.four-countries.svg","alt":"A map of the United Kingdom made as a patchwork on purple cloth: a blue patch with a thistle at the top, a cream patch with a red rose below, a green patch with a daffodil in the west and an orange patch with a shamrock across the water. A huge needle with gold thread is sewing them together.","look":"Four patches sewn into one: Scotland on top, England below, Wales in the west, Northern Ireland across the water. SEWN!"}
   },
   {
    "id": "uk-countries.official-name",
@@ -51,7 +52,8 @@
    "text": "The country's full, official name: **United Kingdom of Great Britain and Northern Ireland**.",
    "hook": "The name is a sum: Great Britain + Northern Ireland = UK. Look at the front cover of a British passport to see it spelt out.",
    "emoji": "🛂",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"uk-countries.official-name.svg","alt":"A picture sum on an orange background: the big island of Great Britain, a plus sign, the small green shape of Northern Ireland, an equals sign, and a large dark blue passport with a gold crown, shield, lion and unicorn on its cover.","look":"The name is a sum: Great Britain plus Northern Ireland makes the United Kingdom on your passport."}
   },
   {
    "id": "uk-countries.great-britain",
@@ -59,7 +61,8 @@
    "text": "**Great Britain** means **England, Scotland and Wales** only. It does **not** include Northern Ireland.",
    "hook": "Britain is the big island. If you must cross the Irish Sea to reach it, it is not Great Britain.",
    "emoji": "🏝️",
-   "importance": 3
+   "importance": 3,
+   "image": {"file":"uk-countries.great-britain.svg","alt":"One long green island carries three flowers as tall as towers: a purple thistle, a red rose and a yellow daffodil, with tiny houses at their feet. Far off to the left, across a stretch of sea with a ferry on it, lies a small separate island with a shamrock.","look":"Three flowers grow on the big island: Scotland, England and Wales. The shamrock stands outside, a ferry ride away."}
   },
   {
    "id": "uk-countries.rest-of-ireland",
@@ -86,59 +89,68 @@
      "lon": -5.9301,
      "match": "Northern Ireland"
     }
-   ]
+   ],
+   "image": {"file":"uk-countries.rest-of-ireland.svg","alt":"The island of Ireland from above on a violet sea. The large green part flies a green, white and orange flag. A small golden corner in the north-east flies the Union Flag. A dotted line of stones runs between them.","look":"One island, two flags: only the golden corner is in the UK, the big green part is an independent country."}
   },
   {
    "id": "uk-countries.london",
    "title": "London",
    "text": "**London** is the capital of **England** and also of the **whole UK**.",
-   "hook": "London wears two hats: an England bobble hat and, on top of it, a UK crown.",
+   "contrast": "capitals", "hook": "London wears two hats: an England bobble hat and, on top of it, a UK crown.",
    "emoji": "🎡",
    "importance": 3,
    "place": {
     "name": "London",
     "lat": 51.5074,
     "lon": -0.1278
-   }
+   },
+   "image": {"file":"uk-countries.london.svg","alt":"The great clock tower of Westminster is dressed for winter. It wears a white knitted hat with a red cross and red pompoms, and a big jewelled crown is perched on top of the hat. The river, a big wheel and a red bus are behind it.","look":"London wears two hats: the red cross hat of England and, on top, the crown of the whole UK.","quiz":true},
+   "cue": "England and the UK"
   },
   {
    "id": "uk-countries.edinburgh",
    "title": "Edinburgh",
    "text": "**Edinburgh** is the capital of **Scotland**.",
-   "hook": "A castle on a volcanic rock looks down on Scotland's capital. Glasgow is bigger, but the castle city wins the crown.",
+   "contrast": "capitals", "hook": "A castle on a volcanic rock looks down on Scotland's capital. Glasgow is bigger, but the castle city wins the crown.",
    "emoji": "🏰",
    "importance": 2,
    "place": {
     "name": "Edinburgh",
     "lat": 55.9533,
     "lon": -3.1883
-   }
+   },
+   "image": {"file":"uk-countries.edinburgh.svg","alt":"A grey castle stands high on a black volcanic rock against a sky that is a huge blue and white saltire. A golden crown rests on the castle’s towers and tall purple thistles grow at the foot of the rock.","look":"The castle on the old volcano wears the crown: Edinburgh, not Glasgow, is Scotland’s capital.","quiz":true},
+   "cue": "Scotland"
   },
   {
    "id": "uk-countries.cardiff",
    "title": "Cardiff",
    "text": "**Cardiff** is the capital of **Wales**.",
-   "hook": "Imagine a Welsh dragon knitting a \"Cardi\" in Cardiff, on the south coast of Wales.",
+   "contrast": "capitals", "hook": "Imagine a Welsh dragon knitting a \"Cardi\" in Cardiff, on the south coast of Wales.",
    "emoji": "🐉",
    "importance": 2,
    "place": {
     "name": "Cardiff",
     "lat": 51.4816,
     "lon": -3.1791
-   }
+   },
+   "image": {"file":"uk-countries.cardiff.svg","alt":"A red Welsh dragon sits on a sunny beach and knits with two giant needles. A long yellow cardigan with green buttons hangs from them, and a ball of yellow wool has rolled towards the sea.","look":"The Welsh dragon knits a cardi in Cardiff, down on the south coast.","quiz":true},
+   "cue": "Wales"
   },
   {
    "id": "uk-countries.belfast",
    "title": "Belfast",
    "text": "**Belfast** is the capital of **Northern Ireland**.",
-   "hook": "The Titanic was built in Belfast: picture the giant ship sliding out of Northern Ireland's capital.",
+   "contrast": "capitals", "hook": "The Titanic was built in Belfast: picture the giant ship sliding out of Northern Ireland's capital.",
    "emoji": "🚢",
    "importance": 2,
    "place": {
     "name": "Belfast",
     "lat": 54.5973,
     "lon": -5.9301
-   }
+   },
+   "image": {"file":"uk-countries.belfast.svg","alt":"A gigantic black ocean liner with four yellow funnels slides down a shipyard ramp and sends up a great splash. Steel gantries tower behind it, and a crowd in flat caps holds up green shamrock flags.","look":"The Titanic slides out of the shipyards of Belfast, Northern Ireland’s capital, under shamrock flags.","quiz":true},
+   "cue": "Northern Ireland"
   },
   {
    "id": "uk-countries.crown-dependencies",
@@ -164,7 +176,8 @@
      "lon": -2.1064,
      "match": "Channel Islands"
     }
-   ]
+   ],
+   "image": {"file":"uk-countries.crown-dependencies.svg","alt":"A giant gold crown sits on the green edge of the mainland and stretches out two red-sleeved arms. Each hand holds the hand of a small island close to the shore. One island has a cat without a tail, the other a brown cow, and each has its own little parliament house with a big gold key beside it.","look":"The Isle of Man (tailless cat) and the Channel Islands (Jersey cow) hold the Crown’s hand but keep their own front-door keys."}
   },
   {
    "id": "uk-countries.overseas-territories",
@@ -191,7 +204,8 @@
      "lon": -5.7181,
      "match": "St Helena"
     }
-   ]
+   ],
+   "image": {"file":"uk-countries.overseas-territories.svg","alt":"Two lonely rocks stand in an enormous dark blue ocean. A penguin stands on one and a giant tortoise on the other. A long dotted line winds away across band after band of waves to a tiny green Britain with a clock tower on the far horizon.","look":"Over the seas indeed: the penguin’s Falklands and the tortoise’s St Helena are specks in the South Atlantic, thousands of miles from tiny Britain."}
   },
   {
    "id": "uk-countries.westminster-devolved",
