@@ -36,6 +36,10 @@ read it.
 600,000 iterations). The passphrase is never stored, so a lost one cannot be recovered. Loading a copy can replace or
 combine with what is on the device.
 
+**Settings → Offline** shows whether everything is on the device. The app itself is stored on the first visit. Its pictures follow
+in the background as one file (`pictures.json`, about 0.9 MB compressed), except where the browser asks to save data. An
+app added to the Home Screen of an iPhone or iPad, or to the Dock from Safari, has storage of its own, so it starts empty and fetches everything once more.
+
 **Settings → Sync between devices** (optional) keeps a copy in a hidden folder of your own Google Drive, which is all the
 app can reach there, apart from the account's name and email, shown on the device and kept only there. The sign-in is held in memory for about an hour and never saved. Google can read the copy unless you
 lock it with a passphrase. [docs/GOOGLE_SYNC.md](docs/GOOGLE_SYNC.md) covers the set-up, how it works and its limits.

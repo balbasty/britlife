@@ -7,6 +7,7 @@ import { useStore } from '../lib/store';
 import { useSync } from '../lib/sync';
 import { SyncLine } from './Sync';
 import { Legal } from '../ui/Account';
+import { InstallCard } from '../ui/Install';
 import { Bar, Emoji, Icon, Title, hue, plural } from '../ui/bits';
 import { fetchAhead } from '../ui/Picture';
 import { Poster, type Scene } from '../ui/Poster';
@@ -75,6 +76,7 @@ export function Today() {
           {!near && <a class="fact-link" href="#/test-day"><span>Test day</span><b>What to expect</b></a>}
         </section>
       </div>
+      {done > 0 && <InstallCard />}
       <SyncLine />
       {!isNew && !dueFacts(content, s).length && later && <p class="soft">Nothing to review right now. The next facts come back {new Date(later).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })}.</p>}
       {backupDue && <p class="strip-note"><Icon name="info" size={20} /> <span>Your progress lives only in this browser. <a href="#/settings">Save a copy</a> when you have a moment.</span></p>}

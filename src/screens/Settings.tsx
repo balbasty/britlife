@@ -1,10 +1,13 @@
 import { useState } from 'preact/hooks';
-import { exportState, openFile, type Opened } from '../lib/backup';
+import { openFile, type Opened } from '../lib/backup';
 import { MAX_FILE, StateError, changeSettings, combineWith, dayKey, erase, replaceWith, summarise, type Settings as Prefs, type State } from '../lib/state';
+import { saveCopy } from '../lib/save';
 import { store, useStore } from '../lib/store';
 import { available, deleteCopy, forgetPerson, nudge, useSync } from '../lib/sync';
+import { OfflineSection } from './Offline';
 import { SyncSection } from './Sync';
 import { Legal } from '../ui/Account';
+import { InstallSection } from '../ui/Install';
 import { Dialog, Icon, Title, plural } from '../ui/bits';
 
 const date = (t: number) => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -32,6 +35,8 @@ export function Settings() {
             <Pick label="Text size" value={p.text} options={[['normal', 'Normal'], ['large', 'Large'], ['larger', 'Larger']]} onChange={text => set({ text })} />
             <Pick label="Movement" value={p.motion} options={[['system', 'Device'], ['reduced', 'Reduced']]} onChange={motion => set({ motion })} />
           </section>
+          <InstallSection />
+          <OfflineSection />
           <p><a href="#/how">How this works, and the research behind it</a></p>
           <Legal />
         </div>
@@ -49,11 +54,7 @@ function Data({ s }: { s: State }) {
     if (lock && pass.length < 10) return setMsg({ bad: true, text: 'Use at least 10 characters. A few unrelated words work well.' });
     setBusy(true);
     try {
-      const text = await exportState(store.state, lock ? pass : undefined), url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
-      const a = Object.assign(document.createElement('a'), { href: url, download: `life-in-the-uk-progress-${dayKey()}${lock ? '-locked' : ''}.json` });
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(url), 30000);
-      store.update(x => ({ ...x, backupAt: Date.now() }));
+      await saveCopy(lock ? pass : undefined);
       setPass(''); setMsg({ text: 'Copy saved to your downloads.' });
     } catch { setMsg({ bad: true, text: 'The copy could not be made. Encryption needs a secure (https) page.' }); }
     setBusy(false);

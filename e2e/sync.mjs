@@ -125,6 +125,10 @@ for (const [size, width, height] of SIZES) {
   await a.press('Sync now'); await a.page.waitForFunction(k => Object.keys(JSON.parse(localStorage.getItem(k)).facts).length === 2, KEY);
   assert.deepEqual((await a.state()).facts, (await b.state()).facts); assert.equal((await a.state()).active, null);
   await b.edit({ active: null }); await b.page.reload();
+  // Moving to the Home Screen of an iPhone: with sync on, it is offered in place of a file.
+  { const p = a.page; await p.evaluate(() => { Object.defineProperty(navigator, 'userAgent', { configurable: true, value: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1' }); });
+    await a.press('Show me how'); const box = p.locator('.takealong'); await box.getByText('You have Google sync').waitFor(); assert.equal(await box.getByRole('button', { name: 'Save a copy' }).count(), 0); await a.look('sync-install', ['light', 'dark']);
+    const n = google.calls.length; await box.getByRole('button', { name: 'Sync now' }).click(); await box.getByRole('button', { name: 'Sync now' }).waitFor(); await a.press('Close'); assert.ok(google.calls.length > n); await p.evaluate(() => { delete navigator.userAgent; }); }
 
   // A finished session syncs by itself while signed in.
   { const n = google.calls.length, p = a.page; await p.evaluate(() => { location.hash = '#/today'; }); await p.locator('.syncline').waitFor(); await a.look('sync-today', ['light', 'dark']);

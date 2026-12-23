@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vitest/config';
 import type { Plugin } from 'vite';
 import { testPictures } from './test/pictures.ts';
+import { worker } from './scripts/worker.ts';
 
 const path = (p: string) => fileURLToPath(new URL(p, import.meta.url));
 
@@ -13,7 +14,6 @@ const CSP = [
 ].join('; ');
 
 const plainFiles = (dir: string) => (existsSync(path(dir)) ? readdirSync(path(dir), { withFileTypes: true }).filter(e => e.isFile()).map(e => e.name).sort() : []);
-const digest = (...parts: (string | Uint8Array)[]) => parts.reduce((h, p) => h.update(p), createHash('sha256')).digest('hex');
 
 /** Adds the content security policy (build only: the dev server needs inline scripts) and writes the service worker. */
 function production(mode: string): Plugin {
@@ -27,11 +27,12 @@ function production(mode: string): Plugin {
         const hash = createHash('sha256');
         for (const [name, f] of Object.entries(bundle).sort(([a], [b]) => a.localeCompare(b))) hash.update(name).update(f.type === 'chunk' ? f.code : f.source);
         for (const f of plainFiles('./public')) hash.update(readFileSync(path(`./public/${f}`)));
-        // Pictures are many, so they are stored when first used. Each has its own fingerprint, which lets an update keep the unchanged ones.
-        const pictures: Record<string, string> = Object.fromEntries(plainFiles('./public/pictures').filter(f => f.endsWith('.svg')).map(f => [f, digest(readFileSync(path(`./public/pictures/${f}`))).slice(0, 8)]));
-        if (testing(mode)) for (const [f, svg] of Object.entries(testPictures())) { pictures[f] = digest(svg).slice(0, 8); this.emitFile({ type: 'asset', fileName: `pictures/${f}`, source: svg }); }
-        const source = readFileSync(path('./src/sw.js'), 'utf8').replace('__VERSION__', hash.digest('hex').slice(0, 12)).replace('__FILES__', JSON.stringify(files)).replace('__PICTURES__', JSON.stringify(pictures));
-        this.emitFile({ type: 'asset', fileName: 'sw.js', source });
+        // Pictures are many, so installing does not wait for them. Each has its own fingerprint, which lets an update keep the unchanged ones.
+        const pictures: Record<string, string> = Object.fromEntries(plainFiles('./public/pictures').filter(f => f.endsWith('.svg')).map(f => [f, readFileSync(path(`./public/pictures/${f}`), 'utf8')]));
+        if (testing(mode)) for (const [f, svg] of Object.entries(testPictures())) { pictures[f] = svg; this.emitFile({ type: 'asset', fileName: `pictures/${f}`, source: svg }); }
+        // All of them again as one file, which compresses far better. The worker unpacks it in the background; it is not itself stored.
+        this.emitFile({ type: 'asset', fileName: 'pictures.json', source: JSON.stringify(pictures) });
+        this.emitFile({ type: 'asset', fileName: 'sw.js', source: worker(readFileSync(path('./src/sw.js'), 'utf8'), hash.digest('hex').slice(0, 12), files, pictures) });
       },
     },
   };

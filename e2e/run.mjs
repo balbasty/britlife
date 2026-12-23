@@ -7,9 +7,51 @@ import { SIZES, flag, launch, layoutFaults, option, serve } from './setup.mjs';
 
 const shots = option('--shots'), real = flag('--content') || (!!shots && !flag('--fixture'));
 const { server, base } = serve(real ? null : 'fixture');
-const KEY = 'life-in-the-uk:state';
+const KEY = 'life-in-the-uk:state', lessonFacts = real ? JSON.parse(readFileSync(new URL('../content/early-britain.json', import.meta.url), 'utf8')).topic.lessons[0].facts : Array.from({ length: 5 }, (_, i) => `one.fact-${i}`);
 const browser = await launch();
 let checks = 0;
+
+const kept = page => page.evaluate(async () => (await (await caches.open('life-in-the-uk-pictures')).keys()).map(r => new URL(r.url).pathname.split('/').pop()));
+const shoot = async (page, name) => { if (!shots) return; mkdirSync(shots, { recursive: true }); for (const t of ['light', 'dark']) { await page.evaluate(x => { document.documentElement.dataset.theme = x; }, t); await page.waitForTimeout(350); await page.screenshot({ path: `${shots}/${name}-${t}.png` }); } };
+/** One visit, nothing pressed: every picture arrives in one file and is there without a connection. With data saving on, it waits to be asked. */
+async function everything(size, viewport) {
+  const asked = [], note = r => asked.push(r.url); server.on('request', note); const packs = () => asked.filter(u => u.endsWith('/pictures.json')).length;
+  const done = page => page.getByText('Everything is stored on this device').waitFor({ timeout: 30000 });
+  const context = await browser.newContext({ viewport }), page = await context.newPage(); await page.goto(`${base}#/settings`); await done(page); assert.equal(packs(), 1);
+  const have = await kept(page), total = Number((await page.locator('.offline .soft').textContent()).match(/all (\d+) pictures/)[1]); assert.equal(have.length, total); assert.ok(total >= 608);
+  assert.ok(!await page.evaluate(async () => (await Promise.all((await caches.keys()).map(async n => (await (await caches.open(n)).keys()).map(r => r.url)))).flat().some(u => u.includes('pictures.json'))), 'the pack itself is not stored');
+  assert.deepEqual(await layoutFaults(page), []); await page.locator('.offline').scrollIntoViewIfNeeded(); await shoot(page, `offline-done-${size}`);
+  await page.reload(); await done(page); await page.waitForTimeout(2500); assert.equal(packs(), 1, 'not fetched again');
+  await context.setOffline(true); await page.reload(); await page.locator('.offline').waitFor(); const viewed = asked.filter(u => /\/pictures\/.+\.svg/.test(u)).length; assert.equal(viewed, 0, 'no picture was looked at');
+  assert.ok(await page.evaluate(async file => { const i = new Image(); i.src = `./pictures/${file}`; await i.decode(); return i.naturalWidth > 0; }, have.at(-1)));
+  await page.goto(`${base}#/lesson/${real ? 'early-britain' : 'two'}/0`); await page.getByRole('button', { name: 'Start', exact: true }).click(); await page.locator('.enlarge img').waitFor(); assert.ok(await page.locator('.enlarge img').evaluate(async i => { await i.decode(); return i.naturalWidth > 0; })); await shoot(page, `offline-lesson-${size}`); await context.close();
+
+  const saver = await browser.newContext({ viewport }); await saver.addInitScript(() => { Object.defineProperty(navigator, 'connection', { value: { saveData: true } }); });
+  const slow = await saver.newPage(), press = () => slow.getByRole('button', { name: 'Download everything' }).click(); await slow.goto(`${base}#/settings`); await slow.getByRole('button', { name: 'Download everything' }).waitFor(); await slow.waitForTimeout(2500); assert.equal(packs(), 1, 'waits to be asked'); assert.deepEqual(await layoutFaults(slow), []);
+  await saver.setOffline(true); await press(); await slow.getByText('could not be downloaded').waitFor(); assert.deepEqual(await layoutFaults(slow), []); await slow.locator('.offline').scrollIntoViewIfNeeded(); await shoot(slow, `offline-failed-${size}`); await saver.setOffline(false); await slow.waitForTimeout(400); // it looks again once back online
+  const says = data => slow.evaluate(d => navigator.serviceWorker.dispatchEvent(new MessageEvent('message', { data: { pictures: d } })), data);
+  await says({ have: 312, total, state: 'busy' }); await slow.getByText(`Storing pictures, 312 of ${total}`).waitFor(); assert.deepEqual(await layoutFaults(slow), []); await shoot(slow, `offline-busy-${size}`); await says({ have: 0, total, state: 'part', why: 'full' }); await slow.getByText('not enough room').waitFor();
+  await press(); await done(slow); assert.equal(packs(), 2); assert.equal((await kept(slow)).length, total); await saver.close(); server.off('request', note); checks++;
+}
+/** Without a prompt, numbered steps for the device in hand, and for any other. */
+async function steps(size, viewport) {
+  const kit = 'AppleWebKit/605.1.15 (KHTML, like Gecko)', mac = `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ${kit} Version/18.6 Safari/605.1.15`, ios = size !== 'laptop';
+  const context = await browser.newContext({ viewport, acceptDownloads: true, hasTouch: ios, userAgent: size === 'phone' ? `Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) ${kit} Version/18.6 Mobile/15E148 Safari/604.1` : mac });
+  await context.addInitScript(n => { Object.defineProperty(navigator, 'maxTouchPoints', { value: n }); }, ios ? 5 : 0);
+  const page = await context.newPage(), fits = async name => { assert.deepEqual(await layoutFaults(page), [], `${size} ${name}`); checks++; };
+  const show = () => page.getByRole('button', { name: 'Show me how' }).click(), pick = page.getByLabel('Different device?');
+  await page.goto(`${base}#/settings`); await page.locator('.install').scrollIntoViewIfNeeded(); await shoot(page, `install-section-${size}`); await show(); await page.locator('dialog .steps').waitFor(); assert.equal(await pick.inputValue(), size === 'phone' ? 'iphone' : ios ? 'ipad' : 'mac'); assert.equal(await page.locator('.takealong').count(), 0, 'nothing to take along yet'); await fits('install steps'); await shoot(page, `install-steps-new-${size}`);
+  await page.getByRole('button', { name: 'Close' }).click();
+  // With a lesson behind them, the card appears, and on an iPhone or iPad progress comes first.
+  await page.getByRole('button', { name: '40', exact: true }).click(); await page.evaluate(([k, ids]) => { const s = JSON.parse(localStorage.getItem(k)); for (const id of ids) s.facts[id] = { learned: 5, m: { due: 9e12, last: 5, s: 3, d: 5, reps: 1, lapses: 0, st: 2 } }; localStorage.setItem(k, JSON.stringify(s)); }, [KEY, lessonFacts]);
+  await page.goto(`${base}#/today`); await page.reload(); await page.locator('.installcard').waitFor(); await fits('install card'); await page.locator('.installcard').scrollIntoViewIfNeeded(); await shoot(page, `install-card-${size}`);
+  await show(); await page.locator('dialog .steps').waitFor(); assert.equal(await page.locator('.takealong').count(), 1); await shoot(page, `install-steps-${size}`);
+  if (ios) { const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Save a copy' }).click()]); assert.match(file.suggestedFilename(), /progress/); await page.getByText('Saved to your downloads').waitFor(); await fits('progress saved first'); }
+  for (const id of await pick.locator('option').evaluateAll(os => os.map(o => o.value))) { await pick.selectOption(id); assert.ok(await page.locator('.steps li').count() >= 2); await fits(`install steps ${id}`); if (['samsung', 'computer', 'computer-firefox', 'inside'].includes(id)) await shoot(page, `install-${id}-${size}`); }
+  await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); await fits('install steps in larger text'); await page.keyboard.press('Escape'); await page.locator('dialog').waitFor({ state: 'detached' });
+  await page.getByRole('button', { name: 'Not now' }).click(); await page.reload(); await page.locator('.hero').waitFor(); assert.equal(await page.locator('.installcard').count(), 0, 'put away for good');
+  await context.addInitScript(() => { Object.defineProperty(navigator, 'standalone', { value: true }); }); await page.goto(`${base}#/settings`); await page.reload(); await page.locator('.offline').waitFor(); assert.equal(await page.locator('.install').count(), 0, 'nothing to install once installed'); await context.close();
+}
 
 for (const [size, width, height] of SIZES) {
   const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, hasTouch: size !== 'laptop', isMobile: size === 'phone', acceptDownloads: true });
@@ -46,7 +88,7 @@ for (const [size, width, height] of SIZES) {
   };
   const finishQuiz = async how => { for (let i = 0; i < 80; i++) { await answer(how); if (i === 0) { await fits('feedback'); await snap('feedback', ['light', 'dark']); } const b = page.locator('.session-actions .main'), last = (await b.textContent()) === 'Finish'; if (size === 'laptop') await page.keyboard.press('Enter'); else await b.click(); if (last || await page.locator('.finish').count()) return; } throw new Error('quiz never ended'); };
 
-  await open('today'); await fits('welcome'); await snap('welcome');
+  await open('today'); await fits('welcome'); await snap('welcome'); assert.equal(await page.locator('.installcard').count(), 0, 'no install card before a lesson');
   if (size === 'ipad') assert.equal(await page.locator('meta[http-equiv=Content-Security-Policy]').count(), 1);
   await page.locator('.hero').click();
   await fits('lesson intro'); await snap('lesson-intro');
@@ -59,7 +101,12 @@ for (const [size, width, height] of SIZES) {
 
   // Make them due, then review.
   await page.evaluate(k => { const s = JSON.parse(localStorage.getItem(k)); for (const f of Object.values(s.facts)) if (f.m) { f.m.due -= 40 * 864e5; f.m.last -= 40 * 864e5; } localStorage.setItem(k, JSON.stringify(s)); }, KEY);
-  await page.reload(); await open('today'); assert.match(await page.locator('.hero').textContent(), /look back/); await snap('today-review');
+  await page.reload(); await open('today'); assert.match(await page.locator('.hero').textContent(), /look back/); await snap('today-review', ['light', 'dark']);
+  // The browser's own install prompt, held back until the button is pressed. Afterwards the card stays away.
+  await page.locator('.installcard').waitFor(); await fits('install card');
+  await page.evaluate(() => { const e = new Event('beforeinstallprompt', { cancelable: true }); e.prompt = async () => { window.__asked = (window.__asked ?? 0) + 1; }; e.userChoice = Promise.resolve({ outcome: 'dismissed' }); dispatchEvent(e); window.__held = e.defaultPrevented; });
+  await page.locator('.installcard').getByRole('button', { name: 'Add it' }).click(); await page.locator('.installcard').waitFor({ state: 'detached' });
+  assert.deepEqual(await page.evaluate(() => [window.__asked, window.__held, document.querySelectorAll('dialog').length]), [1, true, 0]); await page.reload(); await page.locator('.hero').waitFor(); assert.equal(await page.locator('.installcard').count(), 0); assert.ok(!JSON.stringify(await state()).includes('dismissed'));
   await open('review'); await fits('review'); await finishQuiz('sure'); await fits('review done');
   assert.ok(Object.values((await state()).facts).some(f => f.m?.reps === 2), 'review reached the schedule');
 
@@ -104,7 +151,7 @@ for (const [size, width, height] of SIZES) {
   if (!real) {
     const lit = async () => [await page.locator('.placelink[data-on]').allTextContents(), await page.locator('.spotpin[data-on]').evaluateAll(ps => ps.map(p => p.getAttribute('aria-label'))), await page.locator('.beyond .on').allTextContents()].map(x => x.join().trim());
     const tap = l => (size === 'laptop' ? l.click() : l.tap());
-    await open('lesson/one/0'); await press('Start'); await page.locator('.placemap').waitFor();
+    await open('lesson/one/0'); await press('Start'); await page.locator('.placemap').waitFor(); await page.locator('.spotpin').nth(3).waitFor();
     assert.equal(await page.locator('.spotpin').count(), 4); assert.deepEqual(await page.locator('.placelink').allTextContents(), ['Exampleton', 'Testbury', 'York New', 'York', 'book']);
     assert.deepEqual(await page.locator('.spotpin').evaluateAll(ps => ps.filter(p => p.getBoundingClientRect().width < 24)), []);
     await tap(page.locator('.placelink').nth(1)); await page.mouse.move(2, 2); assert.deepEqual(await lit(), ['Testbury', 'Testbury', '']); await page.waitForTimeout(500); assert.ok(await page.locator('.spotpin[data-on]').evaluate(p => { const r = p.getBoundingClientRect(), e = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return p.contains(e); }), 'the chosen pin is in sight'); await fits('places'); await snap('places', ['light', 'dark']);
@@ -188,10 +235,9 @@ for (const [size, width, height] of SIZES) {
     if (shots) for (const colorScheme of ['light', 'dark']) { await page.emulateMedia({ colorScheme }); await page.screenshot({ path: `${shots}/${name}-${size}-${colorScheme}.png`, fullPage: true }); }
     await page.emulateMedia({ colorScheme: 'light' }); await page.locator('.home').click(); await page.locator('.hero, .title').first().waitFor();
   }
-  if (size === 'phone') { // offline after one visit
+  if (size === 'phone') { // offline in a browser that has been used
     await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForTimeout(300); await context.setOffline(true); await page.reload(); await page.locator('.hero, .title').first().waitFor(); for (const [n, h] of [['privacy', 'Privacy'], ['terms', 'Terms']]) { await page.goto(`${base}${n}.html`); await page.getByRole('heading', { level: 1, name: h }).waitFor(); assert.ok(await page.evaluate(() => document.styleSheets.length)); } await open('today'); await page.locator('.hero').waitFor();
-    if (!real) { // pictures used so far and those of the next lesson are there, the others fall back
-      const kept = await page.evaluate(async () => (await (await caches.open('life-in-the-uk-pictures')).keys()).map(r => new URL(r.url).pathname.split('/').pop())); assert.ok(kept.includes('two.fact-0.svg') && kept.length < 36, kept.join());
+    if (!real) { // a picture not seen so far is there too
       await open('lesson/two/0'); await press('Start'); await page.locator('.enlarge img').waitFor(); assert.ok(await page.locator('.enlarge img').evaluate(async i => { await i.decode(); return i.naturalWidth > 0; }));
     }
     await context.setOffline(false); checks++;
@@ -199,6 +245,7 @@ for (const [size, width, height] of SIZES) {
   // Two tabs add to each other.
   const other = await context.newPage(); await other.goto(`${base}#/settings`); await other.getByRole('button', { name: '40', exact: true }).click(); await open('settings'); await press('Fixed'); { const s = await state(); assert.equal(s.settings.goal, 40); assert.equal(s.settings.shuffle, false); }
   assert.deepEqual(problems, []);
+  await everything(size, { width, height }); await steps(size, { width, height });
   console.log(`ok ${size} ${width}x${height}`);
   await context.close();
 }

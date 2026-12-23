@@ -17,7 +17,7 @@ export const launch = () => chromium.launch({ args: ['--host-resolver-rules=MAP 
 const ALL = [['phone', 390, 844], ['ipad', 820, 1180], ['ipad-land', 1180, 820], ['laptop', 1440, 900]];
 export const SIZES = ALL.filter(([name]) => !option('--size') || option('--size') === name);
 if (!SIZES.length) throw new Error(`--size takes one of ${ALL.map(s => s[0]).join(', ')}`);
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.woff': 'font/woff', '.webmanifest': 'application/manifest+json' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.woff': 'font/woff', '.webmanifest': 'application/manifest+json', '.json': 'application/json' };
 
 export function serve(mode) {
   const ready = option('--dist'), out = ready ?? `dist-e2e/${process.pid}`; // --dist reuses a finished build, so that sizes can run side by side
