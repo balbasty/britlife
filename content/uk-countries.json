@@ -72,7 +72,21 @@
     "name": "Dublin",
     "lat": 53.3498,
     "lon": -6.2603
-   }
+   },
+   "places": [
+    {
+     "name": "Dublin",
+     "lat": 53.3498,
+     "lon": -6.2603,
+     "match": "independent country"
+    },
+    {
+     "name": "Belfast",
+     "lat": 54.5973,
+     "lon": -5.9301,
+     "match": "Northern Ireland"
+    }
+   ]
   },
   {
    "id": "uk-countries.london",
@@ -137,7 +151,20 @@
     "name": "Isle of Man",
     "lat": 54.2361,
     "lon": -4.5481
-   }
+   },
+   "places": [
+    {
+     "name": "Isle of Man",
+     "lat": 54.2361,
+     "lon": -4.5481
+    },
+    {
+     "name": "St Helier, Jersey (Channel Islands)",
+     "lat": 49.1868,
+     "lon": -2.1064,
+     "match": "Channel Islands"
+    }
+   ]
   },
   {
    "id": "uk-countries.overseas-territories",
@@ -150,7 +177,21 @@
     "name": "Stanley, Falkland Islands",
     "lat": -51.6977,
     "lon": -57.8517
-   }
+   },
+   "places": [
+    {
+     "name": "Stanley, Falkland Islands",
+     "lat": -51.6977,
+     "lon": -57.8517,
+     "match": "Falkland Islands"
+    },
+    {
+     "name": "Jamestown, St Helena",
+     "lat": -15.9244,
+     "lon": -5.7181,
+     "match": "St Helena"
+    }
+   ]
   },
   {
    "id": "uk-countries.westminster-devolved",
@@ -164,7 +205,35 @@
     "lat": 51.4995,
     "lon": -0.1248
    },
-   "contrast": "parliaments"
+   "places": [
+    {
+     "name": "Palace of Westminster",
+     "lat": 51.4995,
+     "lon": -0.1248,
+     "match": "Westminster"
+    },
+    {
+     "name": "Scottish Parliament, Edinburgh",
+     "lat": 55.952,
+     "lon": -3.1753,
+     "match": "Scotland"
+    },
+    {
+     "name": "Senedd, Cardiff Bay",
+     "lat": 51.4639,
+     "lon": -3.1621,
+     "match": "Wales"
+    },
+    {
+     "name": "Stormont, Belfast",
+     "lat": 54.6049,
+     "lon": -5.8321,
+     "match": "Northern Ireland"
+    }
+   ],
+   "contrast": "parliaments",
+   "image": {"file":"uk-countries.westminster-devolved.svg","alt":"In heavy rain a gigantic golden umbrella rises over the Palace of Westminster and covers the whole scene. Under it three small umbrellas stand on three little hills: blue with a thistle, red with a daffodil and green with a shamrock.","look":"Westminster’s umbrella covers all four countries. Scotland, Wales and Northern Ireland have a small one of their own as well; England has not.","quiz":true},
+   "cue": "One big umbrella, three small"
   }
  ],
  "questions": [

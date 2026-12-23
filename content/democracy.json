@@ -144,7 +144,9 @@
    "importance": 2,
    "year": 1800,
    "yearLabel": "Early 19th century",
-   "contrast": "voting-rights"
+   "contrast": "voting-rights",
+   "image": {"file":"democracy.early-vote.svg","alt":"A gentleman in a top hat walks through a glowing doorway with a whole house tucked under his arm and a big key in his hand. Behind a thick velvet rope a woman, a workman and a farmhand are left standing in the shade.","look":"No house, no vote. The rope holds back every woman and every man without property.","quiz":true},
+   "cue": "Men with property"
   },
   {
    "id": "democracy.chartists",
@@ -155,7 +157,9 @@
    "importance": 3,
    "year": 1838,
    "yearLabel": "1830s and 1840s",
-   "contrast": "voting-rights"
+   "contrast": "voting-rights",
+   "image": {"file":"democracy.chartists.svg","alt":"A big wicker shopping basket holds five cards: a man, a padlocked envelope, a circle cut into equal slices, a coin, and a man on a platform. A sixth card, a calendar, is left alone on the shelf. Six marks on a list show five ticks and one cross.","look":"Every man votes, in secret, in equal regions, for paid MPs, and any man can stand: five in the basket. Yearly elections stayed on the shelf.","quiz":true},
+   "cue": "Six demands, five won"
   },
   {
    "id": "democracy.vote-1918",
@@ -165,7 +169,9 @@
    "emoji": "🎂",
    "importance": 3,
    "year": 1918,
-   "contrast": "voting-rights"
+   "contrast": "voting-rights",
+   "image": {"file":"democracy.vote-1918.svg","alt":"A woman in a munitions worker’s cap and overalls holds up a voting paper behind an enormous white cake. Thirty lit candles stand on it in three rows of ten. Everything glows purple, white and green.","look":"War work changed minds, but count the candles: she must be over thirty.","quiz":true},
+   "cue": "Thirty candles"
   },
   {
    "id": "democracy.vote-1928",
@@ -175,7 +181,9 @@
    "emoji": "⚖️",
    "importance": 3,
    "year": 1928,
-   "contrast": "voting-rights"
+   "contrast": "voting-rights",
+   "image": {"file":"democracy.vote-1928.svg","alt":"A giant golden key serves as the post of a pair of scales. A young woman with bobbed hair and a cloche hat stands in one pan, a young man in a bowler hat in the other, and the beam is perfectly level against a green sunburst.","look":"The key of the door is for turning 21, and at last the beam is level: the same age for women and men.","quiz":true},
+   "cue": "Equal at twenty-one"
   },
   {
    "id": "democracy.vote-1969",
@@ -186,7 +194,9 @@
    "importance": 3,
    "year": 1969,
    "contrast": "voting-rights",
-   "note": "Answer 18. Scotland and Wales already let 16-year-olds vote in their own parliamentary and local elections. A Bill to lower the age to 16 for all UK elections was still in the House of Lords in late November 2026."
+   "note": "Answer 18. Scotland and Wales already let 16-year-olds vote in their own parliamentary and local elections. A Bill to lower the age to 16 for all UK elections was still in the House of Lords in late November 2026.",
+   "image": {"file":"democracy.vote-1969.svg","alt":"Two astronauts bounce across the grey Moon towards a wooden polling booth with a striped curtain. One, with long hair inside the helmet, holds a voting paper; flower stickers decorate the space suits. Eighteen stars shine around the blue Earth.","look":"One small step into the polling booth, in the year of the Moon landing. Count eighteen stars.","quiz":true},
+   "cue": "Votes at 18, Moon year"
   },
   {
    "id": "democracy.constitution",
@@ -209,7 +219,9 @@
     "lon": -0.1419
    },
    "contrast": "monarchs",
-   "note": "The handbook described Queen Elizabeth II, who reigned from 1952 to 2022. King Charles III is now head of state."
+   "note": "The handbook described Queen Elizabeth II, who reigned from 1952 to 2022. King Charles III is now head of state.",
+   "image": {"file":"democracy.constitutional-monarchy.svg","alt":"A great ship cuts through green water. Its golden figurehead is a king with crown, robe and sceptre leaning out over the bow, while at the stern a small person in a dark suit holds the wheel.","look":"The golden king is the figurehead everyone sees. The Prime Minister, in the plain suit at the back, does the steering.","quiz":true},
+   "cue": "Reigns, does not rule"
   },
   {
    "id": "democracy.king-appoints",
@@ -246,7 +258,9 @@
    "importance": 2,
    "year": 1952,
    "yearEnd": 2022,
-   "contrast": "monarchs"
+   "contrast": "monarchs",
+   "image": {"file":"democracy.elizabeth-ii.svg","alt":"A gigantic sparkling diamond hangs over a street party. Bunting zigzags between terraced houses down to a long table with cakes, and a small lady in a bright pink coat and hat stands at its head with a corgi.","look":"A diamond for 60 years: the queen’s street party of 2012, with bunting, cake and a corgi.","quiz":true},
+   "cue": "Diamond Jubilee"
   },
   {
    "id": "democracy.heir",
@@ -314,7 +328,9 @@
     "lat": 51.4995,
     "lon": -0.1248
    },
-   "contrast": "parliaments"
+   "contrast": "parliaments",
+   "image": {"file":"democracy.commons.svg","alt":"Two steep banks of green benches face each other, packed with people waving papers. In the gap between them stands a gigantic ballot box with a voting paper going in.","look":"Green benches, packed and noisy. The giant ballot box is why this House is stronger: its members are elected.","quiz":true},
+   "cue": "Green benches, voted in"
   },
   {
    "id": "democracy.mp-duties",
@@ -336,7 +352,9 @@
     "lat": 51.4995,
     "lon": -0.1248
    },
-   "contrast": "parliaments"
+   "contrast": "parliaments",
+   "image": {"file":"democracy.lords.svg","alt":"A huge hand lowers a grey-haired peer in a red robe with a white fur collar into the last gap on a long, buttoned red bench. Four others already sit there against golden panelling.","look":"Red benches and no ballot box: peers are placed there, not voted there.","quiz":true},
+   "cue": "Red benches, not elected"
   },
   {
    "id": "democracy.peers-before-1958",
@@ -418,7 +436,9 @@
    "hook": "The captain picks the team, but the team can also vote for a new captain mid-season, without a general election.",
    "emoji": "🧑‍💼",
    "importance": 3,
-   "contrast": "prime-ministers"
+   "contrast": "prime-ministers",
+   "image": {"file":"democracy.prime-minister.svg","alt":"A big hand in a suit sleeve with a captain’s armband sets a little figure in a suit onto a football pitch. The other small suited figures already stand in formation, and one place is still marked with a ring.","look":"The captain picks the team: the Prime Minister places each minister in the cabinet. The armband can pass to someone else in the party mid-season.","quiz":true},
+   "cue": "Captain picks the team"
   },
   {
    "id": "democracy.pm-homes",
@@ -431,7 +451,20 @@
     "name": "10 Downing Street",
     "lat": 51.5034,
     "lon": -0.1276
-   }
+   },
+   "places": [
+    {
+     "name": "10 Downing Street",
+     "lat": 51.5034,
+     "lon": -0.1276
+    },
+    {
+     "name": "Chequers, Buckinghamshire",
+     "lat": 51.7436,
+     "lon": -0.7822,
+     "match": "Chequers"
+    }
+   ]
   },
   {
    "id": "democracy.cabinet",
@@ -469,7 +502,9 @@
    "hook": "Soldiers, civil servants and some offenders are left standing outside the door: the first two must stay neutral.",
    "emoji": "🪖",
    "importance": 2,
-   "contrast": "ages"
+   "contrast": "ages",
+   "image": {"file":"democracy.standing-mp.svg","alt":"A young woman with a huge rosette speaks from a bright green doorway. Left outside in the grey rain stand a soldier, an office man with a bowler hat and briefcase, a lord in red and white fur with a little crown, and a man in prison stripes.","look":"From 18 you can stand. The soldier, the civil servant, the peer and the convict are left standing outside the door.","quiz":true},
+   "cue": "Candidate at 18, not soldiers"
   },
   {
    "id": "democracy.parties",
@@ -529,7 +564,40 @@
    "emoji": "🗝️",
    "importance": 3,
    "year": 1997,
-   "contrast": "parliaments"
+   "place": {
+    "name": "Palace of Westminster",
+    "lat": 51.4995,
+    "lon": -0.1248
+   },
+   "places": [
+    {
+     "name": "Palace of Westminster",
+     "lat": 51.4995,
+     "lon": -0.1248,
+     "match": "Westminster"
+    },
+    {
+     "name": "Senedd, Cardiff Bay",
+     "lat": 51.4639,
+     "lon": -3.1621,
+     "match": "Wales"
+    },
+    {
+     "name": "Scottish Parliament, Edinburgh",
+     "lat": 55.952,
+     "lon": -3.1753,
+     "match": "Scotland"
+    },
+    {
+     "name": "Stormont, Belfast",
+     "lat": 54.6049,
+     "lon": -5.8321,
+     "match": "Northern Ireland"
+    }
+   ],
+   "contrast": "parliaments",
+   "image": {"file":"democracy.devolution.svg","alt":"A big hand hangs three keys down to three smaller hands in blue, red and green sleeves. The tags show a thistle, a daffodil and a shamrock. A second big hand keeps one enormous key close, with Westminster in the dusk behind.","look":"The parent hands each grown-up child the key to its own room (Scotland, Wales, Northern Ireland) but keeps the big front door key.","quiz":true},
+   "cue": "Three keys handed down"
   },
   {
    "id": "democracy.reserved",
@@ -553,7 +621,9 @@
     "lat": 55.952,
     "lon": -3.1752
    },
-   "contrast": "parliaments"
+   "contrast": "parliaments",
+   "image": {"file":"democracy.scottish-parliament.svg","alt":"A giant set of tartan bagpipes plays nine notes above a modern building whose roofs look like upturned boats. A steep rocky crag and purple heather hills rise behind it.","look":"The pipes count in, 1-2-9 (hear the nine notes), for 129 members. The roofs like upturned boats are Holyrood in Edinburgh.","quiz":true},
+   "cue": "Bagpipes, boat roofs"
   },
   {
    "id": "democracy.scottish-powers",
@@ -582,7 +652,9 @@
     "lon": -3.1621
    },
    "contrast": "parliaments",
-   "note": "The latest handbook printing we know of gives 60 Senedd members. Older ones call it the National Assembly for Wales, with AMs. It was renamed Senedd Cymru / Welsh Parliament in 2020, and has had 96 members (MSs) since the May 2026 election."
+   "note": "The latest handbook printing we know of gives 60 Senedd members. Older ones call it the National Assembly for Wales, with AMs. It was renamed Senedd Cymru / Welsh Parliament in 2020, and has had 96 members (MSs) since the May 2026 election.",
+   "image": {"file":"democracy.welsh-senedd.svg","alt":"A glass hall with a wavy wooden roof stands at the edge of a turquoise bay. A huge wooden funnel rises from its middle, and two speech bubbles, one red with a daffodil and one white, float up out of it.","look":"The Senedd on Cardiff Bay: two languages, Welsh and English, float up the big wooden funnel.","quiz":true},
+   "cue": "Glass hall, wooden funnel"
   },
   {
    "id": "democracy.welsh-powers",
@@ -613,7 +685,9 @@
     "lon": -5.8321
    },
    "contrast": "parliaments",
-   "note": "These are the handbook dates. Historians usually say it first met in 1921, was suspended in 1972 and was formally abolished in 1973. For the test, answer 1922 and 1972."
+   "note": "These are the handbook dates. Historians usually say it first met in 1921, was suspended in 1972 and was formally abolished in 1973. For the test, answer 1922 and 1972.",
+   "image": {"file":"democracy.ni-parliament.svg","alt":"A long white building with columns glows against an orange sky full of smoke and flames. A thick chain is stretched across it, closed by a gigantic padlock.","look":"Stormont is chained shut after fifty years, 1922 to 1972, as the streets burned.","quiz":true},
+   "cue": "Fifty years, then locked"
   },
   {
    "id": "democracy.ni-assembly",
@@ -628,7 +702,9 @@
     "lat": 54.6049,
     "lon": -5.8321
    },
-   "contrast": "parliaments"
+   "contrast": "parliaments",
+   "image": {"file":"democracy.ni-assembly.svg","alt":"Seen from inside a car, two hands, one in an orange sleeve and one in a green sleeve, hold the same steering wheel. Through the windscreen a straight road leads up to a long white building with columns.","look":"Power-sharing: rivals steer Stormont together. If one lets go, the car stops and the Assembly is suspended.","quiz":true},
+   "cue": "Two drivers, one wheel"
   },
   {
    "id": "democracy.ni-mlas",
@@ -643,7 +719,9 @@
     "lon": -5.8321
    },
    "contrast": "parliaments",
-   "note": "Older printings of the handbook say 108. The number was cut to 90 at the 2017 election."
+   "note": "Older printings of the handbook say 108. The number was cut to 90 at the 2017 election.",
+   "image": {"file":"democracy.ni-mlas.svg","alt":"A huge violet storm cloud with yellow lightning hangs over a white building with columns on a hill. On the lawn in front, ninety little people shelter in nine rows of ten.","look":"STORM-ont: ninety members run for shelter, nine rows of ten.","quiz":true},
+   "cue": "Storm over ninety"
   },
   {
    "id": "democracy.hansard",
@@ -674,7 +752,9 @@
    "emoji": "📇",
    "importance": 3,
    "contrast": "voting-rights",
-   "note": "The handbook says that residents from other EU countries can vote in all elections except general elections. Since Brexit those rights are more limited and depend on your nationality and on where in the UK you live."
+   "note": "The handbook says that residents from other EU countries can vote in all elections except general elections. Since Brexit those rights are more limited and depend on your nationality and on where in the UK you live.",
+   "image": {"file":"democracy.who-can-vote.svg","alt":"A hand holds up a fan of three passports: a dark blue one with a crown, a wine red one with a harp, and a green one with a globe. Beside them hangs a clipboard with a list of people, one of them ticked in green.","look":"British, Irish and Commonwealth passports all open the polling station, once your name is ticked on the register.","quiz":true},
+   "cue": "Three passports, one list"
   },
   {
    "id": "democracy.registering",

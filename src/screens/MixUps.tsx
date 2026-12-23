@@ -1,28 +1,29 @@
 import { useMemo, useState } from 'preact/hooks';
-import { content } from '../app-content';
-import { GAP, contrastSets, matchUp, setName, whichOne, type Named, type Pair, type WhichOne } from '../lib/mixups';
+import { sets } from '../app-content';
+import { pictureRounds, type PictureQ } from '../lib/pictures';
+import { GAP, matchUp, setName, whichOne, type Named, type Pair, type WhichOne } from '../lib/mixups';
 import { shuffle } from '../lib/random';
 import type { Fact } from '../lib/types';
-import { Emoji, Icon, Rich, Title, plural, useKeys } from '../ui/bits';
-import { Hook, Visuals, factHue } from '../ui/FactView';
+import { Icon, Title, plural, useKeys } from '../ui/bits';
 import { Frame } from '../ui/Frame';
+import { Lineup } from '../ui/Lineup';
+import { Thumb } from '../ui/Picture';
+import { PictureQuestion, Told } from '../ui/PictureQuestion';
 import { Session } from '../ui/Session';
 import { NotFound } from './NotFound';
 import { PracticeQuiz } from './Review';
-
-const sets = contrastSets(content);
 
 export function MixUps() {
   return (
     <>
       <a class="backlink" href="#/practise"><Icon name="back" size={20} /> Practise</a>
-      <Title sub="Similar things blur together. Seeing them next to each other makes the differences easier to notice.">Mix-ups</Title>
-      <ul class="rows cols">{sets.map(x => <li key={x.id}><a href={`#/mix-ups/${x.id}`}><span class="stack">{x.facts.slice(0, 3).map(f => <Emoji key={f.id} e={f.emoji} />)}</span><span class="grow"><b>{setName(x.id)}</b><small>{plural(x.facts.length, 'fact')}</small></span><Icon name="next" /></a></li>)}</ul>
+      <Title sub="Similar things blur together. Open a line-up to see them side by side, then practise telling them apart.">Mix-ups</Title>
+      <ul class="rows cols">{sets.map(x => <li key={x.id}><a href={`#/mix-ups/${x.id}`}><span class="stack">{x.facts.slice(0, 3).map(f => <Thumb key={f.id} fact={f} />)}</span><span class="grow"><b>{setName(x.id)}</b><small>{plural(x.facts.length, 'fact')}</small></span><Icon name="next" /></a></li>)}</ul>
     </>
   );
 }
 
-type Round = { kind: 'match'; pairs: Pair[] } | { kind: 'which'; w: WhichOne };
+type Round = { kind: 'picture'; p: PictureQ } | { kind: 'match'; pairs: Pair[] } | { kind: 'which'; w: WhichOne };
 export function MixUpSet({ id }: { id: string }) {
   const set = sets.find(x => x.id === id);
   const [stage, setStage] = useState<'compare' | 'drill' | 'quiz'>('compare');
@@ -34,15 +35,16 @@ export function MixUpSet({ id }: { id: string }) {
   return (
     <Session title={name} exit={exit} scrollKey="compare" wide actions={<><button type="button" class="btn" onClick={() => setStage('quiz')}>Test questions</button><button type="button" class="btn main" onClick={() => setStage('drill')}>Tell them apart</button></>}>
       <Title sub="Look for what each one has that the others do not.">{name}, side by side</Title>
-      <ul class="compare">{set.facts.map(f => <li key={f.id} class={factHue(f)}><Emoji e={f.emoji} /><div><h2>{f.title}</h2><p><Rich text={f.text} /></p></div></li>)}</ul>
+      <Lineup set={set} />
     </Session>
   );
 }
 
 function Drill({ facts, name, exit, onAgain, onQuiz }: { facts: Fact[]; name: string; exit: string; onAgain: () => void; onQuiz: () => void }) {
   const rounds = useMemo<Round[]>(() => {
-    const pairs = matchUp(facts), which = shuffle(facts).map(f => whichOne(facts, f)).filter(w => w !== null).slice(0, 6);
-    return [...(pairs ? [{ kind: 'match' as const, pairs }] : []), ...which.map(w => ({ kind: 'which' as const, w }))];
+    const pairs = matchUp(facts), pics = pictureRounds(facts, 4), which = shuffle(facts).map(f => whichOne(facts, f)).filter(w => w !== null).slice(0, pics.length ? 4 : 6);
+    const mixed = Array.from({ length: Math.max(pics.length, which.length) }, (_, i): Round[] => [...(pics[i] ? [{ kind: 'picture' as const, p: pics[i] }] : []), ...(which[i] ? [{ kind: 'which' as const, w: which[i] }] : [])]).flat();
+    return [...(pairs ? [{ kind: 'match' as const, pairs }] : []), ...mixed];
   }, []);
   const [at, setAt] = useState(0), [ok, setOk] = useState(false);
   const round = rounds[at], next = () => { setAt(at + 1); setOk(false); };
@@ -55,7 +57,7 @@ function Drill({ facts, name, exit, onAgain, onQuiz }: { facts: Fact[]; name: st
   return (
     <Session title={name} exit={exit} progress={at / rounds.length} progressText={`Round ${at + 1} of ${rounds.length}`} scrollKey={at} aside={<span class="count">{at + 1}/{rounds.length}</span>}
       actions={<button type="button" class="btn main" disabled={!ok} onClick={next}>Continue</button>}>
-      {round.kind === 'match' ? <Match key={at} pairs={round.pairs} onDone={() => setOk(true)} /> : <Which key={at} w={round.w} onDone={() => setOk(true)} />}
+      {round.kind === 'match' ? <Match key={at} pairs={round.pairs} onDone={() => setOk(true)} /> : round.kind === 'picture' ? <PictureQuestion key={at} p={round.p} onDone={() => setOk(true)} /> : <Which key={at} w={round.w} onDone={() => setOk(true)} />}
     </Session>
   );
 }
@@ -73,10 +75,7 @@ function Which({ w, onDone }: { w: WhichOne; onDone: () => void }) {
           const v = chosen ? (f.fact.id === w.fact.id ? 'right' : f === chosen ? 'wrong' : 'rest') : '';
           return <button key={f.fact.id} type="button" class={`option ${v}`} aria-disabled={!!chosen} onClick={() => choose(f)}><span class="key" aria-hidden="true">{v === 'right' ? <Icon name="tick" size={18} /> : v === 'wrong' ? <Icon name="cross" size={18} /> : i + 1}</span><span class="label">{f.label}</span></button>;
         })}</div></div>
-      <div class="feedback-slot" aria-live="polite">{chosen && <section class={`feedback ${right ? 'good' : 'miss'} ${factHue(w.fact)}`}>
-        <h3 class="verdict-line"><Icon name={right ? 'tick' : 'cross'} /> {right ? 'That’s right' : `It’s ${w.fact.title}`}</h3>
-        {!right && <p><b>{chosen.fact.title}</b> is a different one: <Rich text={chosen.fact.text} /></p>}
-        <Hook text={w.fact.hook} /><Visuals fact={w.fact} /></section>}</div>
+      <div class="feedback-slot" aria-live="polite">{chosen && <Told fact={w.fact} right={right} chosen={chosen.fact} />}</div>
     </div>
   );
 }

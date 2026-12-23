@@ -1,11 +1,12 @@
 import { useMemo, useState } from 'preact/hooks';
 import { content, dated } from '../app-content';
-import { mapRound, spots, type Spot } from '../lib/places';
+import { mapRound, oneAnswer, spots, type Spot } from '../lib/places';
 import { shuffle } from '../lib/random';
 import { orderingRound, yearText, type Dated } from '../lib/timeline';
 import { useStore } from '../lib/store';
 import { Emoji, Icon, Rich, Title, hue, plural, useKeys } from '../ui/bits';
 import { Hook, factHue } from '../ui/FactView';
+import { Thumb } from '../ui/Picture';
 import { Frame } from '../ui/Frame';
 import { Session } from '../ui/Session';
 import { MapView } from '../ui/UkMap';
@@ -20,7 +21,7 @@ function End({ title, right, total, onAgain }: { title: string; right: number; t
 }
 
 export function MapQuiz() {
-  const s = useStore(), all = useMemo(() => spots(content).mapped.filter(x => !TOO_BIG.test(x.name)), []);
+  const s = useStore(), all = useMemo(() => oneAnswer(spots(content).mapped).filter(x => !TOO_BIG.test(x.name)), []);
   const [run, setRun] = useState(0);
   const targets = useMemo(() => { // places from lessons already met come first
     const met = (x: Spot) => x.facts.some(f => s.facts[f.id]?.m);
@@ -47,7 +48,7 @@ export function MapQuiz() {
           return <button key={p.id} type="button" class={`pin ${state}`} style={{ left: `${p.x * v.k + v.x}px`, top: `${p.y * v.k + v.y}px` }} aria-label={chosen ? `Pin ${i + 1}: ${p.name}` : `Pin ${i + 1}`} aria-disabled={!!chosen} onClick={() => choose(p)}>
             <i>{state === 'right' ? <Icon name="tick" size={16} /> : state === 'wrong' ? <Icon name="cross" size={16} /> : i + 1}</i>{(state === 'right' || state === 'wrong') && <span class={`pinname ${p.x > 330 ? 'left' : ''}`}>{p.name.split(/,| \(/)[0]}</span>}</button>;
         })}</MapView>
-        {chosen && <section class={`mapquiz-more ${factHue(f)}`}><p><Emoji e={f.emoji} /> <Rich text={f.text} /></p><Hook text={f.hook} /></section>}
+        {chosen && <section class={`mapquiz-more ${factHue(f)}`}><div class="told"><Thumb fact={f} /><p><Rich text={f.text} /></p></div><Hook fact={f} /></section>}
       </div>
     </Session>
   );
@@ -88,7 +89,7 @@ export function TimelineQuiz() {
       actions={<button type="button" class="btn main" disabled={!last} onClick={next}>Continue</button>}>
       <div class="orderquiz">
         <div class={`place-this ${factHue(f)}`} role="status">
-          {last ? <><h2 class="verdict-line"><Icon name={last.ok ? 'tick' : 'cross'} /> {last.ok ? 'That’s where it goes' : 'It belongs here'}</h2><p><b>{f.title}, {yearText(f)}.</b> <Rich text={f.text} /></p><Hook text={f.hook} /></>
+          {last ? <><h2 class="verdict-line"><Icon name={last.ok ? 'tick' : 'cross'} /> {last.ok ? 'That’s where it goes' : 'It belongs here'}</h2><div class="told"><Thumb fact={f} /><p><b>{f.title}, {yearText(f)}.</b> <Rich text={f.text} /></p></div><Hook fact={f} /></>
             : <><p class="kicker">Where does this belong?</p><h2><Emoji e={f.emoji} /> {f.title}</h2><p><Rich text={hideDates(f.text)} /></p><p class="soft">Tap the gap where it goes.</p></>}
         </div>
         <ol class="line">

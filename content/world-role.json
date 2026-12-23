@@ -93,7 +93,49 @@
    "hook": "Say \"BIG FLN\": Belgium, Italy, Germany, France, Luxembourg, Netherlands. All neighbours on the mainland: no UK.",
    "emoji": "6️⃣",
    "importance": 1,
-   "year": 1957
+   "year": 1957,
+   "place": {
+    "name": "Brussels, Belgium",
+    "lat": 50.8467,
+    "lon": 4.3525
+   },
+   "places": [
+    {
+     "name": "Brussels, Belgium",
+     "lat": 50.8467,
+     "lon": 4.3525,
+     "match": "Belgium"
+    },
+    {
+     "name": "Paris, France",
+     "lat": 48.8566,
+     "lon": 2.3522,
+     "match": "France"
+    },
+    {
+     "name": "Bonn, Germany",
+     "lat": 50.7374,
+     "lon": 7.0982,
+     "match": "Germany"
+    },
+    {
+     "name": "Rome, Italy",
+     "lat": 41.8933,
+     "lon": 12.4828,
+     "match": "Italy"
+    },
+    {
+     "name": "Luxembourg",
+     "lat": 49.6116,
+     "lon": 6.1319
+    },
+    {
+     "name": "Amsterdam, Netherlands",
+     "lat": 52.3676,
+     "lon": 4.9041,
+     "match": "Netherlands"
+    }
+   ]
   },
   {
    "id": "world-role.uk-joined-left",

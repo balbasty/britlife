@@ -198,7 +198,9 @@
         "lon": -0.2795
       },
       "contrast": "sports-people",
-      "note": "Older handbooks call this England's only international tournament win. The latest printing adds that the England women's team has won the Euros (they did so in 2022 and 2025)."
+      "note": "Older handbooks call this England's only international tournament win. The latest printing adds that the England women's team has won the Euros (they did so in 2022 and 2025).",
+      "image": {"file":"sport.world-cup-1966.svg","alt":"Two footballers in red shirts carry their captain on their shoulders across a green pitch. He lifts a gold trophy; one gold star shines above, in front of two white stadium towers.","look":"The captain on his team-mates’ shoulders at Wembley, gold cup up, one star for one World Cup.","quiz":true},
+      "cue": "Football World Cup"
     },
     {
       "id": "sport.rugby",
@@ -226,7 +228,45 @@
         "name": "Principality (Millennium) Stadium, Cardiff",
         "lat": 51.4782,
         "lon": -3.1826
-      }
+      },
+      "places": [
+        {
+          "name": "Principality (Millennium) Stadium, Cardiff",
+          "lat": 51.4782,
+          "lon": -3.1826,
+          "match": "Wales"
+        },
+        {
+          "name": "Twickenham Stadium, London",
+          "lat": 51.4559,
+          "lon": -0.3415,
+          "match": "England"
+        },
+        {
+          "name": "Aviva Stadium, Dublin",
+          "lat": 53.3352,
+          "lon": -6.2285,
+          "match": "Ireland"
+        },
+        {
+          "name": "Murrayfield, Edinburgh",
+          "lat": 55.9422,
+          "lon": -3.2409,
+          "match": "Scotland"
+        },
+        {
+          "name": "Stade de France, Paris",
+          "lat": 48.9245,
+          "lon": 2.3602,
+          "match": "France"
+        },
+        {
+          "name": "Stadio Olimpico, Rome",
+          "lat": 41.9341,
+          "lon": 12.4547,
+          "match": "Italy"
+        }
+      ]
     },
     {
       "id": "sport.horse-racing",
@@ -240,7 +280,9 @@
         "lat": 51.411,
         "lon": -0.675
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"sport.horse-racing.svg","alt":"Seen over the shoulders of a smart crowd in top hats and enormous flowery hats, an open royal carriage pulled by two grey horses rolls along the racecourse in the summer sun.","look":"Top hats and huge hats watch the royal carriage roll past: Royal Ascot.","quiz":true},
+      "cue": "Royal Ascot, big hats"
     },
     {
       "id": "sport.grand-national",
@@ -254,7 +296,23 @@
         "lat": 53.477,
         "lon": -2.955
       },
-      "contrast": "landmarks"
+      "places": [
+        {
+          "name": "Aintree Racecourse",
+          "lat": 53.477,
+          "lon": -2.955,
+          "match": "Aintree"
+        },
+        {
+          "name": "Ayr Racecourse",
+          "lat": 55.47,
+          "lon": -4.613,
+          "match": "Ayr"
+        }
+      ],
+      "contrast": "landmarks",
+      "image": {"file":"sport.grand-national.svg","alt":"Two racehorses with jockeys in bright silks leap side by side over a tall green fence, mud and twigs flying, with a packed grandstand behind under a yellow spring sky.","look":"Two horses over the big fence for two Grand Nationals: Aintree and Ayr, both starting with A.","quiz":true},
+      "cue": "Jumps: Aintree and Ayr"
     },
     {
       "id": "sport.newmarket",
@@ -319,7 +377,9 @@
         "lat": 51.434,
         "lon": -0.2145
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"sport.wimbledon.svg","alt":"A striped green grass tennis court seen from high above, with two players all in white and long shadows. In the corner sits a big bowl of strawberries and cream.","look":"Green grass, white clothes, red strawberries.","quiz":true},
+      "cue": "Tennis on grass"
     },
     {
       "id": "sport.skiing",
@@ -344,7 +404,9 @@
       "year": 1966,
       "yearEnd": 1967,
       "contrast": "sports-people",
-      "note": "The handbook calls him the first person to do this. In fact Joshua Slocum had sailed round alone, with many stops, by 1898."
+      "note": "The handbook calls him the first person to do this. In fact Joshua Slocum had sailed round alone, with many stops, by 1898.",
+      "image": {"file":"sport.chichester.svg","alt":"A big round globe fills the picture with one small two-masted boat sailing over the top and one man alone on board. A dotted trail loops the globe and pauses once at an anchor. The sun is a football.","look":"One man once round the world, with one rest at the anchor. The sun is a football: he set off in World Cup year.","quiz":true},
+      "cue": "Alone, one stop"
     },
     {
       "id": "sport.knox-johnston",
@@ -354,7 +416,9 @@
       "emoji": "🧭",
       "importance": 2,
       "year": 1969,
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.knox-johnston.svg","alt":"Night at sea. A little white-sailed boat slides past a gigantic closed harbour door with a brass knocker nobody has used; a spider has spun its web across it. Ten moons cross the dark sky.","look":"Ten moons for ten months at sea, and the harbour door he never knocked on: no stops at all.","quiz":true},
+      "cue": "Never stopped"
     },
     {
       "id": "sport.macarthur",
@@ -365,7 +429,9 @@
       "importance": 2,
       "year": 2004,
       "contrast": "sports-people",
-      "note": "The handbook gives 2004. She set off in November 2004 and broke the record in February 2005. The record has since been beaten."
+      "note": "The handbook gives 2004. She set off in November 2004 and broke the record in February 2005. The record has since been beaten.",
+      "image": {"file":"sport.macarthur.svg","alt":"A young woman in a yellow sailing jacket and a gold crown grips the wheel of a racing boat, hair flying straight back. Spray, clouds and white speed lines stream past her.","look":"Queen of the waves: a crown for the Arthur in MacArthur, and everything streaming back because she was the fastest.","quiz":true},
+      "cue": "Fastest round, a woman"
     },
     {
       "id": "sport.cowes",
@@ -379,7 +445,9 @@
         "lat": 50.763,
         "lon": -1.298
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"sport.cowes.svg","alt":"A black and white cow sits on a sunny beach, seen from behind in a sun hat, watching a race of white-sailed yachts and one with a big striped balloon sail on a turquoise sea.","look":"Cows at the seaside, watching the white sails race by: Cowes.","quiz":true},
+      "cue": "Sailing, Isle of Wight"
     },
     {
       "id": "sport.boat-race",
@@ -392,7 +460,25 @@
         "name": "Boat Race start, Putney",
         "lat": 51.467,
         "lon": -0.213
-      }
+      },
+      "places": [
+        {
+          "name": "Boat Race start, Putney",
+          "lat": 51.467,
+          "lon": -0.213,
+          "match": "River Thames"
+        },
+        {
+          "name": "Oxford",
+          "lat": 51.752,
+          "lon": -1.2577
+        },
+        {
+          "name": "Cambridge",
+          "lat": 52.2053,
+          "lon": 0.1218
+        }
+      ]
     },
     {
       "id": "sport.motor-racing",
@@ -407,7 +493,9 @@
         "lat": 52.0786,
         "lon": -1.0169
       },
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.motor-racing.svg","alt":"A goggled driver with a big moustache hunches over the wheel of a huge brass-nosed old racing car, scarf flying. Out of its dust cloud come three tiny modern racing cars.","look":"An Edwardian car with goggles on, and three small Formula 1 cars in its dust: Hill, Hamilton and Button.","quiz":true},
+      "cue": "Started in 1902"
     },
     {
       "id": "sport.stewart",
@@ -418,7 +506,9 @@
       "importance": 2,
       "year": 1969,
       "yearEnd": 1973,
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.stewart.svg","alt":"A huge white racing helmet with a red tartan band fills the picture, two calm eyes in the opening. On a shelf above stand three gold cups.","look":"A tartan band on the helmet for Scotland, three cups for three world championships.","quiz":true},
+      "cue": "Three times, Scottish driver"
     },
     {
       "id": "sport.hoy",
@@ -429,7 +519,9 @@
       "importance": 2,
       "year": 2012,
       "yearLabel": "2000–2012",
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.hoy.svg","alt":"A powerful track cyclist in navy speeds round a wooden velodrome with a pirate treasure chest strapped to his back. Six gold medals and one silver one fly out of it.","look":"Ahoy! He pedals off with the pirate’s chest: count six gold medals and one silver.","quiz":true},
+      "cue": "Track cyclist, six golds"
     },
     {
       "id": "sport.wiggins",
@@ -439,7 +531,9 @@
       "emoji": "💛",
       "importance": 3,
       "year": 2012,
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.wiggins.svg","alt":"A road cyclist in a bright yellow jersey rides straight towards you with one arm raised, bushy ginger sideburns under his helmet, the Eiffel Tower behind him in Paris.","look":"Yellow jersey and sideburns in Paris: the first British win in the Tour de France.","quiz":true},
+      "cue": "Yellow jersey, first Tour"
     },
     {
       "id": "sport.bannister",
@@ -454,7 +548,9 @@
         "lat": 51.744,
         "lon": -1.243
       },
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.bannister.svg","alt":"A runner in a white vest breaks the tape with his chest and his head thrown back, in front of a giant stopwatch. Its four quarters are coloured in, and the hand has stopped just short of the top.","look":"Four laps, four quarters of the watch, and the hand stops a hair before four minutes: 3:59.4.","quiz":true},
+      "cue": "Four-minute mile"
     },
     {
       "id": "sport.redgrave",
@@ -465,7 +561,9 @@
       "importance": 3,
       "year": 1984,
       "yearEnd": 2000,
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.redgrave.svg","alt":"A big rower leans back on his oar in a long thin boat on a misty green lake at dawn. Behind the stern five gold rings float in a line on the water, one for every stroke.","look":"Every stroke leaves a gold ring on the water: five in a row, for five Olympic Games in a row.","quiz":true},
+      "cue": "Rower, five Games running"
     },
     {
       "id": "sport.holmes",
@@ -475,7 +573,9 @@
       "emoji": "🥇",
       "importance": 3,
       "year": 2004,
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.holmes.svg","alt":"In thick purple fog a woman in a running vest and a detective’s deerstalker sprints along a red track with a giant magnifying glass. In the lens shine two gold medals.","look":"Detective Holmes tracks down two golds: 800 m and 1500 m.","quiz":true},
+      "cue": "Two golds, running detective"
     },
     {
       "id": "sport.farah",
@@ -486,7 +586,9 @@
       "importance": 3,
       "year": 2012,
       "contrast": "sports-people",
-      "note": "He won both races again at the 2016 Olympics."
+      "note": "He won both races again at the 2016 Olympics.",
+      "image": {"file":"sport.farah.svg","alt":"A slim long-distance runner beams with both arms bent and his hands on the top of his head, so his arms make a letter-like zigzag shape. Two gold medals hang on his chest; the ribbon of one is twice as long as the other. The background is hot pink.","look":"His arms make an M for Mo. Two golds on two ribbons, one twice as long: 10,000 m is double 5,000 m.","quiz":true},
+      "cue": "The two long runs"
     },
     {
       "id": "sport.ennis",
@@ -496,7 +598,9 @@
       "emoji": "🤸",
       "importance": 3,
       "year": 2012,
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.ennis.svg","alt":"A woman with a ponytail sails over a hurdle in a clear blue sky. Above her hangs a string of seven big gold beads, each with a tiny sport picture.","look":"Seven gold beads on a string for the seven events of the heptathlon.","quiz":true},
+      "cue": "Seven events: heptathlon"
     },
     {
       "id": "sport.grey-thompson",
@@ -512,7 +616,9 @@
         "lat": 51.481,
         "lon": -3.179
       },
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.grey-thompson.svg","alt":"A woman powers a three-wheeled racing wheelchair, arms driving down on the wheels. A scarlet robe with white fur streams behind her. Above are eleven gold medals in one row, then four silver and one bronze.","look":"Eleven golds in the top row, sixteen medals in all, and a red Lords’ robe because she is now a Baroness.","quiz":true},
+      "cue": "Sixteen medals, a Baroness"
     },
     {
       "id": "sport.weir",
@@ -524,7 +630,9 @@
       "importance": 2,
       "year": 2008,
       "yearEnd": 2012,
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.weir.svg","alt":"A wheelchair racer comes straight at you down a wide red avenue, two big tilted wheels and one small front wheel. Six gold medals hang from six flagpoles, three on each side, with a palace at the far end.","look":"Wheels, Weir, winner: racing down The Mall past six golds, with the palace behind.","quiz":true},
+      "cue": "Six golds, The Mall"
     },
     {
       "id": "sport.simmonds",
@@ -535,7 +643,9 @@
       "importance": 2,
       "year": 2008,
       "yearEnd": 2012,
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.simmonds.svg","alt":"Seen from above, a girl in a red cap surges down a swimming lane in a burst of white foam. On the starting block a teddy bear waits, wearing two gold medals.","look":"Two golds and a teddy bear: the youngest in the team, just 13, and faster than everyone.","quiz":true},
+      "cue": "Swimmer, youngest at thirteen"
     },
     {
       "id": "sport.botham",
@@ -546,7 +656,9 @@
       "importance": 2,
       "year": 1981,
       "yearLabel": "1970s–1990s",
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.botham.svg","alt":"A burly cricketer in cream whites stands astride a green pitch. One hand holds up an enormous bat, the other an enormous red ball. Three stumps stand behind him.","look":"Bat in one hand, ball in the other: Both-am did both.","quiz":true},
+      "cue": "Cricket: bat and bowl"
     },
     {
       "id": "sport.torvill-dean",
@@ -556,7 +668,9 @@
       "emoji": "⛸️",
       "importance": 3,
       "year": 1984,
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.torvill-dean.svg","alt":"Two skaters in swirling purple glide together across pale ice in a spotlight, one arm each stretched wide. Below them runs a row of white dice, every one showing six dots.","look":"Purple costumes for Boléro, and a row of dice that all show six: perfect marks from the judges.","quiz":true},
+      "cue": "Ice dancers, perfect sixes"
     },
     {
       "id": "sport.murray",
@@ -567,7 +681,9 @@
       "importance": 3,
       "year": 2012,
       "contrast": "sports-people",
-      "note": "He went on to win Wimbledon in 2013 and 2016."
+      "note": "He went on to win Wimbledon in 2013 and 2016.",
+      "image": {"file":"sport.murray.svg","alt":"On the left, inside a strip of old grey film, a tennis player in long white trousers. On the right, in full colour, a modern player in a blue-and-white cross shirt leaps to serve on a bright blue court, New York skyline and Statue of Liberty behind.","look":"From black-and-white newsreel to full colour: 76 years of waiting, ended by a Scot in New York.","quiz":true},
+      "cue": "First since 1936"
     },
     {
       "id": "sport.stadiums",
@@ -582,8 +698,24 @@
         "lat": 51.4782,
         "lon": -3.1826
       },
+      "places": [
+        {
+          "name": "Millennium Stadium, Cardiff",
+          "lat": 51.4782,
+          "lon": -3.1826,
+          "match": "Millennium Stadium"
+        },
+        {
+          "name": "Wembley Stadium, London",
+          "lat": 51.556,
+          "lon": -0.2795,
+          "match": "Wembley Stadium"
+        }
+      ],
       "contrast": "landmarks",
-      "note": "The Millennium Stadium has been called the Principality Stadium since 2016."
+      "note": "The Millennium Stadium has been called the Principality Stadium since 2016.",
+      "image": {"file":"sport.stadiums.svg","alt":"Two great stadiums. On the left, in evening sun, one has a single huge white arch soaring over its bowl. On the right, under dark rain clouds, the other has a closed roof hung from four tall slanting masts beside a river.","look":"Wembley has its white arch. Cardiff has a roof that shuts out the Welsh rain.","quiz":true},
+      "cue": "White arch, closing roof"
     },
     {
       "id": "sport.year-2012",
@@ -593,7 +725,9 @@
       "emoji": "✨",
       "importance": 2,
       "year": 2012,
-      "contrast": "sports-people"
+      "contrast": "sports-people",
+      "image": {"file":"sport.year-2012.svg","alt":"An open photo album lies under a flaming gold torch. Its four photos show a yellow cycling jersey, a tennis racket, a pair of running shoes and a string of seven beads.","look":"One album, one summer: Wiggins’s jersey, Murray’s racket, Farah’s shoes, Ennis’s seven, and the London torch.","quiz":true},
+      "cue": "One golden summer"
     }
   ],
   "questions": [

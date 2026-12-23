@@ -1,5 +1,5 @@
 import type { ComponentChildren } from 'preact';
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import type { ChapterId } from '../lib/types';
 
 /** Renders **bold** as real elements; everything else stays plain text. */
@@ -46,8 +46,9 @@ export function useKeys(handler: (key: string, e: KeyboardEvent) => void) {
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
       const el = e.target as HTMLElement;
+      if (document.querySelector('dialog[open]')) return; // the screen underneath waits
       if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || (el.matches?.('input:not([type=radio]):not([type=checkbox]), textarea, select'))) return;
-      if (e.key === 'Enter' && el.closest?.('a, button, summary')) return; // it already does something
+      if (e.key === 'Enter' && el.closest?.('a, button, summary, [role=button]')) return; // it already does something
       latest.current(e.key, e);
     };
     addEventListener('keydown', on);
@@ -71,9 +72,11 @@ export function useSize<T extends HTMLElement>() {
 }
 export const calm = () => document.documentElement.dataset.motion === 'reduced';
 
-/** A question that needs a deliberate yes. Native dialog gives focus trapping and Escape for free. */
-export function Dialog({ title, children, onClose }: { title: string; children: ComponentChildren; onClose: () => void }) {
+/** Native dialog gives focus trapping and Escape for free. With `close` it is something to look at: a cross or a tap outside puts it away. */
+export function Dialog({ title, children, onClose, size = '', close = false }: { title: string; children: ComponentChildren; onClose: () => void; size?: '' | 'wide' | 'picture'; close?: boolean }) {
   const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => { ref.current?.showModal(); }, []);
-  return <dialog ref={ref} aria-label={title} onClose={onClose}><h2>{title}</h2>{children}</dialog>;
+  useLayoutEffect(() => { ref.current?.showModal(); }, []); // before it is painted, so that a quick Escape finds it open
+  const heading = <h2>{title}</h2>;
+  return <dialog ref={ref} class={size} aria-label={title} onClose={onClose} onClick={e => { if (close && e.target === e.currentTarget) ref.current?.close(); }}>
+    {close ? <><div class="dialog-head">{heading}<button type="button" class="iconbtn" aria-label="Close" onClick={() => ref.current?.close()}><Icon name="close" /></button></div><div class="dialog-body">{children}</div></> : <>{heading}{children}</>}</dialog>;
 }

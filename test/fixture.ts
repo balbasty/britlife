@@ -1,12 +1,22 @@
 import type { Fact, Question, TopicFile } from '../src/lib/types';
 /** Made-up topics, large enough to compose a full test. Used by unit tests and by `vite --mode fixture`. */
+export const PICTURED = 7;
 const PLACES = [['Exampleton', 51.5, -0.12], ['Testbury', 53.4, -2.98], ['Mockford', 55.95, -3.2], ['Sampleby', 54.6, -5.93], ['Overseas Isle', -51.7, -57.85]] as const;
+const WORDS = ['one', 'two', 'three', 'four', 'five', 'six', 'seven'];
+/** Facts with several places: spread out, on top of each other, and one off the map. */
+type Named = [string, number, number, string?];
+const PAIRS_TEXT = 'It happened in **Exampleton and Test**bury, then in York New and York, and is now number 0 in the book.';
+const PAIRS: Record<string, Named[]> = {
+  one: [['Exampleton one', 51.55, -0.12, 'Exampleton'], ['Testbury', 53.4, -2.98], ['York', 55.95, -3.2], ['York New', 54.6, -5.93], ['Overseas Isle', -51.7, -57.85, 'book']],
+  'three-a': [['Exampleton three', 51.5, -0.12, 'Exampleton'], ['Testbury', 51.51, -0.12], ['York', 51.52, -0.1]],
+};
 function topic(id: string, chapter: 1 | 2 | 3 | 4 | 5, order: number, n: number): TopicFile {
   const facts: Fact[] = Array.from({ length: n }, (_, i) => {
     const p = PLACES[(Math.floor(i / 3) + chapter) % PLACES.length]!;
     return {
       id: `${id}.fact-${i}`, title: `${id} item ${'abcdefghijklmnopqrstuvwxyz'[i]}`, text: `The **answer** to number ${i} in ${id} is value ${i}, and nothing else will do here.`, hook: `Picture ${i} geese.`, emoji: '🦢', importance: ((i % 3) + 1) as 1 | 2 | 3,
-      ...(i % 2 ? { year: 1000 + chapter * 100 + i * 17 } : {}), ...(i % 3 === 0 ? { place: { name: `${p[0]} ${id}`, lat: p[1] + i / 20, lon: p[2] } } : {}), ...(i < 5 ? { contrast: id } : {}), ...(i === 0 ? { note: 'This has since changed.' } : {}),
+      ...(i % 2 ? { year: 1000 + chapter * 100 + i * 17 } : {}), ...(i % 3 === 0 ? { place: i === 0 && PAIRS[id] ? { name: PAIRS[id][0]![0], lat: PAIRS[id][0]![1], lon: PAIRS[id][0]![2] } : { name: `${p[0]} ${id}`, lat: p[1] + i / 20, lon: p[2] } } : {}), ...(i < 5 ? { contrast: id } : {}), ...(i === 0 && PAIRS[id] ? { places: PAIRS[id].map(([name, lat, lon, match]) => ({ name, lat, lon, ...(match ? { match } : {}) })), text: PAIRS_TEXT } : {}),
+      ...(i < 5 ? { cue: `value number ${WORDS[i]}` } : {}), ...(i < 7 ? { image: { file: `${id}.fact-${i}.svg`, alt: `A row of ${WORDS[i]} dots`, look: `Count the dots: ${WORDS[i]} of them.`, quiz: i < 5 } } : {}), ...(i === 0 ? { note: 'This has since changed.' } : {}),
     };
   });
   const questions: Question[] = facts.flatMap((f, i): Question[] => [

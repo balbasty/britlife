@@ -29,8 +29,8 @@ export function serve(mode) {
   if (!ready) process.on('exit', () => rmSync(join(root, out), { recursive: true, force: true }));
   return { server, base: `http://localhost:${server.address().port}/sub/` };
 }
-/** Nothing scrolls sideways and every target is big enough to tap. */
+/** Nothing scrolls sideways and every target is big enough to tap. Names inside a sentence and crowded map pins do each other's job, so they may be smaller. */
 export const layoutFaults = page => page.evaluate(() => [
   ...[...document.querySelectorAll('html, .session-body, .panel, dialog')].filter(e => e.scrollWidth > e.clientWidth + 1).map(e => `overflow ${e.className || e.tagName} ${e.scrollWidth}>${e.clientWidth}`),
-  ...[...document.querySelectorAll('button, a.btn, .nav a, .rows a, select, label.option, .iconbtn')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 43.5 || (r.width < 43.5 && !e.matches('.band'))); }).map(e => `small ${e.className}:${e.textContent.slice(0, 20)}`),
+  ...[...document.querySelectorAll('button:not(.placelink, .spotpin), a.btn, .nav a, .rows a, select, label.option, .iconbtn')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 43.5 || (r.width < 43.5 && !e.matches('.band'))); }).map(e => `small ${e.className}:${e.textContent.slice(0, 20)}`),
 ]);

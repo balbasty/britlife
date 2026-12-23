@@ -1,9 +1,11 @@
 import { useState } from 'preact/hooks';
-import { content } from '../app-content';
+import { content, setOf } from '../app-content';
 import { dueFacts, interleave, makeItem, nextDue, practiceFacts, type Item } from '../lib/learning';
+import { withPictures } from '../lib/pictures';
 import { missedFacts } from '../lib/mock';
 import { store, useStore } from '../lib/store';
-import { Emoji, Rich, Title, plural } from '../ui/bits';
+import { Rich, Title, plural } from '../ui/bits';
+import { Thumb } from '../ui/Picture';
 import { Quiz, type Outcome } from '../ui/Quiz';
 import { Frame } from '../ui/Frame';
 import { Session } from '../ui/Session';
@@ -17,7 +19,7 @@ function Done({ outcome, exit, more }: { outcome: Outcome[]; exit: string; more:
     <Session title="Finished" exit={exit} progress={1} scrollKey="done" actions={<>{more && <button type="button" class="btn" onClick={more.act}>{more.label}</button>}<a class="btn main" href={exit}>Done</a></>}>
       <div class="finish">
         <Title sub={missed.length ? 'You got every one in the end. The ones below will come back sooner than the rest.' : 'Every one first time. They will come back after a longer gap.'}>{right} of {outcome.length} first time</Title>
-        {missed.length > 0 && <><h2 class="small">Worth another look</h2><ul class="plainfacts">{missed.map(f => <li key={f.id}><Emoji e={f.emoji} /><span><b>{f.title}</b><small><Rich text={f.text} /></small></span></li>)}</ul></>}
+        {missed.length > 0 && <><h2 class="small">Worth another look</h2><ul class="plainfacts">{missed.map(f => <li key={f.id}><Thumb fact={f} /><span><b>{f.title}</b><small><Rich text={f.text} /></small></span></li>)}</ul></>}
       </div>
     </Session>
   );
@@ -26,11 +28,11 @@ function Done({ outcome, exit, more }: { outcome: Outcome[]; exit: string; more:
 export function Review() {
   const s = useStore();
   const draw = () => items(interleave(dueFacts(content, store.state).slice(0, store.state.settings.session), f => topicOf(f.id).id).map(f => f.id));
-  const [run, setRun] = useState(() => ({ n: 0, items: draw() }));
+  const [run, setRun] = useState(() => ({ n: 0, items: withPictures(draw(), id => setOf(id)?.facts) }));
   const [outcome, setOutcome] = useState<Outcome[] | null>(null);
   if (outcome) {
     const left = dueFacts(content, s).length;
-    return <Done outcome={outcome} exit="#/today" more={left ? { label: `Review ${Math.min(left, s.settings.session)} more`, act: () => { setRun({ n: run.n + 1, items: draw() }); setOutcome(null); } } : null} />;
+    return <Done outcome={outcome} exit="#/today" more={left ? { label: `Review ${Math.min(left, s.settings.session)} more`, act: () => { setRun({ n: run.n + 1, items: withPictures(draw(), id => setOf(id)?.facts) }); setOutcome(null); } } : null} />;
   }
   if (!run.items.length) {
     const later = nextDue(content, s);

@@ -147,7 +147,9 @@
    "emoji": "🚭",
    "importance": 3,
    "contrast": "ages",
-   "note": "The Tobacco and Vapes Act 2026 goes further: from 1 January 2027, shops may not sell tobacco to anyone born on or after 1 January 2009, however old they become. For the test, answer 18."
+   "note": "The Tobacco and Vapes Act 2026 goes further: from 1 January 2027, shops may not sell tobacco to anyone born on or after 1 January 2009, however old they become. For the test, answer 18.",
+   "image": {"file":"law.smoking-alcohol.svg","alt":"A shopkeeper in an apron holds up a flat palm to say stop, one arm guarding a bottle and a packet of cigarettes on the counter. Through the window beside her, two people huddle under one umbrella in pouring rain, smoking.","look":"The shopkeeper’s hand says no: not under 18. And the smokers must stand outside in the rain.","quiz":true},
+   "cue": "Shop says no, smoke outside"
   },
   {
    "id": "law.police-role",
@@ -207,7 +209,9 @@
    "hook": "A glass wall between Parliament and the courtroom: politicians can write the rules but cannot reach through to the judge.",
    "emoji": "👨‍⚖️",
    "importance": 3,
-   "contrast": "courts"
+   "contrast": "courts",
+   "image": {"file":"law.judiciary.svg","alt":"A judge in a white wig and red robe sits calmly beside level scales. A thick sheet of glass stands in front of two people in suits, whose hands are flattened against it. Westminster is behind them.","look":"The politicians can only press against the glass. On the judge’s side the scales stay level.","quiz":true},
+   "cue": "Government hands off"
   },
   {
    "id": "law.magistrates",
@@ -216,7 +220,9 @@
    "hook": "Small crime, small court. In Scotland the small one is a \"JP\": think Just Petty.",
    "emoji": "🧑‍⚖️",
    "importance": 3,
-   "contrast": "courts"
+   "contrast": "courts",
+   "image": {"file":"law.magistrates.svg","alt":"A guilty-looking mouse clutches a stolen wedge of cheese between two doll-sized courthouses. The left one is red with three flowers: a rose, a daffodil and a shamrock. The right one is blue with a single thistle.","look":"Only a cheese thief, so only a little court: one for England, Wales and Northern Ireland, and Scotland’s own for petty matters.","quiz":true},
+   "cue": "Petty crime, little court"
   },
   {
    "id": "law.who-are-magistrates",
@@ -225,7 +231,9 @@
    "hook": "Your baker by day, on the bench by appointment: three ordinary people with training but no law degree and no wage.",
    "emoji": "🥖",
    "importance": 2,
-   "contrast": "courts"
+   "contrast": "courts",
+   "image": {"file":"law.who-are-magistrates.svg","alt":"Three everyday people sit side by side behind a court bench: a baker in a tall white hat with a loaf, a postwoman in a cap with a letter, and a gardener in a straw hat with a carrot. An empty purse lies upside down and a moth flies out.","look":"Local people, not lawyers. The purse is empty because magistrates are usually not paid.","quiz":true},
+   "cue": "Unpaid neighbours"
   },
   {
    "id": "law.serious-crime",
@@ -234,7 +242,9 @@
    "hook": "Follow the hats. South of the border a crown. North of it a sheriff's badge, and for murder you climb \"high\" to the High Court.",
    "emoji": "🤠",
    "importance": 3,
-   "contrast": "courts"
+   "contrast": "courts",
+   "image": {"file":"law.serious-crime.svg","alt":"On the red left side an enormous crown sits on top of a courthouse with three flowers below. On the blue right side a mountain rises: a court with a big star badge stands at its foot, and a dagger points the way up to a second court on the snowy summit.","look":"Follow the hats: the Crown Court down south, the sheriff’s star in Scotland, and for murder you climb high, to the High Court.","quiz":true},
+   "cue": "Crown south, sheriff north"
   },
   {
    "id": "law.jury-size",
@@ -244,7 +254,9 @@
    "emoji": "🥚",
    "importance": 3,
    "contrast": "courts",
-   "note": "The handbook mentions a third Scottish verdict, \"not proven\". It was abolished for new trials from 1 January 2026."
+   "note": "The handbook mentions a third Scottish verdict, \"not proven\". It was abolished for new trials from 1 January 2026.",
+   "image": {"file":"law.jury-size.svg","alt":"On the left, an open egg box holds twelve eggs with small calm faces. On the right, fifteen rugby players in dark blue shirts line up in three rows on the grass, with tall white goalposts behind.","look":"Count them: a dozen eggs for England, Wales and Northern Ireland, a team of fifteen for Scotland.","quiz":true},
+   "cue": "Dozen eggs, rugby team"
   },
   {
    "id": "law.youth-court",
@@ -254,7 +266,9 @@
    "emoji": "🧒",
    "importance": 3,
    "contrast": "ages",
-   "note": "Northern Ireland also has a system of youth conferencing for children who have committed an offence."
+   "note": "Northern Ireland also has a system of youth conferencing for children who have committed an offence.",
+   "image": {"file":"law.youth-court.svg","alt":"Two hands hold up a big newspaper. The boy’s photo on the front page is blurred into large coloured squares. Behind it, heavy courtroom doors are shut and a rope hangs across them.","look":"A blurred face in the paper and a closed door: a young person’s mistake stays private.","quiz":true},
+   "cue": "Court for ages 10-17"
   },
   {
    "id": "law.county-court",
@@ -264,7 +278,9 @@
    "emoji": "💷",
    "importance": 3,
    "contrast": "courts",
-   "note": "In England and Wales family cases, including divorce, have gone to a separate Family Court since 2014. The handbook still lists them under County Courts."
+   "note": "In England and Wales family cases, including divorce, have gone to a separate Family Court since 2014. The handbook still lists them under County Courts.",
+   "image": {"file":"law.county-court.svg","alt":"A tall wedding cake is being sliced exactly in half. A black sleeve with white cuff holds the long knife from above. The little bride and groom on top look away from each other, and two equal piles of coins stand beside the cake.","look":"Who owes what, and who is leaving whom: the court’s knife divides the wedding cake and the coins fairly.","quiz":true},
+   "cue": "Money and marriages"
   },
   {
    "id": "law.high-court-session",
@@ -278,7 +294,29 @@
     "lat": 55.949,
     "lon": -3.1907
    },
-   "contrast": "courts"
+   "places": [
+    {
+     "name": "Parliament House, Edinburgh",
+     "lat": 55.949,
+     "lon": -3.1907,
+     "match": "Court of Session in Edinburgh"
+    },
+    {
+     "name": "Royal Courts of Justice, London",
+     "lat": 51.5135,
+     "lon": -0.1133,
+     "match": "High Court"
+    },
+    {
+     "name": "Royal Courts of Justice, Belfast",
+     "lat": 54.5967,
+     "lon": -5.9222,
+     "match": "Northern Ireland"
+    }
+   ],
+   "contrast": "courts",
+   "image": {"file":"law.high-court-session.svg","alt":"A colossal sack bursting with gold coins towers over four tiny lawyers in wigs, two hauling it left and two hauling it right. Behind them are pointed court towers on the left and a castle on a rock on the right.","look":"Civil but huge: the money dwarfs the lawyers. London’s High Court pulls one way, Edinburgh’s Court of Session the other.","quiz":true},
+   "cue": "Giant money bags"
   },
   {
    "id": "law.small-claims",
@@ -419,7 +457,9 @@
    "hook": "A sixteenth-birthday card from the taxman: a string of letters and numbers that is yours for life.",
    "emoji": "🎂",
    "importance": 2,
-   "contrast": "ages"
+   "contrast": "ages",
+   "image": {"file":"law.ni-number.svg","alt":"A two-tier birthday cake with fifteen lit candles; a hand is about to add the sixteenth. In front leans a blue card with a gold crown and a row of nine shapes: two triangles, six dots, one triangle.","look":"The sixteenth candle is just going in. The card shows two letters, six numbers, one letter: yours for life.","quiz":true},
+   "cue": "Arrives just before 16"
   },
   {
    "id": "law.driving-age",
@@ -428,7 +468,9 @@
    "hook": "A moped sounds smaller and so is its number: 16. One more candle and you get the car keys.",
    "emoji": "🛵",
    "importance": 3,
-   "contrast": "ages"
+   "contrast": "ages",
+   "image": {"file":"law.driving-age.svg","alt":"Two roads, one above the other. On the top road a rider on a little turquoise moped passes a row of sixteen candles. On the bottom road a red car passes seventeen candles, and a big car key hangs over the last one.","look":"Sixteen candles for the moped. One more candle and you get the car keys.","quiz":true},
+   "cue": "Moped 16, car 17"
   },
   {
    "id": "law.driving-test",
@@ -453,7 +495,9 @@
    "hook": "At 70 a new rhythm starts: 70, 73, 76. Every three years there is a form to post.",
    "emoji": "🧓",
    "importance": 3,
-   "contrast": "ages"
+   "contrast": "ages",
+   "image": {"file":"law.licence-70.svg","alt":"A white-haired driver in a scarf and glasses steers an old open-top green car along a road that winds over orange autumn hills. Three red post boxes stand along the road, with three white stones before each one.","look":"After 70 the road has a rhythm: three milestones, one for each year, then a form to post.","quiz":true},
+   "cue": "After 70, every 3 years"
   },
   {
    "id": "law.foreign-licence",

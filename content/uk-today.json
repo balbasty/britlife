@@ -97,7 +97,19 @@
         "name": "John O'Groats",
         "lat": 58.644,
         "lon": -3.069
-      }
+      },
+      "places": [
+        {
+          "name": "John O'Groats",
+          "lat": 58.644,
+          "lon": -3.069
+        },
+        {
+          "name": "Land's End",
+          "lat": 50.0662,
+          "lon": -5.7148
+        }
+      ]
     },
     {
       "id": "uk-today.town-country",
@@ -118,7 +130,29 @@
         "name": "London",
         "lat": 51.507,
         "lon": -0.128
-      }
+      },
+      "places": [
+        {
+          "name": "London",
+          "lat": 51.507,
+          "lon": -0.128
+        },
+        {
+          "name": "Edinburgh",
+          "lat": 55.9533,
+          "lon": -3.1883
+        },
+        {
+          "name": "Cardiff",
+          "lat": 51.4816,
+          "lon": -3.1791
+        },
+        {
+          "name": "Belfast",
+          "lat": 54.5973,
+          "lon": -5.9301
+        }
+      ]
     },
     {
       "id": "uk-today.cities-celtic",
@@ -131,7 +165,44 @@
         "name": "Swansea",
         "lat": 51.621,
         "lon": -3.944
-      }
+      },
+      "places": [
+        {
+          "name": "Swansea",
+          "lat": 51.621,
+          "lon": -3.944
+        },
+        {
+          "name": "Cardiff",
+          "lat": 51.4816,
+          "lon": -3.1791
+        },
+        {
+          "name": "Newport",
+          "lat": 51.5842,
+          "lon": -2.9977
+        },
+        {
+          "name": "Edinburgh",
+          "lat": 55.9533,
+          "lon": -3.1883
+        },
+        {
+          "name": "Glasgow",
+          "lat": 55.8642,
+          "lon": -4.2518
+        },
+        {
+          "name": "Dundee",
+          "lat": 56.462,
+          "lon": -2.9707
+        },
+        {
+          "name": "Aberdeen",
+          "lat": 57.1497,
+          "lon": -2.0943
+        }
+      ]
     },
     {
       "id": "uk-today.cities-england",
@@ -144,7 +215,69 @@
         "name": "Birmingham",
         "lat": 52.48,
         "lon": -1.9
-      }
+      },
+      "places": [
+        {
+          "name": "Birmingham",
+          "lat": 52.48,
+          "lon": -1.9
+        },
+        {
+          "name": "London",
+          "lat": 51.5074,
+          "lon": -0.1278
+        },
+        {
+          "name": "Newcastle upon Tyne",
+          "lat": 54.9783,
+          "lon": -1.6178
+        },
+        {
+          "name": "Bradford",
+          "lat": 53.795,
+          "lon": -1.7594
+        },
+        {
+          "name": "Leeds",
+          "lat": 53.8008,
+          "lon": -1.5491
+        },
+        {
+          "name": "Manchester",
+          "lat": 53.4808,
+          "lon": -2.2426
+        },
+        {
+          "name": "Liverpool",
+          "lat": 53.4084,
+          "lon": -2.9916
+        },
+        {
+          "name": "Sheffield",
+          "lat": 53.3811,
+          "lon": -1.4701
+        },
+        {
+          "name": "Norwich",
+          "lat": 52.6309,
+          "lon": 1.2974
+        },
+        {
+          "name": "Bristol",
+          "lat": 51.4545,
+          "lon": -2.5879
+        },
+        {
+          "name": "Southampton",
+          "lat": 50.9097,
+          "lon": -1.4044
+        },
+        {
+          "name": "Plymouth",
+          "lat": 50.3755,
+          "lon": -4.1427
+        }
+      ]
     },
     {
       "id": "uk-today.pop-2010",
@@ -155,7 +288,9 @@
       "importance": 2,
       "year": 2010,
       "contrast": "population",
-      "note": "Answer from the handbook: just over 62 million in 2010. The population has kept growing and is now close to 70 million."
+      "note": "Answer from the handbook: just over 62 million in 2010. The population has kept growing and is now close to 70 million.",
+      "image": {"file":"uk-today.pop-2010.svg","alt":"A tall house at night, cut open so you can see every floor, crammed with people: six floors of ten and two more at the front door.","look":"A very full house: six floors of ten and two on the doorstep. That is 62, one for each million.","quiz":true},
+      "cue": "62 million, 2010"
     },
     {
       "id": "uk-today.pop-growth",
@@ -166,7 +301,9 @@
       "importance": 2,
       "year": 1600,
       "yearEnd": 1951,
-      "contrast": "population"
+      "contrast": "population",
+      "image": {"file":"uk-today.pop-growth.svg","alt":"Six columns of little people grow from left to right: four, five, eight, twenty, forty, fifty. The fourth and fifth columns wear top hats and are bright red; an arrow leaps from one up to the other, twice as tall.","look":"One figure for each million: 4, 5, 8, then in top hats 20 doubles to 40 in fifty Victorian years, then 50.","quiz":true},
+      "cue": "Victorian doubling"
     },
     {
       "id": "uk-today.pop-causes",
@@ -175,7 +312,9 @@
       "hook": "Two taps fill the bath: people arriving, and people staying alive for longer.",
       "emoji": "✈️",
       "importance": 2,
-      "contrast": "population"
+      "contrast": "population",
+      "image": {"file":"uk-today.pop-causes.svg","alt":"A white bathtub is filling up with people from two big taps. Out of the left tap, with an aeroplane for a handle, drop travellers with suitcases. Out of the right one, with a heart for a handle, drop white-haired people with sticks.","look":"Two taps fill the bath: people arriving, and people living longer.","quiz":true},
+      "cue": "Two taps fill it"
     },
     {
       "id": "uk-today.pop-shares",
@@ -184,7 +323,9 @@
       "hook": "Slice a cake: England grabs 84, Scotland takes 8, Wales 5, Northern Ireland a sliver of 3. The order also matches total population, largest to smallest.",
       "emoji": "🥧",
       "importance": 3,
-      "contrast": "population"
+      "contrast": "population",
+      "image": {"file":"uk-today.pop-shares.svg","alt":"A round cake seen from above. A huge red-iced piece covered in roses is nearly all of it; three thin slices are pulled out: a blue one with a thistle, a smaller green one with a daffodil, and a sliver of white with a shamrock.","look":"England’s roses take 84% of the cake, Scotland’s thistle 8, Wales’s daffodil 5, Northern Ireland’s shamrock not quite 3.","quiz":true},
+      "cue": "Cake: England 84%"
     },
     {
       "id": "uk-today.ageing",
@@ -202,7 +343,9 @@
       "emoji": "🌍",
       "importance": 2,
       "contrast": "population",
-      "note": "Answer nearly 10% from the handbook. The real share is higher now: about 16% of UK residents were themselves born abroad at the 2021/22 censuses."
+      "note": "Answer nearly 10% from the handbook. The real share is higher now: about 16% of UK residents were themselves born abroad at the 2021/22 censuses.",
+      "image": {"file":"uk-today.ethnic-diversity.svg","alt":"Ten people in front of a lilac city skyline. Nine, in three rows of three, are plain violet; one, in bright orange, holds up a big framed photo of a grandmother beside a palm tree and a hot sun.","look":"One in ten holds up a photo of a parent or grandparent born abroad, and it happens most in big cities.","quiz":true},
+      "cue": "One in ten, abroad"
     },
     {
       "id": "uk-today.english-accents",
@@ -236,7 +379,21 @@
         "name": "Isle of Lewis, Scotland",
         "lat": 58.22,
         "lon": -6.39
-      }
+      },
+      "places": [
+        {
+          "name": "Isle of Lewis, Scotland",
+          "lat": 58.22,
+          "lon": -6.39,
+          "match": "Highlands and Islands"
+        },
+        {
+          "name": "Belfast",
+          "lat": 54.5973,
+          "lon": -5.9301,
+          "match": "Northern Ireland"
+        }
+      ]
     },
     {
       "id": "uk-today.currency",
@@ -257,7 +414,21 @@
         "name": "Edinburgh",
         "lat": 55.953,
         "lon": -3.189
-      }
+      },
+      "places": [
+        {
+          "name": "Edinburgh",
+          "lat": 55.953,
+          "lon": -3.189,
+          "match": "Scotland"
+        },
+        {
+          "name": "Belfast",
+          "lat": 54.5973,
+          "lon": -5.9301,
+          "match": "Northern Ireland"
+        }
+      ]
     },
     {
       "id": "uk-today.women-work",
@@ -292,7 +463,9 @@
       "importance": 3,
       "year": 2009,
       "contrast": "population",
-      "note": "Answer 70% if asked about the 2009 survey. In the 2021 census for England and Wales the figure was 46%."
+      "note": "Answer 70% if asked about the 2009 survey. In the 2021 census for England and Wales the figure was 46%.",
+      "image": {"file":"uk-today.christian-share.svg","alt":"The inside of a church seen from the back: a plain cross under a round window, and ten wooden pews, five on each side of the aisle. Seven pews are full of people and three are empty.","look":"Seven pews out of ten are full: 70% said they were Christian.","quiz":true},
+      "cue": "Seven pews of ten"
     },
     {
       "id": "uk-today.minority-faiths",
@@ -303,7 +476,9 @@
       "importance": 2,
       "year": 2009,
       "contrast": "population",
-      "note": "Learn the 2009 figures for the test. The 2021 census for England and Wales found 6.5% Muslim and 1.7% Hindu."
+      "note": "Learn the 2009 figures for the test. The 2021 census for England and Wales found 6.5% Muslim and 1.7% Hindu.",
+      "image": {"file":"uk-today.minority-faiths.svg","alt":"A row of small buildings, all the same width, at dusk: four green domes with crescents, two orange stepped towers with flags, one white building with a golden onion dome, then half a blue house with a six-pointed star and half a red tiered tower with a wheel.","look":"Each whole building is one in a hundred: 4 mosques, 2 Hindu temples, 1 Sikh gurdwara, and less than half each for a synagogue and a Buddhist temple.","quiz":true},
+      "cue": "Four, two, one, half"
     },
     {
       "id": "uk-today.no-religion",
@@ -314,7 +489,9 @@
       "importance": 2,
       "year": 2009,
       "contrast": "population",
-      "note": "For the test, 21% in 2009. In the 2021 census for England and Wales it was 37%."
+      "note": "For the test, 21% in 2009. In the 2021 census for England and Wales it was 37%.",
+      "image": {"file":"uk-today.no-religion.svg","alt":"Five people stand in a row against bright yellow. Four in dark blue have their hands pressed together. The fifth, in a red jumper, shrugs with both palms turned up and an eyebrow raised.","look":"One person in five shrugs: 21% said no religion.","quiz":true},
+      "cue": "One in five shrugs"
     },
     {
       "id": "uk-today.worship-places",
@@ -396,7 +573,9 @@
         "lat": 51.882,
         "lon": -5.269
       },
-      "contrast": "patron-saints"
+      "contrast": "patron-saints",
+      "image": {"file":"uk-today.saint-david.svg","alt":"An old white-bearded monk in a black hood stands on a small green hill with a plain wooden staff, a white dove on his shoulder and a big yellow flower on his chest. Behind him is a black banner with a gold cross; the last snow is melting.","look":"David comes first in the year: a daffodil opens as the snow melts. The hill is said to have risen under his feet.","quiz":true},
+      "cue": "1 March, Wales"
     },
     {
       "id": "uk-today.saint-patrick",
@@ -410,7 +589,9 @@
         "lat": 54.327,
         "lon": -5.722
       },
-      "contrast": "patron-saints"
+      "contrast": "patron-saints",
+      "image": {"file":"uk-today.saint-patrick.svg","alt":"Everything is green. A white-bearded bishop in green points his gold crook to the sea, and four snakes slither away from him. A giant three-leaved plant fills the sky behind his head.","look":"Patrick, all in green, drives out the snakes of the legend, with his shamrock behind him.","quiz":true},
+      "cue": "17 March, Ireland"
     },
     {
       "id": "uk-today.saint-george",
@@ -419,7 +600,9 @@
       "hook": "George slays the dragon on 23 April, the date also kept as Shakespeare's birthday: two English heroes, one day.",
       "emoji": "🐲",
       "importance": 3,
-      "contrast": "patron-saints"
+      "contrast": "patron-saints",
+      "image": {"file":"uk-today.saint-george.svg","alt":"A knight in silver armour with a red cross on his white tunic charges on a rearing white horse, driving his lance down at a green dragon outside a cave.","look":"George strikes the dragon, staged like Raphael’s small painting: white horse, red cross, English spring.","quiz":true},
+      "cue": "23 April, dragon slayer"
     },
     {
       "id": "uk-today.saint-andrew",
@@ -433,7 +616,9 @@
         "lat": 56.34,
         "lon": -2.79
       },
-      "contrast": "patron-saints"
+      "contrast": "patron-saints",
+      "image": {"file":"uk-today.saint-andrew.svg","alt":"A dark snowy night. A bearded old man in a blue plaid stands with raised hands against a great white X-shaped cross, taller than himself. Snow lies on the mountains and two purple prickly flowers grow in it.","look":"Andrew is last in the year: winter dark, blue all round, and his X-shaped cross, the white one on the Scottish flag.","quiz":true},
+      "cue": "30 November, Scotland"
     },
     {
       "id": "uk-today.saints-order",
@@ -442,7 +627,9 @@
       "hook": "Say it as a sentence: Dragons Prefer Good Apples. D, P, G, A.",
       "emoji": "📅",
       "importance": 2,
-      "contrast": "patron-saints"
+      "contrast": "patron-saints",
+      "image": {"file":"uk-today.saints-order.svg","alt":"A red dragon happily holds a shiny apple. From nose to tail four flowers grow along its back in a row: a yellow daffodil, a green shamrock, a red rose and a purple thistle.","look":"Dragons Prefer Good Apples: David, Patrick, George, Andrew. Read the flowers from the dragon’s nose to its tail.","quiz":true},
+      "cue": "All four in order"
     },
     {
       "id": "uk-today.saints-holidays",
@@ -451,7 +638,9 @@
       "hook": "Andrew and Patrick hand you the day off. George and David send you to work.",
       "emoji": "🎈",
       "importance": 3,
-      "contrast": "patron-saints"
+      "contrast": "patron-saints",
+      "image": {"file":"uk-today.saints-holidays.svg","alt":"A sunny beach. Two saints with halos and sunglasses lounge in deckchairs, one chair blue with a white X, one white with a red X. Behind them two more saints in suits, one with a red-cross badge and one with a yellow flower, trudge to an office.","look":"Andrew and Patrick get the day off. George and David go to work.","quiz":true},
+      "cue": "Two get the day off"
     }
   ],
   "questions": [

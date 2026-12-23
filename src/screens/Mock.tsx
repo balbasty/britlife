@@ -5,7 +5,9 @@ import { isRight } from '../lib/learning';
 import { MOCK_MINUTES, MOCK_SIZE, finishMock, passMark, startMock } from '../lib/mock';
 import type { ActiveMock, State } from '../lib/state';
 import { store, useStore } from '../lib/store';
-import { Bar, Dialog, Emoji, Icon, Rich, Title, hue, plural, useKeys } from '../ui/bits';
+import { Bar, Dialog, Icon, Rich, Title, hue, plural, useKeys } from '../ui/bits';
+import { Hook } from '../ui/FactView';
+import { Thumb } from '../ui/Picture';
 import { QuestionCard, keyChoice } from '../ui/QuestionCard';
 import { Session } from '../ui/Session';
 import { go } from '../lib/router';
@@ -101,7 +103,7 @@ export function Result({ id }: { id: string }) {
             {!x.right && <p><span class="tag">You said</span> {x.a.length ? x.a.map(i => x.q.options[i]).join(' and ') : 'nothing'}</p>}
             <p><span class="tag">Answer</span> <b>{x.q.answer.map(i => x.q.options[i]).join(' and ')}</b></p>
             <p class="soft"><Rich text={x.q.explain} /></p>
-            {!x.right && x.q.facts[0] && content.facts.get(x.q.facts[0]) && <p class="hook"><Emoji e={content.facts.get(x.q.facts[0])!.emoji} /> <Rich text={content.facts.get(x.q.facts[0])!.hook} /></p>}
+            {!x.right && x.q.facts[0] && content.facts.get(x.q.facts[0]) && <div class="hookline"><Thumb fact={content.facts.get(x.q.facts[0])!} /><Hook fact={content.facts.get(x.q.facts[0])!} /></div>}
           </li>)}</ol></section>
       </div>
     </div>

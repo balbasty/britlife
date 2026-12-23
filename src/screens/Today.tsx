@@ -1,3 +1,4 @@
+import { useEffect } from 'preact/hooks';
 import { content } from '../app-content';
 import { dueFacts, lessonDone, mastery, nextDue, nextLesson, weakest } from '../lib/learning';
 import { readiness, readinessLabel } from '../lib/readiness';
@@ -7,6 +8,7 @@ import { useSync } from '../lib/sync';
 import { SyncLine } from './Sync';
 import { Legal } from '../ui/Account';
 import { Bar, Emoji, Icon, Title, hue, plural } from '../ui/bits';
+import { fetchAhead } from '../ui/Picture';
 import { Poster, type Scene } from '../ui/Poster';
 
 interface Step { scene: Scene; kicker: string; title: string; text: string; href: string; go: string; short: string }
@@ -40,6 +42,7 @@ export function Today() {
   const lessons = content.topics.flatMap(t => t.lessons), done = lessons.filter(l => lessonDone(s, l.facts)).length;
   const later = nextDue(content, s), backupDue = !sync.connected && ready.answered >= 100 && (!s.backupAt || Date.now() - s.backupAt > 14 * 86400e3);
   const near = left !== null && left >= 0 && left <= 7;
+  useEffect(() => { const n = nextLesson(content, s); if (n) fetchAhead(n.topic.lessons[n.index]!.facts.map(id => content.facts.get(id))); }, [done]);
   if (!first) return <Title sub="No lessons could be loaded.">Today</Title>;
   return (
     <div class="today">

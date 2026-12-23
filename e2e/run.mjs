@@ -1,11 +1,11 @@
 // Smoke tests against a production build served from a subpath, as GitHub Pages does.
 // Playwright is not a dependency: install it (npm i --no-save playwright) or have it globally.
-// Usage: npm run test:e2e [-- --size phone|ipad|ipad-land|laptop] [--shots <dir>] [--content] (--content uses content/ instead of the test fixture)
+// Usage: npm run test:e2e [-- --size phone|ipad|ipad-land|laptop] [--shots <dir>] [--content|--fixture] (--content uses content/ instead of the test fixture, and so do screenshots unless --fixture is given)
 import assert from 'node:assert/strict';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { SIZES, flag, launch, layoutFaults, option, serve } from './setup.mjs';
 
-const shots = option('--shots'), real = flag('--content') || !!shots;
+const shots = option('--shots'), real = flag('--content') || (!!shots && !flag('--fixture'));
 const { server, base } = serve(real ? null : 'fixture');
 const KEY = 'life-in-the-uk:state';
 const browser = await launch();
@@ -14,7 +14,7 @@ let checks = 0;
 for (const [size, width, height] of SIZES) {
   const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, hasTouch: size !== 'laptop', isMobile: size === 'phone', acceptDownloads: true });
   const page = await context.newPage(), problems = [], answers = new Map();
-  page.on('console', m => { if (['error', 'warning'].includes(m.type())) problems.push(m.text()); });
+  page.on('console', m => { if (['error', 'warning'].includes(m.type()) && !/fact-6\.svg$/.test(m.location().url)) problems.push(m.text()); });
   page.on('pageerror', e => problems.push(String(e)));
   page.on('request', r => { if (!/^(http:\/\/localhost|blob:|data:)/.test(r.url())) problems.push(`outside request ${r.url()}`); });
   process.once('uncaughtExceptionMonitor', () => console.error(`failed at ${size}, ${page.url()}`, problems));
@@ -100,6 +100,60 @@ for (const [size, width, height] of SIZES) {
   await open('map-quiz'); await fits('map quiz'); await snap('map-quiz'); await page.locator('.pin').first().click(); await fits('map quiz answer'); await snap('map-quiz-answer', ['light', 'dark']); await press('Continue');
   await open('mix-ups'); await fits('mix-ups'); await snap('mix-ups'); await page.locator('.rows a').first().click(); await fits('compare'); await snap('compare'); await press('Tell them apart'); await fits('drill'); await snap('drill');
 
+  // Several places in one fact: names and pins point at each other, by mouse, touch and keyboard.
+  if (!real) {
+    const lit = async () => [await page.locator('.placelink[data-on]').allTextContents(), await page.locator('.spotpin[data-on]').evaluateAll(ps => ps.map(p => p.getAttribute('aria-label'))), await page.locator('.beyond .on').allTextContents()].map(x => x.join().trim());
+    const tap = l => (size === 'laptop' ? l.click() : l.tap());
+    await open('lesson/one/0'); await press('Start'); await page.locator('.placemap').waitFor();
+    assert.equal(await page.locator('.spotpin').count(), 4); assert.deepEqual(await page.locator('.placelink').allTextContents(), ['Exampleton', 'Testbury', 'York New', 'York', 'book']);
+    assert.deepEqual(await page.locator('.spotpin').evaluateAll(ps => ps.filter(p => p.getBoundingClientRect().width < 24)), []);
+    await tap(page.locator('.placelink').nth(1)); await page.mouse.move(2, 2); assert.deepEqual(await lit(), ['Testbury', 'Testbury', '']); await page.waitForTimeout(500); assert.ok(await page.locator('.spotpin[data-on]').evaluate(p => { const r = p.getBoundingClientRect(), e = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return p.contains(e); }), 'the chosen pin is in sight'); await fits('places'); await snap('places', ['light', 'dark']);
+    await tap(page.locator('.spotpin').nth(2)); await page.mouse.move(2, 2); assert.deepEqual(await lit(), ['York', 'York', '']); assert.equal(await page.locator('.placelink', { hasText: /^York$/ }).getAttribute('aria-pressed'), 'true');
+    await tap(page.locator('.spotpin').nth(2)); await page.mouse.move(2, 2); assert.deepEqual(await lit(), ['', '', '']);
+    await tap(page.locator('.placelink').nth(4)); await page.mouse.move(2, 2); assert.deepEqual(await lit(), ['book', '', 'Overseas Isle']); await tap(page.locator('.placelink').nth(4)); await page.mouse.move(2, 2);
+    if (size === 'laptop') { await page.locator('.placelink').first().hover(); assert.deepEqual(await lit(), ['Exampleton', 'Exampleton one', '']); await page.mouse.move(2, 2); assert.deepEqual(await lit(), ['', '', '']); }
+    await page.locator('.placelink').first().focus(); await page.keyboard.press('Tab'); assert.deepEqual(await lit(), ['Testbury', 'Testbury', '']); await page.keyboard.press('Enter'); await page.keyboard.press('Tab'); assert.equal((await lit())[0], 'York New');
+    // Its picture opens large; Escape and the cross put it away and the lesson stays where it was.
+    await page.locator('.enlarge').click(); await page.locator('dialog.picture img').waitFor(); await fits('enlarged'); await snap('enlarged'); await page.keyboard.press('ArrowRight'); await page.keyboard.press('Escape'); await page.locator('dialog').waitFor({ state: 'detached' }); assert.equal(await page.locator('.count').textContent(), '1/4');
+    assert.match(await page.locator('.enlarge img').getAttribute('alt'), /one dots/); assert.ok(await page.locator('.enlarge img').evaluate(i => i.naturalWidth > 0 && Math.abs(i.width / i.height - 4 / 3) < 0.02));
+    // The line-up opens over the lesson.
+    await page.locator('.lookalikes').click(); await page.locator('dialog .members').waitFor(); await fits('line-up over a lesson'); await page.locator('dialog .check input').nth(3).check(); await page.getByRole('button', { name: 'Compare these 2' }).click(); assert.equal(await page.locator('.close > li').count(), 2); assert.deepEqual(await page.locator('.close mark').allTextContents(), ['one', 'three']); await fits('compare two'); await snap('compare-two', ['light', 'dark']);
+    await page.getByRole('button', { name: 'The whole line-up' }).click(); await page.locator('dialog .member-open').nth(1).click(); await page.locator('dialog .factcard').waitFor(); await fits('fact in a line-up'); await page.getByRole('button', { name: 'The whole line-up' }).click(); await page.locator('dialog .check input').nth(1).check(); await page.getByRole('button', { name: 'Compare these 3' }).click(); await fits('compare three'); await snap('compare-three'); await page.getByRole('button', { name: 'Close' }).click(); await page.locator('dialog').waitFor({ state: 'detached' }); assert.equal(await page.locator('.count').textContent(), '1/4');
+    // A missing picture gives way to the emoji.
+    await open('lesson/three-a/1'); await press('Start'); await press('Next fact'); await press('Next fact'); await page.locator('.factcard .cue .emoji').waitFor(); await fits('missing picture'); await snap('missing-picture');
+  }
+  // Picture rounds: nothing is recorded, and the answer is not given away beforehand.
+  if (await page.evaluate(async () => (await (await fetch('./sw.js')).text()).includes('.svg":'))) {
+    await open(real ? 'mix-ups/monarchs' : 'mix-ups/four'); await page.locator('.members').waitFor(); await fits('line-up'); await snap('line-up', ['light', 'dark']);
+    const was = JSON.stringify(await state()); await press('Tell them apart'); const kinds = new Set();
+    for (let i = 0; i < 12 && await page.locator('.session-actions .main').textContent() === 'Continue'; i++) {
+      if (await page.locator('.match').count()) { const n = await page.locator('.clue-card').count(); for (let a = 0; a < n; a++) { await page.locator('.name').nth(a).click(); for (let b = 0; b < n; b++) await page.locator('.clue-card').nth(b).click({ force: true }); } }
+      else {
+        if (await page.locator('.picture-q').count()) {
+          const gallery = await page.locator('.gallery').count(), title = await page.locator('.picture-q h2').textContent(); kinds.add(gallery ? 'picture' : 'name');
+          assert.equal(await page.locator('.option img').count(), gallery ? 4 : 0); assert.ok(await page.locator('.picture-q img').evaluateAll(is => is.every(x => x.alt && !x.title))); assert.equal(await page.locator('.tell, .hook').count(), 0);
+          if (gallery) for (const alt of await page.locator('.option img').evaluateAll(is => is.map(x => x.alt))) assert.ok(!title.includes(alt));
+          await page.waitForTimeout(80); await fits('picture question'); await snap(`picture-${gallery ? 'which' : 'name'}`, ['light', 'dark']);
+        }
+        const pic = await page.locator('.picture-q').count(); if (size === 'laptop') await page.keyboard.press('1'); else await page.locator('.option').first().click(); await page.locator('.feedback').waitFor(); if (pic) { await fits('picture answer'); await snap('picture-answer', ['light', 'dark']); }
+        if (await page.locator('.mixed button').count() && !kinds.has('compared')) { await page.locator('.mixed button').click(); assert.equal(await page.locator('dialog .close > li').count(), 2); await fits('compare after a mix-up'); await snap('mixed-up'); await page.keyboard.press('Escape'); await page.locator('dialog').waitFor({ state: 'detached' }); kinds.add('compared'); }
+      }
+      await page.locator('.session-actions .main').click();
+    }
+    assert.ok(kinds.has('name') && kinds.has('picture'), 'both kinds of picture round'); assert.equal(JSON.stringify(await state()), was, 'picture rounds are not recorded');
+    // In a longer review they turn up now and then, outside the count.
+    await page.evaluate(([k, real]) => { const s = JSON.parse(localStorage.getItem(k)), m = Object.values(s.facts).find(f => f.m).m, ids = real ? [] : ['three-a', 'three-b', 'four'].flatMap(t => Array.from({ length: 5 }, (_, i) => `${t}.fact-${i}`)); for (const id of ids) s.facts[id] = { learned: 1, m: { ...m, due: Date.now() - 1e6, last: Date.now() - 5e8 } }; localStorage.setItem(k, JSON.stringify(s)); }, [KEY, real]);
+    if (!real) {
+      await page.reload(); await open('review'); let pics = 0; const total = Number((await page.locator('.count').textContent()).split('/')[1]), start = Object.values((await state()).days).reduce((n, d) => n + d.n, 0); let texts = 0;
+      for (let i = 0; i < 90; i++) {
+        if (await page.locator('.picture-q').count()) { pics++; await page.locator('.option').first().click(); await fits('picture in review'); if (pics === 1) await snap('review-picture'); }
+        else { texts++; await answer(); }
+        const b = page.locator('.session-actions .main'), last = (await b.textContent()) === 'Finish'; await b.click(); if (last) break;
+      }
+      await page.locator('.finish').waitFor(); assert.ok(pics >= 1 && pics <= 3, `${pics} picture rounds in ${total}`); assert.equal(Object.values((await state()).days).reduce((n, d) => n + d.n, 0) - start, texts); assert.match(await page.locator('.finish h1').textContent(), new RegExp(`of ${total} first`));
+    }
+  }
+
   // With some history in place, look at everything else.
   await page.evaluate(k => {
     const s = JSON.parse(localStorage.getItem(k)), day = 864e5, now = Date.now(), ids = window.__ids ?? Object.keys(s.facts);
@@ -135,7 +189,12 @@ for (const [size, width, height] of SIZES) {
     await page.emulateMedia({ colorScheme: 'light' }); await page.locator('.home').click(); await page.locator('.hero, .title').first().waitFor();
   }
   if (size === 'phone') { // offline after one visit
-    await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForTimeout(300); await context.setOffline(true); await page.reload(); await page.locator('.hero, .title').first().waitFor(); for (const [n, h] of [['privacy', 'Privacy'], ['terms', 'Terms']]) { await page.goto(`${base}${n}.html`); await page.getByRole('heading', { level: 1, name: h }).waitFor(); assert.ok(await page.evaluate(() => document.styleSheets.length)); } await open('today'); await page.locator('.hero').waitFor(); await context.setOffline(false); checks++;
+    await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForTimeout(300); await context.setOffline(true); await page.reload(); await page.locator('.hero, .title').first().waitFor(); for (const [n, h] of [['privacy', 'Privacy'], ['terms', 'Terms']]) { await page.goto(`${base}${n}.html`); await page.getByRole('heading', { level: 1, name: h }).waitFor(); assert.ok(await page.evaluate(() => document.styleSheets.length)); } await open('today'); await page.locator('.hero').waitFor();
+    if (!real) { // pictures used so far and those of the next lesson are there, the others fall back
+      const kept = await page.evaluate(async () => (await (await caches.open('life-in-the-uk-pictures')).keys()).map(r => new URL(r.url).pathname.split('/').pop())); assert.ok(kept.includes('two.fact-0.svg') && kept.length < 36, kept.join());
+      await open('lesson/two/0'); await press('Start'); await page.locator('.enlarge img').waitFor(); assert.ok(await page.locator('.enlarge img').evaluate(async i => { await i.decode(); return i.naturalWidth > 0; }));
+    }
+    await context.setOffline(false); checks++;
   }
   // Two tabs add to each other.
   const other = await context.newPage(); await other.goto(`${base}#/settings`); await other.getByRole('button', { name: '40', exact: true }).click(); await open('settings'); await press('Fixed'); { const s = await state(); assert.equal(s.settings.goal, 40); assert.equal(s.settings.shuffle, false); }

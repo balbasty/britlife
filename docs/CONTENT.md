@@ -64,3 +64,34 @@ population, invaders, reformers, prime-ministers, explorers, emergency-money.
 | world-role | 5 | 2 | Commonwealth, UN, NATO, Council of Europe, EU |
 | law | 5 | 3 | Law, police, courts, rights, equality, crime, tax, driving |
 | community | 5 | 4 | Good neighbours, jury, volunteering, schools, charities, environment |
+
+## Several places
+
+`place` stays the main spot. When a fact names two or more real places, add `places`, listing **all** of them, main one first:
+`places?: { name: string; lat: number; lon: number; match?: string }[]`. `match` is the exact words in `text` (without `**`)
+that stand for the place, when they differ from `name`. The map shows every pin, and choosing a name highlights its pin.
+
+## Pictures
+
+Our own drawings, one SVG per fact, in the app's railway-poster style. They exist to be remembered, not to decorate.
+
+```ts
+image?: {
+  file: string;       // "<fact id>.svg" in public/pictures/
+  alt: string;        // what is visible, for someone who cannot see it, without naming the answer
+  look: string;       // one short sentence decoding the picture: "Six rings for six wives, and a torn letter to Rome"
+  quiz?: boolean;     // true if the picture alone is enough to work out which fact of its contrast set it is
+};
+cue?: string;         // 2-5 words that set this fact apart in its contrast set: "Six wives", "Nine days' queen"
+```
+
+- One idea per picture: exaggerate the single thing that separates it from its look-alikes. Then at most two supporting details.
+- Encode the fact in things you can see and count (six rings, nine candles), never in written words, numbers, dates or names.
+- `look` and the picture agree with the fact's `hook` wherever the hook is visual.
+- People are stylised, faces plain, told apart by silhouette, dress, props and setting. No attempt at the likeness of living people.
+- A picture may echo a very well-known painting or print (its pose, dress, composition, colours), redrawn in our style and still carrying the fact's own cue: Holbein's Henry VIII with six rings. Only when the original is widely recognised and the echo does not make two pictures more alike. Only works long out of copyright (artist dead 70 years or more); never modern photographs, film stills, album covers, stamps, coins or banknotes. Name the work in `look` only if it helps and you are sure of the artist.
+- Nothing gory, no stereotypes; treat slavery, war dead and religion with respect.
+- 4:3, viewBox "0 0 400 300", readable at 96px wide, own background so it works in light and dark. Under 12 KB.
+- Plain static SVG: no script, style element, text, image, external reference, animation or event attribute.
+- Every fact in a set of look-alikes gets a `cue`, unique within the set.
+- Drawn by code: the kit is `scripts/pictures/kit.mjs` (its header shows how), one spec file per set in `scripts/pictures/sets/`. `node scripts/draw-pictures.mjs <set> --apply` writes the SVGs and the `image` and `cue` fields. Never edit an SVG by hand. Always look at the contact sheets from `scripts/pictures/sheet.mjs`.

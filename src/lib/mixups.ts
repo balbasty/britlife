@@ -1,5 +1,6 @@
 import type { Content } from './content';
 import { shuffle, type Rng } from './random';
+import { isDated } from './timeline';
 import type { Fact } from './types';
 
 export const SET_NAMES: Record<string, string> = {
@@ -63,6 +64,29 @@ export function whichOne(set: Fact[], f: Fact, rng: Rng = Math.random): WhichOne
   if (!clue) return null;
   const others = shuffle(set.filter(o => distinct(f, o)), rng).slice(0, 3);
   return others.length >= enough ? { fact: f, clue, options: shuffle([f, ...others], rng).map(o => ({ fact: o, label: o.title })) } : null;
+}
+/** The member of the set that a wrong answer named, when it plainly names exactly one. */
+export function confusedWith(set: Fact[], fact: Fact, wrong: string[]): Fact | null {
+  const all = (t: string) => new Set(words(t).filter(w => !STOP.has(w) && !/^(an?|of|in|on|to|by|at)$/.test(w)).map(stem)); // keeps I and II apart
+  for (const option of wrong) {
+    const mine = all(option), exact = set.filter(f => [f.title, ...(halves(f) ?? [])].some(l => fold(l) === fold(option)));
+    const near = () => set.filter(f => { const t = all(f.title); return t.size > 0 && [...mine].some(w => /[a-z]{3}/.test(w)) && ([...mine].every(w => t.has(w)) || [...t].every(w => mine.has(w))); });
+    const hits = exact.length ? exact : near();
+    if (hits.length === 1 && hits[0]!.id !== fact.id) return hits[0]!;
+  }
+  return null;
+}
+/** Dated members oldest first, then the rest in course order. */
+export const lineUp = (facts: Fact[]): Fact[] => [...facts.filter(isDated).sort((a, b) => a.year - b.year || (a.yearEnd ?? a.year) - (b.yearEnd ?? b.year)), ...facts.filter(f => !isDated(f))];
+/** Each cue in words, marking those that none of the others share. */
+export function cueDiff(cues: string[]): { text: string; own: boolean }[][] {
+  const sets = cues.map(c => new Set(words(c).map(stem)));
+  return cues.map((c, i) => c.split(/(\s+)/).filter(Boolean).map(text => { const w = words(text).map(stem); return { text, own: w.length > 0 && w.every(x => !sets.some((s, j) => j !== i && s.has(x))) }; }))
+    .map(ws => ws.reduce<{ text: string; own: boolean }[]>((out, w, n) => { // neighbours join up into one phrase
+      const last = out.at(-1), own = w.own || (!w.text.trim() && !!last?.own && !!ws[n + 1]?.own);
+      if (last?.own === own) last.text += w.text; else out.push({ text: w.text, own });
+      return out;
+    }, []));
 }
 export interface Pair extends Named { clue: string }
 /** Up to four facts that are all mutually distinct, for matching names to clues. */

@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { content } from '../app-content';
 import { CHAPTERS } from '../lib/content';
 import { completeLesson, isRight, lessonDone, makeItem, mastery, nextLesson, applyAnswer, type Item } from '../lib/learning';
@@ -7,6 +7,7 @@ import { store, useStore } from '../lib/store';
 import type { Topic } from '../lib/types';
 import { Bar, Emoji, Icon, Rich, Title, hue, plural, useKeys } from '../ui/bits';
 import { FactCard } from '../ui/FactView';
+import { Thumb, fetchAhead } from '../ui/Picture';
 import { Poster } from '../ui/Poster';
 import { QuestionCard, keyChoice } from '../ui/QuestionCard';
 import { Quiz, type Outcome } from '../ui/Quiz';
@@ -86,6 +87,10 @@ function LessonRun({ t, index }: { t: Topic; index: number }) {
     if (stage === 'story' && key === 'Enter') setStage('cards');
     if (stage === 'cards') { if (key === 'Enter' || key === 'ArrowRight') forward(); else if (key === 'ArrowLeft' && card > 0) setCard(card - 1); }
   });
+  useEffect(() => { // this lesson's pictures, then the one after it
+    const n = nextLesson(content, { ...store.state, facts: { ...store.state.facts, ...Object.fromEntries(lesson.facts.map(id => [id, { learned: 1 }])) } }, t);
+    fetchAhead([...lesson.facts, ...(n ? n.topic.lessons[n.index]!.facts : [])].map(id => content.facts.get(id)));
+  }, []);
   const kicker = <p class="kicker">{t.title} · lesson {index + 1} of {t.lessons.length}</p>;
 
   if (stage === 'pretest') return <Pretest item={pre} title={lesson.title} exit={exit} onDone={() => setStage('cards')} />;
@@ -97,7 +102,7 @@ function LessonRun({ t, index }: { t: Topic; index: number }) {
         <div class={`finish ${hue(t.chapter)}`}>
           <Title sub={`${firsts} of ${facts.length} came back first time. ${firsts === facts.length ? 'They return in a few days, once they have had time to fade a little.' : 'The others return tomorrow, which is exactly how they stick.'}`}>{again ? 'Lesson revisited' : 'Lesson done'}</Title>
           <h2 class="small">What you covered</h2>
-          <ul class="plainfacts">{facts.map(f => <li key={f.id}><Emoji e={f.emoji} /><span><b>{f.title}</b><small><Rich text={f.text} /></small></span></li>)}</ul>
+          <ul class="plainfacts">{facts.map(f => <li key={f.id}><Thumb fact={f} /><span><b>{f.title}</b><small><Rich text={f.text} /></small></span></li>)}</ul>
           {next && <p class="soft">Up next: {next.topic === t ? '' : `${next.topic.title}, `}{next.topic.lessons[next.index]!.title}.</p>}
         </div>
       </Session>
@@ -111,7 +116,7 @@ function LessonRun({ t, index }: { t: Topic; index: number }) {
           {kicker}<Title>{lesson.title}</Title>
           {index === 0 ? <p class="story"><Rich text={t.story} /></p> : <><p class="story">{t.summary}</p><details><summary>Read the whole story again</summary><p class="story"><Rich text={t.story} /></p></details></>}
           <h2 class="small">In this lesson</h2>
-          <ul class="cues">{facts.map(f => <li key={f.id}><Emoji e={f.emoji} /> {f.title}</li>)}</ul>
+          <ul class="cues">{facts.map(f => <li key={f.id}><Thumb fact={f} /> {f.title}</li>)}</ul>
           <p class="soft">“Quiz me first” asks one question before you read. Getting it wrong is fine: having a guess helps the answer stand out.</p>
         </div>
       </div>

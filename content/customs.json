@@ -83,7 +83,9 @@
       "hook": "Two days, two pictures: candles in a dark church on the 24th, wrapping paper on the floor on the 25th.",
       "emoji": "🎄",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.christmas.svg","alt":"One tall fir tree split down the middle. The left half stands in a dark church lit by candles; the right half in a bright red room with presents and torn wrapping paper. A baby lies in a straw manger at its foot, under a gold star.","look":"One tree, two days: candles in a dark church on the Eve, wrapping paper on the floor on the Day. The baby in the manger is the reason for both.","quiz":true},
+      "cue": "Eve and Day, Jesus born"
     },
     {
       "id": "customs.christmas-meal",
@@ -108,7 +110,9 @@
       "hook": "Nothing to do with fighting: think of the empty gift boxes piled up the day after.",
       "emoji": "🎁",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.boxing-day.svg","alt":"A toppling tower of empty gift boxes with their lids off, ribbon spilling out, against a pale mint wall. A ginger cat sleeps in the bottom one.","look":"No fighting: just the empty boxes piled up the day after Christmas, and a cat with the day off.","quiz":true},
+      "cue": "Empty gift boxes"
     },
     {
       "id": "customs.hogmanay",
@@ -122,7 +126,9 @@
         "lat": 55.953,
         "lon": -3.189
       },
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.hogmanay.svg","alt":"A giant piper in a purple and green kilt towers over a snowy town and a castle at night, blowing his pipes. Beside his boot stands a tiny decorated Christmas tree, no higher than his ankle.","look":"In Scotland the giant party is Hogmanay, 31 December. Christmas looks tiny beside it.","quiz":true},
+      "cue": "Scotland, 31 December"
     },
     {
       "id": "customs.new-year",
@@ -131,7 +137,9 @@
       "hook": "Fireworks at midnight, then a sleepy day off.",
       "emoji": "🎉",
       "importance": 2,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.new-year.svg","alt":"A great clock tower at night, both hands pointing straight up, with fireworks bursting all round it. Below, someone in a paper party hat is fast asleep under a big quilt.","look":"Fireworks at midnight on the 31st, then a sleepy day off on 1 January.","quiz":true},
+      "cue": "1 January, midnight"
     },
     {
       "id": "customs.shrove-tuesday",
@@ -140,7 +148,9 @@
       "hook": "Empty the fridge into the frying pan: tomorrow the fast begins.",
       "emoji": "🥞",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.shrove-tuesday.svg","alt":"A golden pancake as big as a cartwheel flips high above a black frying pan in a sunny yellow kitchen. A milk bottle and cracked eggshells lie beside the pan, and the fridge stands open and bare.","look":"Eggs, milk and fat all go into the pan: tomorrow the fast begins.","quiz":true},
+      "cue": "Pancakes before Lent"
     },
     {
       "id": "customs.lent",
@@ -149,7 +159,9 @@
       "hook": "Flip the pancake on Tuesday, wash the ashes from the pan on Wednesday, then 40 days without chocolate.",
       "emoji": "⏳",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.lent.svg","alt":"A calm face with closed eyes and a dark ash cross on the forehead, on a deep purple ground. Beside it five rows of eight grey stones lead to one bright painted egg.","look":"The ash cross on Ash Wednesday, then 40 stones for 40 days, and Easter at the end.","quiz":true},
+      "cue": "Ash cross, 40 days"
     },
     {
       "id": "customs.easter",
@@ -158,7 +170,9 @@
       "hook": "A long weekend with a turn in the middle: dark Friday, bright Sunday, free Monday.",
       "emoji": "✝️",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.easter.svg","alt":"Seen from inside a dark stone cave: the round stone has been rolled away and a blazing sunrise pours in. Three crosses stand small on a far hill. White lilies grow at the mouth and folded cloth lies on the stone bench.","look":"Dark Friday, bright Sunday: three crosses on the hill, then the tomb open and empty at sunrise.","quiz":true},
+      "cue": "Good Friday to Monday"
     },
     {
       "id": "customs.easter-eggs",
@@ -175,7 +189,9 @@
       "hook": "Rows of little lamps, five nights long, and darkness loses.",
       "emoji": "🪔",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.diwali.svg","alt":"Seen from above: a floor pattern of coloured powder like a huge flower in pink, orange and yellow. Five clay lamps burn evenly round it, and the darkness is pushed back into the corners.","look":"Five lamps on a rangoli for the five days of the Festival of Lights. Darkness loses.","quiz":true},
+      "cue": "Five days, Hindu and Sikh"
     },
     {
       "id": "customs.diwali-leicester",
@@ -189,25 +205,31 @@
         "lat": 52.637,
         "lon": -1.14
       },
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.diwali-leicester.svg","alt":"A row of brick shops at dusk strung from end to end with garlands of coloured lamps. A fox sits on the pavement in front beside a line of little oil lamps, its tail curled, gazing up at the lights.","look":"Leicester lights: a whole street strung with lamps. The fox is Leicester’s own animal, and the football club’s nickname.","quiz":true},
+      "cue": "The Leicester street party"
     },
     {
       "id": "customs.hanukkah",
       "title": "Hanukkah",
       "text": "**Hanukkah** is a **Jewish** festival in **November or December**, lasting **eight days**. It remembers the Jews' struggle for **religious freedom**. One candle a day is lit on a stand called a **menorah**.",
-      "hook": "The oil in the story should have burned for one day but lasted eight: eight days, eight candles.",
+      "note": "The stand has nine holders: eight for the days, and one for the candle that lights the others.", "hook": "The oil in the story should have burned for one day but lasted eight: eight days, eight candles.",
       "emoji": "🕎",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.hanukkah.svg","alt":"A gold candlestick with curved arms stands on a windowsill against a deep blue night with snow. Eight candles burn level, four each side, and a ninth in the middle stands higher. A small clay oil jug and a spinning top sit beside it.","look":"Eight candles for eight days. The taller one in the middle only lights the others.","quiz":true},
+      "cue": "Eight candles, Jewish"
     },
     {
       "id": "customs.vaisakhi",
       "title": "Vaisakhi",
       "text": "On **14 April**, **Sikhs** celebrate **Vaisakhi** (or Baisakhi) with parades, dancing and singing. It marks the start of their community, the **Khalsa**.",
-      "hook": "April sunshine, drums and orange turbans in the street. Vaisakhi starts with V, and the singing comes at full Volume.",
+      "note": "Answer 14 April. In some years Vaisakhi falls on 13 April.", "hook": "April sunshine, drums and orange turbans in the street. Vaisakhi starts with V, and the singing comes at full Volume.",
       "emoji": "🥁",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.vaisakhi.svg","alt":"A bearded man in a bright orange turban beats a big barrel drum slung from his neck, one stick high. Behind him, in spring sunshine, five people in orange robes walk in procession under a tall orange flag with a blue emblem of swords and a ring.","look":"Orange turbans and drums in April sunshine. The five in front of the parade stand for the first five of the Khalsa.","quiz":true},
+      "cue": "Sikhs, 14 April"
     },
     {
       "id": "customs.eid-fitr",
@@ -216,7 +238,9 @@
       "hook": "Fitr = Finished Fasting. The new moon appears and the food comes out.",
       "emoji": "🌙",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.eid-fitr.svg","alt":"A golden new moon fills a deep green night above domes and minarets. In front, hands of different people reach in from both sides to a table full of food: dates, pastries, rice, fruit and a steaming teapot.","look":"Fitr: finished fasting. The new moon appears and the food comes out.","quiz":true},
+      "cue": "Ramadan is finished"
     },
     {
       "id": "customs.eid-adha",
@@ -225,7 +249,9 @@
       "hook": "Adha = Animal and Abraham (Ibrahim). A sheep takes the son's place.",
       "emoji": "🐑",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.eid-adha.svg","alt":"A big ram with curling horns stands calmly on a flat stone on a sunlit desert hill. A small pair of sandals has been left at the stone, and a child’s footprints lead safely away. A half-full moon hangs in the terracotta sky.","look":"A ram stands on the stone in the son’s place; the boy’s footprints lead safely away. Adha: Animal and Abraham.","quiz":true},
+      "cue": "Ibrahim, a sheep instead"
     },
     {
       "id": "customs.valentines",
@@ -234,7 +260,9 @@
       "hook": "A card on the mat with a question mark where the name should be.",
       "emoji": "💌",
       "importance": 2,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.valentines.svg","alt":"A pink envelope sealed with an enormous red heart has just dropped through the letterbox of a pink front door on to the mat. Through the frosted glass, a mysterious figure in a hat holds up a red rose.","look":"A card on the mat, and only a shadow at the door: who sent it?","quiz":true},
+      "cue": "14 February, no name"
     },
     {
       "id": "customs.april-fools",
@@ -243,7 +271,9 @@
       "hook": "The clock strikes twelve and the joker must put away the whoopee cushion.",
       "emoji": "🃏",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.april-fools.svg","alt":"A grinning jester in a three-pointed hat with bells holds a finger to his lips. Behind his head is a huge clock with both hands pointing straight up, and a pink rubber cushion dangles from his other hand. A big sun shines on lime green.","look":"The clock behind the joker says twelve noon: jokes over, put the whoopee cushion away.","quiz":true},
+      "cue": "Jokes until midday"
     },
     {
       "id": "customs.mothers-day",
@@ -252,7 +282,9 @@
       "hook": "Mum gets spring flowers in the middle of Lent, three Sundays before the chocolate eggs.",
       "emoji": "💐",
       "importance": 2,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.mothers-day.svg","alt":"An elderly mother in a long black dress and white lace cap sits in profile against a grey wall, feet on a stool, like a famous painting. A small girl holds up a huge bunch of yellow and purple spring flowers. On the wall hangs a picture of three suns in a row and then a painted egg.","look":"Whistler’s famous painting of his mother, with flowers at last. In the frame: three Sundays, then the Easter egg.","quiz":true},
+      "cue": "Three weeks before Easter"
     },
     {
       "id": "customs.fathers-day",
@@ -261,7 +293,9 @@
       "hook": "Three facts in a row: three weeks before Easter for Mum, third Sunday in June for Dad.",
       "emoji": "👔",
       "importance": 2,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.fathers-day.svg","alt":"A dad in a red checked shirt carries a laughing child on his shoulders in a summer meadow. Three suns cross the blue sky in a row: two small and pale, and the third huge and blazing behind the child. Strawberries grow at the edge.","look":"Two Sundays go by, and the third sun of June is Dad’s.","quiz":true},
+      "cue": "Third Sunday in June"
     },
     {
       "id": "customs.halloween",
@@ -270,7 +304,9 @@
       "hook": "Winter knocks at the door dressed as a ghost, asking for sweets.",
       "emoji": "🎃",
       "importance": 3,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.halloween.svg","alt":"A giant glowing carved pumpkin grins in the foreground. Behind it, a child dressed as a ghost in a white sheet holds out a sweet bucket at the doorstep. Bare trees, bats and the first snowflakes fill an orange dusk.","look":"Winter knocks at the door dressed as a ghost, asking for sweets.","quiz":true},
+      "cue": "31 October, winter begins"
     },
     {
       "id": "customs.bonfire-night",
@@ -285,7 +321,9 @@
         "lat": 51.4995,
         "lon": -0.1248
       },
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.bonfire-night.svg","alt":"A picture cut in two. Above, fireworks burst over the towers of Parliament and a bonfire blazes. Below, in the dark cellar, a man in a tall hat and cloak creeps with a lantern past a row of unlit gunpowder barrels.","look":"Guy Fawkes’s barrels under Parliament never went off, so the fireworks do instead.","quiz":true},
+      "cue": "Gunpowder plot, 1605"
     },
     {
       "id": "customs.remembrance-day",
@@ -295,7 +333,9 @@
       "emoji": "🕚",
       "importance": 3,
       "year": 1918,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.remembrance-day.svg","alt":"A still grey morning. Six tall red poppies stand in three straight pairs. Beyond them, small on the horizon, a soldier bows his head over his reversed rifle.","look":"Three pairs of poppies line up the elevens: the 11th hour of the 11th day of the 11th month.","quiz":true},
+      "cue": "Poppies, 11 November"
     },
     {
       "id": "customs.silence",
@@ -327,7 +367,9 @@
         "lat": 51.5027,
         "lon": -0.1261
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"customs.cenotaph.svg","alt":"A tall, plain white stone monument stands alone in the middle of a wide empty road on a grey autumn day. Flags hang at its side, red poppy wreaths are laid at its foot, and two people in dark coats bow their heads.","look":"Cenotaph means empty tomb: one plain white stone in the middle of the road, and red poppy wreaths.","quiz":true},
+      "cue": "Remembrance wreaths"
     },
     {
       "id": "customs.bank-holidays",
@@ -351,7 +393,23 @@
         "lat": 54.597,
         "lon": -5.93
       },
-      "contrast": "battles"
+      "places": [
+        {
+          "name": "Belfast",
+          "lat": 54.597,
+          "lon": -5.93,
+          "match": "Northern Ireland"
+        },
+        {
+          "name": "River Boyne, Ireland",
+          "lat": 53.723,
+          "lon": -6.417,
+          "match": "Battle of the Boyne"
+        }
+      ],
+      "contrast": "battles",
+      "image": {"file":"customs.ni-boyne.svg","alt":"A colossal round drum, painted with an orange lily, fills the street under a blazing summer sun. The drummer behind it wears a bowler hat and an orange sash and swings two canes. Coloured bunting hangs across.","look":"The biggest drum in Northern Ireland booms under the July sun: a day off to remember the Boyne.","quiz":true},
+      "cue": "July drums"
     },
     {
       "id": "customs.public-hol-easter",
@@ -369,7 +427,9 @@
       "hook": "Count on your hands: one hand for Diwali, five. A menorah's eight for Hanukkah.",
       "emoji": "✨",
       "importance": 2,
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"customs.lights-compare.svg","alt":"Split picture. On the pink left half an open hand has a small flame on each of its five fingertips. On the blue right half a gold candlestick holds eight lit candles with a taller one in the middle.","look":"One hand, five fingers: Diwali. Eight candles round a taller one: Hanukkah.","quiz":true},
+      "cue": "Five lamps or eight candles"
     }
   ],
   "questions": [

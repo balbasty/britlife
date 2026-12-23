@@ -1,4 +1,4 @@
-import type { ChapterId, Fact, Question, Topic, TopicFile } from './types';
+import type { ChapterId, Fact, NamedPlace, Question, Topic, TopicFile } from './types';
 
 export interface Content {
   topics: Topic[];
@@ -18,6 +18,17 @@ export const CHAPTERS: Record<ChapterId, { title: string; short: string }> = {
   5: { title: 'Government, law and your role', short: 'Government' },
 };
 
+const words = (x: unknown): x is string => typeof x === 'string' && x.trim() !== '';
+/** Pictures, extra places and cues are optional extras: one that is not in order is dropped, never the fact. */
+function tidy(f: Fact): Fact {
+  const { places, image, cue, ...rest } = f, out: Fact = rest;
+  const good = Array.isArray(places) ? places.filter((p: NamedPlace) => words(p?.name) && Number.isFinite(p.lat) && Number.isFinite(p.lon)) : [];
+  if (good.length > 1) { out.places = good; out.place ??= good[0]; }
+  if (image && /^[\w-][\w.-]*\.svg$/.test(image.file) && words(image.alt) && words(image.look)) out.image = image;
+  if (words(cue)) out.cue = cue;
+  return out;
+}
+
 /** Builds lookups. Anything malformed or dangling is left out so a half-finished topic cannot break the app. */
 export function buildContent(files: unknown[]): Content {
   const c: Content = { topics: [], facts: new Map(), questions: new Map(), topicOf: new Map(), factsOf: new Map(), questionsOf: new Map(), chapters: [] };
@@ -25,7 +36,7 @@ export function buildContent(files: unknown[]): Content {
     .filter(f => f?.topic?.id && Array.isArray(f.topic.lessons) && Array.isArray(f.facts) && Array.isArray(f.questions) && CHAPTERS[f.topic.chapter])
     .sort((a, b) => a.topic.chapter - b.topic.chapter || a.topic.order - b.topic.order);
   for (const file of good) {
-    const own = new Map(file.facts.map(f => [f.id, f]));
+    const own = new Map(file.facts.map(f => [f.id, tidy(f)]));
     for (const q of file.questions) {
       if (!q.facts?.length || !q.facts.every(id => own.has(id)) || !q.options?.length || !q.answer?.length) continue;
       c.questions.set(q.id, q);

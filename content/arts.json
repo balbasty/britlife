@@ -157,7 +157,9 @@
         "lat": 51.5009,
         "lon": -0.1774
       },
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"arts.proms.svg","alt":"Inside a round red concert hall with a huge golden organ. A conductor seen from behind throws both arms up. Eight pale blue discs hang from the ceiling and people standing in front wave flags.","look":"Eight discs hang under the Albert Hall roof, one for each week. The crowd in front stands up: that is the promenade.","quiz":true},
+      "cue": "BBC concerts, eight weeks"
     },
     {
       "id": "arts.purcell",
@@ -173,7 +175,9 @@
         "lat": 51.4993,
         "lon": -0.1273
       },
-      "contrast": "composers"
+      "contrast": "composers",
+      "image": {"file":"arts.purcell.svg","alt":"A tiny organist in a long wig sits at the keys below a wall of towering gold organ pipes. Stone ribs fan out across the high church ceiling above.","look":"Purcell’s pipes: a giant gold organ filling the stone roof of Westminster Abbey.","quiz":true},
+      "cue": "Westminster Abbey organ"
     },
     {
       "id": "arts.handel",
@@ -184,7 +188,9 @@
       "importance": 3,
       "year": 1685,
       "yearEnd": 1759,
-      "contrast": "composers"
+      "contrast": "composers",
+      "image": {"file":"arts.handel.svg","alt":"Night on the Thames. One crowned king floats on a gold barge among blue waves with musicians beside him; above him two enormous orange and pink fireworks burst in the dark.","look":"One king afloat, two fireworks above: Water Music for George the First, Fireworks for George the Second.","quiz":true},
+      "cue": "Water and fireworks"
     },
     {
       "id": "arts.holst",
@@ -195,7 +201,9 @@
       "importance": 3,
       "year": 1874,
       "yearEnd": 1934,
-      "contrast": "composers"
+      "contrast": "composers",
+      "image": {"file":"arts.holst.svg","alt":"A conductor in black tails, seen from the chest down against starry space, wears a wide leather belt hung with seven coloured planets. A huge striped one is the buckle and one has rings.","look":"Holst holsters The Planets round his waist: seven pieces, with big stripy Jupiter for a buckle.","quiz":true},
+      "cue": "Belt of planets"
     },
     {
       "id": "arts.elgar",
@@ -211,7 +219,9 @@
         "lat": 52.192,
         "lon": -2.22
       },
-      "contrast": "composers"
+      "contrast": "composers",
+      "image": {"file":"arts.elgar.svg","alt":"A gentleman with a colossal curling moustache conducts above a sea of waving red, white and blue flags in a round red concert hall.","look":"A big moustache and a thousand flags swaying: ElGar, Land of Hope and Glory at the Last Night of the Proms.","quiz":true},
+      "cue": "Last Night flags"
     },
     {
       "id": "arts.vaughan-williams",
@@ -222,7 +232,9 @@
       "importance": 2,
       "year": 1872,
       "yearEnd": 1958,
-      "contrast": "composers"
+      "contrast": "composers",
+      "image": {"file":"arts.vaughan-williams.svg","alt":"A big upturned black top hat stands in a sunny meadow, brimming with wild flowers. Black musical notes and a singing lark rise out of it into the pale sky. An old countryman sings by a gate.","look":"Country songs gathered like wild flowers in a concert-goer’s hat, with a lark going up.","quiz":true},
+      "cue": "Folk songs, wild flowers"
     },
     {
       "id": "arts.walton",
@@ -233,7 +245,9 @@
       "importance": 2,
       "year": 1902,
       "yearEnd": 1983,
-      "contrast": "composers"
+      "contrast": "composers",
+      "image": {"file":"arts.walton.svg","alt":"At a dark banquet table a startled king in a turban and gold robe spills his cup and turns to a glowing hand that writes musical notes on the wall. Two royal crowns sit among the golden dishes.","look":"Rembrandt’s Belshazzar’s Feast, but the hand writes music. Two crowns for his two coronation marches.","quiz":true},
+      "cue": "Belshazzar’s royal feast"
     },
     {
       "id": "arts.britten",
@@ -249,7 +263,9 @@
         "lat": 52.153,
         "lon": 1.601
       },
-      "contrast": "composers"
+      "contrast": "composers",
+      "image": {"file":"arts.britten.svg","alt":"A giant violin floats like a boat on a cold grey-green sea, its bow for an oar. An old fisherman in yellow oilskins and a young sailor in blue and white stand in it and sing. Fishermen’s huts line the shingle beach.","look":"Peter the fisherman and Billy the sailor singing in a violin boat, off the beach at Aldeburgh.","quiz":true},
+      "cue": "Operas of the sea"
     },
     {
       "id": "arts.pop-1960s",
@@ -273,7 +289,41 @@
         "lat": 51.155,
         "lon": -2.585
       },
-      "contrast": "festivals"
+      "places": [
+        {
+          "name": "Glastonbury Festival, Somerset",
+          "lat": 51.155,
+          "lon": -2.585,
+          "match": "Glastonbury"
+        },
+        {
+          "name": "Creamfields, Daresbury",
+          "lat": 53.3436,
+          "lon": -2.6376,
+          "match": "Creamfields"
+        },
+        {
+          "name": "Isle of Wight Festival, Newport",
+          "lat": 50.7096,
+          "lon": -1.2861,
+          "match": "Isle of Wight Festival"
+        },
+        {
+          "name": "The O2, Greenwich",
+          "lat": 51.503,
+          "lon": 0.0032,
+          "match": "The O2"
+        },
+        {
+          "name": "OVO Hydro, Glasgow",
+          "lat": 55.8603,
+          "lon": -4.2854,
+          "match": "Glasgow"
+        }
+      ],
+      "contrast": "festivals",
+      "image": {"file":"arts.music-festivals.svg","alt":"Two giant yellow wellington boots stand deep in mud under rain, with little tents and a glowing pyramid-shaped stage behind. Far off, across a bright river, sits a dry white dome with yellow poles sticking out.","look":"Muddy boots and tents at Glastonbury; dry feet under the white dome of The O2.","quiz":true},
+      "cue": "Mud, tents, the dome"
     },
     {
       "id": "arts.eisteddfod",
@@ -288,7 +338,9 @@
         "lon": -3.179
       },
       "contrast": "festivals",
-      "note": "The festival moves to a different part of Wales each year, so the map pin only marks Wales."
+      "note": "The festival moves to a different part of Wales each year, so the map pin only marks Wales.",
+      "image": {"file":"arts.eisteddfod.svg","alt":"A poet in a purple robe sits proudly in an enormous carved oak chair on a stage. Two long trumpets with red banners blow from the sides, and a harp stands beside it.","look":"Eistedd means sit: the winning Welsh poet gets the grand chair.","quiz":true},
+      "cue": "Welsh, poet in a chair"
     },
     {
       "id": "arts.music-awards",
@@ -336,7 +388,9 @@
       "year": 1871,
       "yearEnd": 1896,
       "yearLabel": "late 19th century",
-      "contrast": "composers"
+      "contrast": "composers",
+      "image": {"file":"arts.gilbert-sullivan.svg","alt":"A tubby navy ship with a frilly white apron for a sail is chased by a pirate ship with a skull and crossbones, both heading for a snow-topped mountain under a big red sun.","look":"HMS Pinafore with a pinafore for a sail, the Pirates of Penzance behind it, and the Mikado’s Japan ahead.","quiz":true},
+      "cue": "Comic ships to Japan"
     },
     {
       "id": "arts.lloyd-webber",
@@ -347,7 +401,9 @@
       "importance": 2,
       "year": 1970,
       "yearLabel": "1970s onwards",
-      "contrast": "composers"
+      "contrast": "composers",
+      "image": {"file":"arts.lloyd-webber.svg","alt":"A silver spider’s web stretches across a dark stage between green curtains. Caught in it are a black cat with yellow eyes, a white half-mask with a red rose, and a bright gold star.","look":"Lloyd Webber’s web has caught a cat, a phantom’s mask and a superstar: Cats, Phantom, Jesus Christ Superstar.","quiz":true},
+      "cue": "Web of hit musicals"
     },
     {
       "id": "arts.pantomime",
@@ -369,7 +425,9 @@
         "lat": 55.9502,
         "lon": -3.1875
       },
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"arts.fringe.svg","alt":"A hot pink curtain with a long gold fringe hangs from a black castle rock. Odd things dangle from the tassels: a laughing mask, a banana, a unicycle, an umbrella, a clown and a fish in a top hat.","look":"The Fringe hangs off the edge of the Edinburgh Festival: hundreds of odd little shows on the tassels.","quiz":true},
+      "cue": "Edinburgh, odd little shows"
     },
     {
       "id": "arts.olivier-awards",
@@ -389,7 +447,9 @@
       "year": 1530,
       "yearEnd": 1641,
       "yearLabel": "16th–17th centuries",
-      "contrast": "artists"
+      "contrast": "artists",
+      "image": {"file":"arts.art-foreign.svg","alt":"A wide brush paints white over a golden-haloed saint on a church wall. In front, on an easel, stands a bright new portrait of a very broad king in red and gold.","look":"The saint on the church wall vanishes under whitewash; on the easel stands Holbein’s wide Henry VIII.","quiz":true},
+      "cue": "Saints whitewashed, kings painted"
     },
     {
       "id": "arts.gainsborough",
@@ -405,7 +465,9 @@
         "lat": 52.038,
         "lon": 0.731
       },
-      "contrast": "artists"
+      "contrast": "artists",
+      "image": {"file":"arts.gainsborough.svg","alt":"A lady in an enormous pale blue silk dress sits on a green bench under an oak; a gentleman with a gun and a dog leans beside her. Golden cornfields and sheaves stretch away on the right.","look":"His famous Mr and Mrs Andrews: portraits outdoors, with all their gains spread out behind them.","quiz":true},
+      "cue": "Rich couple, own land"
     },
     {
       "id": "arts.allan",
@@ -416,7 +478,9 @@
       "importance": 1,
       "year": 1744,
       "yearEnd": 1796,
-      "contrast": "artists"
+      "contrast": "artists",
+      "image": {"file":"arts.allan.svg","alt":"By the light of one oil lamp a young woman in a white classical dress leans over to trace the outline of a young man’s shadow on the wall.","look":"The Origin of Painting: in the old story, the first picture ever was a shadow traced on a wall.","quiz":true},
+      "cue": "Tracing a shadow"
     },
     {
       "id": "arts.turner",
@@ -432,7 +496,9 @@
         "lat": 51.4911,
         "lon": -0.1278
       },
-      "contrast": "artists"
+      "contrast": "artists",
+      "image": {"file":"arts.turner.svg","alt":"A tiny dark steamboat is caught in a whirlpool of storm, spray and blazing yellow light that swirls round and fills the whole picture.","look":"Sea, storm and sky turned into one whirl of yellow light: Turner turned landscape into great art.","quiz":true},
+      "cue": "Storm dissolving into light"
     },
     {
       "id": "arts.constable",
@@ -448,7 +514,9 @@
         "lat": 51.965,
         "lon": 0.99
       },
-      "contrast": "artists"
+      "contrast": "artists",
+      "image": {"file":"arts.constable.svg","alt":"A wooden cart pulled by two horses stands in a shallow river beside a white cottage with a red roof. Big leafy trees and huge white clouds fill the calm summer sky; a small dog watches from the bank.","look":"His famous Hay Wain: the constable on a quiet country beat, all river, trees and clouds.","quiz":true},
+      "cue": "Hay cart, Dedham Vale"
     },
     {
       "id": "arts.pre-raphaelites",
@@ -459,7 +527,9 @@
       "importance": 2,
       "year": 1848,
       "yearLabel": "from 1848",
-      "contrast": "artists"
+      "contrast": "artists",
+      "image": {"file":"arts.pre-raphaelites.svg","alt":"A pale young woman with long red hair floats on her back in a dark green stream, hands open, her silver dress spreading. Bright, sharply drawn flowers lie all round her.","look":"Ophelia by Millais: a scene from Shakespeare, with every petal sharp and bright.","quiz":true},
+      "cue": "Ophelia among flowers"
     },
     {
       "id": "arts.lavery",
@@ -475,7 +545,9 @@
         "lat": 54.597,
         "lon": -5.93
       },
-      "contrast": "artists"
+      "contrast": "artists",
+      "image": {"file":"arts.lavery.svg","alt":"Seen from behind, a painter in a smock with a palette full of colours stands at a canvas taller than he is, painting a crowned king, a queen and their children in a palace room under a chandelier. A small travelling bag with a green shamrock is by his feet.","look":"Belfast boy in the palace: his bag still has a shamrock on it, and the whole Royal Family is on his canvas.","quiz":true},
+      "cue": "Painted the Royal Family"
     },
     {
       "id": "arts.moore",
@@ -491,7 +563,9 @@
         "lat": 53.614,
         "lon": -1.567
       },
-      "contrast": "artists"
+      "contrast": "artists",
+      "image": {"file":"arts.moore.svg","alt":"A colossal smooth bronze shape, half reclining body and half hill, lies on green grass. It has two big holes; a child climbs through one and a sheep looks through the other.","look":"More bronze, please: a giant lying figure with holes big enough to climb through.","quiz":true},
+      "cue": "Bronze with holes"
     },
     {
       "id": "arts.petts",
@@ -502,7 +576,9 @@
       "importance": 1,
       "year": 1914,
       "yearEnd": 1991,
-      "contrast": "artists"
+      "contrast": "artists",
+      "image": {"file":"arts.petts.svg","alt":"The dark inside of a chapel. One tall window of jewel-coloured glass shows green hills, a yellow sun and daffodils under a dove; its colours spill in bright patches across the floor and an empty pew. An engraver’s tool lies on the sill.","look":"Coloured light in a Welsh chapel: hills and daffodils in stained glass, with his engraving tool on the sill.","quiz":true},
+      "cue": "Welsh stained glass"
     },
     {
       "id": "arts.freud-hockney",
@@ -515,7 +591,9 @@
       "yearEnd": 2026,
       "yearLabel": "20th century",
       "contrast": "artists",
-      "note": "David Hockney died in June 2026. The handbook, printed earlier, gives only his birth date."
+      "note": "David Hockney died in June 2026. The handbook, printed earlier, gives only his birth date.",
+      "image": {"file":"arts.freud-hockney.svg","alt":"A picture cut in two. On the left, in thick brown and grey brushstrokes, a heavy face stares straight at you. On the right, seen from above, a person jumps with a white burst of water into a flat, bright blue pool beside pink paving and a palm.","look":"Left, Freud’s hard stare in thick paint. Right, Hockney’s pop colours and a splash in a sunny pool.","quiz":true},
+      "cue": "Stare and splash"
     },
     {
       "id": "arts.galleries",
@@ -529,7 +607,40 @@
         "lat": 51.5076,
         "lon": -0.0994
       },
-      "contrast": "landmarks"
+      "places": [
+        {
+          "name": "Tate Modern, London",
+          "lat": 51.5076,
+          "lon": -0.0994,
+          "match": "Tate Modern"
+        },
+        {
+          "name": "Tate Britain",
+          "lat": 51.4911,
+          "lon": -0.1278
+        },
+        {
+          "name": "National Gallery, London",
+          "lat": 51.5089,
+          "lon": -0.1283,
+          "match": "National Gallery"
+        },
+        {
+          "name": "National Gallery of Scotland, Edinburgh",
+          "lat": 55.9509,
+          "lon": -3.1957,
+          "match": "National Gallery of Scotland"
+        },
+        {
+          "name": "National Museum Cardiff",
+          "lat": 51.4858,
+          "lon": -3.1773,
+          "match": "National Museum in Cardiff"
+        }
+      ],
+      "contrast": "landmarks",
+      "image": {"file":"arts.galleries.svg","alt":"A pink gallery wall with two big gold frames. One holds a building like an ancient temple with steps and columns; the other a huge brick power station with one tall chimney by a river. Three small frames hang between, and a visitor and child look up.","look":"Two Tates in the big frames: Britain is the temple, Modern is the old power station. Three more galleries hang in small frames.","quiz":true},
+      "cue": "Temple and power station"
     },
     {
       "id": "arts.turner-prize",
@@ -553,7 +664,41 @@
         "lat": 54.7732,
         "lon": -1.5764
       },
-      "contrast": "landmarks"
+      "places": [
+        {
+          "name": "Durham Cathedral",
+          "lat": 54.7732,
+          "lon": -1.5764,
+          "match": "Durham"
+        },
+        {
+          "name": "White Tower, London",
+          "lat": 51.5081,
+          "lon": -0.0759,
+          "match": "White Tower"
+        },
+        {
+          "name": "Lincoln Cathedral",
+          "lat": 53.2344,
+          "lon": -0.5361,
+          "match": "Lincoln"
+        },
+        {
+          "name": "Canterbury Cathedral",
+          "lat": 51.2798,
+          "lon": 1.0829,
+          "match": "Canterbury"
+        },
+        {
+          "name": "Salisbury Cathedral",
+          "lat": 51.0649,
+          "lon": -1.7975,
+          "match": "Salisbury"
+        }
+      ],
+      "contrast": "landmarks",
+      "image": {"file":"arts.medieval-buildings.svg","alt":"Two medieval buildings side by side. On the left a thick, square white fortress with four capped corner turrets; on the right a cathedral whose needle-thin spire soars right up out of the picture among clouds.","look":"Norman castle builders went thick and square, to frighten. Cathedral builders went up and up, to amaze.","quiz":true},
+      "cue": "Square keep, tall spire"
     },
     {
       "id": "arts.inigo-jones",
@@ -570,7 +715,23 @@
         "lat": 51.4811,
         "lon": -0.0037
       },
-      "contrast": "architects"
+      "places": [
+        {
+          "name": "Queen's House, Greenwich",
+          "lat": 51.4811,
+          "lon": -0.0037,
+          "match": "Queen's House"
+        },
+        {
+          "name": "Banqueting House, Whitehall",
+          "lat": 51.5046,
+          "lon": -0.1259,
+          "match": "Banqueting House"
+        }
+      ],
+      "contrast": "architects",
+      "image": {"file":"arts.inigo-jones.svg","alt":"A hand with a quill draws a white classical house with a columned balcony and curving double staircase in deep blue ink. The left half is only outlines, the right half is solid, and an ink bottle stands beside a blue sweep of river.","look":"Indigo ink for Inigo: columns copied from Italy, set down beside the Thames.","quiz":true},
+      "cue": "Classical, 1600s"
     },
     {
       "id": "arts.wren",
@@ -586,13 +747,15 @@
         "lat": 51.5138,
         "lon": -0.0984
       },
-      "contrast": "architects"
+      "contrast": "architects",
+      "image": {"file":"arts.wren.svg","alt":"At pink dawn a tiny brown bird with a cocked tail sits in a nest on the golden ball at the very top of an enormous grey dome, high above the city roofs.","look":"A wren nests on top of the gigantic dome of St Paul’s.","quiz":true},
+      "cue": "St Paul’s, tiny bird"
     },
     {
       "id": "arts.adam",
       "title": "Robert Adam",
       "text": "**Robert Adam** was a **Scottish** architect of the **18th century**. He designed interiors as well as exteriors, for example at **Dumfries House** in Scotland. His influence can be seen in cities such as **Bath**, with its **Royal Crescent**.",
-      "hook": "Adam, first man to dress a house from doorknob to ceiling.",
+      "note": "The handbook links Adam's influence to Bath. The Royal Crescent itself was designed by John Wood the Younger.", "hook": "Adam, first man to dress a house from doorknob to ceiling.",
       "emoji": "🏠",
       "importance": 2,
       "year": 1754,
@@ -602,7 +765,23 @@
         "lat": 55.455,
         "lon": -4.308
       },
-      "contrast": "architects"
+      "places": [
+        {
+          "name": "Dumfries House, Ayrshire",
+          "lat": 55.455,
+          "lon": -4.308,
+          "match": "Dumfries House"
+        },
+        {
+          "name": "Royal Crescent, Bath",
+          "lat": 51.3869,
+          "lon": -2.368,
+          "match": "Royal Crescent"
+        }
+      ],
+      "contrast": "architects",
+      "image": {"file":"arts.adam.svg","alt":"An elegant pistachio-green room with white plaster garlands, a pink ceiling patterned like a fan and a white marble fireplace. Through the tall window a long curved terrace of golden houses sweeps round a lawn.","look":"Dressed from doorknob to ceiling: his kind of room, looking out at the great curved terrace in Bath.","quiz":true},
+      "cue": "Interiors too, Bath"
     },
     {
       "id": "arts.gothic-revival",
@@ -619,7 +798,33 @@
         "lat": 51.5305,
         "lon": -0.1253
       },
-      "contrast": "landmarks"
+      "places": [
+        {
+          "name": "St Pancras Station",
+          "lat": 51.5305,
+          "lon": -0.1253
+        },
+        {
+          "name": "Houses of Parliament",
+          "lat": 51.4995,
+          "lon": -0.1248
+        },
+        {
+          "name": "Manchester Town Hall",
+          "lat": 53.4793,
+          "lon": -2.2446,
+          "match": "Manchester"
+        },
+        {
+          "name": "Sheffield Town Hall",
+          "lat": 53.3805,
+          "lon": -1.4702,
+          "match": "Sheffield"
+        }
+      ],
+      "contrast": "landmarks",
+      "image": {"file":"arts.gothic-revival.svg","alt":"A foggy gaslit evening. A red steam engine with a glowing lamp rolls out of a tall pointed arch in a red-brick station that looks like a cathedral, with spires, pointed windows and a clock tower.","look":"Victorians dressed a railway station like a cathedral: pointed arches, with trains.","quiz":true},
+      "cue": "Station like a cathedral"
     },
     {
       "id": "arts.lutyens",
@@ -634,7 +839,23 @@
         "lat": 51.5027,
         "lon": -0.1261
       },
-      "contrast": "architects"
+      "places": [
+        {
+          "name": "The Cenotaph, Whitehall",
+          "lat": 51.5027,
+          "lon": -0.1261,
+          "match": "Cenotaph"
+        },
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lon": 77.209,
+          "match": "New Delhi"
+        }
+      ],
+      "contrast": "architects",
+      "image": {"file":"arts.lutyens.svg","alt":"Two halves. On the left, in hot orange light, a huge dark dome rises over a long palace of red and cream stone with columns. On the right, on a grey November day, stands one plain white stone pylon with poppy wreaths at its foot.","look":"One architect, two extremes: a whole city for the living, one plain stone for the dead.","quiz":true},
+      "cue": "New Delhi, war memorials"
     },
     {
       "id": "arts.modern-architects",
@@ -646,7 +867,9 @@
       "year": 1986,
       "yearLabel": "late 20th century",
       "contrast": "architects",
-      "note": "Zaha Hadid died in 2016 and Richard Rogers in 2021."
+      "note": "Zaha Hadid died in 2016 and Richard Rogers in 2021.",
+      "image": {"file":"arts.modern-architects.svg","alt":"A city at blue dusk. On the left a tall glass tower shaped like a pickled cucumber with a spiral pattern, in the middle a steel building with all its pipes and lifts on the outside, and in front a low white building that flows like a wave.","look":"Foster’s glass Gherkin, Rogers’s pipes on the outside, Hadid’s flowing curves.","quiz":true},
+      "cue": "Glass, pipes and curves"
     },
     {
       "id": "arts.capability-brown",
@@ -657,7 +880,9 @@
       "importance": 3,
       "year": 1716,
       "yearEnd": 1783,
-      "contrast": "architects"
+      "contrast": "architects",
+      "image": {"file":"arts.capability-brown.svg","alt":"A man in a long green coat and three-cornered hat, seen from the side, stretches out his arm over a soft valley of grass, clumps of round trees and a winding lake with a stone bridge. A white country house sits far off.","look":"He looks at your land, says it has capabilities, and orders grass, trees and a lake.","quiz":true},
+      "cue": "Natural parkland"
     },
     {
       "id": "arts.jekyll",
@@ -681,7 +906,9 @@
         "lat": 51.487,
         "lon": -0.156
       },
-      "contrast": "festivals"
+      "contrast": "festivals",
+      "image": {"file":"arts.chelsea.svg","alt":"An old soldier with a white beard, medals and a bright red coat and black three-cornered hat stands up to his chest in a garden of giant pink roses, blue spires and white daisies, smelling one rose.","look":"A Chelsea pensioner in his scarlet coat among the roses.","quiz":true},
+      "cue": "Gardens, scarlet coats"
     },
     {
       "id": "arts.designers",
@@ -718,7 +945,9 @@
         "lat": 51.133,
         "lon": -0.989
       },
-      "contrast": "authors"
+      "contrast": "authors",
+      "image": {"file":"arts.austen.svg","alt":"In a pale blue ballroom a man in a black tailcoat turns away with his nose in the air, while a young woman in a white high-waisted dress watches him over her fan. Couples dance in pairs behind them.","look":"He is all pride, she has sharp eyes over her fan, and everyone else is already in pairs, like her titles.","quiz":true},
+      "cue": "Ballroom and marriage"
     },
     {
       "id": "arts.dickens",
@@ -729,7 +958,9 @@
       "importance": 3,
       "year": 1812,
       "yearEnd": 1870,
-      "contrast": "authors"
+      "contrast": "authors",
+      "image": {"file":"arts.dickens.svg","alt":"A thin, ragged boy holds up a huge empty bowl in a grey hall. A stout man in a blue coat with gold buttons looms over him with a raised finger, and rows of hungry boys watch.","look":"Please sir, may I have some more? The bowl is far bigger than the boy’s dinner.","quiz":true},
+      "cue": "The empty bowl"
     },
     {
       "id": "arts.stevenson",
@@ -745,7 +976,9 @@
         "lat": 55.953,
         "lon": -3.189
       },
-      "contrast": "authors"
+      "contrast": "authors",
+      "image": {"file":"arts.stevenson.svg","alt":"A torn parchment map of an island with a dotted trail to a large red cross lies on a turquoise sea chart. A flask of bubbling green potion stands on the corner and a loop of rope lies beside it.","look":"X marks the treasure, the rope is for the kidnapped boy, and the doctor’s potion is fizzing.","quiz":true},
+      "cue": "Treasure map, potion"
     },
     {
       "id": "arts.hardy",
@@ -761,7 +994,9 @@
         "lat": 50.715,
         "lon": -2.437
       },
-      "contrast": "authors"
+      "contrast": "authors",
+      "image": {"file":"arts.hardy.svg","alt":"A shepherd with a crook stands in a golden field with his sheep. Thick roots grow out of his boots deep into the brown earth. A crowded town is only a tiny dark smudge on the horizon.","look":"Hardy like a hardy plant: rooted in the countryside, far from the crowd.","quiz":true},
+      "cue": "Rooted in the fields"
     },
     {
       "id": "arts.conan-doyle",
@@ -777,7 +1012,9 @@
         "lat": 51.5237,
         "lon": -0.1585
       },
-      "contrast": "authors"
+      "contrast": "authors",
+      "image": {"file":"arts.conan-doyle.svg","alt":"A detective in a tweed cap and cape peers through a giant magnifying glass that makes one eye enormous. A doctor’s stethoscope hangs round his neck, and a street lamp glows in purple fog.","look":"A detective’s lens and a doctor’s stethoscope: Doyle was the doctor who invented Holmes.","quiz":true},
+      "cue": "Doctor with magnifying glass"
     },
     {
       "id": "arts.waugh",
@@ -788,7 +1025,9 @@
       "importance": 2,
       "year": 1903,
       "yearEnd": 1966,
-      "contrast": "authors"
+      "contrast": "authors",
+      "image": {"file":"arts.waugh.svg","alt":"A newspaper reporter in a hat runs down the long drive of a grand domed country house, holding high an enormous scoop of pink ice cream. Notebook pages fly behind him.","look":"The reporter has his Scoop, and Brideshead is the great house behind him. Evelyn is a man, like the runner.","quiz":true},
+      "cue": "Reporter with a scoop"
     },
     {
       "id": "arts.greene",
@@ -804,7 +1043,9 @@
         "lat": 50.822,
         "lon": -0.137
       },
-      "contrast": "authors"
+      "contrast": "authors",
+      "image": {"file":"arts.greene.svg","alt":"A man in a cream suit, panama hat and dark glasses stands in a hot pink street with palm trees. A giant stick of seaside rock, green all the way through, sticks out of his breast pocket; a small cross shows in its middle.","look":"Brighton rock, green right through, in the pocket of a man in Havana, with a cross of belief at its heart.","quiz":true},
+      "cue": "Seaside rock, spy"
     },
     {
       "id": "arts.amis",
@@ -815,7 +1056,9 @@
       "importance": 1,
       "year": 1922,
       "yearEnd": 1995,
-      "contrast": "authors"
+      "contrast": "authors",
+      "image": {"file":"arts.amis.svg","alt":"A young lecturer in a flapping black gown has tripped off his platform, but the back of his gown has caught on a huge golden horseshoe and he dangles safely. Books and papers fall all round him.","look":"Jim makes a mess of the lecture, but the lucky horseshoe catches him every time.","quiz":true},
+      "cue": "Clumsy, lucky lecturer"
     },
     {
       "id": "arts.rowling",
@@ -830,7 +1073,9 @@
         "lat": 51.532,
         "lon": -0.124
       },
-      "contrast": "authors"
+      "contrast": "authors",
+      "image": {"file":"arts.rowling.svg","alt":"A huge yellow lightning bolt splits a dark blue night sky above a railway station. A steam train waits at the platform, and a small child in a pointed wizard hat stands beside it with a trunk.","look":"A flash of lightning, a train about to leave King’s Cross, and a child who is a wizard.","quiz":true},
+      "cue": "Lightning, station platform"
     },
     {
       "id": "arts.tolkien",
@@ -840,7 +1085,9 @@
       "emoji": "💍",
       "importance": 3,
       "year": 2003,
-      "contrast": "authors"
+      "contrast": "authors",
+      "image": {"file":"arts.tolkien.svg","alt":"A mountain built of coloured books rises against an orange sky. On its peak stands one giant shining gold ring. Below, a crowd of hands is raised to vote, with red hearts floating up.","look":"One ring at the very top of all the books: the readers’ vote for the best-loved novel.","quiz":true},
+      "cue": "One ring, top book"
     },
     {
       "id": "arts.nobel",
@@ -876,7 +1123,9 @@
         "lat": 51.4993,
         "lon": -0.1273
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"arts.poets-corner.svg","alt":"A quiet stone corner under pointed arches. In the middle sits the carved figure of a man in a medieval hood, book in hand, with a white marble bust in an arch on either side. A huge feather quill and a laurel wreath lie on the floor stone in a shaft of light.","look":"Chaucer in his hood is the host, the other poets gather round, and a quill lies on the floor stone.","quiz":true},
+      "cue": "Poets under stone"
     },
     {
       "id": "arts.early-poetry",
@@ -893,7 +1142,9 @@
         "lat": 51.28,
         "lon": 1.083
       },
-      "contrast": "poets"
+      "contrast": "poets",
+      "image": {"file":"arts.early-poetry.svg","alt":"At night an enormous green monster with glowing yellow eyes and long claws looms over a wooden hall. In the bright doorway stands one tiny warrior with his sword raised. Three walkers with staffs pass on the road in front.","look":"Beowulf faces the monster in the dark hall; behind his back the Canterbury pilgrims are already on the road.","quiz":true},
+      "cue": "Monster in the hall"
     },
     {
       "id": "arts.milton",
@@ -903,7 +1154,9 @@
       "emoji": "🍎",
       "importance": 2,
       "year": 1667,
-      "contrast": "poets"
+      "contrast": "poets",
+      "image": {"file":"arts.milton.svg","alt":"A gigantic red apple fills a green garden. A yellow snake is coiled round it and leans down to speak to two tiny people, a man and a woman dressed in leaves.","look":"Adam and Eve, the apple and the snake: that is how Paradise was lost.","quiz":true},
+      "cue": "Apple and snake"
     },
     {
       "id": "arts.wordsworth",
@@ -919,7 +1172,9 @@
         "lat": 54.459,
         "lon": -3.024
       },
-      "contrast": "poets"
+      "contrast": "poets",
+      "image": {"file":"arts.wordsworth.svg","alt":"A lone walker in a dark coat, seen from behind on a rock, looks over a blue lake with one white cloud right above him. The whole shore is a bright yellow sea of daffodils, with huge ones in front.","look":"Lonely as a cloud above a host of golden daffodils; he stands like the wanderer in the famous painting of a man above the mist.","quiz":true},
+      "cue": "Daffodils and a cloud"
     },
     {
       "id": "arts.blake-byron",
@@ -930,7 +1185,9 @@
       "importance": 2,
       "year": 1794,
       "yearEnd": 1845,
-      "contrast": "poets"
+      "contrast": "poets",
+      "image": {"file":"arts.blake-byron.svg","alt":"A tiger with flames for fur prowls through a dark blue forest. Behind it a beautiful woman in a starry black gown walks along a hill under the stars, and a small thrush sings on a branch of white blossom.","look":"Blake’s burning tyger, Byron’s Beauty walking in the starry night, and Browning’s English blossom missed from abroad.","quiz":true},
+      "cue": "Tyger, Beauty, Abroad"
     },
     {
       "id": "arts.scott",
@@ -946,7 +1203,9 @@
         "lat": 55.9524,
         "lon": -3.1933
       },
-      "contrast": "poets"
+      "contrast": "poets",
+      "image": {"file":"arts.scott.svg","alt":"A tall Gothic stone monument with pointed spires blasts off like a rocket from a city street, flames and smoke pouring from its base. A white statue sits under its arch; a castle stands on a rock behind among purple hills.","look":"Scott the Scot: his stone rocket of a monument, with the writer sitting inside, over Edinburgh.","quiz":true},
+      "cue": "Monument like a rocket"
     },
     {
       "id": "arts.war-poets",
@@ -957,7 +1216,9 @@
       "importance": 3,
       "year": 1914,
       "yearEnd": 1918,
-      "contrast": "poets"
+      "contrast": "poets",
+      "image": {"file":"arts.war-poets.svg","alt":"A muddy open notebook lies on the sandbags of a trench at dawn, with a pencil and one red poppy. Two soldiers’ steel helmets rest on either side of it, and a single candle burns between barbed wire posts.","look":"Two helmets for two soldier poets, and a candle for the doomed youth of Owen’s Anthem.","quiz":true},
+      "cue": "Notebook in the trench"
     },
     {
       "id": "arts.later-poets",
@@ -969,7 +1230,9 @@
       "year": 1819,
       "yearEnd": 1998,
       "yearLabel": "19th–20th centuries",
-      "contrast": "poets"
+      "contrast": "poets",
+      "image": {"file":"arts.later-poets.svg","alt":"Two hands with gold wedding rings, one in a lace cuff and one in a dark sleeve, write with feather pens on the same large heart. Behind them stand a pot of four feather quills and a pot of four modern pens.","look":"Elizabeth Barrett Browning and Robert Browning, two poets in one marriage. Four quills for the 1800s, four pens for the 1900s."},
+      "cue": "Two poets, one marriage"
     }
   ],
   "questions": [

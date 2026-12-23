@@ -87,7 +87,9 @@
    "hook": "A giant lottery drum full of voters' names: a hand goes in, and out comes yours.",
    "emoji": "🎰",
    "importance": 3,
-   "contrast": "courts"
+   "contrast": "courts",
+   "image": {"file":"community.jury-selection.svg","alt":"A huge golden lottery drum is full of white cards, each with a little person on it. A hand lifts one card out into a beam of light, above a bench with twelve places.","look":"The drum holds the electoral register. A hand draws you out at random, and one of the twelve jury seats lights up.","quiz":true},
+   "cue": "Names from a drum"
   },
   {
    "id": "community.jury-age",
@@ -97,7 +99,9 @@
    "emoji": "✉️",
    "importance": 3,
    "contrast": "ages",
-   "note": "For the test, answer 18 to 70. In England and Wales the real upper limit has been 75 since December 2016."
+   "note": "For the test, answer 18 to 70. In England and Wales the real upper limit has been 75 since December 2016.",
+   "image": {"file":"community.jury-age.svg","alt":"Twelve people of all ages sit in two rows inside a gigantic opened envelope as if it were a jury box, from a teenager with headphones at the left end to a white-haired woman with glasses at the right.","look":"The envelope is a call to the jury: 12 people, youngest 18 at one end, oldest 70 at the other.","quiz":true},
+   "cue": "Jury, 18 to 70"
   },
   {
    "id": "community.school-help",
@@ -131,7 +135,9 @@
    "hook": "You cannot be in charge of the school while still sitting in its classrooms. But a 90-year-old is welcome.",
    "emoji": "🎓",
    "importance": 2,
-   "contrast": "ages"
+   "contrast": "ages",
+   "image": {"file":"community.governor-age.svg","alt":"A flight of steps climbs from the gate of a red-brick school up through the clouds and out of the picture. A schoolchild waits behind the gate; adults stand on the steps, older and older, up to a very old woman with a stick, and the steps still go on.","look":"The gate opens at 18, but the stairs have no top: a school governor can be any age above that.","quiz":true},
+   "cue": "From 18, no upper limit"
   },
   {
    "id": "community.party-support",
@@ -198,7 +204,9 @@
    "emoji": "⛺",
    "importance": 2,
    "contrast": "ages",
-   "note": "The handbook describes it as running, but the programme ended in March 2025."
+   "note": "The handbook describes it as running, but the programme ended in March 2025.",
+   "image": {"file":"community.ncs.svg","alt":"Two teenagers in bright T-shirts, one slightly taller than the other, paint a dull grey village hall turquoise. One swings a giant paint roller, leaving a wide wet stripe. Two small tents stand on the hill behind.","look":"Exactly two teenagers, 16 and 17: a summer of tents, teamwork and painting the village hall.","quiz":true},
+   "cue": "Aged 16 and 17"
   },
   {
    "id": "community.recycling",

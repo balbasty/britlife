@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { content, dated } from '../app-content';
 import { CHAPTERS } from '../lib/content';
-import { cluster, spots, type Spot } from '../lib/places';
+import { cluster, placesOf, spots, type Spot } from '../lib/places';
+import { project } from '../lib/grid';
 import { ERAS, eraOf, evenPosition, truePosition, yearText } from '../lib/timeline';
 import type { ChapterId, Fact } from '../lib/types';
 import { Emoji, Icon, Rich, Title, hue, plural } from '../ui/bits';
 import { FactCard, factHue } from '../ui/FactView';
+import { Thumb } from '../ui/Picture';
 import { MapView } from '../ui/UkMap';
 
 const TABS = [['map', 'Map'], ['timeline', 'Timeline'], ['facts', 'All facts']] as const;
@@ -21,11 +23,14 @@ export function Explore({ tab }: { tab: string }) {
 function ChapterFilter({ value, onChange }: { value: ChapterId | 0; onChange: (c: ChapterId | 0) => void }) {
   return <label class="field inline"><span>Chapter</span><select value={value} onChange={e => onChange(Number(e.currentTarget.value) as ChapterId | 0)}><option value={0}>All chapters</option>{content.chapters.map(c => <option key={c} value={c}>{CHAPTERS[c].title}</option>)}</select></label>;
 }
-function Panel({ title, facts, onClose }: { title: string; facts: Fact[]; onClose: () => void }) {
+function Panel({ title, facts, spot, onClose }: { title: string; facts: Fact[]; spot?: Spot; onClose: () => void }) {
   const ref = useRef<HTMLHeadingElement>(null);
   useEffect(() => { ref.current?.focus({ preventScroll: true }); ref.current?.closest('.panel')?.scrollTo(0, 0); }, [title]);
-  return <section class="panel"><div class="panel-head"><h2 ref={ref} tabIndex={-1}>{title}</h2><button type="button" class="iconbtn" aria-label="Close" onClick={onClose}><Icon name="close" /></button></div>{facts.map(f => <FactCard key={f.id} fact={f} level={3} />)}</section>;
+  return <section class="panel"><div class="panel-head"><h2 ref={ref} tabIndex={-1}>{title}</h2><button type="button" class="iconbtn" aria-label="Close" onClick={onClose}><Icon name="close" /></button></div>{facts.map(f => <FactCard key={`${f.id} ${spot?.id}`} fact={f} level={3} spot={spot && nearest(f, spot)} />)}</section>;
 }
+
+/** Which of the fact's places this pin stands for. */
+const nearest = (f: Fact, s: Spot) => { const far = placesOf(f).map(p => { const [x, y] = project(p.lat, p.lon); return Math.hypot(x - s.x, y - s.y); }); return far.indexOf(Math.min(...far)); };
 
 function MapTab() {
   const [ch, setCh] = useState<ChapterId | 0>(0), [open, setOpen] = useState<Spot | null>(null);
@@ -57,7 +62,7 @@ function MapTab() {
           });
         }}</MapView>
       </div>
-      {open ? <Panel title={open.name} facts={open.facts} onClose={() => setOpen(null)} />
+      {open ? <Panel title={open.name} facts={open.facts} spot={open} onClose={() => setOpen(null)} />
         : <section class="panel idle"><h2>{plural(mapped.length, 'place')} to find</h2><p class="soft">Tap a pin to see what happened there. A number on a dark pin means several places: tap to zoom in.</p>
           {beyond.length > 0 && <><h3>Beyond this map</h3><ul class="chips">{beyond.map(s => <li key={s.id}><button type="button" class="btn small" onClick={() => setOpen(s)}>{s.name}</button></li>)}</ul></>}</section>}
     </div>
@@ -101,14 +106,14 @@ const PAGE = 60;
 function FactsTab() {
   const [text, setText] = useState(''), [ch, setCh] = useState<ChapterId | 0>(0), [max, setMax] = useState(PAGE);
   const find = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f*]/g, '').toLowerCase();
-  const index = useMemo(() => [...content.facts.values()].map(f => ({ f, t: find([f.title, f.text, f.hook, f.place?.name, yearText(f), content.topicOf.get(f.id)!.title].join(' ')) })), []);
+  const index = useMemo(() => [...content.facts.values()].map(f => ({ f, t: find([f.title, f.text, f.hook, f.cue, ...placesOf(f).map(p => p.name), yearText(f), content.topicOf.get(f.id)!.title].join(' ')) })), []);
   const words = find(text).split(/\s+/).filter(Boolean);
   const hits = index.filter(({ f, t }) => (!ch || content.topicOf.get(f.id)!.chapter === ch) && words.every(w => t.includes(w)));
   return (
     <div class="factlist">
       <div class="searchbar"><label class="field inline grow"><span>Search</span><input type="search" value={text} placeholder="Hastings, 1928, bagpipes…" onInput={e => { setText(e.currentTarget.value); setMax(PAGE); }} /></label><ChapterFilter value={ch} onChange={c => { setCh(c); setMax(PAGE); }} /></div>
       <p class="soft" role="status">{plural(hits.length, 'fact')}{hits.length ? '' : '. Try a shorter word.'}</p>
-      <ul class="facts">{hits.slice(0, max).map(({ f }) => <li key={f.id} class={factHue(f)}><details><summary><Emoji e={f.emoji} /><span><b>{f.title}</b><small><Rich text={f.text} /></small></span></summary><FactCard fact={f} level={3} /></details></li>)}</ul>
+      <ul class="facts">{hits.slice(0, max).map(({ f }) => <li key={f.id} class={factHue(f)}><details><summary><Thumb fact={f} /><span><b>{f.title}</b><small><Rich text={f.text} /></small></span></summary><FactCard fact={f} level={3} /></details></li>)}</ul>
       {hits.length > max && <button type="button" class="btn" onClick={() => setMax(max + PAGE)}>Show more</button>}
     </div>
   );

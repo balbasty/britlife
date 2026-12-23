@@ -1,7 +1,6 @@
 import { useState } from 'preact/hooks';
-import { content, dated } from '../app-content';
+import { content, dated, sets } from '../app-content';
 import { mastery, weakest } from '../lib/learning';
-import { contrastSets } from '../lib/mixups';
 import { spots } from '../lib/places';
 import { useStore } from '../lib/store';
 import { Bar, Emoji, Icon, Title, hue, plural } from '../ui/bits';
@@ -40,7 +39,7 @@ export function Practise() {
           <ul class="rows">
             <li><a href="#/map-quiz"><Icon name="pin" /><span class="grow"><b>Map quiz</b><small>Find {plural(spots(content).mapped.length, 'place')} by their position</small></span><Icon name="next" /></a></li>
             <li><a href="#/timeline-quiz"><Icon name="clock" /><span class="grow"><b>Timeline quiz</b><small>Slot {dated.length} events into order</small></span><Icon name="next" /></a></li>
-            <li><a href="#/mix-ups"><Icon name="swap" /><span class="grow"><b>Mix-ups</b><small>{plural(contrastSets(content).length, 'set')} of things that are easy to confuse</small></span><Icon name="next" /></a></li>
+            <li><a href="#/mix-ups"><Icon name="swap" /><span class="grow"><b>Mix-ups</b><small>{plural(sets.length, 'line-up')} of things that are easy to confuse</small></span><Icon name="next" /></a></li>
             <li><a href="#/mock"><Icon name="mock" /><span class="grow"><b>Practice test</b><small>24 questions in 45 minutes, like the real one</small></span><Icon name="next" /></a></li>
           </ul>
         </section>

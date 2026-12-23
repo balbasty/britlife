@@ -143,7 +143,28 @@
         "lat": 51.4787,
         "lon": -0.2956
       },
-      "contrast": "landmarks"
+      "places": [
+        {
+          "name": "Kew Gardens",
+          "lat": 51.4787,
+          "lon": -0.2956
+        },
+        {
+          "name": "Sissinghurst Castle Garden, Kent",
+          "lat": 51.1157,
+          "lon": 0.5815,
+          "match": "Sissinghurst"
+        },
+        {
+          "name": "Hidcote Manor Garden, Gloucestershire",
+          "lat": 52.084,
+          "lon": -1.744,
+          "match": "Hidcote"
+        }
+      ],
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.gardens-england.svg","alt":"A sparkling curved glasshouse full of palm trees stands beyond a pond with water lilies. On the right rises a slim pink-brick tower with two turrets, and white roses climb in the foreground.","look":"Kew’s glass palace of palms, and Sissinghurst’s tower with its white roses.","quiz":true},
+      "cue": "Palm house, brick tower"
     },
     {
       "id": "leisure-places.gardens-scotland",
@@ -157,7 +178,21 @@
         "lat": 57.061,
         "lon": -2.44
       },
-      "contrast": "landmarks"
+      "places": [
+        {
+          "name": "Crathes Castle",
+          "lat": 57.061,
+          "lon": -2.44
+        },
+        {
+          "name": "Inveraray Castle",
+          "lat": 56.2375,
+          "lon": -5.0736
+        }
+      ],
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.gardens-scotland.svg","alt":"Autumn in a garden of giant clipped dark yews. Behind them on the left rises a tall pinkish tower-house bristling with little turrets; on the right a grey-green castle with four round corner towers under pointed cone roofs.","look":"In Scotland the gardens come with castles attached: Crathes with its turrets, Inveraray with its four cones.","quiz":true},
+      "cue": "Gardens with castles"
     },
     {
       "id": "leisure-places.gardens-wales-ni",
@@ -171,7 +206,23 @@
         "lat": 53.234,
         "lon": -3.801
       },
-      "contrast": "landmarks"
+      "places": [
+        {
+          "name": "Bodnant Garden, Wales",
+          "lat": 53.234,
+          "lon": -3.801,
+          "match": "Bodnant Garden"
+        },
+        {
+          "name": "Mount Stewart, Northern Ireland",
+          "lat": 54.5531,
+          "lon": -5.6033,
+          "match": "Mount Stewart"
+        }
+      ],
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.gardens-wales-ni.svg","alt":"A garden path runs through a long arched tunnel completely covered in hanging yellow flowers. At the far end, small and bright, a white sail floats on a calm blue sea inlet.","look":"Bodnant’s tunnel of yellow flowers in Wales. Look right through it: the calm lough at Mount Stewart, Northern Ireland.","quiz":true},
+      "cue": "Yellow tunnel, sea lough"
     },
     {
       "id": "leisure-places.rose",
@@ -180,7 +231,9 @@
       "hook": "The red and white roses that fought a war were joined into one Tudor rose.",
       "emoji": "🌹",
       "importance": 3,
-      "contrast": "national-flowers"
+      "contrast": "national-flowers",
+      "image": {"file":"leisure-places.rose.svg","alt":"A white bud on a crimson half and a red bud on a cream half bend in from each side to one enormous flower in the middle: five red outer petals, five white inner petals and a gold heart.","look":"Red and white fought a war, then grew into one: the double Tudor rose of England.","quiz":true},
+      "cue": "England, red meets white"
     },
     {
       "id": "leisure-places.thistle",
@@ -189,7 +242,9 @@
       "hook": "A tough purple plant with spikes: legend says invaders trod on one barefoot and yelled.",
       "emoji": "🌵",
       "importance": 3,
-      "contrast": "national-flowers"
+      "contrast": "national-flowers",
+      "image": {"file":"leisure-places.thistle.svg","alt":"Night on a purple moor. A huge spiky plant with a bristling purple head towers up, and a bare foot has just come down on its thorns, toes curled, with sparks of pain. Tiny longships wait in the bay.","look":"A barefoot raider treads on a thistle in the dark, yells, and wakes the Scots.","quiz":true},
+      "cue": "Scotland, prickly"
     },
     {
       "id": "leisure-places.daffodil",
@@ -198,7 +253,9 @@
       "hook": "It blooms around St David's Day, 1 March. DAFFodil and DAFydd, the Welsh form of David.",
       "emoji": "🌼",
       "importance": 3,
-      "contrast": "national-flowers"
+      "contrast": "national-flowers",
+      "image": {"file":"leisure-places.daffodil.svg","alt":"One gigantic yellow flower with six petals and an orange trumpet blows like a horn over green mountains and a little castle. Two sheep look up at it.","look":"A daffodil trumpets the first of March over the Welsh hills.","quiz":true},
+      "cue": "Wales, golden trumpet"
     },
     {
       "id": "leisure-places.shamrock",
@@ -207,7 +264,9 @@
       "hook": "Legend says St Patrick held up its three leaves to explain the Trinity.",
       "emoji": "☘️",
       "importance": 3,
-      "contrast": "national-flowers"
+      "contrast": "national-flowers",
+      "image": {"file":"leisure-places.shamrock.svg","alt":"A hand in a cream and gold embroidered sleeve holds up a giant three-leaved plant against a green sky with golden rays.","look":"St Patrick holds up three leaves on one stem: three in one, his picture of the Trinity.","quiz":true},
+      "cue": "Northern Ireland, three leaves"
     },
     {
       "id": "leisure-places.food-england",
@@ -278,9 +337,9 @@
       "importance": 2,
       "year": 1896,
       "place": {
-        "name": "London",
-        "lat": 51.507,
-        "lon": -0.128
+        "name": "Regent Street Cinema, London",
+        "lat": 51.5171,
+        "lon": -0.1434
       }
     },
     {
@@ -306,7 +365,9 @@
         "lat": 51.5099,
         "lon": -0.3075
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.ealing.svg","alt":"A big old hand-cranked film camera on wooden legs throws a cone of light across a dark yellow room onto a small white studio building. Film unwinds from its two round reels across the floor.","look":"Ealing keeps the reel wheeling: the cameras have rolled at the little white studio since 1902.","quiz":true},
+      "cue": "Oldest film studio"
     },
     {
       "id": "leisure-places.hitchcock",
@@ -467,7 +528,9 @@
       "emoji": "👴",
       "importance": 2,
       "contrast": "ages",
-      "note": "For the test, learn over 75 free and blind people 50%. Since August 2020 the free licence is only for over-75s who receive Pension Credit."
+      "note": "For the test, learn over 75 free and blind people 50%. Since August 2020 the free licence is only for over-75s who receive Pension Credit.",
+      "image": {"file":"leisure-places.tv-concessions.svg","alt":"An old wooden television against swirly purple wallpaper. On top blazes a cake crowded with seventy-five tiny candles. Leaning on the set are a white cane and dark glasses, and beside them lies a gold coin cut in half.","look":"Seventy-five candles: a free licence. White cane and dark glasses: half price, like the cut coin.","quiz":true},
+      "cue": "Free over 75, blind half"
     },
     {
       "id": "leisure-places.pubs",
@@ -484,7 +547,9 @@
       "hook": "18: picture the 1 as a bottle and the 8 as two glasses stacked.",
       "emoji": "🔞",
       "importance": 3,
-      "contrast": "ages"
+      "contrast": "ages",
+      "image": {"file":"leisure-places.alcohol-18.svg","alt":"On a pub bar a tall slim dark bottle stands next to two round glasses of beer balanced one on top of the other.","look":"The bottle is a 1 and the two stacked round glasses make an 8: eighteen to buy a drink.","quiz":true},
+      "cue": "Buying alcohol: 18"
     },
     {
       "id": "leisure-places.meal-16",
@@ -493,7 +558,9 @@
       "hook": "Sweet sixteen: a plate, a small glass and a grown-up at the table. Take any one away and it is not allowed.",
       "emoji": "🍽️",
       "importance": 2,
-      "contrast": "ages"
+      "contrast": "ages",
+      "image": {"file":"leisure-places.meal-16.svg","alt":"A restaurant table with a red checked cloth seen from above. On the plate are a pie, chips and exactly sixteen green peas. A teenager’s hands in a yellow hoodie hold a fork beside a small glass of beer; an adult’s hands in a dark suit rest on the other side.","look":"Sixteen peas, a small beer and a grown-up across the table. Take one away and it is not allowed.","quiz":true},
+      "cue": "Beer with a meal: 16"
     },
     {
       "id": "leisure-places.pub-14",
@@ -503,7 +570,9 @@
       "emoji": "🚪",
       "importance": 1,
       "contrast": "ages",
-      "note": "In practice rules vary by nation and by pub, and many pubs welcome younger children for meals."
+      "note": "In practice rules vary by nation and by pub, and many pubs welcome younger children for meals.",
+      "image": {"file":"leisure-places.pub-14.svg","alt":"A landlord with a ginger moustache nods and slides over a gigantic glass of lemonade with a straw, a lemon slice and fourteen bubbles. A teenager’s eyes just peep over the counter; an adult stands beside.","look":"The landlord nods at the 14-year-old: come in, but it’s lemonade. Count the 14 bubbles.","quiz":true},
+      "cue": "Bar at 14, lemonade only"
     },
     {
       "id": "leisure-places.betting",
@@ -513,7 +582,9 @@
       "emoji": "🎰",
       "importance": 3,
       "contrast": "ages",
-      "note": "The National Lottery age was 16 for many years, and older books still say so. It has been 18 since 2021."
+      "note": "The National Lottery age was 16 for many years, and older books still say so. It has been 18 since 2021.",
+      "image": {"file":"leisure-places.betting.svg","alt":"Three giant red dice, each showing six, tumble across green casino cloth. Behind them a doorman in black with dark glasses folds his arms in front of a closed golden door, with coloured lottery balls floating on either side.","look":"Three sixes make 18, the age on the door for betting shops, gambling clubs and the Lottery.","quiz":true},
+      "cue": "Gambling and Lottery: 18"
     },
     {
       "id": "leisure-places.pet-cruelty",
@@ -554,7 +625,9 @@
       "hook": "10 in England, 3 in Wales, 2 in Scotland: 10 + 3 + 2 = 15. None in Northern Ireland.",
       "emoji": "🏞️",
       "importance": 3,
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.national-parks.svg","alt":"Three hills in autumn sun. Ten round orange trees grow on the biggest, three on the second and two tall pines on the third. In the valley a farmhouse smokes, sheep graze and a red tractor works.","look":"Count the trees: 10 parks in England, 3 in Wales, 2 in Scotland. And people live and work there.","quiz":true},
+      "cue": "Ten, three and two"
     },
     {
       "id": "leisure-places.footpaths",
@@ -587,7 +660,9 @@
         "lat": 51.5007,
         "lon": -0.1246
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.big-ben.svg","alt":"Night. The top of a golden clock tower fills the picture with its hands at twelve. Behind the arches above the clock face an enormous bronze bell glows, and rings of sound spread out into the dark blue sky.","look":"Ben goes bong: he is the bell. Elizabeth is the tower wrapped around him.","quiz":true},
+      "cue": "The bell, not the tower"
     },
     {
       "id": "leisure-places.london-eye",
@@ -602,7 +677,9 @@
         "lat": 51.5033,
         "lon": -0.1196
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.london-eye.svg","alt":"New Year’s Eve. A gigantic white wheel hung with glass pods stands on slanting legs beside a dark river. Red, gold and green fireworks burst all round it and shine in the water.","look":"A giant eye opening beside the Thames, with fireworks for the first night of the year 2000.","quiz":true},
+      "cue": "Millennium wheel"
     },
     {
       "id": "leisure-places.tower-of-london",
@@ -617,7 +694,9 @@
         "lat": 51.5081,
         "lon": -0.0759
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.tower-of-london.svg","alt":"A guard with a grey beard in a scarlet and gold tunic, white ruff and flat black hat stands holding a long ceremonial spear. In a glass case at one side a crown and orb glitter, a raven sits by his feet, and a square white fortress rises behind.","look":"A Beefeater in red and gold stands between you and the crowns.","quiz":true},
+      "cue": "Beefeater and crowns"
     },
     {
       "id": "leisure-places.eden-project",
@@ -632,7 +711,9 @@
         "lat": 50.3601,
         "lon": -4.7447
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.eden-project.svg","alt":"Giant clear bubbles made of six-sided panels cluster together in an orange clay pit. Palm trees and bright flowers press against the inside, and a rainbow arches over in light rain.","look":"Giant soap bubbles in an old clay pit, with a rainforest steaming inside.","quiz":true},
+      "cue": "Bubble greenhouses"
     },
     {
       "id": "leisure-places.lake-district",
@@ -647,8 +728,23 @@
         "lat": 54.36,
         "lon": -2.936
       },
+      "places": [
+        {
+          "name": "Windermere, Lake District",
+          "lat": 54.36,
+          "lon": -2.936,
+          "match": "Windermere"
+        },
+        {
+          "name": "Wastwater",
+          "lat": 54.4417,
+          "lon": -3.2917
+        }
+      ],
       "contrast": "landmarks",
-      "note": "The park was made bigger in 2016 and now covers about 912 square miles. It is still England's largest."
+      "note": "The park was made bigger in 2016 and now covers about 912 square miles. It is still England's largest.",
+      "image": {"file":"leisure-places.lake-district.svg","alt":"A deep blue lake lies between steep slopes that meet in a perfect V, with a pointed mountain exactly in the middle, all mirrored in the still water. A big red winner’s rosette is pinned to a wooden gate in front.","look":"Wastwater wins the rosette for best view: three peaks, perfectly mirrored.","quiz":true},
+      "cue": "England’s largest park"
     },
     {
       "id": "leisure-places.snowdonia",
@@ -663,7 +759,9 @@
         "lon": -4.0763
       },
       "contrast": "landmarks",
-      "note": "The park now uses the Welsh names Eryri for Snowdonia and Yr Wyddfa for Snowdon. The handbook uses the English names."
+      "note": "The park now uses the Welsh names Eryri for Snowdonia and Yr Wyddfa for Snowdon. The handbook uses the English names.",
+      "image": {"file":"leisure-places.snowdonia.svg","alt":"A great snow-white pyramid mountain against a bright blue winter sky. A tiny red steam train puffs up a zigzag track along its ridge to the very top.","look":"Snow lies down on the highest roof in Wales, and a little train puffs to the top.","quiz":true},
+      "cue": "Highest in Wales"
     },
     {
       "id": "leisure-places.loch-lomond",
@@ -678,7 +776,9 @@
         "lat": 56.1,
         "lon": -4.6
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.loch-lomond.svg","alt":"A pink and lilac sunset over a very long loch dotted with wooded islands, with one big mountain beyond. Two paths run along it: a walker with a stick climbs the high one, and another walks the low one by the water.","look":"You take the high road and I’ll take the low road, by the bonnie banks of the biggest loch.","quiz":true},
+      "cue": "Biggest loch, two roads"
     },
     {
       "id": "leisure-places.giants-causeway",
@@ -692,7 +792,9 @@
         "lat": 55.2408,
         "lon": -6.5116
       },
-      "contrast": "landmarks"
+      "contrast": "landmarks",
+      "image": {"file":"leisure-places.giants-causeway.svg","alt":"Hundreds of dark six-sided stone columns step down like a staircase into a stormy green sea. One enormous boot and striped stocking come down out of the clouds onto them.","look":"Six-sided stepping stones of cooled lava. In the legend, the giant Finn McCool built them to stomp across to Scotland.","quiz":true},
+      "cue": "Six-sided stepping stones"
     },
     {
       "id": "leisure-places.edinburgh-castle",
@@ -707,7 +809,9 @@
         "lon": -3.1999
       },
       "contrast": "landmarks",
-      "note": "The handbook says it is looked after by Historic Scotland, which became part of Historic Environment Scotland in 2015."
+      "note": "The handbook says it is looked after by Historic Scotland, which became part of Historic Environment Scotland in 2015.",
+      "image": {"file":"leisure-places.edinburgh-castle.svg","alt":"A long grey castle sits on top of a huge black cliff of rock against an orange sky. A white puff of smoke bursts from a cannon on its walls, and small city roofs and a clock tower huddle far below.","look":"A fortress on a dead volcano, firing its gun at one o’clock over the city below.","quiz":true},
+      "cue": "Fortress on a volcano"
     }
   ],
   "questions": [
