@@ -1,29 +1,14 @@
 // Smoke tests against a production build served from a subpath, as GitHub Pages does.
 // Playwright is not a dependency: install it (npm i --no-save playwright) or have it globally.
-// Usage: npm run test:e2e [-- --shots <dir>] [-- --content] (--content uses content/ instead of the test fixture)
+// Usage: npm run test:e2e [-- --size phone|ipad|ipad-land|laptop] [--shots <dir>] [--content] (--content uses content/ instead of the test fixture)
 import assert from 'node:assert/strict';
-import { execFileSync } from 'node:child_process';
 import { mkdirSync, readFileSync } from 'node:fs';
-import { createServer } from 'node:http';
-import { createRequire } from 'node:module';
-import { extname, join, normalize } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { SIZES, flag, launch, layoutFaults, option, serve } from './setup.mjs';
 
-const root = fileURLToPath(new URL('..', import.meta.url)), args = process.argv.slice(2);
-const shots = args.includes('--shots') ? args[args.indexOf('--shots') + 1] : null, real = args.includes('--content') || !!shots;
-const load = () => { for (const from of [root, execFileSync('npm', ['root', '-g'], { encoding: 'utf8' }).trim() + '/']) { try { return createRequire(join(from, 'x.js'))('playwright'); } catch { /* try the next place */ } } throw new Error('Playwright not found. Run: npm i --no-save playwright && npx playwright install chromium'); };
-const { chromium } = load();
-execFileSync(process.execPath, [join(root, 'node_modules/vite/bin/vite.js'), 'build', '--outDir', 'dist-e2e', '--emptyOutDir', ...(real ? [] : ['--mode', 'fixture'])], { cwd: root, stdio: ['ignore', 'ignore', 'inherit'], env: { ...process.env, NODE_ENV: 'production' } });
-
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.woff': 'font/woff', '.webmanifest': 'application/manifest+json' };
-const server = createServer((req, res) => {
-  const p = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/^\/sub\//, '/');
-  try { const file = p === '/' ? '/index.html' : p, body = readFileSync(join(root, 'dist-e2e', file)); res.writeHead(200, { 'content-type': TYPES[extname(file)] ?? 'application/octet-stream' }).end(body); } catch { res.writeHead(404).end(); }
-}).listen(0);
-const base = `http://localhost:${server.address().port}/sub/`;
-const SIZES = [['phone', 390, 844], ['ipad', 820, 1180], ['ipad-land', 1180, 820], ['laptop', 1440, 900]];
+const shots = option('--shots'), real = flag('--content') || !!shots;
+const { server, base } = serve(real ? null : 'fixture');
 const KEY = 'life-in-the-uk:state';
-const browser = await chromium.launch();
+const browser = await launch();
 let checks = 0;
 
 for (const [size, width, height] of SIZES) {
@@ -34,10 +19,7 @@ for (const [size, width, height] of SIZES) {
   page.on('request', r => { if (!/^(http:\/\/localhost|blob:|data:)/.test(r.url())) problems.push(`outside request ${r.url()}`); });
   process.once('uncaughtExceptionMonitor', () => console.error(`failed at ${size}, ${page.url()}`, problems));
   const fits = async name => {
-    const over = await page.evaluate(() => [...document.querySelectorAll('html, .session-body, .panel, dialog')].filter(e => e.scrollWidth > e.clientWidth + 1).map(e => `${e.className || e.tagName} ${e.scrollWidth}>${e.clientWidth}`));
-    assert.deepEqual(over, [], `${size} ${name} overflows`);
-    const small = await page.evaluate(() => [...document.querySelectorAll('button, a.btn, .nav a, .rows a, select, label.option, .iconbtn')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 43.5 || (r.width < 43.5 && !e.matches('.band'))); }).map(e => `${e.className}:${e.textContent.slice(0, 20)}`));
-    assert.deepEqual(small, [], `${size} ${name} has small targets`);
+    assert.deepEqual(await layoutFaults(page), [], `${size} ${name}`);
     assert.deepEqual(problems, [], `${size} ${name} logged problems`);
     checks++;
   };
@@ -128,7 +110,13 @@ for (const [size, width, height] of SIZES) {
   }, KEY);
   await page.reload();
   const topic = await page.evaluate(() => location.hash) && (real ? 'early-britain' : 'three-a');
-  for (const [route, name, themes] of [['today', 'today', ['light', 'dark']], ['learn', 'learn', ['light', 'dark']], [`topic/${topic}`, 'topic'], ['practise', 'practise', ['light', 'dark']], ['explore/map', 'explore-map', ['light', 'dark']], ['explore/timeline', 'explore-timeline', ['light', 'dark']], ['explore/facts', 'explore-facts'], ['progress', 'progress', ['light', 'dark']], ['how', 'how'], ['nowhere', 'not-found']]) { await open(route); await page.waitForTimeout(150); await fits(name); await snap(name, themes); }
+  for (const [route, name, themes] of [['today', 'today', ['light', 'dark']], ['learn', 'learn', ['light', 'dark']], [`topic/${topic}`, 'topic'], ['practise', 'practise', ['light', 'dark']], ['explore/map', 'explore-map', ['light', 'dark']], ['explore/timeline', 'explore-timeline', ['light', 'dark']], ['explore/facts', 'explore-facts'], ['progress', 'progress', ['light', 'dark']], ['how', 'how'], ['test-day', 'test-day', ['light', 'dark']], ['nowhere', 'not-found']]) { await open(route); await page.waitForTimeout(150); await fits(name); await snap(name, themes); }
+  // Test day: outside links open safely, and Today brings the page forward in the last week.
+  await open('test-day'); for (const d of await page.locator('.testday summary').all()) await d.click(); await fits('test day opened'); await snap('test-day-open');
+  { const out = await page.locator('.testday a[href^="http"]').evaluateAll(as => as.map(a => [a.target, a.rel, new URL(a.href).hostname])); assert.equal(out.length, 7); for (const [target, rel, host] of out) { assert.equal(target, '_blank'); assert.equal(rel, 'noopener noreferrer'); assert.ok(['www.gov.uk', 'www.lituktestbooking.co.uk', 'www.officiallifeintheuk.co.uk'].includes(host)); } }
+  await open('today'); assert.equal(await page.locator('.dayahead').count(), 0);
+  await page.evaluate(k => { const s = JSON.parse(localStorage.getItem(k)), d = new Date(); d.setDate(d.getDate() + 3); s.settings.testDate = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; localStorage.setItem(k, JSON.stringify(s)); }, KEY);
+  await page.reload(); await page.getByText('Your test is in 3 days').waitFor(); await fits('today, test near'); await snap('today-near', ['light', 'dark']); await page.locator('.dayahead').click(); await page.locator('.testday').waitFor();
   await open('explore/map'); await page.waitForTimeout(150); await page.getByRole('button', { name: 'Zoom in', exact: true }).click(); await fits('map zoomed'); await page.getByRole('button', { name: 'Show the whole map' }).click();
   for (let i = 0; i < 8 && !(await page.locator('.panel:not(.idle)').count()); i++) { // clusters open up until a single place is reached
     await page.locator('.pin').evaluateAll(ps => { const m = document.querySelector('.map').getBoundingClientRect(), mid = p => { const r = p.getBoundingClientRect(); return Math.hypot(r.x - m.x - m.width / 2, r.y - m.y - m.height / 2); }; ps.sort((a, b) => mid(a) - mid(b))[0].click(); }); await page.waitForTimeout(60);
@@ -136,7 +124,7 @@ for (const [size, width, height] of SIZES) {
   await page.locator('.panel:not(.idle)').waitFor(); await fits('map panel'); await snap('explore-map-open');
   await open('explore/timeline'); await page.locator('.band').nth(5).click(); await page.locator('.era li button').first().click(); await fits('timeline open'); await snap('explore-timeline-open');
   await open('explore/facts'); await page.locator('input[type=search]').fill(real ? 'henry' : 'item b'); assert.ok(await page.locator('.facts li').count() > 0); await page.locator('.facts summary').first().click(); await fits('fact open');
-  await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); for (const r of ['today', 'learn', 'practise', 'explore/map', 'explore/timeline', 'progress', 'settings', 'review']) { await open(r); await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); await fits(`${r} in larger text`); }
+  await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); for (const r of ['today', 'learn', 'practise', 'explore/map', 'explore/timeline', 'progress', 'settings', 'review', 'test-day']) { await open(r); await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); await fits(`${r} in larger text`); }
 
   if (size === 'phone') { // offline after one visit
     await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForTimeout(300); await context.setOffline(true); await page.reload(); await page.locator('.hero, .title').first().waitFor(); await context.setOffline(false); checks++;

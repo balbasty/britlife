@@ -23,7 +23,7 @@ describe('reading a state', () => {
     ['bad answers', s => { s.mocks[0].items[0].a = [0, 0]; }], ['endless test', s => { s.active.deadline = 1e14; }], ['cursor out of range', s => { s.active.cur = 5; }], ['bad order', s => { s.active.items[0].order = [0, 3]; }],
     ['bad date', s => { s.settings.testDate = '2026-99-99'; }], ['bad theme', s => { s.settings.theme = 'x"onload'; }], ['too many tests', s => { s.mocks = Array(201).fill(s.mocks[0]); }], ['missing part', s => { delete s.days; }], ['array for object', s => { s.facts = []; }], ['no version', s => { delete s.v; }],
   ])('rejects %s', (_, spoil) => { const s = copy(); spoil(s); expect(() => parseState(s)).toThrow(StateError); });
-  it('recognises newer versions', () => expect(() => parseState({ ...copy(), v: 2 })).toThrow(NewerVersionError));
+  it('recognises newer versions', () => expect(() => parseState({ ...copy(), v: 3 })).toThrow(NewerVersionError));
   it('counts days by the calendar', () => expect(daysUntil('2026-04-01', new Date(2026, 2, 28, 23, 30).getTime())).toBe(4));
 });
 
@@ -36,7 +36,7 @@ describe('merging', () => {
     expect(Object.keys(m.facts)).toHaveLength(2);
     expect(m.questions['a.q1']!.n).toBe(5);
     expect(m.mocks.map(x => x.id)).toEqual(['m9', 'm1']);
-    expect(m.settings.goal).toBe(20);
+    expect(m.settings.goal).toBe(40); // a tie, settled the same way on both sides
     expect(m.active).toEqual(a.active);
     expect(mergeStates(m, b)).toEqual(m);
     expect(mergeStates(a, a)).toEqual(a);

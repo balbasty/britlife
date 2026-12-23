@@ -15,8 +15,9 @@ npm run build      # production build in dist/
 npm run preview    # serve that build
 ```
 
-Checks: `npm run validate` (content), `npm run typecheck`, `npm test`, and `npm run test:e2e` (browser tests at phone,
-tablet and laptop sizes; needs Playwright: `npm i --no-save playwright && npx playwright install chromium`).
+Checks: `npm run validate` (content), `npm run typecheck`, `npm test`, and two sets of browser tests at phone, tablet and
+laptop sizes: `npm run test:e2e` and `npm run test:e2e:sync` (against a stand-in for Google). The browser tests need
+Playwright: `npm i --no-save playwright && npx playwright install chromium`.
 
 ## Publish it
 
@@ -27,10 +28,17 @@ Other branches and pull requests are checked but not deployed. Paths are relativ
 
 ## Your data
 
-Progress is kept in the browser's local storage and sent nowhere: no account, cookies, analytics or third-party
-requests. **Settings → Keep a copy** saves a file, optionally encrypted with a passphrase (AES-256-GCM, key from
-PBKDF2-SHA256 with 600,000 iterations). The passphrase is never stored, so a lost one cannot be recovered. Loading a
-copy can replace or combine with what is on the device.
+Progress is kept in the browser's local storage. There are no cookies, analytics or third-party requests, and nothing is
+sent anywhere unless you turn on sync. Other pages on the same `github.io` address share that storage, so any of them could
+read it.
+
+**Settings → Keep a copy** saves a file, optionally encrypted with a passphrase (AES-256-GCM, key from PBKDF2-SHA256 with
+600,000 iterations). The passphrase is never stored, so a lost one cannot be recovered. Loading a copy can replace or
+combine with what is on the device.
+
+**Settings → Sync between devices** (optional) keeps a copy in a hidden folder of your own Google Drive, which is all the
+app can reach there. The sign-in is held in memory for about an hour and never saved. Google can read the copy unless you
+lock it with a passphrase. [docs/GOOGLE_SYNC.md](docs/GOOGLE_SYNC.md) covers the set-up, how it works and its limits.
 
 ## Content
 

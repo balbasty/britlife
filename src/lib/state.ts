@@ -17,7 +17,9 @@ export interface Settings {
   theme: 'system' | 'light' | 'dark'; text: 'normal' | 'large' | 'larger'; motion: 'system' | 'reduced'; shuffle: boolean;
 }
 export interface State {
-  v: 1; createdAt: number; updatedAt: number; backupAt: number | null;
+  v: 2; createdAt: number; updatedAt: number; backupAt: number | null;
+  resetAt: number; // when progress was last erased on purpose, 0 for never
+  prefsAt: number; // when the study settings last changed
   facts: Record<string, FactState>;
   questions: Record<string, QuestionState>;
   /** Answers given to facts the app had not taught or scheduled yet: an estimate of prior knowledge. */
@@ -28,13 +30,14 @@ export interface State {
   settings: Settings;
 }
 
-export const VERSION = 1;
+export const VERSION = 2;
 export const MAX_FILE = 4 * 1024 * 1024;
 const MAX_MOCKS = 200;
+const MARK_MAX = Date.UTC(2100, 0, 1);
 
 export const defaultSettings = (): Settings => ({ testDate: null, goal: 20, session: 10, theme: 'system', text: 'normal', motion: 'system', shuffle: true });
 export function newState(now = Date.now()): State {
-  return { v: 1, createdAt: now, updatedAt: now, backupAt: null, facts: {}, questions: {}, fresh: { n: 0, right: 0 }, days: {}, mocks: [], active: null, settings: defaultSettings() };
+  return { v: 2, createdAt: now, updatedAt: now, backupAt: null, resetAt: 0, prefsAt: 0, facts: {}, questions: {}, fresh: { n: 0, right: 0 }, days: {}, mocks: [], active: null, settings: defaultSettings() };
 }
 
 export class StateError extends Error {}
@@ -102,7 +105,10 @@ function readActive(x: unknown): ActiveMock | null {
 }
 
 // Add a step here when VERSION goes up: each turns version n into n + 1.
-const migrations: Record<number, (old: Obj) => Obj> = {};
+const migrations: Record<number, (old: Obj) => Obj> = {
+  // Settings chosen before changes were dated should still win over untouched defaults on another device.
+  1: old => ({ ...old, v: 2, resetAt: 0, prefsAt: STUDY.some(k => (old.settings as Obj | undefined)?.[k] !== defaultSettings()[k]) ? 1 : 0 }),
+};
 
 /** Rebuilds a state from untrusted data, field by field. Throws StateError on anything out of place; unknown fields are dropped. */
 export function parseState(input: unknown): State {
@@ -118,8 +124,9 @@ export function parseState(input: unknown): State {
     return { id: str(m.id, p, /^[a-z0-9-]{1,64}$/i), at: time(m.at, p), secs: num(m.secs, p, 0, 3 * 3600), score: int(m.score, p, 0, items.length), items };
   });
   return {
-    v: 1, createdAt: time(o.createdAt, 'createdAt'), updatedAt: time(o.updatedAt, 'updatedAt'),
+    v: 2, createdAt: time(o.createdAt, 'createdAt'), updatedAt: time(o.updatedAt, 'updatedAt'),
     backupAt: o.backupAt === null ? null : time(o.backupAt, 'backupAt'),
+    resetAt: num(o.resetAt, 'resetAt', 0, MARK_MAX), prefsAt: num(o.prefsAt, 'prefsAt', 0, MARK_MAX),
     facts: record(o.facts, 'facts', ID, 5000, readFact),
     questions: record(o.questions, 'questions', ID, 10000, (v, p) => {
       const q = obj(v, p), total = int(q.n, p, 0, 1e6);
@@ -134,34 +141,92 @@ export function parseState(input: unknown): State {
   };
 }
 
+type Rank = readonly (number | string)[];
+/** Picks the higher-ranked value. Ranks cover every field, so a tie means the two are equal and the order asked in never matters. */
+function higher<T>(a: T, b: T, rank: (x: T) => Rank): T {
+  const p = rank(a), q = rank(b);
+  for (let i = 0; i < p.length; i++) if (p[i] !== q[i]) return p[i]! > q[i]! ? a : b;
+  return a;
+}
+function join<T>(a: Record<string, T>, b: Record<string, T>, both: (x: T, y: T) => T): Record<string, T> {
+  const out = { ...a };
+  for (const [k, v] of Object.entries(b)) out[k] = Object.hasOwn(a, k) ? both(a[k]!, v) : v;
+  return out;
+}
+export function joinMocks(a: Mock[], b: Mock[], max = MAX_MOCKS): Mock[] {
+  const rank = (m: Mock) => [m.at, m.id, m.score, m.secs, JSON.stringify(m.items)], all = new Map<string, Mock>();
+  for (const m of [...a, ...b]) all.set(m.id, all.has(m.id) ? higher(all.get(m.id)!, m, rank) : m);
+  return [...all.values()].sort((x, y) => x.at - y.at || (x.id < y.id ? -1 : 1)).slice(-max);
+}
+const STUDY = ['testDate', 'goal', 'session', 'shuffle'] as const;
+const study = (s: Settings) => ({ testDate: s.testDate, goal: s.goal, session: s.session, shuffle: s.shuffle });
+
 /**
- * Combines two histories. Per item the one touched last wins; counters take the larger value (never the sum), so
- * merging the same file twice changes nothing. Settings and an unfinished mock stay as they are on this device.
+ * Combines two copies. Every part takes a maximum or a union, never a sum, so the result is the same in whatever order
+ * and however often copies meet: that is what lets devices sync through a plain file without locks.
+ *
+ * - `resetAt` marks when progress was last erased. A copy from before the latest erasure contributes no history at all.
+ * - A fact, or a question's counters, comes whole from whichever copy has the later activity.
+ * - Look, an unfinished test and the backup date belong to a device and stay as they are in `mine`.
  */
 export function mergeStates(mine: State, theirs: State): State {
-  const keys = <T>(a: Record<string, T>, b: Record<string, T>) => [...new Set([...Object.keys(a), ...Object.keys(b)])];
-  const facts: State['facts'] = {};
-  for (const k of keys(mine.facts, theirs.facts)) {
-    const a = mine.facts[k] ?? {}, b = theirs.facts[k] ?? {};
-    const newer = (b.m?.last ?? -1) > (a.m?.last ?? -1) ? b : a;
-    const learned = Math.min(a.learned ?? Infinity, b.learned ?? Infinity);
-    facts[k] = { ...newer, ...(Number.isFinite(learned) ? { learned } : {}) };
-  }
-  const questions: State['questions'] = {};
-  for (const k of keys(mine.questions, theirs.questions)) {
-    const a = mine.questions[k], b = theirs.questions[k];
-    questions[k] = !a ? b! : !b ? a : b.n > a.n || (b.n === a.n && b.last > a.last) ? b : a;
-  }
-  const days: State['days'] = {};
-  for (const k of keys(mine.days, theirs.days)) {
-    const a = mine.days[k], b = theirs.days[k];
-    days[k] = !a ? b! : !b ? a : b.n > a.n ? b : a;
-  }
-  const mocks = [...new Map([...theirs.mocks, ...mine.mocks].map(m => [m.id, m])).values()].sort((a, b) => a.at - b.at).slice(-MAX_MOCKS);
-  return {
-    ...mine, createdAt: Math.min(mine.createdAt, theirs.createdAt), updatedAt: Math.max(mine.updatedAt, theirs.updatedAt),
-    facts, questions, days, mocks, fresh: theirs.fresh.n > mine.fresh.n ? theirs.fresh : mine.fresh, active: mine.active,
+  const prefs = higher(mine, theirs, x => [x.prefsAt, x.settings.testDate ?? '', x.settings.goal, x.settings.session, +x.settings.shuffle]);
+  const shared = {
+    createdAt: Math.min(mine.createdAt, theirs.createdAt), updatedAt: Math.max(mine.updatedAt, theirs.updatedAt),
+    resetAt: Math.max(mine.resetAt, theirs.resetAt), prefsAt: prefs.prefsAt, settings: { ...mine.settings, ...study(prefs.settings) },
   };
+  if (mine.resetAt !== theirs.resetAt) {
+    const { facts, questions, fresh, days, mocks } = mine.resetAt > theirs.resetAt ? mine : theirs;
+    const active = mine.active && mine.active.startedAt > shared.resetAt ? mine.active : null;
+    return { ...mine, ...shared, facts, questions, fresh, days, mocks, active };
+  }
+  return {
+    ...mine, ...shared,
+    facts: join(mine.facts, theirs.facts, (a, b) => {
+      const last = higher(a, b, ({ m, lastQ = '' }) => (m ? [m.last, m.reps, m.lapses, m.due, m.s, m.d, m.st, lastQ] : [-1, 0, 0, 0, 0, 0, 0, lastQ]));
+      const learned = Math.min(a.learned ?? Infinity, b.learned ?? Infinity);
+      const { learned: _, ...rest } = last;
+      return Number.isFinite(learned) ? { ...rest, learned } : rest;
+    }),
+    questions: join(mine.questions, theirs.questions, (a, b) => higher(a, b, q => [q.n, q.last, q.right])),
+    days: join(mine.days, theirs.days, (a, b) => ({ n: Math.max(a.n, b.n), right: Math.max(a.right, b.right), learned: Math.max(a.learned, b.learned) })),
+    fresh: higher(mine.fresh, theirs.fresh, f => [f.n, f.right]),
+    mocks: joinMocks(mine.mocks, theirs.mocks),
+  };
+}
+/** Merges untrusted data and checks the result still fits the limits, so a bad copy can never leave an unreadable state behind. */
+export const mergeChecked = (mine: State, theirs: State): State => parseState(mergeStates(mine, theirs));
+
+const later = (t: number) => Math.min(Math.max(Date.now(), t + 1), MARK_MAX); // a slow clock must not make a new mark look older
+export const erase = (s: State): State => ({ ...newState(), settings: s.settings, prefsAt: s.prefsAt, resetAt: later(s.resetAt) });
+export const isEmpty = (s: State) => !Object.keys(s.facts).length && !s.mocks.length;
+/**
+ * Loads a file in place of what is here. On a device with progress this counts as erasing first, so old progress cannot
+ * return by sync. The file's own marks stay out of it: they may come from another history, or a wrong clock.
+ */
+export function replaceWith(mine: State, file: State): State {
+  return { ...file, resetAt: isEmpty(mine) ? mine.resetAt : later(mine.resetAt), prefsAt: later(mine.prefsAt) };
+}
+/** Joins two separate histories. An erasure in one says nothing about the other, so neither side is left out. Keeps the mark in `mine`. */
+export const combineWith = (mine: State, other: State): State => mergeChecked(mine, { ...other, resetAt: mine.resetAt });
+
+const DAY_MS = 86400e3;
+/** True when a mark could not have been made yet. A day's grace covers time zones set as clock changes and small drift. */
+export const fromFuture = (s: State, now = Date.now()) => Math.max(s.resetAt, s.prefsAt) > now + DAY_MS;
+/** Brings this device's own marks back from a clock that once ran ahead. */
+export function settleMarks(s: State, now = Date.now()): State {
+  const fix = (t: number) => (t > now + DAY_MS ? now : t);
+  return fromFuture(s, now) ? { ...s, resetAt: fix(s.resetAt), prefsAt: fix(s.prefsAt) } : s;
+}
+export function changeSettings(s: State, change: Partial<Settings>): State {
+  return { ...s, settings: { ...s.settings, ...change }, prefsAt: STUDY.some(k => k in change) ? later(s.prefsAt) : s.prefsAt };
+}
+/** What may leave the device: no unfinished test, look or backup date. */
+export const toShared = (s: State): State => ({ ...s, active: null, backupAt: null, settings: { ...defaultSettings(), ...study(s.settings) } });
+/** True when two copies hold the same shared content, whatever order it was written in. */
+export function sameShared(a: State, b: State): boolean {
+  const text = (s: State) => JSON.stringify({ ...toShared(s), updatedAt: 0 }, (_, v) => (v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort(([x], [y]) => (x < y ? -1 : 1))) : v));
+  return text(a) === text(b);
 }
 
 export const addMock = (mocks: Mock[], m: Mock) => [...mocks, m].slice(-MAX_MOCKS);

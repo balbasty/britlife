@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { content } from '../app-content';
 import { applyAnswer, isRight, makeItem, type Confidence, type Item, type Source } from '../lib/learning';
 import { store } from '../lib/store';
+import { nudge } from '../lib/sync';
 import type { Fact } from '../lib/types';
 import { Emoji, Icon, Rich, calm, useKeys } from './bits';
 import { Hook, Note, Visuals, factHue } from './FactView';
@@ -57,7 +58,7 @@ export function Quiz({ title, items, source, confidence, exit, onDone }: { title
   const advance = () => {
     const rest = queue.slice(1);
     if (!correct) rest.splice(Math.min(3, rest.length), 0, makeItem(content, store.state, item.factId, q.id));
-    if (!rest.length) return onDone([...results.current].map(([factId, first]) => ({ factId, first })));
+    if (!rest.length) { nudge(); return onDone([...results.current].map(([factId, first]) => ({ factId, first }))); }
     setQueue(rest); setStep(n => n + 1); setChosen([]); setSure(null); setRevealed(false);
   };
   // Pointer taps on Guess/Sure hand focus to Check, so Enter then submits instead of un-tapping.

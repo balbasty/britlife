@@ -5,7 +5,7 @@ import { Icon, type IconName } from './bits';
 export const NAV: { path: string; name: string; icon: IconName; also?: string[]; extra?: boolean }[] = [
   { path: 'today', name: 'Today', icon: 'today' }, { path: 'learn', name: 'Learn', icon: 'learn', also: ['topic'] }, { path: 'practise', name: 'Practise', icon: 'practise', also: ['mix-ups'] },
   { path: 'explore', name: 'Explore', icon: 'explore' }, { path: 'progress', name: 'Progress', icon: 'progress', also: ['result'] },
-  { path: 'mock', name: 'Practice test', icon: 'mock', extra: true }, { path: 'settings', name: 'Settings', icon: 'settings', also: ['how'], extra: true },
+  { path: 'mock', name: 'Practice test', icon: 'mock', also: ['test-day'], extra: true }, { path: 'settings', name: 'Settings', icon: 'settings', also: ['how'], extra: true },
 ];
 
 /** Navigation around an ordinary page: tabs at the bottom on phones, a rail on tablets, a labelled sidebar on laptops. */

@@ -1,7 +1,9 @@
 import { useState } from 'preact/hooks';
 import { exportState, openFile, type Opened } from '../lib/backup';
-import { MAX_FILE, StateError, dayKey, mergeStates, newState, summarise, type Settings as Prefs, type State } from '../lib/state';
+import { MAX_FILE, StateError, changeSettings, combineWith, dayKey, erase, replaceWith, summarise, type Settings as Prefs, type State } from '../lib/state';
 import { store, useStore } from '../lib/store';
+import { available, deleteCopy, nudge, useSync } from '../lib/sync';
+import { SyncSection } from './Sync';
 import { Dialog, Icon, Title, plural } from '../ui/bits';
 
 const date = (t: number) => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -11,7 +13,7 @@ function Pick<T extends string | number>({ label, value, options, onChange }: { 
 
 export function Settings() {
   const s = useStore(), p = s.settings;
-  const set = (change: Partial<Prefs>) => store.update(x => ({ ...x, settings: { ...x.settings, ...change } }));
+  const set = (change: Partial<Prefs>) => store.update(x => changeSettings(x, change));
   return (
     <div class="settings">
       <Title>Settings</Title>
@@ -19,6 +21,7 @@ export function Settings() {
         <div>
           <section><h2>Studying</h2>
             <label class="setting"><span>Test date</span><input type="date" value={p.testDate ?? ''} min={dayKey()} onChange={e => { const v = e.currentTarget.value; set({ testDate: /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : null }); }} /></label>
+            <p class="undersetting"><a class="textlink" href="#/test-day">{p.testDate ? 'What to expect on the day' : 'Where to book, and what to expect'}</a></p>
             <Pick label="Questions a day" value={p.goal} options={[[10, '10'], [20, '20'], [40, '40']]} onChange={goal => set({ goal })} />
             <Pick label="Session length" value={p.session} options={[[5, '5'], [10, '10'], [20, '20']]} onChange={session => set({ session })} />
             <Pick label="Order of answers" value={p.shuffle ? 1 : 0} options={[[1, 'Shuffled'], [0, 'Fixed']]} onChange={v => set({ shuffle: v === 1 })} />
@@ -38,7 +41,7 @@ export function Settings() {
 
 function Data({ s }: { s: State }) {
   const [pass, setPass] = useState(''), [lock, setLock] = useState(false), [busy, setBusy] = useState(false), [msg, setMsg] = useState<{ bad?: boolean; text: string } | null>(null);
-  const [opened, setOpened] = useState<Opened | null>(null), [found, setFound] = useState<State | null>(null), [ask, setAsk] = useState(false), [key, setKey] = useState('');
+  const [opened, setOpened] = useState<Opened | null>(null), [found, setFound] = useState<State | null>(null), [ask, setAsk] = useState(false), [key, setKey] = useState(''), sync = useSync(), [alsoDrive, setAlsoDrive] = useState(false);
   const mine = summarise(s), empty = !mine.facts && !mine.mocks;
   const save = async () => {
     if (lock && pass.length < 10) return setMsg({ bad: true, text: 'Use at least 10 characters. A few unrelated words work well.' });
@@ -74,14 +77,16 @@ function Data({ s }: { s: State }) {
   };
   const load = (merge: boolean) => {
     const f = found!;
-    store.update(x => (merge ? mergeStates(x, f) : f));
+    try { store.update(x => (merge ? combineWith(x, f) : replaceWith(x, f))); } catch (e) { return fail(e); }
+    nudge();
     setFound(null); setOpened(null); setMsg({ text: merge ? 'The two histories are now combined.' : 'Your progress has been replaced with the copy.' });
   };
   const got = found && summarise(found);
   return (
     <div class="data">
+      <SyncSection />
       <section><h2>Keep a copy of your progress</h2>
-        <p>Your progress is stored only in this browser. It is never sent anywhere. Clearing browser data erases it, so save a copy now and then, or use one to move to another device.</p>
+        <p>{sync.connected ? 'Your progress is stored in this browser and in your Google Drive. A file of your own is a spare in case something goes wrong with either.' : `Your progress is stored only in this browser${available ? ' unless you turn on sync' : ' and is never sent anywhere'}. Clearing browser data erases it, so save a copy now and then, or use one to move to another device.`}</p>
         <p class="soft">{s.backupAt ? `Last copy: ${date(s.backupAt)}.` : 'No copy saved yet.'}</p>
         <label class="check"><input type="checkbox" checked={lock} onChange={e => setLock(e.currentTarget.checked)} /> <span>Lock the file with a passphrase</span></label>
         {lock && <form onSubmit={e => { e.preventDefault(); void save(); }}><label class="field"><span>Passphrase</span><input type="password" autocomplete="new-password" value={pass} onInput={e => setPass(e.currentTarget.value)} /></label><p class="soft">Write it down somewhere safe. It is not stored, so a file with a lost passphrase cannot be opened by anyone.</p></form>}
@@ -91,13 +96,15 @@ function Data({ s }: { s: State }) {
         <label class="btn filebtn"><input type="file" accept=".json,application/json" onChange={e => void choose(e.currentTarget)} /> Choose a file</label>
         {opened?.locked && !found && <form onSubmit={e => { e.preventDefault(); void unlock(); }}><label class="field"><span>Passphrase for this file</span><input type="password" autocomplete="off" value={key} onInput={e => setKey(e.currentTarget.value)} /></label><button type="submit" class="btn main" disabled={busy || !key}>{busy ? 'Opening…' : 'Open'}</button></form>}
         {found && got && <div class="preview"><h3>In this file</h3><ul class="bullets"><li>{plural(got.facts, 'fact')} in review</li><li>{plural(got.answers, 'answer')} given</li><li>{plural(got.mocks, 'practice test')}</li><li>Last used {date(got.updatedAt)}</li></ul>
-          {!empty && <p>On this device you have {plural(mine.facts, 'fact')} and {plural(mine.mocks, 'practice test')}. Combining keeps the most recent record of each. Replacing discards what is here.</p>}
+          {!empty && <p>On this device you have {plural(mine.facts, 'fact')} and {plural(mine.mocks, 'practice test')}. Combining keeps the most recent record of each. Replacing discards what is here{sync.connected && ', and on your other devices when they sync'}.</p>}
           <p class="btnrow"><button type="button" class="btn" onClick={() => load(false)}>{empty ? 'Load it' : 'Replace mine'}</button>{!empty && <button type="button" class="btn main" onClick={() => load(true)}>Combine</button>}</p></div>}
         <p class={`msg ${msg?.bad ? 'bad' : ''}`} role="status">{msg && <><Icon name={msg.bad ? 'info' : 'tick'} size={20} /> {msg.text}</>}</p>
       </section>
-      <section><h2>Start over</h2><button type="button" class="btn" onClick={() => setAsk(true)}>Erase my progress</button></section>
-      {ask && <Dialog title="Erase everything on this device?" onClose={() => setAsk(false)}><p>This removes {plural(mine.facts, 'fact')} in review and {plural(mine.mocks, 'practice test')}. It cannot be undone unless you have saved a copy. Your settings stay.</p>
-        <p class="btnrow"><button type="button" class="btn main" onClick={() => setAsk(false)}>Keep it</button><button type="button" class="btn danger" onClick={() => { store.update(x => ({ ...newState(), settings: x.settings })); setAsk(false); setMsg({ text: 'Erased.' }); }}>Erase</button></p></Dialog>}
+      <section><h2>Start over</h2><button type="button" class="btn" onClick={() => { setAlsoDrive(false); setAsk(true); }}>Erase my progress</button></section>
+      {ask && <Dialog title="Erase your progress?" onClose={() => setAsk(false)}><p>This removes {plural(mine.facts, 'fact')} in review and {plural(mine.mocks, 'practice test')}. It cannot be undone unless you have saved a copy. Your settings stay.</p>
+        {sync.connected && <>{sync.lastAt && <p>It stays erased: the next sync clears the copy in Drive, and each of your other devices when it syncs, including anything studied there in the meantime.</p>}
+          <label class="check"><input type="checkbox" checked={alsoDrive} onChange={e => setAlsoDrive(e.currentTarget.checked)} /> <span>Also delete the copy in Google Drive now and stop syncing</span></label></>}
+        <p class="btnrow"><button type="button" class="btn main" onClick={() => setAsk(false)}>Keep it</button><button type="button" class="btn danger" onClick={() => { store.update(erase); setAsk(false); setMsg({ text: 'Erased.' }); if (alsoDrive) void deleteCopy(); else nudge(); }}>Erase</button></p></Dialog>}
     </div>
   );
 }

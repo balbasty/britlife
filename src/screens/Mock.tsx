@@ -22,6 +22,7 @@ export function MockPage() {
       <ul class="bullets"><li>Skip, flag and come back to questions as you like.</li><li>Answers are marked at the end, not as you go.</li><li>Where two answers are asked for, both must be right.</li><li>The clock keeps running if you close the page. Your answers are kept.</li></ul>
       <p class="btnrow"><button type="button" class="btn main" onClick={() => store.update(x => (x.active ? x : startMock(content, x)))}>Start the test</button></p>
       <p class="soft">Whatever you miss goes into your review plan.</p>
+      <p><a class="textlink" href="#/test-day">The real test day, and booking it</a></p>
       {s.mocks.length > 0 && <><h2>Earlier tests</h2><MockList s={s} /></>}
     </div>
   );

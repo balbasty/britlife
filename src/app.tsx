@@ -3,6 +3,7 @@ import { content } from './app-content';
 import { finishMock } from './lib/mock';
 import { replace, useRoute } from './lib/router';
 import { store, useStore } from './lib/store';
+import { nudge } from './lib/sync';
 import { Frame, NAV } from './ui/Frame';
 import { Explore } from './screens/Explore';
 import { How } from './screens/How';
@@ -15,9 +16,10 @@ import { Practise } from './screens/Practise';
 import { Progress } from './screens/Progress';
 import { PracticeQuiz, Review, missedQuiz, themeQuiz } from './screens/Review';
 import { Settings } from './screens/Settings';
+import { TestDay } from './screens/TestDay';
 import { Today } from './screens/Today';
 
-const TITLES: Record<string, string> = { lesson: 'Lesson', review: 'Review', quiz: 'Quiz', 'map-quiz': 'Map quiz', 'timeline-quiz': 'Timeline quiz', missed: 'What you missed', how: 'How this works', result: 'Result', topic: 'Topic', 'mix-ups': 'Mix-ups' };
+const TITLES: Record<string, string> = { lesson: 'Lesson', review: 'Review', quiz: 'Quiz', 'map-quiz': 'Map quiz', 'timeline-quiz': 'Timeline quiz', missed: 'What you missed', how: 'How this works', 'test-day': 'Your test day', result: 'Result', topic: 'Topic', 'mix-ups': 'Mix-ups' };
 
 const dark = matchMedia('(prefers-color-scheme: dark)'), still = matchMedia('(prefers-reduced-motion: reduce)');
 function applyLook() {
@@ -37,6 +39,7 @@ export function App() {
   useEffect(() => { // finished here, timed out, or handed in from another tab
     const was = running.current;
     running.current = s.active?.id;
+    if (was && !s.active) nudge();
     if (was && !s.active && page === 'mock' && s.mocks.some(m => m.id === was)) replace(`result/${was}`);
   }, [s.active?.id]);
   useEffect(() => { // hands the test in at the deadline on whichever screen is open, or on return if it passed meanwhile
@@ -63,7 +66,7 @@ export function App() {
     case 'mock': if (s.active) return <MockPage />; break;
   }
   const inner = page === 'today' ? <Today /> : page === 'learn' ? <Learn /> : page === 'topic' ? <TopicPage id={a} /> : page === 'practise' ? <Practise /> : page === 'explore' ? <Explore tab={a} />
-    : page === 'mix-ups' ? <MixUps /> : page === 'mock' ? <MockPage /> : page === 'result' ? <Result id={a} /> : page === 'progress' ? <Progress /> : page === 'settings' ? <Settings /> : page === 'how' ? <How /> : <NotFound />;
+    : page === 'mix-ups' ? <MixUps /> : page === 'mock' ? <MockPage /> : page === 'result' ? <Result id={a} /> : page === 'progress' ? <Progress /> : page === 'settings' ? <Settings /> : page === 'how' ? <How /> : page === 'test-day' ? <TestDay /> : <NotFound />;
   return <Frame key={page === 'explore' ? page : key} page={page}>{inner}</Frame>;
 }
 const PracticeOr = ({ ids }: { ids: string[] }) => {

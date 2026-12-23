@@ -7,7 +7,7 @@ import type { Plugin } from 'vite';
 const path = (p: string) => fileURLToPath(new URL(p, import.meta.url));
 
 const CSP = [
-  "default-src 'none'", "script-src 'self'", "style-src 'self'", "img-src 'self'", "font-src 'self'", "connect-src 'self'",
+  "default-src 'none'", "script-src 'self'", "style-src 'self'", "img-src 'self'", "font-src 'self'", "connect-src 'self' https://www.googleapis.com https://oauth2.googleapis.com",
   "manifest-src 'self'", "worker-src 'self'", "base-uri 'none'", "form-action 'none'",
 ].join('; ');
 
@@ -30,10 +30,12 @@ function production(): Plugin {
   };
 }
 
+const testing = (mode: string) => mode === 'fixture' || mode === 'test';
+
 export default defineConfig(({ mode }) => ({
   base: './',
   plugins: [production()],
-  resolve: { alias: { '#content': path(mode === 'fixture' || mode === 'test' ? './test/fixture.ts' : './src/content-source.ts') } },
+  resolve: { alias: { '#content': path(testing(mode) ? './test/fixture.ts' : './src/content-source.ts'), '#config': path(testing(mode) || mode === 'stand-in' ? './test/config.ts' : './src/config.ts') } },
   build: { target: 'es2022', assetsInlineLimit: 0, modulePreload: { polyfill: false }, chunkSizeWarningLimit: 2000 },
   test: { include: ['test/**/*.test.ts'] },
 }));

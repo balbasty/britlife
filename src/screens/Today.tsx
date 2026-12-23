@@ -3,7 +3,9 @@ import { dueFacts, lessonDone, mastery, nextDue, nextLesson, weakest } from '../
 import { readiness, readinessLabel } from '../lib/readiness';
 import { dayKey, daysUntil, type State } from '../lib/state';
 import { useStore } from '../lib/store';
-import { Bar, Icon, Title, hue, plural } from '../ui/bits';
+import { useSync } from '../lib/sync';
+import { SyncLine } from './Sync';
+import { Bar, Emoji, Icon, Title, hue, plural } from '../ui/bits';
 import { Poster, type Scene } from '../ui/Poster';
 
 interface Step { scene: Scene; kicker: string; title: string; text: string; href: string; go: string; short: string }
@@ -31,11 +33,12 @@ export function plan(s: State, now = Date.now()): Step[] {
 }
 
 export function Today() {
-  const s = useStore(), [first, ...rest] = plan(s), today = s.days[dayKey()] ?? { n: 0, right: 0, learned: 0 };
+  const s = useStore(), sync = useSync(), [first, ...rest] = plan(s), today = s.days[dayKey()] ?? { n: 0, right: 0, learned: 0 };
   const ready = readiness(content, s), left = s.settings.testDate ? daysUntil(s.settings.testDate) : null;
   const isNew = !Object.keys(s.facts).length && !s.mocks.length;
   const lessons = content.topics.flatMap(t => t.lessons), done = lessons.filter(l => lessonDone(s, l.facts)).length;
-  const later = nextDue(content, s), backupDue = ready.answered >= 100 && (!s.backupAt || Date.now() - s.backupAt > 14 * 86400e3);
+  const later = nextDue(content, s), backupDue = !sync.connected && ready.answered >= 100 && (!s.backupAt || Date.now() - s.backupAt > 14 * 86400e3);
+  const near = left !== null && left >= 0 && left <= 7;
   if (!first) return <Title sub="No lessons could be loaded.">Today</Title>;
   return (
     <div class="today">
@@ -49,6 +52,7 @@ export function Today() {
           <span class="btn main">{first.go} <Icon name="next" size={20} /></span>
         </div>
       </a>
+      {near && <a class="dayahead ch2" href="#/test-day"><Emoji e="🪪" /><span class="grow"><b>{left === 0 ? 'Your test is today' : left === 1 ? 'Your test is tomorrow' : `Your test is in ${left} days`}</b><small>See how the day goes and what to bring</small></span><Icon name="next" /></a>}
       <div class="today-more">
         {rest.length > 0 && <nav aria-label="Other things to do"><h2 class="small">Or, if you prefer</h2>
           <ul class="links">{rest.slice(0, 2).map(r => <li key={r.href}><a href={r.href}>{r.short}<Icon name="next" size={20} /></a></li>)}</ul></nav>}
@@ -64,8 +68,10 @@ export function Today() {
           </div>
           <a class="fact-link" href="#/progress"><span>Chance of passing today</span><b>{!ready.enough ? 'Not enough data yet' : ready.pass < 0.15 ? 'Early days' : readinessLabel(ready.pass)}</b></a>
           <a class="fact-link" href="#/settings"><span>Your test</span><b>{left === null ? 'Add a date' : left > 0 ? `in ${plural(left, 'day')}` : left === 0 ? 'is today. Good luck!' : 'date has passed'}</b></a>
+          {!near && <a class="fact-link" href="#/test-day"><span>Test day</span><b>What to expect</b></a>}
         </section>
       </div>
+      <SyncLine />
       {!isNew && !dueFacts(content, s).length && later && <p class="soft">Nothing to review right now. The next facts come back {new Date(later).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })}.</p>}
       {backupDue && <p class="strip-note"><Icon name="info" size={20} /> <span>Your progress lives only in this browser. <a href="#/settings">Save a copy</a> when you have a moment.</span></p>}
     </div>
