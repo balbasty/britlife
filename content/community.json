@@ -1,0 +1,673 @@
+{
+ "topic": {
+  "id": "community",
+  "chapter": 5,
+  "order": 4,
+  "title": "Your role in the community",
+  "emoji": "🏡",
+  "summary": "Being a good neighbour, serving on a jury, helping schools and charities, and caring for the environment.",
+  "story": "You have just moved into a new street. Knock on the doors either side and say hello. Keep the garden tidy and put the bins out on the right day. Then widen the circle. A brown envelope may call you to a jury, picked at random from the voters' list. The school needs people to run a book stall, and governors to keep it on course. A hospital needs an hour of your time and some of your blood; a charity shop needs a pair of hands. Last, look after the planet the street sits on: recycle, shop nearby, and leave the car at home.",
+  "lessons": [
+   {
+    "title": "Neighbours and jury service",
+    "facts": [
+     "community.shared-values",
+     "community.good-neighbour",
+     "community.keep-tidy",
+     "community.jury-selection",
+     "community.jury-age"
+    ]
+   },
+   {
+    "title": "Helping schools",
+    "facts": [
+     "community.school-help",
+     "community.school-governors",
+     "community.governor-age",
+     "community.free-schools"
+    ]
+   },
+   {
+    "title": "Giving and volunteering",
+    "facts": [
+     "community.party-support",
+     "community.local-services",
+     "community.blood",
+     "community.organs",
+     "community.volunteering"
+    ]
+   },
+   {
+    "title": "Charities and young people",
+    "facts": [
+     "community.charities-people",
+     "community.charities-other",
+     "community.ncs"
+    ]
+   },
+   {
+    "title": "Caring for the environment",
+    "facts": [
+     "community.recycling",
+     "community.shop-local",
+     "community.walk-transport"
+    ]
+   }
+  ]
+ },
+ "facts": [
+  {
+   "id": "community.shared-values",
+   "title": "What good citizens do",
+   "text": "Shared values include behaving **responsibly**, **helping and protecting your family**, **respecting and preserving the environment**, treating everybody **equally**, and **working** to provide for yourself and your family.",
+   "hook": "Pack a bag for the new street: house key, family photo, recycling bin, work boots, and one smile that is the same size for everybody.",
+   "emoji": "🎒",
+   "importance": 2
+  },
+  {
+   "id": "community.good-neighbour",
+   "title": "Good neighbours",
+   "text": "When you move in, **introduce yourself** to your neighbours. Knowing them helps you to **settle into the community** and make friends. Respect their **privacy** and **limit your noise**.",
+   "hook": "A plate of biscuits, a doorbell and \"Hello, I've just moved in\": the cheapest burglar alarm and babysitter in the street.",
+   "emoji": "🍪",
+   "importance": 2
+  },
+  {
+   "id": "community.keep-tidy",
+   "title": "Gardens and bins",
+   "text": "Keep your **garden tidy**, and put **refuse bags and bins** out **only on collection days**.",
+   "hook": "Bins left out all week are breakfast for foxes. Picture an urban fox dragging a chicken bone down the pavement.",
+   "emoji": "🦊",
+   "importance": 2
+  },
+  {
+   "id": "community.jury-selection",
+   "title": "How juries are chosen",
+   "text": "Jurors are picked **at random** from the **electoral register**.",
+   "hook": "A giant lottery drum full of voters' names: a hand goes in, and out comes yours.",
+   "emoji": "🎰",
+   "importance": 3,
+   "contrast": "courts"
+  },
+  {
+   "id": "community.jury-age",
+   "title": "Who can serve on a jury",
+   "text": "According to the handbook, anyone on the electoral register aged **18 to 70** can be asked to serve. You **must** do it unless you are **not eligible** or have a **good reason**, such as ill health.",
+   "hook": "18 opens the envelope and 70 closes it. A football match on Tuesday is not a good reason.",
+   "emoji": "✉️",
+   "importance": 3,
+   "contrast": "ages",
+   "note": "For the test, answer 18 to 70. In England and Wales the real upper limit has been 75 since December 2016."
+  },
+  {
+   "id": "community.school-help",
+   "title": "Helping in schools",
+   "text": "Parents can help in **classrooms**, for example by listening to children read, or raise money at events run by **parent-teacher associations (PTAs)**.",
+   "hook": "A parent on a tiny chair, knees by the ears, while a five-year-old reads about a dragon. Outside, a cake stall.",
+   "emoji": "🧁",
+   "importance": 2
+  },
+  {
+   "id": "community.school-governors",
+   "title": "School governors",
+   "text": "**School governors** (**school boards** in **Scotland**) are people from the **local community**. They set the school's **direction**, make sure of **accountability**, and **monitor its performance**.",
+   "hook": "The head teacher rows the boat. The governors hold the map, read the speedometer and ask why it is leaking.",
+   "emoji": "🧭",
+   "importance": 3,
+   "note": "In Scotland, school boards have since been replaced by parent councils."
+  },
+  {
+   "id": "community.free-schools",
+   "title": "Free schools",
+   "text": "In **England** a **free school** can be started by **parents** or other **community groups**, who apply for permission to open one.",
+   "hook": "Free here means free to start one, not only free of charge: picture parents holding the key to a new front door.",
+   "emoji": "🏫",
+   "importance": 1
+  },
+  {
+   "id": "community.governor-age",
+   "title": "Age for governors",
+   "text": "You must be **18 or over** to become a **school governor**. There is **no upper age limit**.",
+   "hook": "You cannot be in charge of the school while still sitting in its classrooms. But a 90-year-old is welcome.",
+   "emoji": "🎓",
+   "importance": 2,
+   "contrast": "ages"
+  },
+  {
+   "id": "community.party-support",
+   "title": "Supporting a political party",
+   "text": "You can **join a political party** to support its views. At election time members **hand out leaflets** or **knock on doors** to ask for support, which is called **canvassing**.",
+   "hook": "A knock, a rosette and a leaflet. You never have to tell a canvasser how you will vote.",
+   "emoji": "🚪",
+   "importance": 2
+  },
+  {
+   "id": "community.local-services",
+   "title": "Helping local services",
+   "text": "You can help local services by being a **volunteer police officer** (**special constable**), a **lay representative** working with the police, or a **magistrate**.",
+   "hook": "A special constable is a plumber on Friday afternoon and a real police officer on Friday night.",
+   "emoji": "👮‍♀️",
+   "importance": 2
+  },
+  {
+   "id": "community.blood",
+   "title": "Giving blood",
+   "text": "**Donated blood** is used by hospitals for a wide range of illnesses and injuries. Giving blood takes about **an hour**.",
+   "hook": "One episode of a TV drama, a biscuit and a cup of tea: an hour of your day may give someone years.",
+   "emoji": "🩸",
+   "importance": 2
+  },
+  {
+   "id": "community.organs",
+   "title": "Donating organs",
+   "text": "You can record your wishes on the **organ donor register**, and should also **tell your family**. **Living** people can donate a **kidney**.",
+   "hook": "You have two kidneys and need one: a spare that can save a brother, or even a stranger.",
+   "emoji": "🫘",
+   "importance": 2,
+   "note": "The law has moved to an opt-out system: Wales in 2015, England in 2020, Scotland in 2021 and Northern Ireland in 2023. Most adults are now treated as willing unless they say no."
+  },
+  {
+   "id": "community.volunteering",
+   "title": "Volunteering",
+   "text": "**Volunteering** means working for a good cause **without payment**. It lets you **meet people**, **practise your English** and gain **work experience**.",
+   "hook": "No wage, but three things in your pocket at the end of the day: a friend, new words and a line on your CV.",
+   "emoji": "🙌",
+   "importance": 3
+  },
+  {
+   "id": "community.charities-people",
+   "title": "Charities that help people",
+   "text": "**NSPCC**: children. **Age UK**: older people. **Crisis** and **Shelter**: homeless people. **Samaritans** and the **British Red Cross** also support people in need.",
+   "hook": "A life in charities: the NSPCC for the child, Shelter for the roof, Age UK for the walking stick.",
+   "emoji": "❤️",
+   "importance": 2
+  },
+  {
+   "id": "community.charities-other",
+   "title": "Animals, places and health",
+   "text": "The **PDSA** helps **animals**, the **National Trust** looks after **places**, **Friends of the Earth** works for the **environment**, and medical charities include **Cancer Research UK**.",
+   "hook": "A poorly dog (PDSA), a stately home (National Trust), a green globe (Friends of the Earth): three collecting tins on one counter.",
+   "emoji": "🐕",
+   "importance": 2
+  },
+  {
+   "id": "community.ncs",
+   "title": "National Citizen Service",
+   "text": "The **National Citizen Service** was a programme for **16- and 17-year-olds** to learn **skills** and take part in a **community project**.",
+   "hook": "Between school exams and adulthood, a summer of tents, teamwork and painting the village hall.",
+   "emoji": "⛺",
+   "importance": 2,
+   "contrast": "ages",
+   "note": "The handbook describes it as running, but the programme ended in March 2025."
+  },
+  {
+   "id": "community.recycling",
+   "title": "Recycling",
+   "text": "**Recycle** as much waste as you can. It uses **less energy** and fewer raw materials than making things **from new**, and it puts less rubbish into **landfill**.",
+   "hook": "A drinks can goes in the bin, melts, and comes back as another can: a circle instead of a hole in the ground.",
+   "emoji": "♻️",
+   "importance": 2
+  },
+  {
+   "id": "community.shop-local",
+   "title": "Shop locally",
+   "text": "Buying products made **locally** helps **businesses and farmers** in your area. It also reduces your **carbon footprint**, because goods travel less far.",
+   "hook": "Two apples on a shelf: one came by tractor from the next village, the other has a longer flight history than you.",
+   "emoji": "🍎",
+   "importance": 2
+  },
+  {
+   "id": "community.walk-transport",
+   "title": "Walk or use public transport",
+   "text": "**Walking** and using **public transport** help to protect the environment, because they create **less pollution** than a **car**.",
+   "hook": "Fifty people on one bus, or fifty cars nose to tail down the high street, each with its own exhaust pipe.",
+   "emoji": "🚌",
+   "importance": 2
+  }
+ ],
+ "questions": [
+  {
+   "id": "community.q1",
+   "facts": [
+    "community.shared-values"
+   ],
+   "type": "multi",
+   "stem": "Which TWO describe the values expected of people in the UK community?",
+   "options": [
+    "Treating everyone equally",
+    "Voting for the governing party",
+    "Respecting and preserving the environment",
+    "Helping only people of your own faith"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "Respect for the environment and equal treatment are shared values. You may vote for whichever party you like."
+  },
+  {
+   "id": "community.q2",
+   "facts": [
+    "community.good-neighbour"
+   ],
+   "type": "single",
+   "stem": "What is a good way to start getting to know people when you move to a new home?",
+   "options": [
+    "Introducing yourself to your neighbours",
+    "Registering with the police",
+    "Writing to the local MP",
+    "Waiting for the council to introduce you"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Introducing yourself helps you to become part of the community. Nobody has to register with the police to meet the neighbours."
+  },
+  {
+   "id": "community.q3",
+   "facts": [
+    "community.keep-tidy"
+   ],
+   "type": "tf",
+   "stem": "You should leave your refuse bags in the street all week so that they are ready for collection.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Put them out only on the days when they are due to be collected."
+  },
+  {
+   "id": "community.q4",
+   "facts": [
+    "community.jury-selection"
+   ],
+   "type": "single",
+   "stem": "How are people selected for jury service?",
+   "options": [
+    "By applying to the police",
+    "At random from the electoral register",
+    "By the judge from a list of lawyers",
+    "By a vote among neighbours"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Names are drawn at random from the list of voters. No legal knowledge is needed."
+  },
+  {
+   "id": "community.q5",
+   "facts": [
+    "community.jury-selection"
+   ],
+   "type": "tf",
+   "stem": "People need legal training before they can be called for jury service.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Jurors are ordinary people chosen at random from the electoral register."
+  },
+  {
+   "id": "community.q6",
+   "facts": [
+    "community.jury-age"
+   ],
+   "type": "single",
+   "stem": "According to the official handbook, which age group can be asked to do jury service?",
+   "options": [
+    "25 to 80",
+    "16 to 60",
+    "18 to 70",
+    "21 to 65"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "The handbook gives 18 to 70. In practice the upper limit in England and Wales is now 75."
+  },
+  {
+   "id": "community.q7",
+   "facts": [
+    "community.jury-age"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Someone called for jury service may refuse simply because they are not interested.",
+    "Someone called for jury service must attend, unless they are not eligible or have a good reason."
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Jury service is a legal duty. Good reasons to be excused include ill health."
+  },
+  {
+   "id": "community.q8",
+   "facts": [
+    "community.school-help"
+   ],
+   "type": "tf",
+   "stem": "Parents can help their children's school by raising money through a parent-teacher association.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "PTAs organise events such as sales to buy extra equipment for the school."
+  },
+  {
+   "id": "community.q9",
+   "facts": [
+    "community.school-governors"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are roles of school governors?",
+   "options": [
+    "Setting the school's strategic direction",
+    "Monitoring the school's performance",
+    "Arresting pupils who miss school",
+    "Teaching lessons every day"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explain": "Governors guide the school and hold it to account. Daily teaching is the job of teachers."
+  },
+  {
+   "id": "community.q10",
+   "facts": [
+    "community.school-governors"
+   ],
+   "type": "single",
+   "stem": "In the official handbook, what is the Scottish equivalent of school governors?",
+   "options": [
+    "School councillors",
+    "School sheriffs",
+    "School juries",
+    "School boards"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "The handbook refers to school boards in Scotland, whose role is similar to that of governors elsewhere."
+  },
+  {
+   "id": "community.q11",
+   "facts": [
+    "community.governor-age"
+   ],
+   "type": "single",
+   "stem": "What is the minimum age to become a school governor?",
+   "options": [
+    "21",
+    "18",
+    "16",
+    "30"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "You must be 18 or over at the time of your appointment or election, and there is no upper limit."
+  },
+  {
+   "id": "community.q12",
+   "facts": [
+    "community.party-support"
+   ],
+   "type": "single",
+   "stem": "What is canvassing?",
+   "options": [
+    "Counting ballot papers after an election",
+    "Checking names at a polling station",
+    "Asking people to support a party or candidate",
+    "Painting posters for a school fair"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Party supporters canvass by knocking on doors before elections. You need not say how you will vote."
+  },
+  {
+   "id": "community.q13",
+   "facts": [
+    "community.local-services"
+   ],
+   "type": "single",
+   "stem": "What is a special constable?",
+   "options": [
+    "The head of a police force",
+    "A judge in a youth court",
+    "A bodyguard for the monarch",
+    "A volunteer police officer"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "Special constables serve as volunteers. The head of a force is the Chief Constable."
+  },
+  {
+   "id": "community.q14",
+   "facts": [
+    "community.blood"
+   ],
+   "type": "single",
+   "stem": "About how long does it take to give blood?",
+   "options": [
+    "One hour",
+    "Five minutes",
+    "A whole day",
+    "Four hours"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Donating takes about an hour, and hospitals use the blood for many illnesses and injuries."
+  },
+  {
+   "id": "community.q15",
+   "facts": [
+    "community.organs"
+   ],
+   "type": "tf",
+   "stem": "A living person in the UK can donate a kidney.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Most organs come from people who have died, but a living person can give a kidney."
+  },
+  {
+   "id": "community.q16",
+   "facts": [
+    "community.volunteering"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are benefits of volunteering?",
+   "options": [
+    "Paying less income tax",
+    "Earning a regular wage",
+    "Gaining work experience",
+    "Meeting new people"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explain": "Volunteers are unpaid, but they gain friends, language practice and experience."
+  },
+  {
+   "id": "community.q17",
+   "facts": [
+    "community.volunteering"
+   ],
+   "type": "single",
+   "stem": "What does volunteering mean?",
+   "options": [
+    "Working for a good cause without being paid",
+    "Doing extra hours for higher pay",
+    "Being chosen at random for a jury",
+    "Serving a sentence set by a court"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Volunteers choose to give their time for nothing. Jury service is compulsory."
+  },
+  {
+   "id": "community.q18",
+   "facts": [
+    "community.charities-people"
+   ],
+   "type": "multi",
+   "stem": "Which TWO charities work with homeless people?",
+   "options": [
+    "The National Trust",
+    "The PDSA",
+    "Shelter",
+    "Crisis"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explain": "Shelter and Crisis support homeless people. The PDSA treats animals and the National Trust cares for historic places."
+  },
+  {
+   "id": "community.q19",
+   "facts": [
+    "community.charities-people"
+   ],
+   "type": "single",
+   "stem": "Which group does the charity Age UK support?",
+   "options": [
+    "Young children",
+    "Injured athletes",
+    "Older people",
+    "Homeless pets"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Age UK works with older people. The NSPCC is the best-known charity for children."
+  },
+  {
+   "id": "community.q20",
+   "facts": [
+    "community.charities-other"
+   ],
+   "type": "single",
+   "stem": "What does the PDSA do?",
+   "options": [
+    "Runs lifeboats",
+    "Cares for sick animals",
+    "Preserves historic houses",
+    "Advises people in debt"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "The PDSA provides treatment for pets. Historic houses are looked after by the National Trust."
+  },
+  {
+   "id": "community.q21",
+   "facts": [
+    "community.ncs"
+   ],
+   "type": "single",
+   "stem": "At which age group was the National Citizen Service aimed?",
+   "options": [
+    "Over 65",
+    "5 to 10",
+    "18 to 30",
+    "16 and 17"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "It gave 16- and 17-year-olds the chance to build skills and take part in a community project."
+  },
+  {
+   "id": "community.q22",
+   "facts": [
+    "community.recycling"
+   ],
+   "type": "single",
+   "stem": "Why is recycling good for the environment?",
+   "options": [
+    "It replaces the need for electricity",
+    "It uses less energy than making products from new",
+    "It allows more rubbish to go to landfill",
+    "It makes products last for ever"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Recycling saves energy and raw materials, and it reduces the waste sent to landfill."
+  },
+  {
+   "id": "community.q23",
+   "facts": [
+    "community.shop-local"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are results of buying locally produced goods?",
+   "options": [
+    "It increases long-distance transport",
+    "It lets you avoid paying tax",
+    "It reduces your carbon footprint",
+    "It supports local farmers and businesses"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explain": "Local goods travel less, which cuts pollution, and the money helps the area."
+  },
+  {
+   "id": "community.q24",
+   "facts": [
+    "community.walk-transport"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Driving a car usually causes less pollution than taking the bus.",
+    "Taking the bus usually causes less pollution than driving a car."
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "A bus shares one engine among many people. Walking is better still."
+  },
+  {
+   "id": "community.q25",
+   "facts": [
+    "community.free-schools"
+   ],
+   "type": "single",
+   "stem": "In England, who can apply to open a free school?",
+   "options": [
+    "Only members of the House of Lords",
+    "Only the local mayor",
+    "Parents and other community groups",
+    "Only teachers who have retired"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Groups of local people, including parents, can apply. They do not have to be teachers or politicians."
+  }
+ ]
+}

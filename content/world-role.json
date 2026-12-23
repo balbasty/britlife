@@ -1,0 +1,520 @@
+{
+ "topic": {
+  "id": "world-role",
+  "chapter": 5,
+  "order": 2,
+  "title": "The UK and the world",
+  "emoji": "🌍",
+  "summary": "The international clubs the UK belongs to, what each is for, and the one it has left.",
+  "story": "After two world wars, countries built clubs so that it would not happen again. The United Nations gathered almost everyone to keep the peace. NATO tied North America to Europe with a promise: help each other if attacked. The Council of Europe wrote down human rights that no government should trample. Six neighbours went further and signed a treaty in Rome in 1957 to trade as one, which grew into the European Union; the UK joined late, in 1973, and left in 2020. Alongside these runs an older family: the Commonwealth, mostly countries once in the British Empire, now working together by choice with the King as its symbol.",
+  "lessons": [
+   {
+    "title": "The Commonwealth",
+    "facts": [
+     "world-role.commonwealth-what",
+     "world-role.commonwealth-head",
+     "world-role.commonwealth-members",
+     "world-role.commonwealth-power"
+    ]
+   },
+   {
+    "title": "The European Union",
+    "facts": [
+     "world-role.eec-rome",
+     "world-role.eec-six",
+     "world-role.uk-joined-left"
+    ]
+   },
+   {
+    "title": "Rights and safety",
+    "facts": [
+     "world-role.council-europe",
+     "world-role.council-no-laws",
+     "world-role.un",
+     "world-role.security-council",
+     "world-role.nato"
+    ]
+   }
+  ]
+ },
+ "facts": [
+  {
+   "id": "world-role.commonwealth-what",
+   "title": "What the Commonwealth is",
+   "text": "The **Commonwealth** is a group of countries that **support one another** and share goals in **democracy and development**. Most were once in the **British Empire**, though a few were not.",
+   "hook": "Think of a family reunion where the grown-up children come back by choice, and a few friends have joined the party.",
+   "emoji": "🤝",
+   "importance": 3
+  },
+  {
+   "id": "world-role.commonwealth-head",
+   "title": "Head of the Commonwealth",
+   "text": "The **King** is the **ceremonial head** of the Commonwealth.",
+   "hook": "He sits at the top of the family table and proposes the toast, but gives no orders.",
+   "emoji": "👑",
+   "importance": 3,
+   "note": "The handbook was written under Queen Elizabeth II. King Charles III has been head since September 2022."
+  },
+  {
+   "id": "world-role.commonwealth-members",
+   "title": "Commonwealth membership",
+   "text": "It has **56 member states** and joining is **voluntary**.",
+   "hook": "56 flags on parade every other year's big meeting, and nobody was forced to march.",
+   "emoji": "🚩",
+   "importance": 2,
+   "note": "Older printings of the handbook say 54. Gabon and Togo joined in 2022, taking the total to 56."
+  },
+  {
+   "id": "world-role.commonwealth-power",
+   "title": "Commonwealth powers and values",
+   "text": "The Commonwealth has **no power over its members**, but it can **suspend** them. Its values are **democracy, good government** and the **rule of law**.",
+   "hook": "It cannot tell you how to run your house, but it can ask you to leave the party for a while.",
+   "emoji": "⏸️",
+   "importance": 2
+  },
+  {
+   "id": "world-role.eec-rome",
+   "title": "The Treaty of Rome",
+   "text": "The EU began as the **European Economic Community (EEC)**, set up by the **Treaty of Rome**, signed on **25 March 1957**.",
+   "hook": "Six leaders in Rome sign a trade deal: all roads lead to Rome, and the EU's road starts there.",
+   "emoji": "🖋️",
+   "importance": 1,
+   "year": 1957,
+   "place": {
+    "name": "Rome",
+    "lat": 41.8933,
+    "lon": 12.4828
+   }
+  },
+  {
+   "id": "world-role.eec-six",
+   "title": "The six founders",
+   "text": "The EEC's six founders were **Belgium, France, Germany, Italy, Luxembourg** and the **Netherlands**. The UK at first chose not to join.",
+   "hook": "Say \"BIG FLN\": Belgium, Italy, Germany, France, Luxembourg, Netherlands. All neighbours on the mainland: no UK.",
+   "emoji": "6️⃣",
+   "importance": 1,
+   "year": 1957
+  },
+  {
+   "id": "world-role.uk-joined-left",
+   "title": "The UK in and out",
+   "text": "The UK became a member in **1973** and left the EU on **31 January 2020**.",
+   "hook": "In during '73, out in '20: 47 years at the table. It left on the last day of January, like a New Year's resolution carried out late.",
+   "emoji": "🚪",
+   "importance": 2,
+   "year": 1973,
+   "yearEnd": 2020,
+   "note": "Early printings describe the UK as an EU member and later ones have dropped much of the EU section. Today the UK is not a member."
+  },
+  {
+   "id": "world-role.council-europe",
+   "title": "The Council of Europe",
+   "text": "The **Council of Europe** protects and promotes **human rights**. It is **separate from the EU**, and the UK is a member.",
+   "hook": "The names sound like twins. Think: Council = conscience. The EU was about trade, the Council is about rights.",
+   "emoji": "🕊️",
+   "importance": 3,
+   "place": {
+    "name": "Strasbourg",
+    "lat": 48.5973,
+    "lon": 7.7683
+   },
+   "note": "Older handbooks give 47 members. Russia was expelled in 2022, leaving 46, and the latest printing has updated its number."
+  },
+  {
+   "id": "world-role.council-no-laws",
+   "title": "Conventions, not laws",
+   "text": "The Council of Europe **cannot make laws**. Instead it writes **conventions and charters**. The best known is the **European Convention on Human Rights**.",
+   "hook": "It writes the promise card and countries sign it. It holds a pen, not a gavel.",
+   "emoji": "✍️",
+   "importance": 3
+  },
+  {
+   "id": "world-role.un",
+   "title": "The United Nations",
+   "text": "The **United Nations (UN)** was founded **after the Second World War**. With more than **190 member countries**, it works to prevent war and keep **international peace and security**.",
+   "hook": "From the rubble of 1945, nations gather in one hall. The flags outside its New York headquarters stand in a long row.",
+   "emoji": "🇺🇳",
+   "importance": 3,
+   "year": 1945,
+   "place": {
+    "name": "UN Headquarters, New York",
+    "lat": 40.7489,
+    "lon": -73.968
+   }
+  },
+  {
+   "id": "world-role.security-council",
+   "title": "The UN Security Council",
+   "text": "The UN **Security Council** has **15 members** and recommends action in crises. The UK is one of its **five permanent members**.",
+   "hook": "A horseshoe table with 15 chairs: 5 are bolted to the floor, and one of those has a Union Flag on it.",
+   "emoji": "🪑",
+   "importance": 3
+  },
+  {
+   "id": "world-role.nato",
+   "title": "NATO",
+   "text": "**NATO** links **European and North American** countries that have promised to **help each other if attacked**. It also aims to keep peace between its own members.",
+   "hook": "N for North Atlantic: picture a rope stretched over that ocean. Pull one end and everybody comes running.",
+   "emoji": "🛡️",
+   "importance": 3,
+   "year": 1949,
+   "place": {
+    "name": "NATO headquarters, Brussels",
+    "lat": 50.8794,
+    "lon": 4.4262
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "world-role.q1",
+   "facts": [
+    "world-role.commonwealth-what"
+   ],
+   "type": "single",
+   "stem": "What do most member countries of the Commonwealth have in common?",
+   "options": [
+    "They are all in Europe",
+    "They are all ruled from London",
+    "They were once part of the British Empire",
+    "They all use the pound"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Most, though not all, were once in the empire. Members today govern themselves and use their own currencies."
+  },
+  {
+   "id": "world-role.q2",
+   "facts": [
+    "world-role.commonwealth-what"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The Commonwealth is a military alliance whose members must defend each other.",
+    "The Commonwealth works towards shared goals in democracy and development."
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "It is an association for cooperation. The defence alliance is NATO."
+  },
+  {
+   "id": "world-role.q3",
+   "facts": [
+    "world-role.commonwealth-head"
+   ],
+   "type": "single",
+   "stem": "Who is the ceremonial head of the Commonwealth?",
+   "options": [
+    "The British monarch",
+    "The UK Foreign Secretary",
+    "The Archbishop of Canterbury",
+    "The UN Secretary-General"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "The monarch holds the role, which is ceremonial and carries no power over members."
+  },
+  {
+   "id": "world-role.q4",
+   "facts": [
+    "world-role.commonwealth-head"
+   ],
+   "type": "tf",
+   "stem": "The head of the Commonwealth decides the laws of its member countries.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "The role is ceremonial. Each member country makes its own laws."
+  },
+  {
+   "id": "world-role.q5",
+   "facts": [
+    "world-role.commonwealth-members"
+   ],
+   "type": "single",
+   "stem": "How many member states does the Commonwealth have?",
+   "options": [
+    "15",
+    "193",
+    "32",
+    "56"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "There are 56. NATO has 32, the UN has 193, and 15 is the size of the UN Security Council."
+  },
+  {
+   "id": "world-role.q6",
+   "facts": [
+    "world-role.commonwealth-power"
+   ],
+   "type": "single",
+   "stem": "What can the Commonwealth do if a member does not keep to its values?",
+   "options": [
+    "Change its laws",
+    "Suspend its membership",
+    "Collect taxes from it",
+    "Remove its government"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Suspension is possible, but the Commonwealth has no power to rule its members."
+  },
+  {
+   "id": "world-role.q7",
+   "facts": [
+    "world-role.eec-rome"
+   ],
+   "type": "single",
+   "stem": "Which treaty set up the European Economic Community?",
+   "options": [
+    "The Treaty of Paris",
+    "The Treaty of Versailles",
+    "The Treaty of Rome",
+    "The Treaty of Maastricht"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "The Treaty of Rome was signed in March 1957. Versailles followed the First World War."
+  },
+  {
+   "id": "world-role.q8",
+   "facts": [
+    "world-role.eec-six"
+   ],
+   "type": "multi",
+   "stem": "Which TWO countries were among the first six members of the European Economic Community?",
+   "options": [
+    "United Kingdom",
+    "Italy",
+    "Spain",
+    "Belgium"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explain": "Italy and Belgium were founders, with France, Germany, Luxembourg and the Netherlands. The UK chose not to join at first."
+  },
+  {
+   "id": "world-role.q9",
+   "facts": [
+    "world-role.uk-joined-left"
+   ],
+   "type": "single",
+   "stem": "In which year did the UK join the European Economic Community?",
+   "options": [
+    "1973",
+    "1957",
+    "1997",
+    "1945"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "It joined in 1973. The EEC itself began in 1957, without the UK."
+  },
+  {
+   "id": "world-role.q10",
+   "facts": [
+    "world-role.uk-joined-left"
+   ],
+   "type": "tf",
+   "stem": "The UK is a member state of the European Union.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "The UK joined in 1973 but left on 31 January 2020."
+  },
+  {
+   "id": "world-role.q11",
+   "facts": [
+    "world-role.council-europe"
+   ],
+   "type": "single",
+   "stem": "What is the main responsibility of the Council of Europe?",
+   "options": [
+    "Running the European Union",
+    "Commanding European armies",
+    "Setting trade tariffs",
+    "Protecting and promoting human rights"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "The Council of Europe is about human rights and is entirely separate from the EU."
+  },
+  {
+   "id": "world-role.q12",
+   "facts": [
+    "world-role.council-europe"
+   ],
+   "type": "tf",
+   "stem": "When the UK left the European Union, it also stopped being a member of the Council of Europe.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "They are separate organisations. The UK left the EU but remains in the Council of Europe."
+  },
+  {
+   "id": "world-role.q13",
+   "facts": [
+    "world-role.council-no-laws"
+   ],
+   "type": "single",
+   "stem": "Which body drew up the European Convention on Human Rights?",
+   "options": [
+    "The Commonwealth",
+    "The Council of Europe",
+    "NATO",
+    "The UN Security Council"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "It was the Council of Europe, which produces conventions and charters but does not pass laws."
+  },
+  {
+   "id": "world-role.q14",
+   "facts": [
+    "world-role.council-no-laws"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The Council of Europe can make laws that replace those of its members.",
+    "The Council of Europe can draw up conventions but has no power to make laws."
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "It writes conventions and charters for countries to sign. It is not a law-making parliament."
+  },
+  {
+   "id": "world-role.q15",
+   "facts": [
+    "world-role.un"
+   ],
+   "type": "single",
+   "stem": "What is a main aim of the United Nations?",
+   "options": [
+    "To govern former British colonies",
+    "To prevent war and promote peace and security",
+    "To create a single world currency",
+    "To run a European trade area"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "The UN was formed after the Second World War to keep the peace. It does not govern countries."
+  },
+  {
+   "id": "world-role.q16",
+   "facts": [
+    "world-role.un"
+   ],
+   "type": "single",
+   "stem": "Which organisation was founded after the Second World War and now has more than 190 member countries?",
+   "options": [
+    "The Commonwealth",
+    "The Council of Europe",
+    "NATO",
+    "The United Nations"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "Only the UN is that large. The Commonwealth has 56 members, and NATO and the Council of Europe are smaller still."
+  },
+  {
+   "id": "world-role.q17",
+   "facts": [
+    "world-role.security-council"
+   ],
+   "type": "single",
+   "stem": "How many permanent members does the UN Security Council have?",
+   "options": [
+    "15",
+    "10",
+    "5",
+    "56"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Five seats are permanent, including the UK's. The full council has 15 members."
+  },
+  {
+   "id": "world-role.q18",
+   "facts": [
+    "world-role.security-council"
+   ],
+   "type": "tf",
+   "stem": "The UK is a permanent member of the UN Security Council.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "It is one of five permanent members in a council of 15."
+  },
+  {
+   "id": "world-role.q19",
+   "facts": [
+    "world-role.nato"
+   ],
+   "type": "multi",
+   "stem": "Which TWO statements describe NATO?",
+   "options": [
+    "It is part of the Commonwealth",
+    "Its members agree to help each other if attacked",
+    "It was formed to share a single currency",
+    "It includes European and North American countries"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explain": "NATO is a defence alliance across the North Atlantic. It has nothing to do with currency or the Commonwealth."
+  },
+  {
+   "id": "world-role.q20",
+   "facts": [
+    "world-role.nato"
+   ],
+   "type": "single",
+   "stem": "Which organisation commits its members to come to each other's aid if they are attacked?",
+   "options": [
+    "NATO",
+    "The Commonwealth",
+    "The World Bank",
+    "The Council of Europe"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Mutual defence is NATO's purpose. The Council of Europe deals with human rights."
+  }
+ ]
+}

@@ -1,0 +1,2267 @@
+{
+ "topic": {
+  "id": "democracy",
+  "chapter": 5,
+  "order": 1,
+  "title": "How the UK is governed",
+  "emoji": "🏛️",
+  "summary": "How ordinary people won the vote, and how King, Parliament, government and the devolved nations share power today.",
+  "story": "Two hundred years ago only a few men with property could vote. Chartists marched, campaigners pushed, and the door opened in steps: women over 30 in 1918, women at 21 in 1928, everyone at 18 in 1969. Those voters now choose 650 MPs, one per constituency. The party with most MPs forms the government, and its leader moves into 10 Downing Street with a cabinet of about 20. Facing them sits the Opposition, with the Speaker as referee. The Lords check the work and the King signs it. Since the late 1990s, Scotland, Wales and Northern Ireland have taken many decisions themselves.",
+  "lessons": [
+   {
+    "title": "Winning the vote",
+    "facts": [
+     "democracy.what-is-democracy",
+     "democracy.early-vote",
+     "democracy.chartists",
+     "democracy.vote-1918",
+     "democracy.vote-1928"
+    ]
+   },
+   {
+    "title": "Constitution and King",
+    "facts": [
+     "democracy.vote-1969",
+     "democracy.constitution",
+     "democracy.constitutional-monarchy",
+     "democracy.king-appoints"
+    ]
+   },
+   {
+    "title": "The royal line",
+    "facts": [
+     "democracy.king-ceremony",
+     "democracy.elizabeth-ii",
+     "democracy.heir",
+     "democracy.anthem"
+    ]
+   },
+   {
+    "title": "Choosing MPs",
+    "facts": [
+     "democracy.parliamentary-democracy",
+     "democracy.forming-government",
+     "democracy.by-election",
+     "democracy.first-past-post",
+     "democracy.mp-duties"
+    ]
+   },
+   {
+    "title": "The House of Commons",
+    "facts": [
+     "democracy.commons",
+     "democracy.speaker",
+     "democracy.speaker-mp",
+     "democracy.opposition",
+     "democracy.pmqs"
+    ]
+   },
+   {
+    "title": "The House of Lords",
+    "facts": [
+     "democracy.lords",
+     "democracy.peers-before-1958",
+     "democracy.life-peers",
+     "democracy.hereditary-peers",
+     "democracy.lords-role"
+    ]
+   },
+   {
+    "title": "Inside the government",
+    "facts": [
+     "democracy.prime-minister",
+     "democracy.pm-homes",
+     "democracy.cabinet",
+     "democracy.ministers",
+     "democracy.civil-service"
+    ]
+   },
+   {
+    "title": "Parties and local councils",
+    "facts": [
+     "democracy.parties",
+     "democracy.pressure-groups",
+     "democracy.local-government",
+     "democracy.mayors-elections",
+     "democracy.london-councils"
+    ]
+   },
+   {
+    "title": "Devolution and Scotland",
+    "facts": [
+     "democracy.devolution",
+     "democracy.reserved",
+     "democracy.scottish-parliament",
+     "democracy.scottish-powers"
+    ]
+   },
+   {
+    "title": "Wales and Northern Ireland",
+    "facts": [
+     "democracy.welsh-senedd",
+     "democracy.welsh-powers",
+     "democracy.ni-parliament",
+     "democracy.ni-assembly",
+     "democracy.ni-mlas"
+    ]
+   },
+   {
+    "title": "Voting and standing",
+    "facts": [
+     "democracy.who-can-vote",
+     "democracy.registering",
+     "democracy.poll-card",
+     "democracy.polling-station",
+     "democracy.standing-mp"
+    ]
+   },
+   {
+    "title": "Open government",
+    "facts": [
+     "democracy.hansard",
+     "democracy.media-balance",
+     "democracy.contact-mp",
+     "democracy.visit-parliament"
+    ]
+   }
+  ]
+ },
+ "facts": [
+  {
+   "id": "democracy.what-is-democracy",
+   "title": "What democracy means",
+   "text": "**Democracy** is a system in which the **whole adult population** gets a say, either by voting directly or by **choosing representatives**.",
+   "hook": "Two ways to order dinner for a crowd: everyone shouts their choice, or everyone picks one friend to go to the counter.",
+   "emoji": "🙋",
+   "importance": 2
+  },
+  {
+   "id": "democracy.early-vote",
+   "title": "Who could vote around 1800",
+   "text": "At the start of the **19th century** the UK was not a democracy as we know it: only **men over 21 who owned certain property** could vote.",
+   "hook": "A velvet rope outside the polling place: the doorman checks that you are a man, 21, and holding the deeds to a house.",
+   "emoji": "🔑",
+   "importance": 2,
+   "year": 1800,
+   "yearLabel": "Early 19th century",
+   "contrast": "voting-rights"
+  },
+  {
+   "id": "democracy.chartists",
+   "title": "The Chartists",
+   "text": "In the **1830s and 1840s** the **Chartists** campaigned for the vote for **every man**, **secret ballots**, **yearly elections**, **equal regions**, **pay for MPs**, and any man's right to stand.",
+   "hook": "A Charter is a list, so picture a shopping list with six items. By 1918 five were in the basket; yearly elections were left on the shelf.",
+   "emoji": "📋",
+   "importance": 3,
+   "year": 1838,
+   "yearLabel": "1830s and 1840s",
+   "contrast": "voting-rights"
+  },
+  {
+   "id": "democracy.vote-1918",
+   "title": "1918: women over 30",
+   "text": "In **1918** the vote was given to **women over 30**. Women's work during the First World War helped to change opinion.",
+   "hook": "The war ends, factory overalls come off, and women queue to vote, but only with 30 candles on the cake.",
+   "emoji": "🎂",
+   "importance": 3,
+   "year": 1918,
+   "contrast": "voting-rights"
+  },
+  {
+   "id": "democracy.vote-1928",
+   "title": "1928: women at 21",
+   "text": "In **1928** **women over 21** gained the vote, the **same as men**.",
+   "hook": "Ten years after 1918, nine years off the age: 30 drops to 21, and the scales are level at last.",
+   "emoji": "⚖️",
+   "importance": 3,
+   "year": 1928,
+   "contrast": "voting-rights"
+  },
+  {
+   "id": "democracy.vote-1969",
+   "title": "1969: votes at 18",
+   "text": "In **1969** the voting age was lowered to **18** for **both men and women**.",
+   "hook": "The Swinging Sixties: in the same year as the Moon landing, 18-year-olds took one small step into the polling booth.",
+   "emoji": "🌙",
+   "importance": 3,
+   "year": 1969,
+   "contrast": "voting-rights",
+   "note": "Answer 18. Scotland and Wales already let 16-year-olds vote in their own parliamentary and local elections. A Bill to lower the age to 16 for all UK elections was still in the House of Lords in late November 2026."
+  },
+  {
+   "id": "democracy.constitution",
+   "title": "An unwritten constitution",
+   "text": "The British constitution is **not written down in a single document**, so it is called **\"unwritten\"**. The UK has never had a revolution that permanently replaced its whole system of government.",
+   "hook": "The US has one framed sheet of parchment. The UK has a crowded attic: laws, habits and agreements piled up over centuries.",
+   "emoji": "📚",
+   "importance": 3
+  },
+  {
+   "id": "democracy.constitutional-monarchy",
+   "title": "A constitutional monarchy",
+   "text": "The UK has a **constitutional monarchy**. The **King** is **head of state**, but does not rule: decisions are made by the **Prime Minister and cabinet**.",
+   "hook": "The King is the figurehead on the ship's bow, seen by all. The PM has the wheel.",
+   "emoji": "👑",
+   "importance": 3,
+   "place": {
+    "name": "Buckingham Palace",
+    "lat": 51.5014,
+    "lon": -0.1419
+   },
+   "contrast": "monarchs",
+   "note": "The handbook described Queen Elizabeth II, who reigned from 1952 to 2022. King Charles III is now head of state."
+  },
+  {
+   "id": "democracy.king-appoints",
+   "title": "What the King does politically",
+   "text": "The King **invites the leader of the winning party** to become Prime Minister. He meets the PM regularly and can **advise, warn and encourage**, but does not decide.",
+   "hook": "Behind closed doors each week: a cup of tea, a quiet word, and no orders. \"AWE\" = Advise, Warn, Encourage.",
+   "emoji": "🫖",
+   "importance": 3,
+   "place": {
+    "name": "Buckingham Palace",
+    "lat": 51.5014,
+    "lon": -0.1419
+   }
+  },
+  {
+   "id": "democracy.king-ceremony",
+   "title": "The King's ceremonial role",
+   "text": "The King **opens each new session of Parliament** with a **speech** setting out the **government's** plans. He also receives foreign ambassadors and represents the UK abroad.",
+   "hook": "The voice is the King's but the script is the government's: he is reading somebody else's to-do list, wearing a crown.",
+   "emoji": "📜",
+   "importance": 2,
+   "place": {
+    "name": "Palace of Westminster",
+    "lat": 51.4995,
+    "lon": -0.1248
+   }
+  },
+  {
+   "id": "democracy.elizabeth-ii",
+   "title": "Elizabeth II to Charles III",
+   "text": "**Queen Elizabeth II** reigned from **1952** until her death in **2022**. Her **Diamond Jubilee**, marking 60 years as queen, was in **2012**. Her eldest son is now **King Charles III**.",
+   "hook": "A diamond for 60 years, in the same summer as the London Olympics: 2012 was one long street party.",
+   "emoji": "💎",
+   "importance": 2,
+   "year": 1952,
+   "yearEnd": 2022,
+   "contrast": "monarchs"
+  },
+  {
+   "id": "democracy.heir",
+   "title": "The heir to the throne",
+   "text": "The heir to the throne is the King's elder son, **William, Prince of Wales**. His children come next, eldest first: **George, Charlotte** and **Louis**.",
+   "hook": "Picture a family queue in order of age: William in front, then George, Charlotte and little Louis at the back.",
+   "emoji": "👑",
+   "importance": 2
+  },
+  {
+   "id": "democracy.anthem",
+   "title": "The national anthem",
+   "text": "The national anthem is **\"God Save the King\"**. It is played at important national occasions and events attended by the monarch.",
+   "hook": "Before a football or rugby final, the crowd rises: the first words tell you what it is, a prayer for the monarch.",
+   "emoji": "🎶",
+   "importance": 2,
+   "note": "It was \"God Save the Queen\" until September 2022, and older material uses that title."
+  },
+  {
+   "id": "democracy.parliamentary-democracy",
+   "title": "Constituencies and MPs",
+   "text": "The UK is a **parliamentary democracy**, divided into **constituencies**. Voters in each one **elect one MP** at a **general election**.",
+   "hook": "Cut the map into a jigsaw. Each piece sends exactly one person on the train to Westminster.",
+   "emoji": "🧩",
+   "importance": 3,
+   "place": {
+    "name": "Palace of Westminster",
+    "lat": 51.4995,
+    "lon": -0.1248
+   }
+  },
+  {
+   "id": "democracy.forming-government",
+   "title": "Forming a government",
+   "text": "The party with a **majority** of MPs forms the **government**. If no party has one, two or more may join in a **coalition**.",
+   "hook": "Rowing boat with too few rowers? Two crews climb into the same boat: that is a coalition.",
+   "emoji": "🚣",
+   "importance": 3
+  },
+  {
+   "id": "democracy.by-election",
+   "title": "General elections and by-elections",
+   "text": "There must be a **general election** **at least every five years**. When an MP **dies or resigns**, only that constituency votes again, in a **by-election**.",
+   "hook": "Five fingers, five years. A by-election is a side-road (\"byway\"): just one constituency votes while the rest drive on.",
+   "emoji": "🖐️",
+   "importance": 3
+  },
+  {
+   "id": "democracy.first-past-post",
+   "title": "First past the post",
+   "text": "MPs are elected by **\"first past the post\"**: the candidate with the **most votes** wins the seat.",
+   "hook": "A horse race: the nose in front wins, even if most of the crowd backed other horses. There is no prize for second.",
+   "emoji": "🐎",
+   "importance": 3
+  },
+  {
+   "id": "democracy.commons",
+   "title": "The House of Commons",
+   "text": "The **House of Commons** is the more important House because its members are **democratically elected**. The PM and almost all of the cabinet belong to it.",
+   "hook": "Green benches, packed and noisy. \"Commons\" = the common people's House, and their votes give it the muscle.",
+   "emoji": "🟩",
+   "importance": 3,
+   "place": {
+    "name": "Palace of Westminster",
+    "lat": 51.4995,
+    "lon": -0.1248
+   },
+   "contrast": "parliaments"
+  },
+  {
+   "id": "democracy.mp-duties",
+   "title": "What MPs do",
+   "text": "MPs **represent everyone in their constituency**, help **create new laws**, **scrutinise** the government and **debate** national issues.",
+   "hook": "Four hats on one peg: messenger, law-maker, inspector, debater. They serve even those who voted against them.",
+   "emoji": "🎩",
+   "importance": 2
+  },
+  {
+   "id": "democracy.lords",
+   "title": "The House of Lords",
+   "text": "Members of the **House of Lords** are called **peers**. They are **not elected** and **do not represent a constituency**.",
+   "hook": "Red benches and no ballot box: peers are placed there, not voted there.",
+   "emoji": "🟥",
+   "importance": 3,
+   "place": {
+    "name": "Palace of Westminster",
+    "lat": 51.4995,
+    "lon": -0.1248
+   },
+   "contrast": "parliaments"
+  },
+  {
+   "id": "democracy.peers-before-1958",
+   "title": "Peers before 1958",
+   "text": "Until **1958** every peer was **hereditary** (the title was inherited), a **senior judge** or a **bishop** of the **Church of England**.",
+   "hook": "Three hats on the red benches: a family crown, a judge's wig and a bishop's mitre.",
+   "emoji": "🎩",
+   "importance": 2,
+   "year": 1958
+  },
+  {
+   "id": "democracy.life-peers",
+   "title": "Life peers",
+   "text": "Since **1958** the Prime Minister has been able to nominate **life peers**, whose titles last only for **their own lifetime**. Other party leaders and an independent commission can also recommend them.",
+   "hook": "A life peerage is like a railcard in your name: valid as long as you are, and your children cannot use it.",
+   "emoji": "🎖️",
+   "importance": 2,
+   "year": 1958
+  },
+  {
+   "id": "democracy.hereditary-peers",
+   "title": "Hereditary peers",
+   "text": "In **1999** **hereditary peers** stopped having an **automatic right** to sit in the House of Lords. A few were then elected by the others to stay.",
+   "hook": "In 1999, on the eve of the new millennium, the old family key to the Lords stopped working.",
+   "emoji": "🗝️",
+   "importance": 2,
+   "year": 1999,
+   "note": "The handbook says that hereditary peers elect a few of their number. The House of Lords (Hereditary Peers) Act 2026 ended that as well, so nobody now sits there through an inherited title alone."
+  },
+  {
+   "id": "democracy.lords-role",
+   "title": "What the Lords do",
+   "text": "The Lords **check laws** passed by the Commons, **suggest amendments** and **propose new laws**. The Commons can **overrule** them, but rarely does.",
+   "hook": "Think of a careful editor with a red pen: useful corrections, but the author has the last word.",
+   "emoji": "🖍️",
+   "importance": 2
+  },
+  {
+   "id": "democracy.speaker",
+   "title": "The Speaker",
+   "text": "The **Speaker** chairs debates in the **House of Commons** and is **neutral**. Fellow MPs choose the Speaker in a **secret ballot**.",
+   "hook": "A referee in a noisy match shouting \"Order! Order!\". New Speakers are by tradition dragged to the chair by other MPs.",
+   "emoji": "📣",
+   "importance": 3,
+   "place": {
+    "name": "Palace of Westminster",
+    "lat": 51.4995,
+    "lon": -0.1248
+   }
+  },
+  {
+   "id": "democracy.speaker-mp",
+   "title": "The Speaker is still an MP",
+   "text": "The Speaker remains an **MP** and **helps constituents**, but does **not represent a political party**. The Speaker makes sure that the **Opposition gets time** to debate.",
+   "hook": "The referee still lives on the same street and helps the neighbours, but has taken off the team shirt.",
+   "emoji": "🦓",
+   "importance": 2
+  },
+  {
+   "id": "democracy.opposition",
+   "title": "The Opposition",
+   "text": "The **second-largest party** in the Commons forms the **Opposition**. Its leader appoints a **shadow cabinet** to challenge the government's ministers.",
+   "hook": "Each minister has a shadow on the opposite bench, matching every move.",
+   "emoji": "👥",
+   "importance": 3
+  },
+  {
+   "id": "democracy.pmqs",
+   "title": "Prime Minister's Questions",
+   "text": "**Prime Minister's Questions** is held **every week** that Parliament is sitting. The **Leader of the Opposition** usually leads the challenge.",
+   "hook": "A weekly duel across two wooden boxes, with a wall of cheers and jeers on each side.",
+   "emoji": "🤺",
+   "importance": 2
+  },
+  {
+   "id": "democracy.prime-minister",
+   "title": "The Prime Minister",
+   "text": "The **Prime Minister (PM)** leads the party in power, **appoints the cabinet** and controls many important public appointments. MPs of the governing party can change their leader.",
+   "hook": "The captain picks the team, but the team can also vote for a new captain mid-season, without a general election.",
+   "emoji": "🧑‍💼",
+   "importance": 3,
+   "contrast": "prime-ministers"
+  },
+  {
+   "id": "democracy.pm-homes",
+   "title": "Where the PM lives",
+   "text": "The PM's official home is **10 Downing Street** in central London. The PM also has a **country house, Chequers**, in Buckinghamshire.",
+   "hook": "A black door with a lion's-head knocker for the working week, a game of Chequers in the country at weekends.",
+   "emoji": "🚪",
+   "importance": 3,
+   "place": {
+    "name": "10 Downing Street",
+    "lat": 51.5034,
+    "lon": -0.1276
+   }
+  },
+  {
+   "id": "democracy.cabinet",
+   "title": "The cabinet",
+   "text": "The **cabinet** is a committee of about **20 senior MPs** who usually **meet weekly** and make important decisions on policy.",
+   "hook": "Picture 20 people round the long table in Number 10, once a week, like a family settling the big decisions.",
+   "emoji": "🗄️",
+   "importance": 3,
+   "place": {
+    "name": "10 Downing Street",
+    "lat": 51.5034,
+    "lon": -0.1276
+   }
+  },
+  {
+   "id": "democracy.ministers",
+   "title": "Three great jobs",
+   "text": "The **Chancellor of the Exchequer** runs the **economy**. The **Home Secretary** handles **crime, policing and immigration**. The **Foreign Secretary** manages **relations with other countries**.",
+   "hook": "Chancellor: red Budget box full of money. Home: the front door and who comes through it. Foreign: a suitcase and passport.",
+   "emoji": "💼",
+   "importance": 3
+  },
+  {
+   "id": "democracy.civil-service",
+   "title": "The civil service",
+   "text": "**Civil servants** support the government in developing and carrying out its policies. They are **politically neutral** and are not political appointees. Their values are **integrity, honesty, objectivity** and **impartiality**.",
+   "hook": "Ministers are actors who change with each show. Civil servants are the stage crew who stay, whichever play is on.",
+   "emoji": "🗂️",
+   "importance": 3
+  },
+  {
+   "id": "democracy.standing-mp",
+   "title": "Standing for Parliament",
+   "text": "From the age of **18**, most **UK, Irish and Commonwealth** citizens can stand for public office. Exceptions include members of the **armed forces**, **civil servants** and people guilty of **certain crimes**. **Peers** cannot stand for the House of Commons.",
+   "hook": "Soldiers, civil servants and some offenders are left standing outside the door: the first two must stay neutral.",
+   "emoji": "🪖",
+   "importance": 2,
+   "contrast": "ages"
+  },
+  {
+   "id": "democracy.parties",
+   "title": "Parties and independents",
+   "text": "The major parties include the **Conservatives**, **Labour** and the **Liberal Democrats**, plus parties for **Scottish, Welsh or Northern Irish** interests. A few MPs are **independents**, with no party.",
+   "hook": "Blue, red and orange-yellow rosettes at the count, and at the end one candidate with a plain white shirt: the independent.",
+   "emoji": "🏵️",
+   "importance": 2
+  },
+  {
+   "id": "democracy.pressure-groups",
+   "title": "Pressure and lobby groups",
+   "text": "**Pressure and lobby groups** try to **influence government policy**. Examples are the **CBI** (business), **Greenpeace** (environment) and **Liberty** (human rights).",
+   "hook": "They do not sit in the car's driving seat: they lean in at the window and shout directions.",
+   "emoji": "📢",
+   "importance": 2
+  },
+  {
+   "id": "democracy.local-government",
+   "title": "Local government",
+   "text": "Towns, cities and rural areas are run by elected **councils**, or **local authorities**. They are paid for by **central government** and by **local taxes**.",
+   "hook": "Your bin, your library, your street: two purses pay for them, a big one from London and a small one from your letterbox.",
+   "emoji": "🏘️",
+   "importance": 2
+  },
+  {
+   "id": "democracy.mayors-elections",
+   "title": "Mayors and local elections",
+   "text": "Most local authorities hold council elections in **May**. Many councils appoint a ceremonial **mayor**, and some places **elect** a mayor. London has the **Greater London Authority** and an elected **Mayor of London**.",
+   "hook": "May is for mayors: blossom on the trees, ballot papers on the mat. A mayor in a gold chain cutting a ribbon is usually the ceremonial sort.",
+   "emoji": "🌸",
+   "importance": 2,
+   "place": {
+    "name": "City Hall, London",
+    "lat": 51.5077,
+    "lon": 0.0165
+   }
+  },
+  {
+   "id": "democracy.london-councils",
+   "title": "London's 33 authorities",
+   "text": "London has **33 local authorities**. Policy for the whole capital is coordinated by the **Mayor of London** and the **Greater London Authority**.",
+   "hook": "33 players in one orchestra, and one conductor: the Mayor of London.",
+   "emoji": "🎼",
+   "importance": 1,
+   "place": {
+    "name": "City Hall, London",
+    "lat": 51.5077,
+    "lon": 0.0165
+   }
+  },
+  {
+   "id": "democracy.devolution",
+   "title": "What devolution means",
+   "text": "Since **1997** some powers have been **devolved** (passed down) from Westminster, so that people in **Wales, Scotland and Northern Ireland** have more say over their own affairs.",
+   "hook": "A parent hands three grown-up children the keys to their own rooms, but keeps the front door key.",
+   "emoji": "🗝️",
+   "importance": 3,
+   "year": 1997,
+   "contrast": "parliaments"
+  },
+  {
+   "id": "democracy.reserved",
+   "title": "What Westminster keeps",
+   "text": "**Defence, foreign affairs** and **immigration** stay with the **UK government**. **Education** is an example of a **devolved** matter.",
+   "hook": "Anything facing outwards (tanks, embassies, borders) stays in London. The school at the end of your road is run closer to home.",
+   "emoji": "🛂",
+   "importance": 3,
+   "note": "The handbook also lists taxation and social security as kept by the UK government. Scotland and Wales now have some powers over tax, and Scotland over some benefits."
+  },
+  {
+   "id": "democracy.scottish-parliament",
+   "title": "The Scottish Parliament",
+   "text": "The **Scottish Parliament** in **Edinburgh** was formed in **1999**. It has **129 members (MSPs)** elected by a form of proportional representation.",
+   "hook": "Bagpipes tune up: 1-2-9, just as musicians count in. Its building, by Holyrood Palace, opened in 2004.",
+   "emoji": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "importance": 3,
+   "year": 1999,
+   "place": {
+    "name": "Scottish Parliament, Holyrood",
+    "lat": 55.952,
+    "lon": -3.1752
+   },
+   "contrast": "parliaments"
+  },
+  {
+   "id": "democracy.scottish-powers",
+   "title": "Scotland's powers",
+   "text": "The Scottish Parliament can pass laws on matters **not reserved to the UK Parliament**, including **civil and criminal law, health, education and planning**, and has some **tax-raising powers**.",
+   "hook": "Scotland always kept its own courts and schools, even after the 1707 union: so its law-making list starts with law and education.",
+   "emoji": "🧾",
+   "importance": 2,
+   "place": {
+    "name": "Scottish Parliament, Holyrood",
+    "lat": 55.952,
+    "lon": -3.1752
+   }
+  },
+  {
+   "id": "democracy.welsh-senedd",
+   "title": "The Welsh Parliament",
+   "text": "The Welsh Parliament, or **Senedd**, is in **Cardiff**. It was set up in **1999** as the National Assembly for Wales, and members can speak in **Welsh or English**.",
+   "hook": "A glass building on Cardiff Bay with a huge wooden funnel above the debaters: two languages float up it.",
+   "emoji": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+   "importance": 3,
+   "year": 1999,
+   "place": {
+    "name": "Senedd, Cardiff Bay",
+    "lat": 51.4639,
+    "lon": -3.1621
+   },
+   "contrast": "parliaments",
+   "note": "The latest handbook printing we know of gives 60 Senedd members. Older ones call it the National Assembly for Wales, with AMs. It was renamed Senedd Cymru / Welsh Parliament in 2020, and has had 96 members (MSs) since the May 2026 election."
+  },
+  {
+   "id": "democracy.welsh-powers",
+   "title": "The Welsh Parliament's powers",
+   "text": "The Welsh Parliament makes laws for Wales on matters such as **education, health, housing** and **economic development**. Since **2011** it has not needed the **UK Parliament's agreement** to do so.",
+   "hook": "In 2011 the dragon stopped asking for a permission slip.",
+   "emoji": "🐉",
+   "importance": 2,
+   "year": 2011,
+   "place": {
+    "name": "Senedd, Cardiff Bay",
+    "lat": 51.4639,
+    "lon": -3.1621
+   }
+  },
+  {
+   "id": "democracy.ni-parliament",
+   "title": "Northern Ireland's first parliament",
+   "text": "A **Northern Ireland Parliament** was set up in **1922**, when Northern Ireland was established. It was **abolished in 1972**, soon after the **Troubles** broke out in **1969**.",
+   "hook": "Fifty years from opening to closing: 22 to 72, shut down as the streets of Belfast burned.",
+   "emoji": "🔥",
+   "importance": 2,
+   "year": 1922,
+   "yearEnd": 1972,
+   "place": {
+    "name": "Stormont, Belfast",
+    "lat": 54.6049,
+    "lon": -5.8321
+   },
+   "contrast": "parliaments",
+   "note": "These are the handbook dates. Historians usually say it first met in 1921, was suspended in 1972 and was formally abolished in 1973. For the test, answer 1922 and 1972."
+  },
+  {
+   "id": "democracy.ni-assembly",
+   "title": "The Northern Ireland Assembly",
+   "text": "The **Northern Ireland Assembly** was set up after the **Belfast (Good Friday) Agreement** of **1998**, with a **power-sharing** agreement between the main parties. It can be suspended by the UK government.",
+   "hook": "Rivals share one steering wheel at Stormont. If they stop sharing, the car stops: that is a suspension.",
+   "emoji": "🤲",
+   "importance": 3,
+   "year": 1998,
+   "place": {
+    "name": "Stormont, Belfast",
+    "lat": 54.6049,
+    "lon": -5.8321
+   },
+   "contrast": "parliaments"
+  },
+  {
+   "id": "democracy.ni-mlas",
+   "title": "MLAs at Stormont",
+   "text": "The Northern Ireland Assembly has **90 elected members**, called **MLAs**. Its building is known as **Stormont**, in **Belfast**.",
+   "hook": "MLA = Member of the Legislative Assembly. Imagine a STORM over a hill in Belfast and 90 people sheltering in a big white building.",
+   "emoji": "⛈️",
+   "importance": 2,
+   "place": {
+    "name": "Stormont, Belfast",
+    "lat": 54.6049,
+    "lon": -5.8321
+   },
+   "contrast": "parliaments",
+   "note": "Older printings of the handbook say 108. The number was cut to 90 at the 2017 election."
+  },
+  {
+   "id": "democracy.hansard",
+   "title": "Hansard",
+   "text": "What is said in Parliament is **broadcast on TV** and published in official reports called **Hansard**.",
+   "hook": "Imagine a man called Hans with a very tired Hand, writing down every word that MPs say.",
+   "emoji": "✒️",
+   "importance": 3,
+   "place": {
+    "name": "Palace of Westminster",
+    "lat": 51.4995,
+    "lon": -0.1248
+   }
+  },
+  {
+   "id": "democracy.media-balance",
+   "title": "A free press, balanced broadcasts",
+   "text": "The UK has a **free press**: what newspapers print is **free from government control**. By law, **radio and TV** coverage of political parties must be **balanced**.",
+   "hook": "The newspaper wears its team's scarf. The TV newsreader must wear a plain grey suit and give both sides equal time.",
+   "emoji": "📰",
+   "importance": 2
+  },
+  {
+   "id": "democracy.who-can-vote",
+   "title": "Who can vote",
+   "text": "You must be on the **electoral register** to vote. **UK, Commonwealth** and **Irish** adult citizens who live here can vote in **every public election**.",
+   "hook": "Three passports open every polling station door: British, Irish, Commonwealth. But first your name must be on the guest list.",
+   "emoji": "📇",
+   "importance": 3,
+   "contrast": "voting-rights",
+   "note": "The handbook says that residents from other EU countries can vote in all elections except general elections. Since Brexit those rights are more limited and depend on your nationality and on where in the UK you live."
+  },
+  {
+   "id": "democracy.registering",
+   "title": "Registering to vote",
+   "text": "You register with your **local council's electoral registration office**. **Northern Ireland** has its own system, in which each person completes an **individual** registration.",
+   "hook": "No name on the list, no ballot paper: the clerk with the ruler runs down the page and stops at yours.",
+   "emoji": "🖊️",
+   "importance": 2,
+   "note": "Individual registration is now used across the UK, and you can register online on GOV.UK."
+  },
+  {
+   "id": "democracy.poll-card",
+   "title": "The poll card",
+   "text": "Before an election you are sent a **poll card**. It tells you **when** the election is and **where** to vote: a **polling station**, called a **polling place** in **Scotland**.",
+   "hook": "Think of it as a party invitation: date, address, and your name on the envelope.",
+   "emoji": "💌",
+   "importance": 2
+  },
+  {
+   "id": "democracy.polling-station",
+   "title": "At the polling station",
+   "text": "People vote at a **polling station**, open from **7 am to 10 pm** on election day. You mark the ballot paper **in private** and put it in the **ballot box**. You can also vote by **post**.",
+   "hook": "Breakfast at 7, bedtime at 10: the doors stay open for the whole waking day. Many are in schools and church halls.",
+   "emoji": "🏫",
+   "importance": 2,
+   "note": "The handbook says that only voters in Northern Ireland must show photo ID. Since 2023 voters in Great Britain also need it for UK general elections and for some others."
+  },
+  {
+   "id": "democracy.contact-mp",
+   "title": "Contacting your MP",
+   "text": "You can contact elected members by **letter, phone or email**, or at **surgeries**: regular local sessions where you can talk to them **in person**.",
+   "hook": "An MP's surgery has no stethoscope: you bring a problem rather than a cough.",
+   "emoji": "✉️",
+   "importance": 2
+  },
+  {
+   "id": "democracy.visit-parliament",
+   "title": "Watching Parliament",
+   "text": "The public can watch debates **free of charge** from the **public galleries** at Westminster. Tickets come from your **local MP**, or you can **queue** on the day.",
+   "hook": "A balcony seat above the noisiest theatre in London, and the ticket costs nothing.",
+   "emoji": "🎟️",
+   "importance": 2,
+   "place": {
+    "name": "Palace of Westminster",
+    "lat": 51.4995,
+    "lon": -0.1248
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "democracy.q1",
+   "facts": [
+    "democracy.what-is-democracy"
+   ],
+   "type": "single",
+   "stem": "What is a democracy?",
+   "options": [
+    "A system in which the monarch makes all laws",
+    "A system in which the whole adult population gets a say",
+    "A system in which only property owners vote",
+    "A system in which judges choose the leaders"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "In a democracy all adults have a say, directly or through elected representatives."
+  },
+  {
+   "id": "democracy.q2",
+   "facts": [
+    "democracy.early-vote"
+   ],
+   "type": "single",
+   "stem": "At the start of the 19th century, who could vote in the UK?",
+   "options": [
+    "All men over 21",
+    "All men over 18",
+    "All men and women over 30",
+    "Men over 21 who owned certain property"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "Only men with property qualified. The right to vote was extended step by step over the next century and more."
+  },
+  {
+   "id": "democracy.q3",
+   "facts": [
+    "democracy.chartists"
+   ],
+   "type": "single",
+   "stem": "What did the Chartists campaign for?",
+   "options": [
+    "Reform of the voting system",
+    "The abolition of slavery",
+    "Home Rule for Ireland",
+    "Free health care"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "In the 1830s and 1840s the Chartists demanded wider voting rights and fairer elections."
+  },
+  {
+   "id": "democracy.q4",
+   "facts": [
+    "democracy.chartists"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these were demands of the Chartists?",
+   "options": [
+    "Secret ballots",
+    "A written constitution",
+    "Votes for women at 18",
+    "Payment for MPs"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explain": "Secret ballots and pay for MPs were on the Chartists' list. Their voting demand was for every man, not for women."
+  },
+  {
+   "id": "democracy.q5",
+   "facts": [
+    "democracy.vote-1918"
+   ],
+   "type": "single",
+   "stem": "In which year did some women in the UK first get the vote in parliamentary elections?",
+   "options": [
+    "1969",
+    "1928",
+    "1918",
+    "1832"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Women over 30 gained it in 1918. 1928 is when women's voting age became equal to men's."
+  },
+  {
+   "id": "democracy.q6",
+   "facts": [
+    "democracy.vote-1918"
+   ],
+   "type": "tf",
+   "stem": "When women first won the vote in 1918, it was given to women over the age of 21.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "In 1918 it was women over 30. Women had to wait until 1928 to vote at 21, like men."
+  },
+  {
+   "id": "democracy.q7",
+   "facts": [
+    "democracy.vote-1928"
+   ],
+   "type": "single",
+   "stem": "What changed for women voters in 1928?",
+   "options": [
+    "They could vote at 18",
+    "They could become MPs only if married",
+    "They could vote at 21, the same age as men",
+    "They could vote at 30"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "1928 brought equality at 21. The age of 30 was the 1918 rule, and 18 came in 1969."
+  },
+  {
+   "id": "democracy.q8",
+   "facts": [
+    "democracy.vote-1928",
+    "democracy.vote-1918"
+   ],
+   "type": "single",
+   "stem": "Which is the correct order of changes to the voting age for women?",
+   "options": [
+    "21, then 18, then 16",
+    "18, then 21, then 30",
+    "21, then 30, then 18",
+    "30, then 21, then 18"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "1918 gave the vote at 30, 1928 at 21 and 1969 at 18: the age keeps falling."
+  },
+  {
+   "id": "democracy.q9",
+   "facts": [
+    "democracy.vote-1969"
+   ],
+   "type": "single",
+   "stem": "In which year was the voting age reduced to 18 for men and women?",
+   "options": [
+    "1969",
+    "1918",
+    "1928",
+    "1979"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "It was 1969. In 1918 and 1928 women first gained the vote at 30 and then at 21."
+  },
+  {
+   "id": "democracy.q10",
+   "facts": [
+    "democracy.vote-1969"
+   ],
+   "type": "tf",
+   "stem": "In 1969 the voting age was lowered from 21 to 18 for both men and women.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Since 1928 men and women had both voted at 21, and in 1969 both moved to 18."
+  },
+  {
+   "id": "democracy.q11",
+   "facts": [
+    "democracy.constitution"
+   ],
+   "type": "single",
+   "stem": "Why is the British constitution described as \"unwritten\"?",
+   "options": [
+    "It is a secret kept by judges",
+    "It is not contained in any single document",
+    "It was destroyed in a fire",
+    "It is passed on only by the monarch"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Parts of it are in laws and other papers, but there is no one document called the constitution."
+  },
+  {
+   "id": "democracy.q12",
+   "facts": [
+    "democracy.constitution"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The UK constitution is one document that was signed in 1689.",
+    "The UK does not have a single written document that sets out its constitution."
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "The Bill of Rights of 1689 is important, but it is one part of a constitution spread over many sources."
+  },
+  {
+   "id": "democracy.q13",
+   "facts": [
+    "democracy.constitutional-monarchy"
+   ],
+   "type": "single",
+   "stem": "Who is the head of state of the UK?",
+   "options": [
+    "The Archbishop of Canterbury",
+    "The Speaker",
+    "The King",
+    "The Prime Minister"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "The monarch is head of state. The Prime Minister is head of the government."
+  },
+  {
+   "id": "democracy.q14",
+   "facts": [
+    "democracy.constitutional-monarchy"
+   ],
+   "type": "tf",
+   "stem": "In the UK, decisions on government policy are made by the monarch.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "In a constitutional monarchy, the elected Prime Minister and cabinet make the decisions."
+  },
+  {
+   "id": "democracy.q15",
+   "facts": [
+    "democracy.king-appoints"
+   ],
+   "type": "single",
+   "stem": "What happens after a party wins a clear majority in a general election?",
+   "options": [
+    "The House of Lords elects a Prime Minister",
+    "The public votes again for a Prime Minister",
+    "The Speaker chooses the Prime Minister",
+    "The monarch invites its leader to become Prime Minister"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "The monarch formally invites the winning leader. Voters elect MPs and do not vote directly for a Prime Minister."
+  },
+  {
+   "id": "democracy.q16",
+   "facts": [
+    "democracy.king-appoints"
+   ],
+   "type": "multi",
+   "stem": "Which TWO may the monarch do in meetings with the Prime Minister?",
+   "options": [
+    "Overrule the cabinet",
+    "Encourage",
+    "Dismiss MPs",
+    "Advise"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explain": "The monarch may advise, warn and encourage. Policy decisions belong to the Prime Minister and cabinet."
+  },
+  {
+   "id": "democracy.q17",
+   "facts": [
+    "democracy.king-ceremony"
+   ],
+   "type": "single",
+   "stem": "What does the monarch's speech at the opening of a parliamentary session set out?",
+   "options": [
+    "The budget of the royal family",
+    "The government's policies for the year ahead",
+    "The results of local elections",
+    "The monarch's personal opinions"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "The government's plans are read out by the monarch, who stays out of party politics."
+  },
+  {
+   "id": "democracy.q18",
+   "facts": [
+    "democracy.anthem"
+   ],
+   "type": "single",
+   "stem": "What is the title of the UK's national anthem?",
+   "options": [
+    "God Save the King",
+    "Land of Hope and Glory",
+    "Jerusalem",
+    "Rule, Britannia!"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "The other three are well-loved patriotic songs, but not the national anthem."
+  },
+  {
+   "id": "democracy.q19",
+   "facts": [
+    "democracy.parliamentary-democracy"
+   ],
+   "type": "single",
+   "stem": "What is a constituency?",
+   "options": [
+    "A document listing human rights",
+    "A committee of the House of Lords",
+    "A department of the government",
+    "An area that elects an MP to Parliament"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "The UK is divided into constituencies, and voters in each one elect one MP."
+  },
+  {
+   "id": "democracy.q20",
+   "facts": [
+    "democracy.parliamentary-democracy"
+   ],
+   "type": "tf",
+   "stem": "At a general election, each parliamentary constituency elects two MPs.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Each constituency elects a single MP."
+  },
+  {
+   "id": "democracy.q21",
+   "facts": [
+    "democracy.forming-government"
+   ],
+   "type": "single",
+   "stem": "What is a coalition government?",
+   "options": [
+    "A government formed only of peers",
+    "Two or more parties governing together",
+    "A government with no Prime Minister",
+    "A government run by the monarch"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Parties may join together when none of them has a majority of MPs."
+  },
+  {
+   "id": "democracy.q22",
+   "facts": [
+    "democracy.forming-government"
+   ],
+   "type": "single",
+   "stem": "Which party usually forms the government?",
+   "options": [
+    "The one with the most MPs",
+    "The one with the most members in the Lords",
+    "The one chosen by the civil service",
+    "The one with the longest history"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Seats in the House of Commons decide who governs, not the Lords or officials."
+  },
+  {
+   "id": "democracy.q23",
+   "facts": [
+    "democracy.by-election"
+   ],
+   "type": "single",
+   "stem": "What is held when an MP dies or resigns?",
+   "options": [
+    "A referendum",
+    "A general election",
+    "A by-election",
+    "A coalition vote"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Only that one constituency votes again. A general election covers the whole country."
+  },
+  {
+   "id": "democracy.q24",
+   "facts": [
+    "democracy.by-election"
+   ],
+   "type": "single",
+   "stem": "What is the longest normal gap between UK general elections?",
+   "options": [
+    "Five years",
+    "Three years",
+    "Seven years",
+    "Four years"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "They must take place at least every five years, and can be held sooner."
+  },
+  {
+   "id": "democracy.q25",
+   "facts": [
+    "democracy.first-past-post"
+   ],
+   "type": "single",
+   "stem": "Under \"first past the post\", who wins the seat?",
+   "options": [
+    "Every candidate with over 10% of votes",
+    "The candidate who gets the most votes",
+    "The candidate of the largest national party",
+    "The candidate who registers first"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "The most votes in the constituency wins, even without more than half of them all."
+  },
+  {
+   "id": "democracy.q26",
+   "facts": [
+    "democracy.first-past-post"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Members of the UK House of Commons are elected by proportional representation.",
+    "Members of the UK House of Commons are elected by \"first past the post\"."
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Proportional systems are used for the devolved bodies in Scotland, Wales and Northern Ireland, not for the Commons."
+  },
+  {
+   "id": "democracy.q27",
+   "facts": [
+    "democracy.commons"
+   ],
+   "type": "single",
+   "stem": "Why is the House of Commons regarded as the more important House of Parliament?",
+   "options": [
+    "It is older than the monarchy",
+    "Its members serve for life",
+    "It meets in the larger building",
+    "Its members are elected by the people"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "Election by the people gives the Commons its authority. It is peers who may sit for life."
+  },
+  {
+   "id": "democracy.q28",
+   "facts": [
+    "democracy.commons"
+   ],
+   "type": "tf",
+   "stem": "Most members of the cabinet sit in the House of Lords.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "The Prime Minister and almost all the cabinet are MPs, so they sit in the House of Commons."
+  },
+  {
+   "id": "democracy.q29",
+   "facts": [
+    "democracy.mp-duties"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are part of an MP's job?",
+   "options": [
+    "Judging criminal trials",
+    "Appointing bishops",
+    "Representing everyone in their constituency",
+    "Debating important national issues"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explain": "MPs debate, represent people, help make laws and scrutinise the government. Judges run trials."
+  },
+  {
+   "id": "democracy.q30",
+   "facts": [
+    "democracy.lords"
+   ],
+   "type": "single",
+   "stem": "What are members of the House of Lords called?",
+   "options": [
+    "Councillors",
+    "Commoners",
+    "Peers",
+    "Ministers"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Members of the Lords are peers. Councillors are elected to local authorities."
+  },
+  {
+   "id": "democracy.q31",
+   "facts": [
+    "democracy.lords"
+   ],
+   "type": "single",
+   "stem": "How do members of the House of Lords differ from MPs?",
+   "options": [
+    "They must be judges",
+    "They are elected every year",
+    "They do not represent a constituency",
+    "They cannot suggest changes to laws"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Peers are unelected and have no constituency, but they can suggest amendments and propose laws."
+  },
+  {
+   "id": "democracy.q32",
+   "facts": [
+    "democracy.life-peers"
+   ],
+   "type": "single",
+   "stem": "Since 1958, who has had the power to nominate people as life peers?",
+   "options": [
+    "The Speaker",
+    "The Lord Mayor of London",
+    "The Leader of the Commonwealth",
+    "The Prime Minister"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "The monarch appoints them on the advice of the Prime Minister. The Speaker has no such role."
+  },
+  {
+   "id": "democracy.q33",
+   "facts": [
+    "democracy.life-peers"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "A life peer's title passes to their eldest child.",
+    "A life peer's title cannot be passed on to their children."
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "A life peerage lasts only for the holder's own lifetime. Hereditary titles are the ones that are inherited."
+  },
+  {
+   "id": "democracy.q34",
+   "facts": [
+    "democracy.hereditary-peers"
+   ],
+   "type": "single",
+   "stem": "In which year did hereditary peers lose their automatic right to attend the House of Lords?",
+   "options": [
+    "1979",
+    "1999",
+    "1918",
+    "1958"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "The change came in 1999. In 1958 life peers were introduced."
+  },
+  {
+   "id": "democracy.q35",
+   "facts": [
+    "democracy.lords-role"
+   ],
+   "type": "single",
+   "stem": "Which of these does the House of Lords do?",
+   "options": [
+    "Suggests amendments to laws",
+    "Chooses the Speaker of the Commons",
+    "Runs local councils",
+    "Elects the Prime Minister"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "The Lords check and amend laws. MPs choose the Commons Speaker themselves."
+  },
+  {
+   "id": "democracy.q36",
+   "facts": [
+    "democracy.lords-role"
+   ],
+   "type": "tf",
+   "stem": "The House of Commons has the power to overrule the House of Lords.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "It can do so, though the power is not used often."
+  },
+  {
+   "id": "democracy.q37",
+   "facts": [
+    "democracy.speaker"
+   ],
+   "type": "single",
+   "stem": "What is the role of the Speaker of the House of Commons?",
+   "options": [
+    "To lead the Opposition",
+    "To speak for the government",
+    "To chair debates and keep order",
+    "To write the monarch's speech"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Despite the name, the Speaker is a neutral referee, not anybody's spokesperson."
+  },
+  {
+   "id": "democracy.q38",
+   "facts": [
+    "democracy.speaker"
+   ],
+   "type": "single",
+   "stem": "How is the Speaker of the House of Commons chosen?",
+   "options": [
+    "By the Prime Minister",
+    "By MPs in a secret ballot",
+    "By members of the House of Lords",
+    "By the public at a general election"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "MPs elect the Speaker secretly, which helps to protect the Speaker's neutrality."
+  },
+  {
+   "id": "democracy.q39",
+   "facts": [
+    "democracy.speaker-mp"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The Speaker is an MP who does not represent a political party while in the role.",
+    "The Speaker is a judge who is not allowed to be an MP."
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "The Speaker is still an MP with constituents to help, but must be politically neutral."
+  },
+  {
+   "id": "democracy.q40",
+   "facts": [
+    "democracy.opposition"
+   ],
+   "type": "single",
+   "stem": "What is the shadow cabinet?",
+   "options": [
+    "Senior Opposition MPs who challenge government ministers",
+    "A group of peers who meet in secret",
+    "Former members of the government's cabinet",
+    "The civil servants who advise ministers"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Each shadow minister follows the work of a real one and questions it."
+  },
+  {
+   "id": "democracy.q41",
+   "facts": [
+    "democracy.opposition"
+   ],
+   "type": "single",
+   "stem": "Which party forms the official Opposition?",
+   "options": [
+    "The largest party in the Lords",
+    "Every party not in government, jointly",
+    "The party that last held power",
+    "The second-largest party in the Commons"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "It is the second-largest party in the Commons, and its leader is the Leader of the Opposition."
+  },
+  {
+   "id": "democracy.q42",
+   "facts": [
+    "democracy.pmqs"
+   ],
+   "type": "single",
+   "stem": "How often does Prime Minister's Questions take place while Parliament is sitting?",
+   "options": [
+    "Every week",
+    "Every month",
+    "Once a year",
+    "Every day"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "It is a weekly event, usually led on the other side by the Leader of the Opposition."
+  },
+  {
+   "id": "democracy.q43",
+   "facts": [
+    "democracy.prime-minister"
+   ],
+   "type": "single",
+   "stem": "Who appoints the members of the cabinet?",
+   "options": [
+    "The House of Lords",
+    "The civil service",
+    "The Prime Minister",
+    "The Speaker"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "The Prime Minister picks the cabinet. The Speaker must stay neutral."
+  },
+  {
+   "id": "democracy.q44",
+   "facts": [
+    "democracy.prime-minister"
+   ],
+   "type": "tf",
+   "stem": "The governing party can replace its Prime Minister without a general election.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "If MPs in the governing party want a new leader, or the PM resigns, the PM can change between elections."
+  },
+  {
+   "id": "democracy.q45",
+   "facts": [
+    "democracy.pm-homes"
+   ],
+   "type": "single",
+   "stem": "What is Chequers?",
+   "options": [
+    "The home of the Welsh parliament",
+    "The Speaker's official flat",
+    "The monarch's Scottish castle",
+    "The Prime Minister's country house"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "It is in Buckinghamshire. The Prime Minister's official London home is 10 Downing Street."
+  },
+  {
+   "id": "democracy.q46",
+   "facts": [
+    "democracy.pm-homes"
+   ],
+   "type": "single",
+   "stem": "What is the address of the Prime Minister's official home in London?",
+   "options": [
+    "11 Downing Street",
+    "10 Downing Street",
+    "221B Baker Street",
+    "1 Whitehall"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "It is Number 10. Number 11 is the Chancellor's official address and Baker Street is Sherlock Holmes's."
+  },
+  {
+   "id": "democracy.q47",
+   "facts": [
+    "democracy.cabinet"
+   ],
+   "type": "single",
+   "stem": "What is the cabinet?",
+   "options": [
+    "A panel of judges who review laws",
+    "A committee of senior MPs who decide government policy",
+    "A group of peers who advise the monarch",
+    "The staff who run the House of Commons"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "About 20 senior figures, chosen by the PM, take the main decisions."
+  },
+  {
+   "id": "democracy.q48",
+   "facts": [
+    "democracy.cabinet"
+   ],
+   "type": "single",
+   "stem": "How often does the cabinet usually meet?",
+   "options": [
+    "Weekly",
+    "Daily",
+    "Monthly",
+    "Yearly"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "The cabinet usually meets once a week."
+  },
+  {
+   "id": "democracy.q49",
+   "facts": [
+    "democracy.ministers"
+   ],
+   "type": "single",
+   "stem": "Which minister is responsible for the economy?",
+   "options": [
+    "The Home Secretary",
+    "The Foreign Secretary",
+    "The Leader of the Opposition",
+    "The Chancellor of the Exchequer"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "The Chancellor looks after the economy. The Home Secretary covers crime, policing and immigration."
+  },
+  {
+   "id": "democracy.q50",
+   "facts": [
+    "democracy.ministers"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are responsibilities of the Home Secretary?",
+   "options": [
+    "Immigration",
+    "Policing",
+    "Setting the national budget",
+    "Relations with other countries"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explain": "Crime, policing and immigration belong to the Home Office. Foreign relations are the Foreign Secretary's, and the budget is the Chancellor's."
+  },
+  {
+   "id": "democracy.q51",
+   "facts": [
+    "democracy.civil-service"
+   ],
+   "type": "tf",
+   "stem": "Civil servants are political appointees who leave when the government changes.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "They are politically neutral, are chosen on merit, and serve whichever government is elected."
+  },
+  {
+   "id": "democracy.q52",
+   "facts": [
+    "democracy.civil-service"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are core values of the civil service?",
+   "options": [
+    "Impartiality",
+    "Secrecy from ministers",
+    "Party loyalty",
+    "Integrity"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explain": "The core values are integrity, honesty, objectivity and impartiality. Party loyalty would break the rule of neutrality."
+  },
+  {
+   "id": "democracy.q53",
+   "facts": [
+    "democracy.standing-mp"
+   ],
+   "type": "multi",
+   "stem": "Which TWO groups are generally not allowed to stand for public office?",
+   "options": [
+    "Commonwealth citizens living in the UK",
+    "People aged under 30",
+    "Civil servants",
+    "Members of the armed forces"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explain": "The armed forces and civil servants have to be politically neutral. The minimum age is 18, and Commonwealth citizens are eligible."
+  },
+  {
+   "id": "democracy.q54",
+   "facts": [
+    "democracy.parties"
+   ],
+   "type": "single",
+   "stem": "What is an independent MP?",
+   "options": [
+    "An MP who also sits in the House of Lords",
+    "An MP who has retired from Parliament",
+    "An MP who does not belong to a political party",
+    "An MP from Scotland, Wales or Northern Ireland"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Independents are elected without representing any of the main parties. There are usually only a few."
+  },
+  {
+   "id": "democracy.q55",
+   "facts": [
+    "democracy.pressure-groups"
+   ],
+   "type": "single",
+   "stem": "What do pressure and lobby groups do?",
+   "options": [
+    "Collect local taxes",
+    "Chair debates in Parliament",
+    "Count votes at elections",
+    "Try to influence government policy"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "They press for change on issues such as business, the environment or human rights."
+  },
+  {
+   "id": "democracy.q56",
+   "facts": [
+    "democracy.local-government"
+   ],
+   "type": "single",
+   "stem": "How are local authorities funded?",
+   "options": [
+    "By lottery tickets alone",
+    "By central government and local taxes",
+    "By political parties",
+    "By the monarch and the Lords"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Money comes from central government and from taxes raised locally."
+  },
+  {
+   "id": "democracy.q57",
+   "facts": [
+    "democracy.mayors-elections"
+   ],
+   "type": "single",
+   "stem": "In which month are elections for local councillors usually held?",
+   "options": [
+    "May",
+    "October",
+    "January",
+    "July"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Many local authorities hold elections for councillors in May."
+  },
+  {
+   "id": "democracy.q58",
+   "facts": [
+    "democracy.devolution"
+   ],
+   "type": "single",
+   "stem": "Since which year have some powers been devolved from central government to Wales, Scotland and Northern Ireland?",
+   "options": [
+    "1918",
+    "1973",
+    "1997",
+    "1945"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Devolution of this kind dates from 1997, with the Scottish and Welsh bodies first meeting in 1999."
+  },
+  {
+   "id": "democracy.q59",
+   "facts": [
+    "democracy.devolution"
+   ],
+   "type": "single",
+   "stem": "What is the purpose of devolution?",
+   "options": [
+    "To move the UK government out of London",
+    "To make every UK nation fully independent",
+    "To give the monarch more powers",
+    "To give nations more control over matters that affect them"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "Power is passed down within the UK. That is not the same as independence."
+  },
+  {
+   "id": "democracy.q60",
+   "facts": [
+    "democracy.reserved"
+   ],
+   "type": "multi",
+   "stem": "Which TWO policy areas remain under the control of the UK government?",
+   "options": [
+    "Defence",
+    "Education in Scotland",
+    "Foreign affairs",
+    "Health in Wales"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explain": "Defence and foreign affairs are for the whole UK. Education and health are run by the devolved administrations."
+  },
+  {
+   "id": "democracy.q61",
+   "facts": [
+    "democracy.reserved"
+   ],
+   "type": "single",
+   "stem": "Which of these is a devolved matter in Scotland, Wales and Northern Ireland?",
+   "options": [
+    "Education",
+    "Foreign affairs",
+    "Immigration",
+    "Defence"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Education is controlled by the devolved administrations. The other three stay with the UK government."
+  },
+  {
+   "id": "democracy.q62",
+   "facts": [
+    "democracy.scottish-parliament"
+   ],
+   "type": "single",
+   "stem": "In which city is the Scottish Parliament?",
+   "options": [
+    "Inverness",
+    "Edinburgh",
+    "Glasgow",
+    "Aberdeen"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "It is at Holyrood in Edinburgh, the Scottish capital. Glasgow is larger but is not the seat of parliament."
+  },
+  {
+   "id": "democracy.q63",
+   "facts": [
+    "democracy.scottish-parliament"
+   ],
+   "type": "single",
+   "stem": "How many members does the Scottish Parliament have?",
+   "options": [
+    "90",
+    "33",
+    "129",
+    "650"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "There are 129 MSPs. The Northern Ireland Assembly has 90 members and the House of Commons 650."
+  },
+  {
+   "id": "democracy.q64",
+   "facts": [
+    "democracy.scottish-powers"
+   ],
+   "type": "tf",
+   "stem": "The Scottish Parliament can pass laws on health and education in Scotland.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "These are not reserved to the UK Parliament, so Scotland makes its own laws on them."
+  },
+  {
+   "id": "democracy.q65",
+   "facts": [
+    "democracy.welsh-senedd"
+   ],
+   "type": "single",
+   "stem": "What is the Senedd?",
+   "options": [
+    "The highest court in Wales, in Swansea",
+    "The parliament of Wales, in Cardiff",
+    "The Welsh national theatre, in Cardiff",
+    "The Northern Irish assembly, in Belfast"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Senedd is Welsh for parliament, and it sits in Cardiff Bay."
+  },
+  {
+   "id": "democracy.q66",
+   "facts": [
+    "democracy.welsh-senedd"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Only English may be spoken in debates in the Welsh Parliament.",
+    "Members can use either Welsh or English in the Welsh Parliament."
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Both languages can be used there, and its publications appear in both."
+  },
+  {
+   "id": "democracy.q67",
+   "facts": [
+    "democracy.ni-parliament"
+   ],
+   "type": "single",
+   "stem": "What happened to the Northern Ireland Parliament in 1972?",
+   "options": [
+    "It was founded",
+    "It moved to Dublin",
+    "It was abolished",
+    "It became the High Court"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Set up in 1922, it was abolished in 1972 after the Troubles broke out."
+  },
+  {
+   "id": "democracy.q68",
+   "facts": [
+    "democracy.ni-assembly"
+   ],
+   "type": "single",
+   "stem": "Which agreement led to the creation of the Northern Ireland Assembly?",
+   "options": [
+    "The Belfast (Good Friday) Agreement",
+    "The Treaty of Versailles",
+    "The Treaty of Rome",
+    "The Act of Union"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "The 1998 agreement created an Assembly based on power-sharing."
+  },
+  {
+   "id": "democracy.q69",
+   "facts": [
+    "democracy.ni-assembly"
+   ],
+   "type": "tf",
+   "stem": "The Northern Ireland Assembly is based on power-sharing between the main parties.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Ministerial posts are divided among the main parties under the 1998 agreement."
+  },
+  {
+   "id": "democracy.q70",
+   "facts": [
+    "democracy.ni-mlas"
+   ],
+   "type": "single",
+   "stem": "Where does the Northern Ireland Assembly meet?",
+   "options": [
+    "Westminster",
+    "Holyrood",
+    "Cardiff Bay",
+    "Stormont"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "Stormont is in Belfast. Holyrood is in Edinburgh, and the Welsh Parliament is in Cardiff Bay."
+  },
+  {
+   "id": "democracy.q71",
+   "facts": [
+    "democracy.hansard"
+   ],
+   "type": "single",
+   "stem": "What is Hansard?",
+   "options": [
+    "The list of people who can vote",
+    "The official report of what is said in Parliament",
+    "The rule book of the civil service",
+    "A guide to the test for new citizens"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Hansard records parliamentary proceedings. The list of voters is the electoral register."
+  },
+  {
+   "id": "democracy.q72",
+   "facts": [
+    "democracy.hansard"
+   ],
+   "type": "tf",
+   "stem": "Proceedings in Parliament are kept secret from the public.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "They are broadcast on television and published in Hansard, and visitors can watch from the public galleries."
+  },
+  {
+   "id": "democracy.q73",
+   "facts": [
+    "democracy.media-balance"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Radio and television coverage of political parties must be balanced.",
+    "Newspapers in the UK must have their stories approved by the government."
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Broadcasters have a legal duty of balance. Newspapers are free from government control and often take sides."
+  },
+  {
+   "id": "democracy.q74",
+   "facts": [
+    "democracy.who-can-vote"
+   ],
+   "type": "single",
+   "stem": "What must you do before you can vote in a UK election?",
+   "options": [
+    "Have your name on the electoral register",
+    "Attend a council meeting",
+    "Pay a voting fee",
+    "Join a political party"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "Your name must be on the register. Voting is free, and party membership is not needed."
+  },
+  {
+   "id": "democracy.q75",
+   "facts": [
+    "democracy.who-can-vote"
+   ],
+   "type": "multi",
+   "stem": "Besides UK citizens, which TWO groups of adults living in the UK have the right to vote in every public election?",
+   "options": [
+    "Citizens of Commonwealth countries",
+    "Citizens of the United States",
+    "Tourists staying with friends",
+    "Citizens of the Irish Republic"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explain": "Irish and Commonwealth citizens who live in the UK have full voting rights. US citizens do not."
+  },
+  {
+   "id": "democracy.q76",
+   "facts": [
+    "democracy.registering"
+   ],
+   "type": "single",
+   "stem": "Who should you contact to register to vote?",
+   "options": [
+    "Your nearest police station",
+    "The Supreme Court",
+    "The Speaker's office",
+    "Your local council's electoral registration office"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "Registration is handled locally, by the council's electoral registration office."
+  },
+  {
+   "id": "democracy.q77",
+   "facts": [
+    "democracy.polling-station"
+   ],
+   "type": "single",
+   "stem": "During which hours are polling stations open on election day?",
+   "options": [
+    "8 am to 8 pm",
+    "6 am to 6 pm",
+    "7 am to 10 pm",
+    "9 am to 5 pm"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "The long day, 7 am to 10 pm, lets people vote before or after work."
+  },
+  {
+   "id": "democracy.q78",
+   "facts": [
+    "democracy.polling-station"
+   ],
+   "type": "tf",
+   "stem": "Voters in the UK must tell polling station staff which candidate they are choosing.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "The ballot is secret. You mark your paper privately in a booth."
+  },
+  {
+   "id": "democracy.q79",
+   "facts": [
+    "democracy.contact-mp"
+   ],
+   "type": "single",
+   "stem": "What is an MP's surgery?",
+   "options": [
+    "A meeting of the cabinet",
+    "A clinic for members of Parliament",
+    "A regular session where people can meet their MP",
+    "A debate in the House of Lords"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "Many MPs, Assembly members and MSPs hold surgeries where local people can raise problems in person."
+  },
+  {
+   "id": "democracy.q80",
+   "facts": [
+    "democracy.visit-parliament"
+   ],
+   "type": "single",
+   "stem": "How much does it cost to watch a debate from the public galleries at Westminster?",
+   "options": [
+    "£20",
+    "£50",
+    "£5",
+    "Nothing"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "It is free. You can ask your MP for tickets or queue on the day."
+  },
+  {
+   "id": "democracy.q81",
+   "facts": [
+    "democracy.elizabeth-ii"
+   ],
+   "type": "single",
+   "stem": "What did Queen Elizabeth II celebrate in 2012?",
+   "options": [
+    "Her Golden Jubilee",
+    "Her coronation",
+    "Her Silver Jubilee",
+    "Her Diamond Jubilee"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "She became queen in 1952, so 2012 marked 60 years: a Diamond Jubilee. A Golden Jubilee marks 50 years and a Silver Jubilee 25."
+  },
+  {
+   "id": "democracy.q82",
+   "facts": [
+    "democracy.elizabeth-ii"
+   ],
+   "type": "single",
+   "stem": "In which year did Queen Elizabeth II come to the throne?",
+   "options": [
+    "1945",
+    "1952",
+    "1969",
+    "1936"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Her reign began in 1952, when her father died, and lasted for 70 years."
+  },
+  {
+   "id": "democracy.q83",
+   "facts": [
+    "democracy.heir"
+   ],
+   "type": "single",
+   "stem": "Who is the heir to King Charles III?",
+   "options": [
+    "Prince Edward",
+    "Prince George",
+    "Prince William",
+    "Prince Harry"
+   ],
+   "answer": [
+    2
+   ],
+   "explain": "William, Prince of Wales, is the King's elder son. Prince George is William's eldest child, so he is second in line."
+  },
+  {
+   "id": "democracy.q84",
+   "facts": [
+    "democracy.peers-before-1958"
+   ],
+   "type": "multi",
+   "stem": "Before 1958, which TWO of these groups could be members of the House of Lords?",
+   "options": [
+    "Bishops of the Church of England",
+    "Mayors of large towns",
+    "Leaders of trade unions",
+    "Senior judges"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explain": "Until 1958 the Lords was made up of hereditary peers, senior judges and Church of England bishops. Life peers came later."
+  },
+  {
+   "id": "democracy.q85",
+   "facts": [
+    "democracy.london-councils"
+   ],
+   "type": "single",
+   "stem": "How many local authorities does London have?",
+   "options": [
+    "33",
+    "12",
+    "129",
+    "56"
+   ],
+   "answer": [
+    0
+   ],
+   "explain": "There are 33, with the Greater London Authority and the Mayor coordinating policy. 129 is the number of MSPs."
+  },
+  {
+   "id": "democracy.q86",
+   "facts": [
+    "democracy.welsh-powers"
+   ],
+   "type": "tf",
+   "stem": "The Welsh Parliament must ask the UK Parliament to agree before it passes a law on education in Wales.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "explain": "Since 2011 it has been able to pass laws on devolved matters, such as education, without that agreement."
+  },
+  {
+   "id": "democracy.q87",
+   "facts": [
+    "democracy.poll-card"
+   ],
+   "type": "single",
+   "stem": "What does a poll card tell you?",
+   "options": [
+    "Which candidate to choose",
+    "Who won the last election",
+    "How much it costs to vote",
+    "When and where to vote"
+   ],
+   "answer": [
+    3
+   ],
+   "explain": "It gives the date of the election and the address of your polling station or polling place. Voting is free, and the choice is yours."
+  }
+ ]
+}

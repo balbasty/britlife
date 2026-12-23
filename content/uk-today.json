@@ -1,0 +1,1554 @@
+{
+  "topic": {
+    "id": "uk-today",
+    "order": 1,
+    "title": "The UK today",
+    "emoji": "🏙️",
+    "summary": "Who lives in the UK now, where, what they speak, believe and spend, and the four patron saints.",
+    "story": "Picture walking the length of Britain, from windy John O'Groats to Land's End. You start among Gaelic speakers, pay with a Scottish banknote, and pass a kirk run by elders. Further south the crowds thicken: more than eight in ten people live in England, mostly in towns and cities. Migration and longer lives have pushed the population past 62 million, so you hear many languages and pass mosques, temples, gurdwaras and synagogues beside parish churches. Four saints' days mark the four nations you have been learning about along the way.",
+    "chapter": 4,
+    "lessons": [
+      {
+        "title": "The shape of the UK",
+        "facts": [
+          "uk-today.length",
+          "uk-today.town-country",
+          "uk-today.capitals",
+          "uk-today.cities-celtic",
+          "uk-today.cities-england"
+        ]
+      },
+      {
+        "title": "How many people",
+        "facts": [
+          "uk-today.pop-2010",
+          "uk-today.pop-growth",
+          "uk-today.pop-causes",
+          "uk-today.pop-shares",
+          "uk-today.ageing"
+        ]
+      },
+      {
+        "title": "A diverse society",
+        "facts": [
+          "uk-today.ethnic-diversity",
+          "uk-today.english-accents",
+          "uk-today.welsh",
+          "uk-today.gaelic"
+        ]
+      },
+      {
+        "title": "Money and working life",
+        "facts": [
+          "uk-today.currency",
+          "uk-today.scottish-notes",
+          "uk-today.women-work",
+          "uk-today.home-equality"
+        ]
+      },
+      {
+        "title": "Belief in numbers",
+        "facts": [
+          "uk-today.religion-freedom",
+          "uk-today.christian-share",
+          "uk-today.minority-faiths",
+          "uk-today.no-religion",
+          "uk-today.worship-places"
+        ]
+      },
+      {
+        "title": "Churches of the UK",
+        "facts": [
+          "uk-today.cofe",
+          "uk-today.church-head",
+          "uk-today.archbishop",
+          "uk-today.kirk"
+        ]
+      },
+      {
+        "title": "Other churches and the saints",
+        "facts": [
+          "uk-today.no-established",
+          "uk-today.other-christians",
+          "uk-today.saint-david",
+          "uk-today.saint-patrick",
+          "uk-today.saint-george"
+        ]
+      },
+      {
+        "title": "Scotland's saint and the holidays",
+        "facts": [
+          "uk-today.saint-andrew",
+          "uk-today.saints-order",
+          "uk-today.saints-holidays"
+        ]
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "uk-today.length",
+      "title": "End to end",
+      "text": "The British mainland's two furthest-apart points are **John O'Groats**, in the north of Scotland, and **Land's End**, in England's south-west corner. They are about **870 miles** (1,400 km) apart.",
+      "hook": "Picture a hiker leaving John O'Groats and stopping only when the Land runs out: Land's End. 8-7-0 counts down towards the finish line.",
+      "emoji": "🥾",
+      "importance": 3,
+      "place": {
+        "name": "John O'Groats",
+        "lat": 58.644,
+        "lon": -3.069
+      }
+    },
+    {
+      "id": "uk-today.town-country",
+      "title": "Mostly town, much countryside",
+      "text": "**Countryside** still covers much of Britain and is popular for walking, camping and fishing. Even so, most people in the UK live in **towns and cities**.",
+      "hook": "People are packed like commuters on a train, while the view from the window is mostly green fields.",
+      "emoji": "🌳",
+      "importance": 2
+    },
+    {
+      "id": "uk-today.capitals",
+      "title": "Four capital cities",
+      "text": "The capitals are **London** (England, and the UK), **Edinburgh** (Scotland), **Cardiff** (Wales) and **Belfast** (Northern Ireland).",
+      "hook": "Go round the map like a clock: Edinburgh at the top, London bottom right, Cardiff bottom left, Belfast across the water.",
+      "emoji": "⭐",
+      "importance": 3,
+      "place": {
+        "name": "London",
+        "lat": 51.507,
+        "lon": -0.128
+      }
+    },
+    {
+      "id": "uk-today.cities-celtic",
+      "title": "Cities of Wales and Scotland",
+      "text": "Major cities include **Cardiff, Swansea and Newport** in Wales, and **Edinburgh, Glasgow, Dundee and Aberdeen** in Scotland.",
+      "hook": "Trace the south coast of Wales: Newport, Cardiff, Swansea sit in a row from east to west, like beads on a string.",
+      "emoji": "🏴",
+      "importance": 2,
+      "place": {
+        "name": "Swansea",
+        "lat": 51.621,
+        "lon": -3.944
+      }
+    },
+    {
+      "id": "uk-today.cities-england",
+      "title": "Major cities of England",
+      "text": "Besides London, England's major cities include, from north to south: **Newcastle upon Tyne**; **Bradford, Leeds, Manchester, Liverpool and Sheffield**; **Birmingham and Norwich**; **Bristol, Southampton and Plymouth**.",
+      "hook": "Look at the edges: Plymouth and Southampton hold up the south coast, Norwich bulges out east, Newcastle guards the north-east.",
+      "emoji": "🏘️",
+      "importance": 2,
+      "place": {
+        "name": "Birmingham",
+        "lat": 52.48,
+        "lon": -1.9
+      }
+    },
+    {
+      "id": "uk-today.pop-2010",
+      "title": "Population of the UK",
+      "text": "The UK population was just over **62 million** in **2010**.",
+      "hook": "Imagine 62 on the front door of a very full house, with 2010 on the calendar inside.",
+      "emoji": "👥",
+      "importance": 2,
+      "year": 2010,
+      "contrast": "population",
+      "note": "Answer from the handbook: just over 62 million in 2010. The population has kept growing and is now close to 70 million."
+    },
+    {
+      "id": "uk-today.pop-growth",
+      "title": "Four centuries of growth",
+      "text": "The population was just over **4 million in 1600**, 5 million in 1700, 8 million in 1801, about **20 million in 1851**, **40 million in 1901** and **50 million in 1951**.",
+      "hook": "Notice the jump: 20 million doubles to 40 million in just fifty Victorian years, 1851 to 1901.",
+      "emoji": "📈",
+      "importance": 2,
+      "year": 1600,
+      "yearEnd": 1951,
+      "contrast": "population"
+    },
+    {
+      "id": "uk-today.pop-causes",
+      "title": "Why the population has grown",
+      "text": "Recent population growth has been faster because of **migration** into the UK and **longer life expectancy**.",
+      "hook": "Two taps fill the bath: people arriving, and people staying alive for longer.",
+      "emoji": "✈️",
+      "importance": 2,
+      "contrast": "population"
+    },
+    {
+      "id": "uk-today.pop-shares",
+      "title": "Shares of the four nations",
+      "text": "England has about **84%** of the UK population, Scotland just over **8%**, Wales about **5%** and Northern Ireland less than **3%**.",
+      "hook": "Slice a cake: England grabs 84, Scotland takes 8, Wales 5, Northern Ireland a sliver of 3. The order also matches total population, largest to smallest.",
+      "emoji": "🥧",
+      "importance": 3,
+      "contrast": "population"
+    },
+    {
+      "id": "uk-today.ageing",
+      "title": "An ageing population",
+      "text": "People in the UK are **living longer** than before, thanks to better living standards and health care. There are record numbers of people aged **85 and over**.",
+      "hook": "Picture a birthday cake that needs more candles each generation: 85 of them, and counting. That means more to spend on pensions and care.",
+      "emoji": "👵",
+      "importance": 2
+    },
+    {
+      "id": "uk-today.ethnic-diversity",
+      "title": "A diverse population",
+      "text": "Because of post-war immigration, almost **10%** of people in the UK have a **parent or grandparent who was born abroad**. Diversity is greatest in **large cities**, especially London.",
+      "hook": "In a room of ten people, about one points to a grandparent's photo taken overseas.",
+      "emoji": "🌍",
+      "importance": 2,
+      "contrast": "population",
+      "note": "Answer nearly 10% from the handbook. The real share is higher now: about 16% of UK residents were themselves born abroad at the 2021/22 censuses."
+    },
+    {
+      "id": "uk-today.english-accents",
+      "title": "English and its accents",
+      "text": "English has many **accents and dialects** across the UK, so the same language can sound quite different from one region to the next.",
+      "hook": "A bread roll may be a bap, a barm or a cob, depending on the town whose bakery you walk into.",
+      "emoji": "🗣️",
+      "importance": 1
+    },
+    {
+      "id": "uk-today.welsh",
+      "title": "The Welsh language",
+      "text": "**Welsh** is not a form of English but a completely different language. Many people in **Wales** speak it, and schools and universities teach it.",
+      "hook": "Road signs in Wales carry two languages. ARAF painted on the road means SLOW.",
+      "emoji": "🐉",
+      "importance": 3,
+      "place": {
+        "name": "Aberystwyth, Wales",
+        "lat": 52.415,
+        "lon": -4.083
+      }
+    },
+    {
+      "id": "uk-today.gaelic",
+      "title": "Gaelic speakers",
+      "text": "**Gaelic** is spoken in parts of the **Highlands and Islands of Scotland**. In Northern Ireland some people speak **Irish Gaelic**.",
+      "hook": "Think of Gaelic crossing the narrow sea like a ferry between Ireland and the Scottish islands: related languages on both shores.",
+      "emoji": "🏔️",
+      "importance": 3,
+      "place": {
+        "name": "Isle of Lewis, Scotland",
+        "lat": 58.22,
+        "lon": -6.39
+      }
+    },
+    {
+      "id": "uk-today.currency",
+      "title": "Pounds and pence",
+      "text": "The currency is the **pound sterling (£)**, with **100 pence** in a pound. Notes are **£5, £10, £20 and £50**; coins run from **1p to £2**.",
+      "hook": "Open the till: four notes in the tray, 5, 10, 20, 50. The £2 is the biggest everyday coin.",
+      "emoji": "💷",
+      "importance": 2
+    },
+    {
+      "id": "uk-today.scottish-notes",
+      "title": "Scottish and Northern Irish notes",
+      "text": "**Scotland and Northern Ireland** have their own banknotes. They are valid **everywhere in the UK**, but a shop or business **can refuse them**.",
+      "hook": "Imagine a puzzled London cashier holding a Scottish tenner up to the light: it is real money, but she may still say no.",
+      "emoji": "🏦",
+      "importance": 3,
+      "place": {
+        "name": "Edinburgh",
+        "lat": 55.953,
+        "lon": -3.189
+      }
+    },
+    {
+      "id": "uk-today.women-work",
+      "title": "Women at work",
+      "text": "Women make up about **half of the workforce**. More women than men study at university, and women now work in all sectors and in more senior jobs than before.",
+      "hook": "Picture an office with two rows of desks, one row for women and one for men: the rows are the same length.",
+      "emoji": "👩‍💼",
+      "importance": 2
+    },
+    {
+      "id": "uk-today.home-equality",
+      "title": "Sharing work at home",
+      "text": "Men and women have **equal rights** at home, work and in law. Many women with children do **paid work**, and many fathers share **childcare and housework**.",
+      "hook": "Picture two people at one sink: one washes, one dries, both have a work lanyard round their neck.",
+      "emoji": "🏠",
+      "importance": 2
+    },
+    {
+      "id": "uk-today.religion-freedom",
+      "title": "Free to believe or not",
+      "text": "By law, you are free to **follow any religion**, or **none at all**. The UK is historically a **Christian** country.",
+      "hook": "Picture a row of doors, church, mosque, temple, and one that leads straight out to the park. All are unlocked.",
+      "emoji": "🕊️",
+      "importance": 3
+    },
+    {
+      "id": "uk-today.christian-share",
+      "title": "Christians: 70%",
+      "text": "In the **2009** Citizenship Survey, **70%** of people said they were **Christian**.",
+      "hook": "Seven out of ten pews in the church are filled.",
+      "emoji": "⛪",
+      "importance": 3,
+      "year": 2009,
+      "contrast": "population",
+      "note": "Answer 70% if asked about the 2009 survey. In the 2021 census for England and Wales the figure was 46%."
+    },
+    {
+      "id": "uk-today.minority-faiths",
+      "title": "Smaller faith groups",
+      "text": "In 2009, **4%** said they were **Muslim**, **2% Hindu**, **1% Sikh**, and less than 0.5% each **Jewish** or **Buddhist**. Another 2% followed other religions.",
+      "hook": "It halves each time: 4, 2, 1, then under a half. Muslim, Hindu, Sikh, then Jewish and Buddhist.",
+      "emoji": "🕌",
+      "importance": 2,
+      "year": 2009,
+      "contrast": "population",
+      "note": "Learn the 2009 figures for the test. The 2021 census for England and Wales found 6.5% Muslim and 1.7% Hindu."
+    },
+    {
+      "id": "uk-today.no-religion",
+      "title": "No religion: 21%",
+      "text": "In 2009, **21%** of people said they had **no religion**.",
+      "hook": "About one person in five shrugs when asked.",
+      "emoji": "🤷",
+      "importance": 2,
+      "year": 2009,
+      "contrast": "population",
+      "note": "For the test, 21% in 2009. In the 2021 census for England and Wales it was 37%."
+    },
+    {
+      "id": "uk-today.worship-places",
+      "title": "Places of worship",
+      "text": "Muslims worship in **mosques**, Hindus in **temples**, Sikhs in **gurdwaras**, Jews in **synagogues** and Buddhists in **temples**.",
+      "hook": "Gurdwara means door to the Guru: picture a Sikh door with an orange flag flying above it.",
+      "emoji": "🛕",
+      "importance": 2
+    },
+    {
+      "id": "uk-today.cofe",
+      "title": "The Church of England",
+      "text": "The **Church of England** is the official state Church in England and is **Protestant**. Abroad it is the Anglican Church; in Scotland and the USA, the **Episcopal** Church. It dates from the Reformation of the **1530s**.",
+      "hook": "Church and state shake hands in England: several of its bishops even have seats in the House of Lords.",
+      "emoji": "🏛️",
+      "importance": 3,
+      "year": 1534,
+      "yearLabel": "1530s"
+    },
+    {
+      "id": "uk-today.church-head",
+      "title": "Head: the monarch",
+      "text": "Whoever is **monarch** also heads the Church of England.",
+      "hook": "Henry VIII wanted to be the boss instead of the Pope, and kings and queens have kept the job. The crown sits on top of the church spire.",
+      "emoji": "👑",
+      "importance": 3
+    },
+    {
+      "id": "uk-today.archbishop",
+      "title": "Spiritual leader",
+      "text": "The **Archbishop of Canterbury** is the Church of England's spiritual leader. The monarch may select the Archbishop, but the choice is usually made by the **Prime Minister** and a Church committee.",
+      "hook": "Crown for the head, mitre for the spirit. Picture the pointed hat above Canterbury Cathedral.",
+      "emoji": "⛪",
+      "importance": 3,
+      "place": {
+        "name": "Canterbury Cathedral",
+        "lat": 51.2798,
+        "lon": 1.0829
+      }
+    },
+    {
+      "id": "uk-today.kirk",
+      "title": "The Church of Scotland",
+      "text": "The national Church in Scotland is the **Church of Scotland**, a **Presbyterian** Church governed by **ministers and elders**. The chair of its General Assembly is the **Moderator**, appointed for **one year** only.",
+      "hook": "No king and no bishop on top: a round table of elders, with a Moderator who keeps the chair warm for one year, then gets up.",
+      "emoji": "🏴",
+      "importance": 3,
+      "place": {
+        "name": "General Assembly Hall, Edinburgh",
+        "lat": 55.9497,
+        "lon": -3.1957
+      }
+    },
+    {
+      "id": "uk-today.no-established",
+      "title": "No state church elsewhere",
+      "text": "Neither **Wales nor Northern Ireland** has an **established Church**.",
+      "hook": "Of the four nations, two have an official church and two have an empty plinth: Wales and Northern Ireland.",
+      "emoji": "🚫",
+      "importance": 2
+    },
+    {
+      "id": "uk-today.other-christians",
+      "title": "Other Christian groups",
+      "text": "Other Protestant groups include **Baptists, Methodists, Presbyterians and Quakers**. Other Christian groups include **Roman Catholics**, the biggest of them.",
+      "hook": "Baptists: picture a splash of water. Quakers: picture a silent room.",
+      "emoji": "✝️",
+      "importance": 1
+    },
+    {
+      "id": "uk-today.saint-david",
+      "title": "St David: Wales",
+      "text": "**St David** is the patron saint of **Wales**. His day is **1 March**.",
+      "hook": "David comes first: 1 March, the first saint of the year, with a daffodil just opening in his buttonhole.",
+      "emoji": "🌼",
+      "importance": 3,
+      "place": {
+        "name": "St Davids Cathedral, Pembrokeshire",
+        "lat": 51.882,
+        "lon": -5.269
+      },
+      "contrast": "patron-saints"
+    },
+    {
+      "id": "uk-today.saint-patrick",
+      "title": "St Patrick: Northern Ireland",
+      "text": "**St Patrick** is the patron saint of **Northern Ireland** (and Ireland). His day is **17 March**.",
+      "hook": "Same month as David, but the later party: 17 March, everything green.",
+      "emoji": "☘️",
+      "importance": 3,
+      "place": {
+        "name": "Down Cathedral, Downpatrick",
+        "lat": 54.327,
+        "lon": -5.722
+      },
+      "contrast": "patron-saints"
+    },
+    {
+      "id": "uk-today.saint-george",
+      "title": "St George: England",
+      "text": "**St George** is the patron saint of **England**. His day is **23 April**.",
+      "hook": "George slays the dragon on 23 April, the date also kept as Shakespeare's birthday: two English heroes, one day.",
+      "emoji": "🐲",
+      "importance": 3,
+      "contrast": "patron-saints"
+    },
+    {
+      "id": "uk-today.saint-andrew",
+      "title": "St Andrew: Scotland",
+      "text": "**St Andrew** is the patron saint of **Scotland**. His day is **30 November**.",
+      "hook": "Andrew is last in the year, 30 November, when Scotland is cold and dark. His diagonal cross is the white X on the Scottish flag.",
+      "emoji": "✖️",
+      "importance": 3,
+      "place": {
+        "name": "St Andrews, Fife",
+        "lat": 56.34,
+        "lon": -2.79
+      },
+      "contrast": "patron-saints"
+    },
+    {
+      "id": "uk-today.saints-order",
+      "title": "Saints through the year",
+      "text": "In calendar order: **David** (1 March), **Patrick** (17 March), **George** (23 April), **Andrew** (30 November).",
+      "hook": "Say it as a sentence: Dragons Prefer Good Apples. D, P, G, A.",
+      "emoji": "📅",
+      "importance": 2,
+      "contrast": "patron-saints"
+    },
+    {
+      "id": "uk-today.saints-holidays",
+      "title": "Saints' days off work",
+      "text": "A patron saint's day is an **official holiday** in just two nations: **Northern Ireland and Scotland**. Some Scottish businesses stay open.",
+      "hook": "Andrew and Patrick hand you the day off. George and David send you to work.",
+      "emoji": "🎈",
+      "importance": 3,
+      "contrast": "patron-saints"
+    }
+  ],
+  "questions": [
+    {
+      "id": "uk-today.q1",
+      "facts": [
+        "uk-today.length"
+      ],
+      "type": "single",
+      "stem": "Which two places mark the longest distance on the British mainland?",
+      "options": [
+        "Edinburgh and Dover",
+        "Aberdeen and Cardiff",
+        "John O'Groats and Land's End",
+        "Inverness and Brighton"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "John O'Groats is on the north coast of Scotland and Land's End is England's south-west corner. The other pairs are all closer together."
+    },
+    {
+      "id": "uk-today.q2",
+      "facts": [
+        "uk-today.length"
+      ],
+      "type": "single",
+      "stem": "About how far is it from John O'Groats to Land's End?",
+      "options": [
+        "870 miles",
+        "470 miles",
+        "1,270 miles",
+        "1,870 miles"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "It is about 870 miles, or 1,400 km. Do not mix up the miles with the kilometres."
+    },
+    {
+      "id": "uk-today.q3",
+      "facts": [
+        "uk-today.town-country"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Most people in the UK live in towns and cities.",
+        "Most people in the UK live in the countryside."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The population is mainly urban, even though much of the land is countryside."
+    },
+    {
+      "id": "uk-today.q4",
+      "facts": [
+        "uk-today.capitals"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these cities are capitals of countries in the UK?",
+      "options": [
+        "Swansea",
+        "Belfast",
+        "Glasgow",
+        "Cardiff"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explain": "Belfast is the capital of Northern Ireland and Cardiff of Wales. Glasgow is bigger than Edinburgh, but Edinburgh is Scotland's capital."
+    },
+    {
+      "id": "uk-today.q5",
+      "facts": [
+        "uk-today.capitals"
+      ],
+      "type": "single",
+      "stem": "Which of these pairs correctly matches a capital city with its country?",
+      "options": [
+        "Glasgow and Scotland",
+        "Edinburgh and Scotland",
+        "Swansea and Wales",
+        "Birmingham and England"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Edinburgh is the Scottish capital. The other cities are large, but the capitals of Wales and England are Cardiff and London."
+    },
+    {
+      "id": "uk-today.q6",
+      "facts": [
+        "uk-today.cities-celtic"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these cities are in Scotland?",
+      "options": [
+        "Dundee",
+        "Newport",
+        "Aberdeen",
+        "Bradford"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explain": "Dundee and Aberdeen are on Scotland's east coast. Newport is in Wales and Bradford is in England."
+    },
+    {
+      "id": "uk-today.q7",
+      "facts": [
+        "uk-today.cities-england"
+      ],
+      "type": "single",
+      "stem": "Which of these cities is in England?",
+      "options": [
+        "Swansea",
+        "Norwich",
+        "Dundee",
+        "Newport"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Norwich is in the east of England. Swansea and Newport are Welsh, and Dundee is Scottish."
+    },
+    {
+      "id": "uk-today.q8",
+      "facts": [
+        "uk-today.pop-2010"
+      ],
+      "type": "single",
+      "stem": "What was the approximate population of the UK in 2010?",
+      "options": [
+        "42 million",
+        "52 million",
+        "82 million",
+        "62 million"
+      ],
+      "answer": [
+        3
+      ],
+      "explain": "It was just over 62 million. It had been about 50 million back in 1951."
+    },
+    {
+      "id": "uk-today.q9",
+      "facts": [
+        "uk-today.pop-growth"
+      ],
+      "type": "single",
+      "stem": "Roughly what was the population of the UK in 1901?",
+      "options": [
+        "40 million",
+        "20 million",
+        "30 million",
+        "60 million"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "It reached about 40 million in 1901, double the 20 million of 1851."
+    },
+    {
+      "id": "uk-today.q10",
+      "facts": [
+        "uk-today.pop-growth"
+      ],
+      "type": "single",
+      "stem": "Roughly what was the population in 1600?",
+      "options": [
+        "1 million",
+        "20 million",
+        "4 million",
+        "40 million"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "It was just over 4 million. It reached 20 million only in 1851 and 40 million in 1901."
+    },
+    {
+      "id": "uk-today.q11",
+      "facts": [
+        "uk-today.pop-causes"
+      ],
+      "type": "multi",
+      "stem": "Which TWO reasons explain the faster growth of the UK population in recent years?",
+      "options": [
+        "A lower age for marriage",
+        "Migration into the UK",
+        "New land joining the UK",
+        "Longer life expectancy"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explain": "People have moved to the UK and people are living longer. No new territory has joined the UK, and marriage has not become earlier."
+    },
+    {
+      "id": "uk-today.q12",
+      "facts": [
+        "uk-today.pop-shares"
+      ],
+      "type": "single",
+      "stem": "About what percentage of the UK population lives in England?",
+      "options": [
+        "54%",
+        "64%",
+        "94%",
+        "84%"
+      ],
+      "answer": [
+        3
+      ],
+      "explain": "England is by far the most populous nation, at about 84%."
+    },
+    {
+      "id": "uk-today.q13",
+      "facts": [
+        "uk-today.pop-shares"
+      ],
+      "type": "single",
+      "stem": "Which part of the UK has the smallest population?",
+      "options": [
+        "Wales",
+        "Northern Ireland",
+        "Scotland",
+        "England"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Northern Ireland has less than 3% of the UK population. Wales is next smallest, at around 5%."
+    },
+    {
+      "id": "uk-today.q14",
+      "facts": [
+        "uk-today.ageing"
+      ],
+      "type": "tf",
+      "stem": "The number of people in the UK aged 85 and over has reached record levels.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Better living standards and better health care mean more people reach old age, which affects the cost of pensions and health care."
+    },
+    {
+      "id": "uk-today.q15",
+      "facts": [
+        "uk-today.ethnic-diversity"
+      ],
+      "type": "single",
+      "stem": "According to the official handbook, what percentage of people in the UK have a parent or grandparent who was born abroad?",
+      "options": [
+        "Nearly 1%",
+        "Nearly 25%",
+        "Nearly 10%",
+        "Nearly 50%"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The handbook figure is nearly 10%, a result of migration since the Second World War."
+    },
+    {
+      "id": "uk-today.q16",
+      "facts": [
+        "uk-today.english-accents"
+      ],
+      "type": "tf",
+      "stem": "English is spoken with the same accent and dialect throughout the UK.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "There are many regional accents and dialects."
+    },
+    {
+      "id": "uk-today.q17",
+      "facts": [
+        "uk-today.welsh"
+      ],
+      "type": "single",
+      "stem": "Which language, besides English, is widely spoken in Wales and taught in its schools?",
+      "options": [
+        "Welsh",
+        "Gaelic",
+        "Cornish",
+        "Norse"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Welsh is a separate language from English. Gaelic belongs to parts of Scotland and Northern Ireland."
+    },
+    {
+      "id": "uk-today.q18",
+      "facts": [
+        "uk-today.welsh"
+      ],
+      "type": "tf",
+      "stem": "Welsh is a dialect of English.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Welsh is a completely different language, not a way of speaking English."
+    },
+    {
+      "id": "uk-today.q19",
+      "facts": [
+        "uk-today.gaelic"
+      ],
+      "type": "single",
+      "stem": "In which part of Scotland is Gaelic spoken by some people?",
+      "options": [
+        "The English border area",
+        "The city of Edinburgh",
+        "The Highlands and Islands",
+        "The far south-west"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "Gaelic is associated with the Highlands and Islands in the north and west."
+    },
+    {
+      "id": "uk-today.q20",
+      "facts": [
+        "uk-today.gaelic"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Some people in Northern Ireland speak Welsh as their traditional language.",
+        "Some people in Northern Ireland speak Irish Gaelic."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Irish Gaelic is spoken by some people in Northern Ireland. Welsh is the language of Wales."
+    },
+    {
+      "id": "uk-today.q21",
+      "facts": [
+        "uk-today.currency"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these are UK banknote values?",
+      "options": [
+        "£2",
+        "£15",
+        "£5",
+        "£50"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explain": "Notes come in £5, £10, £20 and £50. £2 is a coin, and there is no £15 note."
+    },
+    {
+      "id": "uk-today.q22",
+      "facts": [
+        "uk-today.currency"
+      ],
+      "type": "single",
+      "stem": "How many pence are there in one pound?",
+      "options": [
+        "100",
+        "10",
+        "12",
+        "20"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "There are 100 pence in a pound. Twelve and twenty come from the old system of shillings and pence."
+    },
+    {
+      "id": "uk-today.q23",
+      "facts": [
+        "uk-today.scottish-notes"
+      ],
+      "type": "multi",
+      "stem": "Which TWO parts of the UK have their own banknotes?",
+      "options": [
+        "Scotland",
+        "Northern Ireland",
+        "Wales",
+        "Cornwall"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explain": "Scottish and Northern Irish banks issue notes. Wales uses Bank of England notes, and Cornwall is an English county."
+    },
+    {
+      "id": "uk-today.q24",
+      "facts": [
+        "uk-today.scottish-notes"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Banknotes from Northern Ireland are valid only in Northern Ireland.",
+        "Banknotes from Northern Ireland are valid across the UK, but shops do not have to accept them."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The notes are valid everywhere in the UK, yet a shop may still refuse them."
+    },
+    {
+      "id": "uk-today.q25",
+      "facts": [
+        "uk-today.women-work"
+      ],
+      "type": "single",
+      "stem": "About what share of the UK workforce is made up of women?",
+      "options": [
+        "A tenth",
+        "A quarter",
+        "Four fifths",
+        "Half"
+      ],
+      "answer": [
+        3
+      ],
+      "explain": "Women make up about half of the workforce."
+    },
+    {
+      "id": "uk-today.q26",
+      "facts": [
+        "uk-today.women-work"
+      ],
+      "type": "tf",
+      "stem": "More women than men study at university in the UK.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Girls on average leave school with better qualifications than boys, and more women than men go to university."
+    },
+    {
+      "id": "uk-today.q27",
+      "facts": [
+        "uk-today.home-equality"
+      ],
+      "type": "tf",
+      "stem": "In the UK, women are expected by law to stay at home once they have children.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "There is no such law. Men and women have equal rights, and many mothers do paid work."
+    },
+    {
+      "id": "uk-today.q28",
+      "facts": [
+        "uk-today.religion-freedom"
+      ],
+      "type": "single",
+      "stem": "What does UK law say about religion?",
+      "options": [
+        "You must join the Church of England",
+        "You can follow any religion or none",
+        "You must register your religion",
+        "You may only follow a Christian religion"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Everyone can choose a religion or choose none. The UK has a Christian history but no duty to be Christian."
+    },
+    {
+      "id": "uk-today.q29",
+      "facts": [
+        "uk-today.religion-freedom"
+      ],
+      "type": "tf",
+      "stem": "Everyone in the UK has a legal right to choose not to practise a religion.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Freedom of belief includes the freedom to have no religion."
+    },
+    {
+      "id": "uk-today.q30",
+      "facts": [
+        "uk-today.christian-share"
+      ],
+      "type": "single",
+      "stem": "In the 2009 Citizenship Survey, what percentage of people said they were Christian?",
+      "options": [
+        "30%",
+        "70%",
+        "50%",
+        "90%"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "It was 70%. The next largest answer was no religion, at 21%."
+    },
+    {
+      "id": "uk-today.q31",
+      "facts": [
+        "uk-today.christian-share"
+      ],
+      "type": "single",
+      "stem": "Which religion did most people identify with in the 2009 Citizenship Survey?",
+      "options": [
+        "Islam",
+        "Hinduism",
+        "Sikhism",
+        "Christianity"
+      ],
+      "answer": [
+        3
+      ],
+      "explain": "70% said they were Christian. Muslims were the next largest religious group, at 4%."
+    },
+    {
+      "id": "uk-today.q32",
+      "facts": [
+        "uk-today.minority-faiths"
+      ],
+      "type": "single",
+      "stem": "In the 2009 Citizenship Survey, which was the largest religious group after Christians?",
+      "options": [
+        "Muslims",
+        "Hindus",
+        "Sikhs",
+        "Buddhists"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Muslims were 4%, Hindus 2%, Sikhs 1% and Buddhists less than half a per cent."
+    },
+    {
+      "id": "uk-today.q33",
+      "facts": [
+        "uk-today.no-religion"
+      ],
+      "type": "single",
+      "stem": "In the 2009 Citizenship Survey, what percentage said they had no religion?",
+      "options": [
+        "2%",
+        "45%",
+        "21%",
+        "70%"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "It was 21%, about one in five. 70% was the share who said they were Christian."
+    },
+    {
+      "id": "uk-today.q34",
+      "facts": [
+        "uk-today.worship-places"
+      ],
+      "type": "single",
+      "stem": "What is a Sikh place of worship called?",
+      "options": [
+        "A synagogue",
+        "A mosque",
+        "A chapel",
+        "A gurdwara"
+      ],
+      "answer": [
+        3
+      ],
+      "explain": "Sikhs worship in a gurdwara. A synagogue is Jewish, a mosque is Muslim, and a chapel is Christian."
+    },
+    {
+      "id": "uk-today.q35",
+      "facts": [
+        "uk-today.cofe"
+      ],
+      "type": "single",
+      "stem": "What is the official state Church in England?",
+      "options": [
+        "The Roman Catholic Church",
+        "The Church of England",
+        "The Methodist Church",
+        "The Presbyterian Church"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The Church of England has a constitutional link with the state. Presbyterian describes the Church of Scotland."
+    },
+    {
+      "id": "uk-today.q36",
+      "facts": [
+        "uk-today.cofe"
+      ],
+      "type": "single",
+      "stem": "The Church of England belongs to which branch of Christianity?",
+      "options": [
+        "Roman Catholic",
+        "Eastern Orthodox",
+        "Protestant",
+        "Quaker"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "It has been Protestant since the Reformation in the 1530s, when it broke away from Rome."
+    },
+    {
+      "id": "uk-today.q37",
+      "facts": [
+        "uk-today.church-head"
+      ],
+      "type": "single",
+      "stem": "Who is the head of the Church of England?",
+      "options": [
+        "The monarch",
+        "The Prime Minister",
+        "The Archbishop of Canterbury",
+        "The Pope"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The King or Queen is the head. The Archbishop of Canterbury is the spiritual leader, which is the usual trap."
+    },
+    {
+      "id": "uk-today.q38",
+      "facts": [
+        "uk-today.church-head"
+      ],
+      "type": "tf",
+      "stem": "The Prime Minister is the head of the Church of England.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "That role belongs to the monarch. The Prime Minister only helps to choose the Archbishop of Canterbury."
+    },
+    {
+      "id": "uk-today.q39",
+      "facts": [
+        "uk-today.archbishop"
+      ],
+      "type": "single",
+      "stem": "Who is the spiritual leader of the Church of England?",
+      "options": [
+        "The monarch",
+        "The Moderator",
+        "The Archbishop of Canterbury",
+        "The Bishop of London"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "The Archbishop of Canterbury leads it spiritually. The monarch is its head, and the Moderator belongs to the Church of Scotland."
+    },
+    {
+      "id": "uk-today.q40",
+      "facts": [
+        "uk-today.archbishop"
+      ],
+      "type": "single",
+      "stem": "The Archbishop of which city leads the Church of England spiritually?",
+      "options": [
+        "Canterbury",
+        "Durham",
+        "Winchester",
+        "Lincoln"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "It is the Archbishop of Canterbury. The other cities have bishops, not archbishops."
+    },
+    {
+      "id": "uk-today.q41",
+      "facts": [
+        "uk-today.kirk"
+      ],
+      "type": "single",
+      "stem": "What title is given to the person who chairs the Church of Scotland's General Assembly?",
+      "options": [
+        "The Archbishop",
+        "The First Minister",
+        "The Lord Provost",
+        "The Moderator"
+      ],
+      "answer": [
+        3
+      ],
+      "explain": "The Moderator chairs the Assembly for one year. The First Minister leads the Scottish Government."
+    },
+    {
+      "id": "uk-today.q42",
+      "facts": [
+        "uk-today.kirk"
+      ],
+      "type": "single",
+      "stem": "The national Church of Scotland is of which type?",
+      "options": [
+        "Anglican",
+        "Presbyterian",
+        "Roman Catholic",
+        "Methodist"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "It is Presbyterian, run by ministers and elders. Anglican describes the Church of England family."
+    },
+    {
+      "id": "uk-today.q43",
+      "facts": [
+        "uk-today.no-established"
+      ],
+      "type": "multi",
+      "stem": "Which TWO parts of the UK have no established Church?",
+      "options": [
+        "England",
+        "Wales",
+        "Northern Ireland",
+        "Scotland"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explain": "England has the Church of England, and Scotland has the Church of Scotland as its national Church."
+    },
+    {
+      "id": "uk-today.q44",
+      "facts": [
+        "uk-today.other-christians"
+      ],
+      "type": "single",
+      "stem": "Which of these is a Protestant Christian group?",
+      "options": [
+        "Roman Catholics",
+        "Methodists",
+        "Sikhs",
+        "Hindus"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Methodists are Protestants. Roman Catholics are Christians but not Protestants."
+    },
+    {
+      "id": "uk-today.q45",
+      "facts": [
+        "uk-today.saint-david"
+      ],
+      "type": "single",
+      "stem": "When is St David's Day?",
+      "options": [
+        "17 March",
+        "23 April",
+        "30 November",
+        "1 March"
+      ],
+      "answer": [
+        3
+      ],
+      "explain": "St David's Day is 1 March. 17 March is St Patrick, 23 April St George and 30 November St Andrew."
+    },
+    {
+      "id": "uk-today.q46",
+      "facts": [
+        "uk-today.saint-david"
+      ],
+      "type": "single",
+      "stem": "Who is the patron saint of Wales?",
+      "options": [
+        "St David",
+        "St Andrew",
+        "St George",
+        "St Patrick"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "St David is the patron saint of Wales, celebrated on 1 March."
+    },
+    {
+      "id": "uk-today.q47",
+      "facts": [
+        "uk-today.saint-patrick"
+      ],
+      "type": "single",
+      "stem": "Which country of the UK has its patron saint's day on 17 March?",
+      "options": [
+        "Wales",
+        "Scotland",
+        "Northern Ireland",
+        "England"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "17 March is St Patrick's Day. Wales celebrates St David on 1 March, in the same month."
+    },
+    {
+      "id": "uk-today.q48",
+      "facts": [
+        "uk-today.saint-patrick"
+      ],
+      "type": "single",
+      "stem": "Who is the patron saint of Northern Ireland?",
+      "options": [
+        "St David",
+        "St Andrew",
+        "St George",
+        "St Patrick"
+      ],
+      "answer": [
+        3
+      ],
+      "explain": "St Patrick is the patron saint of Northern Ireland and of Ireland as a whole."
+    },
+    {
+      "id": "uk-today.q49",
+      "facts": [
+        "uk-today.saint-george"
+      ],
+      "type": "single",
+      "stem": "Which patron saint's day falls on 23 April?",
+      "options": [
+        "St David's Day",
+        "St George's Day",
+        "St Patrick's Day",
+        "St Andrew's Day"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "23 April is St George's Day, for England."
+    },
+    {
+      "id": "uk-today.q50",
+      "facts": [
+        "uk-today.saint-george"
+      ],
+      "type": "single",
+      "stem": "Who is the patron saint of England?",
+      "options": [
+        "St Andrew",
+        "St David",
+        "St George",
+        "St Patrick"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "St George is England's patron saint. St Andrew is Scotland's."
+    },
+    {
+      "id": "uk-today.q51",
+      "facts": [
+        "uk-today.saint-andrew"
+      ],
+      "type": "single",
+      "stem": "When is St Andrew's Day?",
+      "options": [
+        "30 November",
+        "23 April",
+        "1 March",
+        "31 December"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "St Andrew's Day is 30 November. 31 December is Hogmanay, which is Scottish but has nothing to do with the saint."
+    },
+    {
+      "id": "uk-today.q52",
+      "facts": [
+        "uk-today.saint-andrew"
+      ],
+      "type": "single",
+      "stem": "Which country has St Andrew as its patron saint?",
+      "options": [
+        "England",
+        "Wales",
+        "Scotland",
+        "Northern Ireland"
+      ],
+      "answer": [
+        2
+      ],
+      "explain": "St Andrew is Scotland's saint, and his cross is on its flag."
+    },
+    {
+      "id": "uk-today.q53",
+      "facts": [
+        "uk-today.saints-order"
+      ],
+      "type": "single",
+      "stem": "Which patron saint's day comes first in the calendar year?",
+      "options": [
+        "St David's Day",
+        "St Andrew's Day",
+        "St George's Day",
+        "St Patrick's Day"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "St David's Day is 1 March, sixteen days before St Patrick's Day."
+    },
+    {
+      "id": "uk-today.q54",
+      "facts": [
+        "uk-today.saints-holidays"
+      ],
+      "type": "multi",
+      "stem": "In which TWO parts of the UK is the patron saint's day an official holiday?",
+      "options": [
+        "Scotland",
+        "England",
+        "Wales",
+        "Northern Ireland"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explain": "St Andrew's Day and St Patrick's Day are official holidays. St George's Day and St David's Day are not."
+    },
+    {
+      "id": "uk-today.q55",
+      "facts": [
+        "uk-today.saints-holidays"
+      ],
+      "type": "tf",
+      "stem": "St George's Day is a public holiday in England.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Only Scotland and Northern Ireland have an official holiday for their patron saint."
+    },
+    {
+      "id": "uk-today.q56",
+      "facts": [
+        "uk-today.welsh",
+        "uk-today.scottish-notes"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Wales has its own language, taught in schools and universities.",
+        "Wales has its own banknotes, issued by Welsh banks."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Welsh is a separate language. Only Scottish and Northern Irish banks issue their own notes."
+    },
+    {
+      "id": "uk-today.q57",
+      "facts": [
+        "uk-today.kirk"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The Moderator of the Church of Scotland is appointed for life.",
+        "The Moderator of the Church of Scotland is appointed for one year."
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "The post lasts one year only."
+    },
+    {
+      "id": "uk-today.q58",
+      "facts": [
+        "uk-today.pop-shares"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Wales has a larger population than Northern Ireland.",
+        "Wales has a larger population than Scotland."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "Scotland has just over 8% of the UK population, Wales about 5% and Northern Ireland less than 3%."
+    },
+    {
+      "id": "uk-today.q59",
+      "facts": [
+        "uk-today.kirk",
+        "uk-today.religion-freedom"
+      ],
+      "type": "tf",
+      "stem": "Everyone who lives in Scotland belongs to the Church of England.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "explain": "Scotland has its own national Church, the Church of Scotland, and everyone may choose any religion or none."
+    },
+    {
+      "id": "uk-today.q60",
+      "facts": [
+        "uk-today.saints-holidays",
+        "uk-today.saint-andrew"
+      ],
+      "type": "tf",
+      "stem": "St Andrew's Day is an official holiday in Scotland.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "It is on 30 November, although not all businesses close."
+    },
+    {
+      "id": "uk-today.q61",
+      "facts": [
+        "uk-today.saint-david",
+        "uk-today.saint-patrick"
+      ],
+      "type": "multi",
+      "stem": "Which TWO saints have their day in March?",
+      "options": [
+        "St David",
+        "St George",
+        "St Patrick",
+        "St Andrew"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explain": "St David's Day is 1 March and St Patrick's Day is 17 March. St George is in April and St Andrew in November."
+    },
+    {
+      "id": "uk-today.q62",
+      "facts": [
+        "uk-today.archbishop",
+        "uk-today.kirk"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The Archbishop of Canterbury is the spiritual leader of the Church of England.",
+        "The Archbishop of Canterbury is the head of the Church of Scotland."
+      ],
+      "answer": [
+        0
+      ],
+      "explain": "The Church of Scotland has no archbishops. It is governed by ministers and elders."
+    }
+  ]
+}

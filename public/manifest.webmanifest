@@ -1,0 +1,17 @@
+{
+  "name": "Life in the UK study companion",
+  "short_name": "Life in the UK",
+  "description": "Learn, review and practise for the Life in the UK test. Unofficial.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9eee6",
+  "theme_color": "#e9eee6",
+  "icons": [
+    { "src": "icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}

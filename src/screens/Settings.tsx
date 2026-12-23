@@ -1,0 +1,103 @@
+import { useState } from 'preact/hooks';
+import { exportState, openFile, type Opened } from '../lib/backup';
+import { MAX_FILE, StateError, dayKey, mergeStates, newState, summarise, type Settings as Prefs, type State } from '../lib/state';
+import { store, useStore } from '../lib/store';
+import { Dialog, Icon, Title, plural } from '../ui/bits';
+
+const date = (t: number) => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+function Pick<T extends string | number>({ label, value, options, onChange }: { label: string; value: T; options: [T, string][]; onChange: (v: T) => void }) {
+  return <div class="setting"><span id={`l-${label}`}>{label}</span><div class="seg" role="group" aria-labelledby={`l-${label}`}>{options.map(([v, name]) => <button key={v} type="button" aria-pressed={v === value} onClick={() => onChange(v)}>{name}</button>)}</div></div>;
+}
+
+export function Settings() {
+  const s = useStore(), p = s.settings;
+  const set = (change: Partial<Prefs>) => store.update(x => ({ ...x, settings: { ...x.settings, ...change } }));
+  return (
+    <div class="settings">
+      <Title>Settings</Title>
+      <div class="split">
+        <div>
+          <section><h2>Studying</h2>
+            <label class="setting"><span>Test date</span><input type="date" value={p.testDate ?? ''} min={dayKey()} onChange={e => { const v = e.currentTarget.value; set({ testDate: /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : null }); }} /></label>
+            <Pick label="Questions a day" value={p.goal} options={[[10, '10'], [20, '20'], [40, '40']]} onChange={goal => set({ goal })} />
+            <Pick label="Session length" value={p.session} options={[[5, '5'], [10, '10'], [20, '20']]} onChange={session => set({ session })} />
+            <Pick label="Order of answers" value={p.shuffle ? 1 : 0} options={[[1, 'Shuffled'], [0, 'Fixed']]} onChange={v => set({ shuffle: v === 1 })} />
+          </section>
+          <section><h2>Look</h2>
+            <Pick label="Colours" value={p.theme} options={[['system', 'Device'], ['light', 'Light'], ['dark', 'Dark']]} onChange={theme => set({ theme })} />
+            <Pick label="Text size" value={p.text} options={[['normal', 'Normal'], ['large', 'Large'], ['larger', 'Larger']]} onChange={text => set({ text })} />
+            <Pick label="Movement" value={p.motion} options={[['system', 'Device'], ['reduced', 'Reduced']]} onChange={motion => set({ motion })} />
+          </section>
+          <p><a href="#/how">How this works, and the research behind it</a></p>
+        </div>
+        <Data s={s} />
+      </div>
+    </div>
+  );
+}
+
+function Data({ s }: { s: State }) {
+  const [pass, setPass] = useState(''), [lock, setLock] = useState(false), [busy, setBusy] = useState(false), [msg, setMsg] = useState<{ bad?: boolean; text: string } | null>(null);
+  const [opened, setOpened] = useState<Opened | null>(null), [found, setFound] = useState<State | null>(null), [ask, setAsk] = useState(false), [key, setKey] = useState('');
+  const mine = summarise(s), empty = !mine.facts && !mine.mocks;
+  const save = async () => {
+    if (lock && pass.length < 10) return setMsg({ bad: true, text: 'Use at least 10 characters. A few unrelated words work well.' });
+    setBusy(true);
+    try {
+      const text = await exportState(store.state, lock ? pass : undefined), url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+      const a = Object.assign(document.createElement('a'), { href: url, download: `life-in-the-uk-progress-${dayKey()}${lock ? '-locked' : ''}.json` });
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
+      store.update(x => ({ ...x, backupAt: Date.now() }));
+      setPass(''); setMsg({ text: 'Copy saved to your downloads.' });
+    } catch { setMsg({ bad: true, text: 'The copy could not be made. Encryption needs a secure (https) page.' }); }
+    setBusy(false);
+  };
+  const fail = (e: unknown) => setMsg({ bad: true, text: e instanceof StateError ? e.message : 'That file could not be read.' });
+  const choose = async (input: HTMLInputElement) => {
+    const file = input.files?.[0];
+    input.value = '';
+    setFound(null); setOpened(null); setMsg(null);
+    if (!file) return;
+    try {
+      if (file.size > MAX_FILE) throw new StateError('That file is too large to be a progress file.');
+      const o = openFile(await file.text());
+      setOpened(o);
+      if (!o.locked) setFound(o.state);
+    } catch (e) { fail(e); }
+  };
+  const unlock = async () => {
+    if (!opened?.locked) return;
+    setBusy(true); setMsg(null);
+    try { setFound(await opened.unlock(key)); setKey(''); } catch (e) { fail(e); }
+    setBusy(false);
+  };
+  const load = (merge: boolean) => {
+    const f = found!;
+    store.update(x => (merge ? mergeStates(x, f) : f));
+    setFound(null); setOpened(null); setMsg({ text: merge ? 'The two histories are now combined.' : 'Your progress has been replaced with the copy.' });
+  };
+  const got = found && summarise(found);
+  return (
+    <div class="data">
+      <section><h2>Keep a copy of your progress</h2>
+        <p>Your progress is stored only in this browser. It is never sent anywhere. Clearing browser data erases it, so save a copy now and then, or use one to move to another device.</p>
+        <p class="soft">{s.backupAt ? `Last copy: ${date(s.backupAt)}.` : 'No copy saved yet.'}</p>
+        <label class="check"><input type="checkbox" checked={lock} onChange={e => setLock(e.currentTarget.checked)} /> <span>Lock the file with a passphrase</span></label>
+        {lock && <form onSubmit={e => { e.preventDefault(); void save(); }}><label class="field"><span>Passphrase</span><input type="password" autocomplete="new-password" value={pass} onInput={e => setPass(e.currentTarget.value)} /></label><p class="soft">Write it down somewhere safe. It is not stored, so a file with a lost passphrase cannot be opened by anyone.</p></form>}
+        <p class="btnrow"><button type="button" class="btn main" disabled={busy} onClick={() => void save()}>{busy ? 'Working…' : 'Save a copy'}</button></p>
+      </section>
+      <section><h2>Load a copy</h2>
+        <label class="btn filebtn"><input type="file" accept=".json,application/json" onChange={e => void choose(e.currentTarget)} /> Choose a file</label>
+        {opened?.locked && !found && <form onSubmit={e => { e.preventDefault(); void unlock(); }}><label class="field"><span>Passphrase for this file</span><input type="password" autocomplete="off" value={key} onInput={e => setKey(e.currentTarget.value)} /></label><button type="submit" class="btn main" disabled={busy || !key}>{busy ? 'Opening…' : 'Open'}</button></form>}
+        {found && got && <div class="preview"><h3>In this file</h3><ul class="bullets"><li>{plural(got.facts, 'fact')} in review</li><li>{plural(got.answers, 'answer')} given</li><li>{plural(got.mocks, 'practice test')}</li><li>Last used {date(got.updatedAt)}</li></ul>
+          {!empty && <p>On this device you have {plural(mine.facts, 'fact')} and {plural(mine.mocks, 'practice test')}. Combining keeps the most recent record of each. Replacing discards what is here.</p>}
+          <p class="btnrow"><button type="button" class="btn" onClick={() => load(false)}>{empty ? 'Load it' : 'Replace mine'}</button>{!empty && <button type="button" class="btn main" onClick={() => load(true)}>Combine</button>}</p></div>}
+        <p class={`msg ${msg?.bad ? 'bad' : ''}`} role="status">{msg && <><Icon name={msg.bad ? 'info' : 'tick'} size={20} /> {msg.text}</>}</p>
+      </section>
+      <section><h2>Start over</h2><button type="button" class="btn" onClick={() => setAsk(true)}>Erase my progress</button></section>
+      {ask && <Dialog title="Erase everything on this device?" onClose={() => setAsk(false)}><p>This removes {plural(mine.facts, 'fact')} in review and {plural(mine.mocks, 'practice test')}. It cannot be undone unless you have saved a copy. Your settings stay.</p>
+        <p class="btnrow"><button type="button" class="btn main" onClick={() => setAsk(false)}>Keep it</button><button type="button" class="btn danger" onClick={() => { store.update(x => ({ ...newState(), settings: x.settings })); setAsk(false); setMsg({ text: 'Erased.' }); }}>Erase</button></p></Dialog>}
+    </div>
+  );
+}

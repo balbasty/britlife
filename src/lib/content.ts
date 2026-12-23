@@ -1,0 +1,44 @@
+import type { ChapterId, Fact, Question, Topic, TopicFile } from './types';
+
+export interface Content {
+  topics: Topic[];
+  facts: Map<string, Fact>;
+  questions: Map<string, Question>;
+  topicOf: Map<string, Topic>; // fact id -> topic
+  factsOf: Map<string, Fact[]>; // topic id -> facts in lesson order
+  questionsOf: Map<string, Question[]>; // fact id -> questions
+  chapters: ChapterId[];
+}
+
+export const CHAPTERS: Record<ChapterId, { title: string; short: string }> = {
+  1: { title: 'Values and principles', short: 'Values' },
+  2: { title: 'What is the UK?', short: 'The UK' },
+  3: { title: 'A long and illustrious history', short: 'History' },
+  4: { title: 'A modern, thriving society', short: 'Society' },
+  5: { title: 'Government, law and your role', short: 'Government' },
+};
+
+/** Builds lookups. Anything malformed or dangling is left out so a half-finished topic cannot break the app. */
+export function buildContent(files: unknown[]): Content {
+  const c: Content = { topics: [], facts: new Map(), questions: new Map(), topicOf: new Map(), factsOf: new Map(), questionsOf: new Map(), chapters: [] };
+  const good = (files as TopicFile[])
+    .filter(f => f?.topic?.id && Array.isArray(f.topic.lessons) && Array.isArray(f.facts) && Array.isArray(f.questions) && CHAPTERS[f.topic.chapter])
+    .sort((a, b) => a.topic.chapter - b.topic.chapter || a.topic.order - b.topic.order);
+  for (const file of good) {
+    const own = new Map(file.facts.map(f => [f.id, f]));
+    for (const q of file.questions) {
+      if (!q.facts?.length || !q.facts.every(id => own.has(id)) || !q.options?.length || !q.answer?.length) continue;
+      c.questions.set(q.id, q);
+      for (const id of q.facts) c.questionsOf.set(id, [...(c.questionsOf.get(id) ?? []), q]);
+    }
+    const usable = (id: string) => own.has(id) && c.questionsOf.has(id);
+    const topic = { ...file.topic, lessons: file.topic.lessons.map(l => ({ ...l, facts: l.facts.filter(usable) })).filter(l => l.facts.length) };
+    if (!topic.lessons.length) continue;
+    c.topics.push(topic);
+    const facts = topic.lessons.flatMap(l => l.facts).map(id => own.get(id)!);
+    c.factsOf.set(topic.id, facts);
+    for (const f of facts) { c.facts.set(f.id, f); c.topicOf.set(f.id, topic); }
+  }
+  c.chapters = [...new Set(c.topics.map(t => t.chapter))];
+  return c;
+}
