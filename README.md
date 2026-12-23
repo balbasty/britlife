@@ -37,8 +37,10 @@ read it.
 combine with what is on the device.
 
 **Settings → Sync between devices** (optional) keeps a copy in a hidden folder of your own Google Drive, which is all the
-app can reach there. The sign-in is held in memory for about an hour and never saved. Google can read the copy unless you
+app can reach there, apart from the account's name and email, shown on the device and kept only there. The sign-in is held in memory for about an hour and never saved. Google can read the copy unless you
 lock it with a passphrase. [docs/GOOGLE_SYNC.md](docs/GOOGLE_SYNC.md) covers the set-up, how it works and its limits.
+
+The [privacy notice](public/privacy.html) and [terms](public/terms.html) are published with the app.
 
 ## Content
 

@@ -16,6 +16,10 @@ Google renames these pages from time to time. If a label differs, look for the n
    - New project: press **Get started** and fill in the app name and your own support email, audience **External**, and a
      contact email. Agree to the policy and **Create**.
    - No **Get started** button? The project already has these details. Check them under **Branding** and **Audience**.
+   - **Branding**, app domain: home page `https://balbasty.github.io/life-in-the-uk/`, privacy policy
+     `https://balbasty.github.io/life-in-the-uk/privacy.html`, terms of service
+     `https://balbasty.github.io/life-in-the-uk/terms.html`. Under **Authorised domains** add `balbasty.github.io`. **Save**.
+     Adding a logo can start Google's brand review, so leave it out unless you want that.
 4. **Audience.** Leave the publishing status on **Testing**. Under **Test users** choose **Add users** and add only the
    Google account you will sync with.
 5. **Data access.** **Add or remove scopes**, tick only `https://www.googleapis.com/auth/drive.appdata` (or paste it under
@@ -36,14 +40,31 @@ from Google means the two differ, often by a slash.
 - Google shows a warning that it has not verified the app. That is normal for your own project. Check that the project name
   is yours before you continue.
 - Only listed test users can connect, at most 100. Google ends a test user's consent after seven days, so expect to confirm
-  about once a week. Google counts `drive.appdata` as non-sensitive. If you later press **Publish app** the weekly limit
-  should go, but read what Google says there first.
+  about once a week. Google counts `drive.appdata` as non-sensitive. See the next section for ending the weekly limit.
 - A sign-in lasts about an hour. After that, tap **Sync** and Google asks again or passes you straight back.
+
+## Optional: from Testing to In production
+
+Under **Audience**, **Publish app** changes the status to **In production**. Then:
+
+- Anyone with a Google account can sign in, not only the test users. Each person's copy goes to their own Drive, and you see
+  none of it.
+- The seven-day limit on consent is for test users, so it should no longer apply. Sign-ins still last about an hour.
+- `drive.appdata` is a non-sensitive scope, so Google may not ask for a full app review, but it can still show the app as
+  unverified, or ask you to verify the brand and domain. The console says what it needs before you confirm.
+- **Back to testing** on the same page undoes it.
+
+For one person on their own devices, Testing is enough.
 
 ## How it works, and what it protects
 
 - **Permission.** One scope, `drive.appdata`: a hidden folder that only this app's client ID can open. No access to other
-  files, name or email. No Google script is loaded.
+  files.
+- **Name and email.** The same scope lets the app ask Drive whose it is (`about`, only `displayName` and `emailAddress`).
+  They are checked, shown as plain text and kept in this browser until you sign out or erase. They are never put in the synced
+  copy or an exported file. The email goes back to Google as `login_hint` when signing in again. If another account turns up,
+  or Drive does not hold a copy this device knows, the app asks before combining. If the lookup fails, sync still works.
+- **No Google script** is loaded.
 - **Sign-in.** A full-page redirect with `response_type=token`. The reply carries a single-use 256-bit `state`, valid for ten
   minutes in the same tab. The reply is removed from the address before anything else runs. The access token is kept only in
   the page's memory and there is no refresh token.
@@ -75,7 +96,7 @@ from Google means the two differ, often by a slash.
 
 ## Stopping
 
-**Settings → Sync → Disconnect** stops sync on that device, or deletes the copy and ends the app's access on all of them.
+**Settings → Sync → Sign out** stops sync on that device, or deletes the copy and ends the app's access on all of them.
 Access can also be ended at <https://myaccount.google.com/permissions>.
 
 ## Sources

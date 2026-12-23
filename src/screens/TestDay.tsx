@@ -1,4 +1,5 @@
 import type { ComponentChildren } from 'preact';
+import { Legal } from '../ui/Account';
 import { Emoji, Icon, Title } from '../ui/bits';
 
 const GOV = 'https://www.gov.uk/life-in-the-uk-test', TSO = 'https://www.officiallifeintheuk.co.uk';
@@ -61,6 +62,7 @@ export function TestDay() {
         </ul>
         <p><b>Helpline:</b> <a href="tel:08000154245">0800 015 4245</a>, Monday to Friday, 8am to 8pm, or <a href="mailto:support@lituk.psionline.com">support@lituk.psionline.com</a></p>
         <p class="soft">Checked 23 December 2026; GOV.UK has the latest word.</p>
+        <Legal />
       </section>
     </div>
   );

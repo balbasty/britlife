@@ -15,7 +15,8 @@ self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   if (e.request.mode === 'navigate') {
     // Network first: anyone online gets the current page. Offline, or after 4 slow seconds, the stored one.
-    const stored = () => caches.match('./index.html', { cacheName: CACHE });
+    // The terms and privacy pages are pages of their own; any other address is the app.
+    const stored = () => caches.match(url.origin + url.pathname, { cacheName: CACHE }).then(r => r ?? caches.match('./index.html', { cacheName: CACHE }));
     const net = fetch(url.pathname, // never the query or fragment, which could carry a sign-in reply
       { cache: 'no-cache' }).then(r => (r.ok ? r : Promise.reject(new Error(String(r.status)))));
     const slow = new Promise((resolve, reject) => setTimeout(() => stored().then(r => (r ? resolve(r) : reject(new Error('not stored')))), 4000));

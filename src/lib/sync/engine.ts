@@ -1,5 +1,5 @@
-import { exportState, openFile, type Lock, type Locked } from '../backup';
-import { MAX_FILE, combineWith, fromFuture, mergeChecked, sameShared, settleMarks, toShared, type State } from '../state';
+import { exportState, openFile, type Lock, type Locked, type Opened } from '../backup';
+import { MAX_FILE, combineWith, fromFuture, isEmpty, mergeChecked, sameShared, settleMarks, toShared, type State } from '../state';
 import { DriveError, type Drive, type RemoteFile } from './drive';
 
 /** Sync cannot go on without a decision by the person. `another`: some of the copy did open, but a second file needs its own phrase. */
@@ -9,11 +9,16 @@ export class NeedsChoice extends Error { constructor(readonly found: 'none' | 'o
 /** The copy carries dates that lie ahead: this device's clock is slow, or another's was fast. */
 export class FutureCopy extends Error { constructor() { super('dates ahead'); } }
 
+/** Nothing here matches the copies this device knows, so it may be another person's Drive. Nothing has been read further or changed. */
+export class OtherCopy extends Error { constructor() { super('another copy'); } }
+
 export interface Local { get: () => State; merge: (change: (s: State) => State) => void }
 export interface Plan {
   locks: Lock[]; // every key this device has, newest first
   expectLock: boolean; // whether it believes the Drive copy is locked
   copies: string[]; // the copies it has synced with before
+  /** Labels of which one must be found before progress is combined. Left empty once it is clear that the account is the right one. */
+  expect?: string[];
   /** Set when the person has just chosen how the copy should be kept from now on: a new key, or null for none. */
   switchTo?: Lock | null;
   /** Set when the person has asked to set right a copy with dates that lie ahead. */
@@ -63,20 +68,23 @@ const signature = (files: RemoteFile[]) => files.map(f => `${f.id}:${f.sum}`).jo
 export async function syncOnce(drive: Drive, local: Local, plan: Plan): Promise<Done> {
   const known = [...plan.locks, ...(plan.switchTo ? [plan.switchTo] : [])];
   for (let round = 0; ; round++) {
-    const files = await drive.list(), found: Line[] = [], seals = new Set<string>();
+    const files = await drive.list(), opened: Opened[] = [], found: Line[] = [], seals = new Set<string>();
     let gone = false, latest: Lock | null = null;
     if (files.some(f => f.size > MAX_FILE)) throw new DriveError('large');
     for (const f of files) {
       let text: string;
       try { text = await drive.read(f.id); } catch (e) { if (e instanceof DriveError && e.kind === 'gone') { gone = true; break; } throw e; }
-      const o = openFile(text);
+      opened.push(openFile(text));
+    }
+    if (gone) { if (round < 3) continue; throw new DriveError('busy'); }
+    if (plan.expect?.length && !isEmpty(local.get()) && !opened.some(o => meet(o.copies, plan.expect!))) throw new OtherCopy();
+    for (const o of opened) {
       if (!o.locked) { seals.add(''); found.push({ ids: o.copies, state: o.state }); continue; }
       const key = known.find(l => o.fits(l));
       if (!key) throw new NeedsPassphrase(o, latest !== null);
       seals.add(o.seal); latest = key; // files come oldest first, so the last one shows the latest choice
       found.push({ ids: o.copies, state: await o.open(key) });
     }
-    if (gone) { if (round < 3) continue; throw new DriveError('busy'); }
 
     if (found.some(f => fromFuture(f.state)) && !plan.repair) throw new FutureCopy();
     // A repaired copy counts as a new one: every device then joins it afresh, and nobody's progress is taken for erased.
@@ -109,6 +117,15 @@ export async function syncOnce(drive: Drive, local: Local, plan: Plan): Promise<
   }
 }
 
+/** Whether this Drive holds a copy with one of these labels. Files that cannot be read count as no. */
+export async function holdsCopy(drive: Drive, labels: string[]): Promise<boolean> {
+  for (const f of await drive.list()) {
+    if (f.size > MAX_FILE) continue;
+    const text = await drive.read(f.id);
+    try { if (meet(openFile(text).copies, labels)) return true; } catch { /* not readable, so not known */ }
+  }
+  return false;
+}
 export async function deleteCopies(drive: Drive): Promise<void> {
   for (const f of await drive.list()) await drive.remove(f.id);
 }

@@ -1,9 +1,10 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { exportState, newLock, openFile } from '../src/lib/backup';
 import { NewerVersionError, StateError, changeSettings, combineWith, erase, joinMocks, mergeStates, newState, parseState, replaceWith, sameShared, toShared, type State } from '../src/lib/state';
+import { readAccount, sameAccount } from '../src/lib/sync/account';
 import { PENDING_KEY, SCOPE, TokenBox, beginSignIn, takeReply, validClientId } from '../src/lib/sync/auth';
 import { Drive, DriveError, type RemoteFile } from '../src/lib/sync/drive';
-import { FutureCopy, NeedsChoice, NeedsPassphrase, syncOnce, type Local, type Plan } from '../src/lib/sync/engine';
+import { FutureCopy, NeedsChoice, NeedsPassphrase, OtherCopy, holdsCopy, syncOnce, type Local, type Plan } from '../src/lib/sync/engine';
 import { GOOGLE_CLIENT_ID } from './config';
 import { GOOGLE_CLIENT_ID as SHIPPED } from '../src/config';
 
@@ -88,6 +89,11 @@ describe('sign-in', () => {
     expect(Object.fromEntries(q)).toMatchObject({ scope: SCOPE, response_type: 'token', include_granted_scopes: 'false', redirect_uri: 'https://x.example/app/' });
     expect(q.has('access_type')).toBe(false); expect(q.get('state')).toMatch(/^[0-9a-f]{64}$/);
     expect(start(new Box()).searchParams.get('state')).not.toBe(q.get('state'));
+  });
+  it('passes the remembered email to Google only as a hint, and not when choosing', () => {
+    const at = (o: object) => new URL(beginSignIn({ clientId: GOOGLE_CLIENT_ID, redirectUri: 'https://x.example/app/', box: new Box(), route: '#/learn', then: 'sync', now: 1, ...o })).searchParams;
+    expect(at({ hint: 'a+b@x.org' }).get('login_hint')).toBe('a+b@x.org'); expect(at({ hint: 'a@x.org' }).has('prompt')).toBe(false); expect(at({}).has('login_hint')).toBe(false);
+    expect(at({ hint: 'a@x.org', choose: true }).has('login_hint')).toBe(false); expect(at({ choose: true }).get('prompt')).toBe('select_account');
   });
   it('accepts its own reply once', () => {
     const box = new Box(), s = start(box).searchParams.get('state')!, { r, seen } = back(box, good(s));
@@ -243,6 +249,26 @@ describe('dates that lie ahead', () => {
   });
 });
 
+describe('who is signed in', () => {
+  it('keeps an ordinary name and email', () => { expect(readAccount('Zoë  O’Neil', 'Zoe.O+x@Mail.example.org')).toEqual({ name: 'Zoë O’Neil', email: 'Zoe.O+x@Mail.example.org' }); expect(readAccount(undefined, 'a@b.org')).toEqual({ name: 'a@b.org', email: 'a@b.org' }); });
+  it('cuts and cleans hostile values', () => {
+    const a = readAccount(`\u202eevil\u0000\n<img src=x>${'x'.repeat(5000)}`, 'a@b.org')!; expect(a.name).toMatch(/^evil <img/); expect([...a.name]).toHaveLength(80);
+    for (const e of [null, 5, {}, ['a@b.org'], '', 'a', 'a@b', 'a b@c.org', 'a@b.org\nx', '<a@b.org>', `${'a'.repeat(65)}@b.org`, `a@${'b.'.repeat(200)}org`]) expect(readAccount('x', e)).toBeNull();
+  });
+  it('compares accounts without regard to case', () => expect(sameAccount({ name: 'x', email: 'A@b.org' }, { name: 'y', email: 'a@B.org' })).toBe(true));
+});
+
+describe('an unfamiliar copy', () => {
+  it('is not combined with, prompted for or changed until the person agrees', async () => {
+    const c = new Cloud(), d = device(withFact('b.y')), lock = await newLock('four quiet otters'); c.put(await exportState(withFact('a.x'), lock, ['a'.repeat(32)])); const was = d.s, text = [...c.files.values()];
+    await expect(run(c, d, { expect: ['b'.repeat(32)] })).rejects.toBeInstanceOf(OtherCopy); expect(d.s).toBe(was); expect([...c.files.values()]).toEqual(text); expect(c.calls).toEqual(['list', 'read']);
+    await expect(run(new Cloud(), d, { expect: ['b'.repeat(32)] })).rejects.toBeInstanceOf(OtherCopy);
+    await run(c, d, { expect: ['a'.repeat(32)], locks: [lock] }); expect(facts(d)).toEqual(['a.x', 'b.y']);
+    const empty = device(newState(1)); await run(c, empty, { expect: ['b'.repeat(32)], locks: [lock] }); expect(facts(empty)).toEqual(['a.x', 'b.y']); // nothing of its own to mix in
+  });
+  it('is told apart before deleting', async () => { const c = new Cloud(); c.put('junk'); c.put(await exportState(newState(1), null, ['a'.repeat(32)])); const d = c as unknown as Drive; expect(await holdsCopy(d, ['a'.repeat(32)])).toBe(true); expect(await holdsCopy(d, ['b'.repeat(32)])).toBe(false); });
+});
+
 describe('Drive calls', () => {
   const reply = (status: number, body: unknown = {}, headers = {}) => new Response(typeof body === 'string' ? body : JSON.stringify(body), { status, headers });
   const refused = vi.fn(), pause = vi.fn(async () => {}), make = (token: string | null = 'ya29.secret') => new Drive(() => token, refused, new AbortController().signal, pause);
@@ -260,5 +286,10 @@ describe('Drive calls', () => {
     net.mockImplementation(async () => reply(status, { error: { errors: [{ reason }] } })); await expect(make().read('file1')).rejects.toMatchObject({ kind }); expect(refused).toHaveBeenCalledTimes(kind === 'signed-out' ? 1 : 0);
   });
   it('stops reading an oversized file and does not call without a token', async () => { net.mockResolvedValue(reply(200, 'x'.repeat(4 * 1024 * 1024 + 9))); await expect(make().read('file1')).rejects.toMatchObject({ kind: 'large' }); net.mockClear(); await expect(make(null).list()).rejects.toMatchObject({ kind: 'signed-out' }); expect(net).not.toHaveBeenCalled(); });
+  it('looks up the person once, and any trouble there gives nobody and leaves the sign-in alone', async () => {
+    net.mockResolvedValue(reply(200, { user: { displayName: 'Ada', emailAddress: 'ada@x.org', photoLink: 'https://x' } })); expect(await make().about()).toEqual({ name: 'Ada', email: 'ada@x.org' }); expect(net.mock.calls[0]![0]).toBe('https://www.googleapis.com/drive/v3/about?fields=user(displayName,emailAddress)');
+    for (const r of [reply(401), reply(403, { error: { errors: [{ reason: 'insufficientPermissions' }] } }), reply(500), reply(200, 'nope'), reply(200, { user: [] }), reply(200, { user: { displayName: 'x', emailAddress: '<b>' } })]) { net.mockReset().mockResolvedValue(r); expect(await make().about()).toBeNull(); expect(net).toHaveBeenCalledTimes(1); }
+    net.mockReset().mockRejectedValue(new TypeError('x')); expect(await make().about()).toBeNull(); expect(refused).not.toHaveBeenCalled();
+  });
   it('refuses odd listings', async () => { for (const x of [{}, { files: [{ id: '../../x', md5Checksum: 'a', createdTime: 'b' }] }, { files: [], nextPageToken: 'x' }, 'nope']) { net.mockResolvedValue(reply(200, x)); await expect(make().list()).rejects.toMatchObject({ kind: 'other' }); } });
 });

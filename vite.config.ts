@@ -37,5 +37,5 @@ export default defineConfig(({ mode }) => ({
   plugins: [production()],
   resolve: { alias: { '#content': path(testing(mode) ? './test/fixture.ts' : './src/content-source.ts'), '#config': path(testing(mode) || mode === 'stand-in' ? './test/config.ts' : './src/config.ts') } },
   build: { target: 'es2022', assetsInlineLimit: 0, modulePreload: { polyfill: false }, chunkSizeWarningLimit: 2000 },
-  test: { include: ['test/**/*.test.ts'] },
+  test: { setupFiles: ['./test/offline.ts'], include: ['test/**/*.test.ts'] },
 }));

@@ -1,4 +1,5 @@
 import { MAX_FILE } from '../state';
+import { readAccount, type Account } from './account';
 
 export type Trouble = 'signed-out' | 'offline' | 'busy' | 'full' | 'off' | 'gone' | 'large' | 'other';
 /** Carries a kind only: never a token, an address or a reply from the server. */
@@ -24,11 +25,11 @@ async function readCapped(r: Response, max: number): Promise<string> {
   return new Blob(parts).text();
 }
 
-/** The four Drive calls the app makes, all inside its own hidden folder. */
+/** The few Drive calls the app makes: whose Drive it is, and files inside its own hidden folder. */
 export class Drive {
   constructor(private token: () => string | null, private onRefused: () => void, private signal: AbortSignal, private pause = (ms: number) => new Promise<void>(r => setTimeout(r, ms))) {}
 
-  private async once(path: string, init: RequestInit): Promise<Response> {
+  private async once(path: string, init: RequestInit, optional = false): Promise<Response> {
     this.signal.throwIfAborted();
     const token = this.token();
     if (!token) throw new DriveError('signed-out');
@@ -39,7 +40,7 @@ export class Drive {
     if (r.ok) return r;
     let reason = '';
     if (r.status === 403) try { reason = String((JSON.parse(await readCapped(r, 64e3)) as { error?: { errors?: { reason?: unknown }[] } }).error?.errors?.[0]?.reason ?? ''); } catch { /* no reason given */ }
-    if (r.status === 401 || /insufficientPermissions|authError/i.test(reason)) { this.onRefused(); throw new DriveError('signed-out'); }
+    if (r.status === 401 || /insufficientPermissions|authError/i.test(reason)) { if (!optional) this.onRefused(); throw new DriveError('signed-out'); }
     if (r.status === 429 || r.status >= 500 || /rateLimitExceeded/i.test(reason)) {
       const wait = Number(r.headers.get('retry-after'));
       throw Object.assign(new DriveError('busy'), { wait: wait > 0 ? Math.min(wait, 10) * 1000 : 0 });
@@ -60,6 +61,15 @@ export class Drive {
     throw new DriveError('other');
   }
 
+  /** Whose Drive this is, which `drive.appdata` already allows. Only for show and to notice a change of account, so any trouble gives null. */
+  async about(): Promise<Account | null> {
+    try {
+      const { user } = await this.json(await this.once('/drive/v3/about?fields=user(displayName,emailAddress)', {}, true));
+      if (typeof user !== 'object' || !user) return null;
+      const { displayName, emailAddress } = user as Record<string, unknown>;
+      return readAccount(displayName, emailAddress);
+    } catch { this.signal.throwIfAborted(); return null; }
+  }
   /** Oldest first, so that every device agrees which copy to keep. */
   async list(): Promise<RemoteFile[]> {
     const q = new URLSearchParams({ spaces: 'appDataFolder', q: `name = '${NAME}' and trashed = false`, fields: 'nextPageToken,files(id,md5Checksum,createdTime,size)', pageSize: '100' });

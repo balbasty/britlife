@@ -22,13 +22,14 @@ interface Place { hash: string; search: string; pathname: string }
 const safeRoute = (x: unknown) => (typeof x === 'string' && /^#\/[\w\-/+.%]{0,300}$/.test(x) ? x : '#/today');
 
 /** Notes a one-time random value, then returns the address to go to. Call it only from a tap. */
-export function beginSignIn(o: { clientId: string; redirectUri: string; box: Box; route: string; then: Then; choose: boolean; now: number }): string {
+export function beginSignIn(o: { clientId: string; redirectUri: string; box: Box; route: string; then: Then; choose?: boolean; hint?: string; now: number }): string {
   if (!validClientId(o.clientId)) throw new Error('No valid Google client ID');
   const state = [...crypto.getRandomValues(new Uint8Array(32))].map(b => b.toString(16).padStart(2, '0')).join('');
   const pending: Pending = { state, at: o.now, route: safeRoute(o.route), then: o.then };
   o.box.setItem(PENDING_KEY, JSON.stringify(pending));
   const q = new URLSearchParams({ client_id: o.clientId, redirect_uri: o.redirectUri, response_type: 'token', scope: SCOPE, include_granted_scopes: 'false', state });
   if (o.choose) q.set('prompt', 'select_account');
+  else if (o.hint) q.set('login_hint', o.hint); // already checked by readAccount
   return `${AUTHORISE}?${q}`;
 }
 

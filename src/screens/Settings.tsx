@@ -2,8 +2,9 @@ import { useState } from 'preact/hooks';
 import { exportState, openFile, type Opened } from '../lib/backup';
 import { MAX_FILE, StateError, changeSettings, combineWith, dayKey, erase, replaceWith, summarise, type Settings as Prefs, type State } from '../lib/state';
 import { store, useStore } from '../lib/store';
-import { available, deleteCopy, nudge, useSync } from '../lib/sync';
+import { available, deleteCopy, forgetPerson, nudge, useSync } from '../lib/sync';
 import { SyncSection } from './Sync';
+import { Legal } from '../ui/Account';
 import { Dialog, Icon, Title, plural } from '../ui/bits';
 
 const date = (t: number) => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -32,6 +33,7 @@ export function Settings() {
             <Pick label="Movement" value={p.motion} options={[['system', 'Device'], ['reduced', 'Reduced']]} onChange={motion => set({ motion })} />
           </section>
           <p><a href="#/how">How this works, and the research behind it</a></p>
+          <Legal />
         </div>
         <Data s={s} />
       </div>
@@ -104,7 +106,7 @@ function Data({ s }: { s: State }) {
       {ask && <Dialog title="Erase your progress?" onClose={() => setAsk(false)}><p>This removes {plural(mine.facts, 'fact')} in review and {plural(mine.mocks, 'practice test')}. It cannot be undone unless you have saved a copy. Your settings stay.</p>
         {sync.connected && <>{sync.lastAt && <p>It stays erased: the next sync clears the copy in Drive, and each of your other devices when it syncs, including anything studied there in the meantime.</p>}
           <label class="check"><input type="checkbox" checked={alsoDrive} onChange={e => setAlsoDrive(e.currentTarget.checked)} /> <span>Also delete the copy in Google Drive now and stop syncing</span></label></>}
-        <p class="btnrow"><button type="button" class="btn main" onClick={() => setAsk(false)}>Keep it</button><button type="button" class="btn danger" onClick={() => { store.update(erase); setAsk(false); setMsg({ text: 'Erased.' }); if (alsoDrive) void deleteCopy(); else nudge(); }}>Erase</button></p></Dialog>}
+        <p class="btnrow"><button type="button" class="btn main" onClick={() => setAsk(false)}>Keep it</button><button type="button" class="btn danger" onClick={() => { store.update(erase); setAsk(false); setMsg({ text: 'Erased.' }); if (alsoDrive) void deleteCopy(); else nudge(); forgetPerson(); }}>Erase</button></p></Dialog>}
     </div>
   );
 }
