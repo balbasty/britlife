@@ -2,14 +2,6 @@ import type { Item } from './learning';
 import { shuffle, type Rng } from './random';
 import type { Fact } from './types';
 
-const common = new Set(['the', 'and', 'for', 'with', 'from', 'that', 'this', 'his', 'her', 'its', 'are', 'was', 'into', 'you', 'one', 'who', 'has', 'had', 'their', 'them', 'they', 'picture']);
-const words = (s: string) => new Set((s.toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) ?? []).map(w => w.replace(/(ies|es|s)$/, '')).filter(w => !common.has(w)));
-/** Whether the hook still says something once the picture's caption has been read. Two versions of one idea only add reading. */
-export function adds(hook: string, look: string): boolean {
-  const h = words(hook), l = words(look), shared = [...h].filter(w => l.has(w)).length;
-  return shared < Math.min(h.size, l.size) * 0.5;
-}
-
 /** Recognising something in a picture. Not a test question: it is never scored, scheduled or put in a practice test. */
 export interface PictureQ { ask: 'name' | 'picture'; fact: Fact; options: Fact[] }
 export function pictureQuestion(set: Fact[], fact: Fact, ask: PictureQ['ask'], rng: Rng = Math.random): PictureQ | null {

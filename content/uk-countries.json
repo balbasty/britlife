@@ -41,7 +41,7 @@
    "id": "uk-countries.four-countries",
    "title": "The four countries",
    "text": "The UK has **four** countries: **England, Scotland, Wales** and **Northern Ireland**.",
-   "hook": "Four corners of the map: Scotland on top, England below, Wales tucked in the west, Northern Ireland across the water. First letters: \"SEWN\" together.",
+   "hook": "First letters: Scotland, England, Wales, Northern Ireland are SEWN together.",
    "emoji": "🧵",
    "importance": 3,
    "image": {"file":"uk-countries.four-countries.svg","alt":"A map of the United Kingdom made as a patchwork on purple cloth: a blue patch with a thistle at the top, a cream patch with a red rose below, a green patch with a daffodil in the west and an orange patch with a shamrock across the water. A huge needle with gold thread is sewing them together.","look":"Four patches sewn into one: Scotland on top, England below, Wales in the west, Northern Ireland across the water. SEWN!"}
@@ -50,7 +50,7 @@
    "id": "uk-countries.official-name",
    "title": "The official name",
    "text": "The country's full, official name: **United Kingdom of Great Britain and Northern Ireland**.",
-   "hook": "The name is a sum: Great Britain + Northern Ireland = UK. Look at the front cover of a British passport to see it spelt out.",
+   "hook": "The name is a sum: Great Britain + Northern Ireland = United Kingdom.",
    "emoji": "🛂",
    "importance": 3,
    "image": {"file":"uk-countries.official-name.svg","alt":"A picture sum on an orange background: the big island of Great Britain, a plus sign, the small green shape of Northern Ireland, an equals sign, and a large dark blue passport with a gold crown, shield, lion and unicorn on its cover.","look":"The name is a sum: Great Britain plus Northern Ireland makes the United Kingdom on your passport."}
@@ -59,7 +59,6 @@
    "id": "uk-countries.great-britain",
    "title": "What Great Britain means",
    "text": "**Great Britain** means **England, Scotland and Wales** only. It does **not** include Northern Ireland.",
-   "hook": "Britain is the big island. If you must cross the Irish Sea to reach it, it is not Great Britain.",
    "emoji": "🏝️",
    "importance": 3,
    "image": {"file":"uk-countries.great-britain.svg","alt":"One long green island carries three flowers as tall as towers: a purple thistle, a red rose and a yellow daffodil, with tiny houses at their feet. Far off to the left, across a stretch of sea with a ferry on it, lies a small separate island with a shamrock.","look":"Three flowers grow on the big island: Scotland, England and Wales. The shamrock stands outside, a ferry ride away."}
@@ -68,7 +67,6 @@
    "id": "uk-countries.rest-of-ireland",
    "title": "The rest of Ireland",
    "text": "Most of the island of Ireland is an **independent country**; only **Northern Ireland** belongs to the UK.",
-   "hook": "One island, two flags: stand in Dublin and you are outside the UK, stand in Belfast and you are inside it.",
    "emoji": "☘️",
    "importance": 2,
    "place": {
@@ -96,7 +94,7 @@
    "id": "uk-countries.london",
    "title": "London",
    "text": "**London** is the capital of **England** and also of the **whole UK**.",
-   "contrast": "capitals", "hook": "London wears two hats: an England bobble hat and, on top of it, a UK crown.",
+   "contrast": "capitals",
    "emoji": "🎡",
    "importance": 3,
    "place": {
@@ -111,7 +109,7 @@
    "id": "uk-countries.edinburgh",
    "title": "Edinburgh",
    "text": "**Edinburgh** is the capital of **Scotland**.",
-   "contrast": "capitals", "hook": "A castle on a volcanic rock looks down on Scotland's capital. Glasgow is bigger, but the castle city wins the crown.",
+   "contrast": "capitals",
    "emoji": "🏰",
    "importance": 2,
    "place": {
@@ -126,7 +124,7 @@
    "id": "uk-countries.cardiff",
    "title": "Cardiff",
    "text": "**Cardiff** is the capital of **Wales**.",
-   "contrast": "capitals", "hook": "Imagine a Welsh dragon knitting a \"Cardi\" in Cardiff, on the south coast of Wales.",
+   "contrast": "capitals", "hook": "A Welsh dragon in a woolly \"cardi\": Cardiff.",
    "emoji": "🐉",
    "importance": 2,
    "place": {
@@ -141,7 +139,7 @@
    "id": "uk-countries.belfast",
    "title": "Belfast",
    "text": "**Belfast** is the capital of **Northern Ireland**.",
-   "contrast": "capitals", "hook": "The Titanic was built in Belfast: picture the giant ship sliding out of Northern Ireland's capital.",
+   "contrast": "capitals",
    "emoji": "🚢",
    "importance": 2,
    "place": {
@@ -156,7 +154,7 @@
    "id": "uk-countries.crown-dependencies",
    "title": "Crown dependencies",
    "text": "The **Channel Islands** and the **Isle of Man** are **Crown dependencies**: closely linked to the UK but not part of it, with their **own governments**.",
-   "hook": "Small islands close to home hold the Crown's hand but have their own front-door keys. Near the coast = Crown.",
+   "hook": "Close to the coast: Crown dependency. Over the seas: overseas territory.",
    "emoji": "🏝️",
    "importance": 3,
    "place": {
@@ -183,7 +181,6 @@
    "id": "uk-countries.overseas-territories",
    "title": "British overseas territories",
    "text": "Places such as **St Helena** and the **Falkland Islands** are **British overseas territories**: linked to the UK but not part of it.",
-   "hook": "The word says it: over seas. Both are lonely specks in the South Atlantic, thousands of miles away.",
    "emoji": "🐧",
    "importance": 3,
    "place": {
@@ -211,7 +208,6 @@
    "id": "uk-countries.westminster-devolved",
    "title": "Who governs the UK",
    "text": "The UK is governed by the parliament in **Westminster**. Three of the four countries (Scotland, Wales and Northern Ireland) also have their own parliament or assembly, with **devolved** powers.",
-   "hook": "A big umbrella over London covers everyone; three smaller umbrellas stand in Edinburgh, Cardiff and Belfast. England has no separate one.",
    "emoji": "☂️",
    "importance": 2,
    "place": {
@@ -267,6 +263,7 @@
    "answer": [
     2
    ],
+   "level": 1,
    "explain": "Only the north of Ireland is in the UK, and the Isle of Man is a Crown dependency. England, Scotland and Wales alone make Great Britain."
   },
   {
@@ -283,6 +280,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "Wales is one of the four, with England, Scotland and Northern Ireland."
   },
   {
@@ -295,12 +293,13 @@
    "options": [
     "The United Kingdom of England and Scotland",
     "The United Kingdom of Britain and Ireland",
-    "The United Kingdom of the British Isles",
+    "The United Kingdom of England, Scotland and Wales",
     "The United Kingdom of Great Britain and Northern Ireland"
    ],
    "answer": [
     3
    ],
+   "level": 1,
    "explain": "The full name joins Great Britain to Northern Ireland. The rest of Ireland is independent."
   },
   {
@@ -312,12 +311,13 @@
    "type": "statement",
    "stem": "Which of these statements is correct?",
    "options": [
-    "The official name of the UK mentions only Great Britain.",
+    "The official name of the UK mentions Great Britain but not Northern Ireland.",
     "The official name of the UK mentions both Great Britain and Northern Ireland."
    ],
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "Northern Ireland has to be named separately because it is not part of Great Britain."
   },
   {
@@ -336,6 +336,7 @@
    "answer": [
     0
    ],
+   "level": 2,
    "explain": "Great Britain is England, Scotland and Wales. Northern Ireland is what turns it into the UK."
   },
   {
@@ -354,6 +355,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "Only Northern Ireland is in the UK; the rest of the island is a separate, independent state."
   },
   {
@@ -362,7 +364,7 @@
     "uk-countries.london"
    ],
    "type": "single",
-   "stem": "Which city is the capital of the UK?",
+   "stem": "Which of these cities is the capital of the whole UK?",
    "options": [
     "London",
     "Edinburgh",
@@ -372,6 +374,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "London is capital of both England and the UK. Edinburgh and Cardiff are national capitals within it."
   },
   {
@@ -388,6 +391,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "London does both jobs. England has no separate capital."
   },
   {
@@ -406,6 +410,7 @@
    "answer": [
     3
    ],
+   "level": 1,
    "explain": "Edinburgh is the capital. Glasgow is the tempting answer because it is Scotland's largest city."
   },
   {
@@ -424,6 +429,7 @@
    "answer": [
     2
    ],
+   "level": 1,
    "explain": "Cardiff, on the south coast, is the Welsh capital."
   },
   {
@@ -442,6 +448,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "Belfast is Northern Ireland's capital. Dublin is the capital of the independent Republic of Ireland."
   },
   {
@@ -461,6 +468,7 @@
     2,
     3
    ],
+   "level": 2,
    "explain": "These two are Crown dependencies. The Falklands are an overseas territory and the Isle of Wight is part of England."
   },
   {
@@ -477,6 +485,7 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "They are linked to the UK but have their own governments, like the Isle of Man."
   },
   {
@@ -485,7 +494,7 @@
     "uk-countries.overseas-territories"
    ],
    "type": "multi",
-   "stem": "Which TWO are British overseas territories?",
+   "stem": "Which TWO of these places belong to the British overseas territories?",
    "options": [
     "The Channel Islands",
     "St Helena",
@@ -496,6 +505,7 @@
     1,
     2
    ],
+   "level": 2,
    "explain": "Both lie in the South Atlantic. The Channel Islands and the Isle of Man are Crown dependencies near home."
   },
   {
@@ -507,14 +517,15 @@
    "stem": "How is a British overseas territory such as St Helena related to the UK?",
    "options": [
     "It is linked to the UK but not part of it",
-    "It is a county of England",
-    "It is a member of Great Britain",
+    "It is part of England",
+    "It is a Crown dependency",
     "It is one of the countries of the UK"
    ],
    "answer": [
     0
    ],
-   "explain": "Overseas territories have links with the UK, but the UK itself has only four countries."
+   "level": 2,
+   "explain": "Overseas territories have links with the UK but are not part of it. Crown dependencies are the Isle of Man and the Channel Islands."
   },
   {
    "id": "uk-countries.q16",
@@ -530,7 +541,649 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "Scotland, Wales and Northern Ireland have devolved bodies. England is governed through the UK Parliament in Westminster."
+  },
+  {
+   "id": "uk-countries.t1",
+   "facts": [
+    "uk-countries.four-countries"
+   ],
+   "type": "single",
+   "stem": "How many countries make up the UK?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The four are England, Scotland, Wales and Northern Ireland. Great Britain has only three of them."
+  },
+  {
+   "id": "uk-countries.t2",
+   "facts": [
+    "uk-countries.four-countries"
+   ],
+   "type": "single",
+   "stem": "Which of these is one of the countries of the UK?",
+   "options": [
+    "Northern Ireland",
+    "The Republic of Ireland",
+    "The Isle of Man",
+    "The Channel Islands",
+    "The Falkland Islands",
+    "St Helena"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Northern Ireland is one of the four countries. The Crown dependencies and overseas territories are linked to the UK but not part of it."
+  },
+  {
+   "id": "uk-countries.t3",
+   "facts": [
+    "uk-countries.official-name"
+   ],
+   "type": "single",
+   "stem": "Which words complete the country's official name, 'The United Kingdom of Great Britain and ...'?",
+   "options": [
+    "the Isle of Man",
+    "the Channel Islands",
+    "Wales",
+    "Northern Ireland",
+    "the Commonwealth",
+    "the Overseas Territories"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The full name is the United Kingdom of Great Britain and Northern Ireland. Wales is already part of Great Britain."
+  },
+  {
+   "id": "uk-countries.t4",
+   "facts": [
+    "uk-countries.official-name"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "'Great Britain' is only part of the country's official name.",
+    "'Great Britain' is the country's full official name.",
+    "The country's official name does not mention Great Britain.",
+    "The country's official name lists all four countries."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The full name is the United Kingdom of Great Britain and Northern Ireland, so Great Britain is one part of it."
+  },
+  {
+   "id": "uk-countries.t5",
+   "facts": [
+    "uk-countries.great-britain"
+   ],
+   "type": "multi",
+   "stem": "Which TWO countries are part of Great Britain?",
+   "options": [
+    "Northern Ireland",
+    "Scotland",
+    "The Republic of Ireland",
+    "Wales",
+    "The Isle of Man",
+    "The Falkland Islands"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Great Britain means England, Scotland and Wales. Northern Ireland is in the UK but not in Great Britain."
+  },
+  {
+   "id": "uk-countries.t6",
+   "facts": [
+    "uk-countries.great-britain"
+   ],
+   "type": "tf",
+   "stem": "Great Britain and the United Kingdom are two names for exactly the same area.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The United Kingdom includes Northern Ireland, but Great Britain does not."
+  },
+  {
+   "id": "uk-countries.t7",
+   "facts": [
+    "uk-countries.rest-of-ireland"
+   ],
+   "type": "tf",
+   "stem": "The whole of the island of Ireland is part of the UK.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Only Northern Ireland belongs to the UK. The rest of the island is an independent country."
+  },
+  {
+   "id": "uk-countries.t8",
+   "facts": [
+    "uk-countries.london"
+   ],
+   "type": "single",
+   "stem": "Which city is the capital of England?",
+   "options": [
+    "Birmingham",
+    "London",
+    "Manchester",
+    "York",
+    "Winchester",
+    "Liverpool",
+    "Bristol"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "London is the capital of England and also of the whole UK."
+  },
+  {
+   "id": "uk-countries.t9",
+   "facts": [
+    "uk-countries.edinburgh"
+   ],
+   "type": "single",
+   "stem": "Edinburgh is the capital city of which country?",
+   "options": [
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland",
+    "The Republic of Ireland"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Edinburgh is the Scottish capital. The Welsh capital is Cardiff and the Northern Irish capital is Belfast."
+  },
+  {
+   "id": "uk-countries.t10",
+   "facts": [
+    "uk-countries.cardiff"
+   ],
+   "type": "single",
+   "stem": "Which city is the capital of Wales?",
+   "options": [
+    "Swansea",
+    "Newport",
+    "Wrexham",
+    "Cardiff",
+    "St Asaph",
+    "Bristol",
+    "Edinburgh"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Cardiff is the capital of Wales. Swansea and Newport are other Welsh cities."
+  },
+  {
+   "id": "uk-countries.t11",
+   "facts": [
+    "uk-countries.belfast",
+    "uk-countries.cardiff"
+   ],
+   "type": "multi",
+   "stem": "Which TWO cities are capitals of countries that belong to the UK?",
+   "options": [
+    "Belfast",
+    "Dublin",
+    "Cardiff",
+    "Glasgow",
+    "Birmingham",
+    "Swansea",
+    "Manchester"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Belfast is the capital of Northern Ireland and Cardiff of Wales. Dublin is the capital of an independent country, outside the UK."
+  },
+  {
+   "id": "uk-countries.t12",
+   "facts": [
+    "uk-countries.crown-dependencies"
+   ],
+   "type": "single",
+   "stem": "What is the Isle of Man?",
+   "options": [
+    "A Crown dependency",
+    "A British overseas territory",
+    "A country of the UK",
+    "A county of England",
+    "A region of Scotland",
+    "An independent republic"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The Isle of Man is a Crown dependency: closely linked to the UK, but not part of it."
+  },
+  {
+   "id": "uk-countries.t13",
+   "facts": [
+    "uk-countries.crown-dependencies"
+   ],
+   "type": "single",
+   "stem": "Who governs the Channel Islands?",
+   "options": [
+    "The government of the UK",
+    "The government of France",
+    "Their own governments",
+    "The European Union",
+    "The Scottish Parliament",
+    "The Welsh Parliament"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "As Crown dependencies they are closely linked to the UK but have their own governments."
+  },
+  {
+   "id": "uk-countries.t14",
+   "facts": [
+    "uk-countries.overseas-territories"
+   ],
+   "type": "single",
+   "stem": "Which of these is a British overseas territory?",
+   "options": [
+    "The Isle of Man",
+    "The Channel Islands",
+    "The Falkland Islands",
+    "The Isle of Wight",
+    "The Isle of Skye",
+    "The Orkney Islands"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The Falkland Islands are an overseas territory. The Isle of Man and the Channel Islands are Crown dependencies."
+  },
+  {
+   "id": "uk-countries.t15",
+   "facts": [
+    "uk-countries.overseas-territories"
+   ],
+   "type": "tf",
+   "stem": "British overseas territories, such as St Helena, are linked to the UK but are not part of it.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "St Helena and the Falkland Islands have links with the UK, but they are outside it."
+  },
+  {
+   "id": "uk-countries.t16",
+   "facts": [
+    "uk-countries.westminster-devolved"
+   ],
+   "type": "single",
+   "stem": "Which word describes the powers passed from Westminster to the parliaments and assembly in Scotland, Wales and Northern Ireland?",
+   "options": [
+    "Devolved",
+    "Reserved",
+    "Hereditary",
+    "Ceremonial",
+    "Judicial",
+    "Federal",
+    "Temporary"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Powers passed down in this way are devolved. Reserved powers are the ones that stay with the UK Parliament."
+  },
+  {
+   "id": "uk-countries.t17",
+   "facts": [
+    "uk-countries.four-countries"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The Isle of Man is one of the countries of the UK.",
+    "The Falkland Islands are one of the countries of the UK.",
+    "Wales is one of the countries of the UK.",
+    "The Republic of Ireland is one of the countries of the UK."
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The four countries are England, Scotland, Wales and Northern Ireland."
+  },
+  {
+   "id": "uk-countries.t18",
+   "facts": [
+    "uk-countries.official-name"
+   ],
+   "type": "multi",
+   "stem": "Which TWO names appear in the UK's full official name?",
+   "options": [
+    "England",
+    "Scotland",
+    "Wales",
+    "Great Britain",
+    "Northern Ireland",
+    "The Isle of Man",
+    "The Channel Islands"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The full name is the United Kingdom of Great Britain and Northern Ireland."
+  },
+  {
+   "id": "uk-countries.t19",
+   "facts": [
+    "uk-countries.great-britain"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Wales is part of the UK but not of Great Britain.",
+    "Northern Ireland is part of the UK but not of Great Britain.",
+    "Scotland is part of the UK but not of Great Britain.",
+    "England is part of the UK but not of Great Britain."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Great Britain means England, Scotland and Wales only."
+  },
+  {
+   "id": "uk-countries.t20",
+   "facts": [
+    "uk-countries.cardiff"
+   ],
+   "type": "tf",
+   "stem": "Cardiff is the capital city of Scotland.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Cardiff is the capital of Wales. The capital of Scotland is Edinburgh."
+  },
+  {
+   "id": "uk-countries.t21",
+   "facts": [
+    "uk-countries.four-countries"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these are countries of the UK?",
+   "options": [
+    "Scotland",
+    "The Republic of Ireland",
+    "The Isle of Man",
+    "Northern Ireland",
+    "The Channel Islands",
+    "The Falkland Islands",
+    "St Helena"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Scotland and Northern Ireland belong to the UK, together with England and Wales."
+  },
+  {
+   "id": "uk-countries.t22",
+   "facts": [
+    "uk-countries.belfast"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Belfast is the capital of Northern Ireland.",
+    "Belfast is the capital of Scotland.",
+    "Belfast is the capital of Wales.",
+    "Belfast is the capital of the Republic of Ireland."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Belfast is in Northern Ireland. The capital of the Republic of Ireland is Dublin."
+  },
+  {
+   "id": "uk-countries.t23",
+   "facts": [
+    "uk-countries.great-britain"
+   ],
+   "type": "tf",
+   "stem": "England, Scotland and Wales together make up Great Britain.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Northern Ireland is in the UK, but it is not part of Great Britain."
+  },
+  {
+   "id": "uk-countries.t24",
+   "facts": [
+    "uk-countries.crown-dependencies",
+    "uk-countries.overseas-territories"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these places are linked to the UK but not part of it?",
+   "options": [
+    "Wales",
+    "The Isle of Man",
+    "Northern Ireland",
+    "The Falkland Islands",
+    "Scotland",
+    "England",
+    "Cornwall"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The Isle of Man is a Crown dependency and the Falkland Islands are an overseas territory."
+  },
+  {
+   "id": "uk-countries.t25",
+   "facts": [
+    "uk-countries.crown-dependencies"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The Channel Islands are a region of Wales.",
+    "The Channel Islands are a county of England.",
+    "The Channel Islands are Crown dependencies.",
+    "The Channel Islands are an overseas territory."
+   ],
+   "answer": [
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The Channel Islands are closely linked to the UK but not part of it, and they have their own governments."
+  },
+  {
+   "id": "uk-countries.t26",
+   "facts": [
+    "uk-countries.london",
+    "uk-countries.edinburgh"
+   ],
+   "type": "multi",
+   "stem": "Which TWO cities are capitals of countries in Great Britain?",
+   "options": [
+    "London",
+    "Belfast",
+    "Edinburgh",
+    "Dublin",
+    "Glasgow",
+    "Manchester",
+    "Birmingham",
+    "Swansea"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "London is the capital of England and Edinburgh of Scotland. Belfast is a capital too, but Northern Ireland is not in Great Britain."
+  },
+  {
+   "id": "uk-countries.t27",
+   "facts": [
+    "uk-countries.rest-of-ireland"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Most of the island of Ireland is an independent country.",
+    "Most of the island of Ireland is a Crown dependency.",
+    "Most of the island of Ireland is part of Scotland.",
+    "Most of the island of Ireland is part of the UK."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Only Northern Ireland belongs to the UK."
+  },
+  {
+   "id": "uk-countries.t28",
+   "facts": [
+    "uk-countries.overseas-territories"
+   ],
+   "type": "tf",
+   "stem": "The Falkland Islands are one of the four countries of the UK.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The Falkland Islands are a British overseas territory, so they are not part of the UK."
+  },
+  {
+   "id": "uk-countries.t29",
+   "facts": [
+    "uk-countries.westminster-devolved"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these countries have their own parliament or assembly, with powers devolved from Westminster?",
+   "options": [
+    "England",
+    "The Republic of Ireland",
+    "Scotland",
+    "Australia",
+    "Wales",
+    "Canada",
+    "France"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Scotland, Wales and Northern Ireland have devolved powers. England is governed directly by the UK Parliament."
+  },
+  {
+   "id": "uk-countries.t30",
+   "facts": [
+    "uk-countries.westminster-devolved"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The UK Parliament is in Edinburgh.",
+    "The UK Parliament is in Westminster.",
+    "The UK Parliament is in Cardiff.",
+    "The UK Parliament is in Belfast."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The UK is governed by the parliament in Westminster, in London."
   }
  ]
 }

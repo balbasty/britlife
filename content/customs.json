@@ -80,7 +80,6 @@
       "id": "customs.christmas",
       "title": "Christmas Day",
       "text": "Christians mark the birth of **Jesus Christ** on **Christmas Day, 25 December**, a public holiday. Many attend church that day or the night before, **Christmas Eve (24 December)**.",
-      "hook": "Two days, two pictures: candles in a dark church on the 24th, wrapping paper on the floor on the 25th.",
       "emoji": "🎄",
       "importance": 3,
       "contrast": "festivals",
@@ -91,7 +90,6 @@
       "id": "customs.christmas-meal",
       "title": "The Christmas meal",
       "text": "A traditional Christmas meal is **roast turkey, Christmas pudding and mince pies**. People also give presents, send cards and decorate their homes.",
-      "hook": "The trick is the mince pie: today it is filled with dried fruit, not meat.",
       "emoji": "🦃",
       "importance": 2,
       "image": {"file":"customs.christmas-meal.svg","alt":"A huge golden roast turkey steams on a table with a red cloth. On one side stands a round dark pudding with white sauce, holly and a blue flame; on the other a plate of two little pies with star tops, the nearer one cut open to show fruit.","look":"Turkey, a flaming Christmas pudding and mince pies. Look inside the cut pie: raisins and fruit, no meat."}
@@ -100,7 +98,6 @@
       "id": "customs.father-christmas",
       "title": "Father Christmas",
       "text": "Young children believe that **Father Christmas**, also called **Santa Claus**, brings presents in the **night before** Christmas Day.",
-      "hook": "A stocking hangs empty on the 24th and is lumpy by the morning of the 25th.",
       "emoji": "🎅",
       "importance": 1,
       "image": {"file":"customs.father-christmas.svg","alt":"By firelight, a white-bearded man in a red suit and fur-trimmed hat slips a wrapped present into an enormous striped stocking hanging from a mantelpiece. The stocking is already lumpy. Outside the window are a moon and stars, and a child is fast asleep.","look":"Night before Christmas: while the child sleeps, Father Christmas fills the empty stocking until it is lumpy."}
@@ -120,7 +117,6 @@
       "id": "customs.hogmanay",
       "title": "Hogmanay",
       "text": "**Hogmanay** is the Scottish name for **31 December**. Some Scots treat it as a **bigger holiday than Christmas**, and Scotland has an extra public holiday on **2 January**.",
-      "hook": "Such a big party that Scotland needs a second day to recover: hence 2 January off.",
       "emoji": "🏴",
       "importance": 3,
       "place": {
@@ -136,7 +132,6 @@
       "id": "customs.new-year",
       "title": "New Year's Day",
       "text": "New Year's Day, **1 January**, is a **public holiday** in the UK. The celebrations usually take place the night before, **31 December**.",
-      "hook": "Fireworks at midnight, then a sleepy day off.",
       "emoji": "🎉",
       "importance": 2,
       "contrast": "festivals",
@@ -147,7 +142,6 @@
       "id": "customs.shrove-tuesday",
       "title": "Pancake Day",
       "text": "**Shrove Tuesday**, or **Pancake Day**, is the day **before Lent starts**. People eat pancakes, traditionally to use up **eggs, fat and milk** before fasting.",
-      "hook": "Empty the fridge into the frying pan: tomorrow the fast begins.",
       "emoji": "🥞",
       "importance": 3,
       "contrast": "festivals",
@@ -158,7 +152,6 @@
       "id": "customs.lent",
       "title": "Ash Wednesday and Lent",
       "text": "**Lent** is the **40 days before Easter**, a time of reflection and preparation when Christians traditionally fasted. It begins on **Ash Wednesday**, when some Christians have an **ash cross** marked on their forehead.",
-      "hook": "Flip the pancake on Tuesday, wash the ashes from the pan on Wednesday, then 40 days without chocolate.",
       "emoji": "⏳",
       "importance": 3,
       "contrast": "festivals",
@@ -169,7 +162,6 @@
       "id": "customs.easter",
       "title": "Easter",
       "text": "**Good Friday** recalls the **death** of Jesus Christ; **Easter Sunday** celebrates him **rising from the dead**. The date moves, but is always in **March or April**. The public holidays are Good Friday and **Easter Monday**.",
-      "hook": "A long weekend with a turn in the middle: dark Friday, bright Sunday, free Monday.",
       "emoji": "✝️",
       "importance": 3,
       "contrast": "festivals",
@@ -180,7 +172,6 @@
       "id": "customs.easter-eggs",
       "title": "Easter eggs",
       "text": "People give each other **chocolate Easter eggs**, a symbol of **new life**.",
-      "hook": "Crack: a chick steps out of the shell. New life, new spring.",
       "emoji": "🥚",
       "importance": 2,
       "image": {"file":"customs.easter-eggs.svg","alt":"A yellow chick bursts out of a giant chocolate egg, throwing up its wings, while pieces of chocolate fly away. Torn pink foil lies round the bottom of the egg among spring flowers and new grass.","look":"Crack! A chick steps out of the chocolate shell: new life in spring."}
@@ -189,7 +180,6 @@
       "id": "customs.diwali",
       "title": "Diwali",
       "text": "**Diwali**, the **Festival of Lights**, is celebrated by **Hindus and Sikhs**, normally in **October or November**, for **five days**. Its theme is **good defeating evil** and knowledge being gained.",
-      "hook": "Rows of little lamps, five nights long, and darkness loses.",
       "emoji": "🪔",
       "importance": 3,
       "contrast": "festivals",
@@ -200,7 +190,6 @@
       "id": "customs.diwali-leicester",
       "title": "Diwali in Leicester",
       "text": "There is a famous **Diwali celebration in Leicester**.",
-      "hook": "Picture a whole street in Leicester strung with lamps: LEIcester LIghts.",
       "emoji": "🎇",
       "importance": 2,
       "place": {
@@ -216,7 +205,8 @@
       "id": "customs.hanukkah",
       "title": "Hanukkah",
       "text": "**Hanukkah** is a **Jewish** festival in **November or December**, lasting **eight days**. It remembers the Jews' struggle for **religious freedom**. One candle a day is lit on a stand called a **menorah**.",
-      "note": "The stand has nine holders: eight for the days, and one for the candle that lights the others.", "hook": "The oil in the story should have burned for one day but lasted eight: eight days, eight candles.",
+      "note": "The stand has nine holders: eight for the days, and one for the candle that lights the others.",
+      "hook": "The oil in the story should have burned for one day but lasted eight: eight days, eight candles.",
       "emoji": "🕎",
       "importance": 3,
       "contrast": "festivals",
@@ -227,7 +217,7 @@
       "id": "customs.vaisakhi",
       "title": "Vaisakhi",
       "text": "On **14 April**, **Sikhs** celebrate **Vaisakhi** (or Baisakhi) with parades, dancing and singing. It marks the start of their community, the **Khalsa**.",
-      "note": "Answer 14 April. In some years Vaisakhi falls on 13 April.", "hook": "April sunshine, drums and orange turbans in the street. Vaisakhi starts with V, and the singing comes at full Volume.",
+      "note": "Answer 14 April. In some years Vaisakhi falls on 13 April.",
       "emoji": "🥁",
       "importance": 3,
       "contrast": "festivals",
@@ -238,7 +228,7 @@
       "id": "customs.eid-fitr",
       "title": "Eid al-Fitr",
       "text": "After a **month of fasting**, Muslims celebrate the **end of Ramadan** with **Eid al-Fitr**, giving thanks to Allah for the strength to finish. The date changes every year.",
-      "hook": "Fitr = Finished Fasting. The new moon appears and the food comes out.",
+      "hook": "Fitr = Finished Fasting.",
       "emoji": "🌙",
       "importance": 3,
       "contrast": "festivals",
@@ -249,7 +239,7 @@
       "id": "customs.eid-adha",
       "title": "Eid ul-Adha",
       "text": "**Eid ul-Adha** remembers the prophet **Ibrahim**, who was ready to obey God's order to **sacrifice his son**. Many Muslims sacrifice an animal; in Britain this must be done in a **slaughterhouse**.",
-      "hook": "Adha = Animal and Abraham (Ibrahim). A sheep takes the son's place.",
+      "hook": "Adha = Animal and Abraham (Ibrahim).",
       "emoji": "🐑",
       "importance": 3,
       "contrast": "festivals",
@@ -260,7 +250,6 @@
       "id": "customs.valentines",
       "title": "Valentine's Day",
       "text": "**14 February** is Valentine's Day. Lovers exchange **cards and gifts**, and some people send **anonymous** cards to someone they admire.",
-      "hook": "A card on the mat with a question mark where the name should be.",
       "emoji": "💌",
       "importance": 2,
       "contrast": "festivals",
@@ -271,7 +260,6 @@
       "id": "customs.april-fools",
       "title": "April Fool's Day",
       "text": "On **1 April** people play **jokes** on each other **until midday**. TV and newspapers often carry a fake story too.",
-      "hook": "The clock strikes twelve and the joker must put away the whoopee cushion.",
       "emoji": "🃏",
       "importance": 3,
       "contrast": "festivals",
@@ -282,7 +270,6 @@
       "id": "customs.mothers-day",
       "title": "Mothering Sunday",
       "text": "Mums get cards or presents from their children on **Mothering Sunday** (Mother's Day). Count back **three weeks from Easter** to find that Sunday.",
-      "hook": "Mum gets spring flowers in the middle of Lent, three Sundays before the chocolate eggs.",
       "emoji": "💐",
       "importance": 2,
       "contrast": "festivals",
@@ -293,7 +280,7 @@
       "id": "customs.fathers-day",
       "title": "Father's Day",
       "text": "Dads get their cards and presents in June: **Father's Day** is the month's **third Sunday**.",
-      "hook": "Three facts in a row: three weeks before Easter for Mum, third Sunday in June for Dad.",
+      "hook": "Three for each: three weeks before Easter for Mum, third Sunday in June for Dad.",
       "emoji": "👔",
       "importance": 2,
       "contrast": "festivals",
@@ -304,7 +291,6 @@
       "id": "customs.halloween",
       "title": "Halloween",
       "text": "**Halloween, 31 October**, has roots in an ancient **pagan** festival marking the **beginning of winter**. Children dress up to play **trick or treat**, and people carve **pumpkins** into lanterns.",
-      "hook": "Winter knocks at the door dressed as a ghost, asking for sweets.",
       "emoji": "🎃",
       "importance": 3,
       "contrast": "festivals",
@@ -315,7 +301,7 @@
       "id": "customs.bonfire-night",
       "title": "Bonfire Night",
       "text": "On **5 November** people set off **fireworks** and light bonfires. It marks **1605**, when Catholics including **Guy Fawkes** failed to **blow up the Houses of Parliament** and kill the Protestant king.",
-      "hook": "Remember, remember the fifth of November: the bomb never went off, so the fireworks do instead.",
+      "hook": "Remember, remember the fifth of November, gunpowder, treason and plot.",
       "emoji": "🎆",
       "importance": 3,
       "year": 1605,
@@ -344,7 +330,6 @@
       "id": "customs.silence",
       "title": "Two-minute silence",
       "text": "At **11.00 am** on Remembrance Day there is a **two-minute silence**.",
-      "hook": "Two minutes, like the two straight 1s in 11.",
       "emoji": "🤫",
       "importance": 2,
       "image": {"file":"customs.silence.svg","alt":"A great clock face fills a pale gold sky, its hands at eleven, with a thin red slice of two minutes marked beside the top. To its left two people stand straight and still side by side with bowed heads, a poppy on each coat. A red bus has stopped behind.","look":"Eleven o’clock, and a red slice of two minutes. Two people stand as straight as the ones in 11, and even the bus stops."}
@@ -353,7 +338,6 @@
       "id": "customs.poppies",
       "title": "Poppies",
       "text": "In the run-up to Remembrance Day people wear **poppies**. These red flowers grew on First World War **battlefields**.",
-      "hook": "Red petals growing out of churned mud where soldiers fell.",
       "emoji": "🌺",
       "importance": 3,
       "year": 1918,
@@ -363,7 +347,6 @@
       "id": "customs.cenotaph",
       "title": "The Cenotaph",
       "text": "The **Cenotaph** is a memorial in **Whitehall, London**, unveiled in **1920**. On Remembrance Day people lay wreaths there.",
-      "hook": "Cenotaph means empty tomb: a plain white stone in the middle of a road, holding no one so that it can stand for everyone.",
       "emoji": "🗿",
       "importance": 3,
       "year": 1920,
@@ -380,7 +363,6 @@
       "id": "customs.bank-holidays",
       "title": "Bank holidays",
       "text": "**Bank holidays** are public holidays with **no religious significance**, when banks and many businesses close. There is one in **August** and two in spring: the first at the **start of May**, the second in **late May or early June**.",
-      "hook": "The bank's shutters come down and deckchairs go up: two near May, one in August.",
       "emoji": "🏦",
       "importance": 2,
       "note": "In Scotland the August bank holiday is at the start of the month, not the end.",
@@ -390,7 +372,6 @@
       "id": "customs.ni-boyne",
       "title": "A July holiday in Northern Ireland",
       "text": "**Northern Ireland** has an extra public holiday in **July**, for the anniversary of the **Battle of the Boyne**.",
-      "hook": "The battle was in 1690, but the drums still sound there each July.",
       "emoji": "🥁",
       "importance": 2,
       "year": 1690,
@@ -421,7 +402,6 @@
       "id": "customs.public-hol-easter",
       "title": "Easter holidays off",
       "text": "The two Easter public holidays are **Good Friday** and **Easter Monday**, on either side of the weekend.",
-      "hook": "The holidays are the bookends, Friday and Monday, holding up the weekend.",
       "emoji": "🗓️",
       "importance": 2,
       "note": "Easter Monday is not a statutory bank holiday in Scotland, but the handbook lists both days as public holidays.",
@@ -431,7 +411,6 @@
       "id": "customs.lights-compare",
       "title": "Diwali or Hanukkah?",
       "text": "Two autumn-to-winter festivals use lights: **Diwali** (Hindu and Sikh, five days) and **Hanukkah** (Jewish, eight days).",
-      "hook": "Count on your hands: one hand for Diwali, five. A menorah's eight for Hanukkah.",
       "emoji": "✨",
       "importance": 2,
       "contrast": "festivals",
@@ -456,6 +435,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Christmas marks Christ's birth. His death and resurrection are remembered at Easter."
     },
     {
@@ -474,6 +454,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Christmas Eve is the day before Christmas Day. 26 December is Boxing Day."
     },
     {
@@ -493,6 +474,7 @@
         0,
         2
       ],
+      "level": 1,
       "explain": "Turkey and mince pies are Christmas fare. Haggis is Scottish food and pancakes belong to Shrove Tuesday."
     },
     {
@@ -505,12 +487,13 @@
       "options": [
         "Jack Frost",
         "The Green Man",
-        "The Pantomime Dame",
+        "Good King Wenceslas",
         "Father Christmas"
       ],
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "Father Christmas and Santa Claus are the same figure."
     },
     {
@@ -519,7 +502,7 @@
         "customs.boxing-day"
       ],
       "type": "single",
-      "stem": "When is Boxing Day?",
+      "stem": "Boxing Day falls on which date?",
       "options": [
         "24 December",
         "26 December",
@@ -529,6 +512,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Boxing Day is the day after Christmas Day."
     },
     {
@@ -545,6 +529,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Both Christmas Day and Boxing Day are public holidays."
     },
     {
@@ -563,6 +548,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Hogmanay is the Scottish name for 31 December. St Andrew's Day is 30 November."
     },
     {
@@ -581,6 +567,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "2 January is a public holiday in Scotland, as well as 1 January. Hogmanay on 31 December is the celebration itself."
     },
     {
@@ -597,6 +584,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "New Year's Day is a public holiday. Scotland also has 2 January."
     },
     {
@@ -615,6 +603,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Pancakes used up eggs, fat and milk before Lent. Hot cross buns are linked with Good Friday."
     },
     {
@@ -633,6 +622,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Lent starts the next day, on Ash Wednesday. Easter comes 40 days later."
     },
     {
@@ -651,6 +641,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Lent is the period of preparation before Easter, starting on Ash Wednesday."
     },
     {
@@ -669,6 +660,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Lent begins on Ash Wednesday. Shrove Tuesday is the day before, for using up rich foods."
     },
     {
@@ -687,6 +679,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Good Friday marks Christ's death. The resurrection is celebrated two days later, on Easter Sunday."
     },
     {
@@ -706,6 +699,7 @@
         1,
         3
       ],
+      "level": 2,
       "explain": "Easter's date changes every year, but always falls in March or April."
     },
     {
@@ -724,6 +718,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Eggs stand for new life, which fits the resurrection and the spring."
     },
     {
@@ -743,6 +738,7 @@
         2,
         3
       ],
+      "level": 2,
       "explain": "Diwali is celebrated by Hindus and Sikhs. The Jewish festival with lights is Hanukkah."
     },
     {
@@ -761,6 +757,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Diwali lasts five days. Eight days is Hanukkah, and forty days is Lent."
     },
     {
@@ -779,6 +776,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Leicester holds one of the best-known Diwali celebrations in the country."
     },
     {
@@ -797,6 +795,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Eight days, with one more candle each day. Diwali lasts five."
     },
     {
@@ -807,14 +806,15 @@
       "type": "single",
       "stem": "On what are candles lit during Hanukkah?",
       "options": [
-        "A Cenotaph",
+        "An altar",
         "A menorah",
-        "A bonfire",
+        "A chandelier",
         "A wreath"
       ],
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The menorah is the candle stand. One of its eight candles is lit for each day of the festival."
     },
     {
@@ -833,6 +833,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Vaisakhi marks the founding of the Khalsa, the Sikh community."
     },
     {
@@ -851,6 +852,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "It celebrates the founding of the Sikh community called the Khalsa. The end of Ramadan is Eid al-Fitr."
     },
     {
@@ -869,6 +871,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Eid al-Fitr ends the month of fasting. Ibrahim's story belongs to Eid ul-Adha."
     },
     {
@@ -885,6 +888,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "The date changes each year, because it depends on the Islamic calendar."
     },
     {
@@ -903,6 +907,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "That is Eid ul-Adha. Eid al-Fitr marks the end of the Ramadan fast."
     },
     {
@@ -919,6 +924,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "British law requires it to be done in a slaughterhouse."
     },
     {
@@ -937,6 +943,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "Valentine's Day is 14 February. 1 April is April Fool's Day."
     },
     {
@@ -947,7 +954,7 @@
       "type": "single",
       "stem": "What do people do on 1 April?",
       "options": [
-        "Light bonfires",
+        "Light bonfires and set off fireworks",
         "Play jokes on each other until midday",
         "Send anonymous love cards",
         "Hold a two-minute silence"
@@ -955,6 +962,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It is April Fool's Day. Anonymous love cards belong to 14 February."
     },
     {
@@ -973,6 +981,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "The jokes stop at midday."
     },
     {
@@ -991,6 +1000,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "It is tied to Easter, so its date moves. The third Sunday in June is Father's Day."
     },
     {
@@ -1009,6 +1019,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Father's Day is always the third Sunday in June, unlike Mothering Sunday, which moves with Easter."
     },
     {
@@ -1027,6 +1038,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Halloween is the last night of October. 5 November is Bonfire Night."
     },
     {
@@ -1037,14 +1049,15 @@
       "type": "single",
       "stem": "Halloween has its roots in an ancient festival marking what?",
       "options": [
-        "The end of a war",
-        "The birth of a king",
+        "The shortest day of the year",
+        "The arrival of spring",
         "The middle of summer",
         "The beginning of winter"
       ],
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "It comes from a pagan festival for the start of winter."
     },
     {
@@ -1063,6 +1076,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It recalls the failed plot of 1605. The Great Fire of London was a real fire, in 1666, and has no such night."
     },
     {
@@ -1081,6 +1095,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "The Gunpowder Plot was in 1605. 1588 was the Armada and 1666 the Great Fire."
     },
     {
@@ -1099,6 +1114,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "The First World War ended on 11 November 1918. 5 November is Bonfire Night."
     },
     {
@@ -1117,6 +1133,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "It began as a tribute to the dead of the First World War, and now covers later conflicts too."
     },
     {
@@ -1135,6 +1152,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "It lasts two minutes. The eleven refers to the hour and the date."
     },
     {
@@ -1153,6 +1171,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "The red poppy grew on the battlefields. The others are national emblems of England, Wales and Scotland."
     },
     {
@@ -1169,6 +1188,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Poppies are worn for Remembrance Day. The rose is the flower associated with England."
     },
     {
@@ -1187,6 +1207,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "The Cenotaph stands in Whitehall, among government buildings."
     },
     {
@@ -1198,13 +1219,14 @@
       "stem": "What happens at the Cenotaph on Remembrance Day?",
       "options": [
         "Fireworks are set off",
-        "The crown is presented",
+        "Medals are presented",
         "Wreaths are laid",
-        "New laws are read out"
+        "Doves are released"
       ],
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Wreaths are laid to honour the war dead."
     },
     {
@@ -1224,6 +1246,7 @@
         0,
         1
       ],
+      "level": 1,
       "explain": "August has one, and early May has another. A third falls in late May or early June. February and October have none."
     },
     {
@@ -1242,6 +1265,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "The anniversary is a public holiday only in Northern Ireland."
     },
     {
@@ -1261,6 +1285,7 @@
         1,
         2
       ],
+      "level": 1,
       "explain": "Good Friday and Easter Monday are the holidays. The other two days come at the start of Lent, 40 days earlier."
     },
     {
@@ -1278,6 +1303,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Hanukkah is Jewish and lasts eight days. The five-day festival celebrated by Hindus and Sikhs is Diwali."
     },
     {
@@ -1295,6 +1321,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Eid al-Fitr ends the fast. Eid ul-Adha remembers the prophet Ibrahim."
     },
     {
@@ -1312,6 +1339,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The First World War ended on 11 November 1918. 5 November is Bonfire Night."
     },
     {
@@ -1329,6 +1357,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Vaisakhi is a Sikh festival on 14 April. 14 February is Valentine's Day."
     },
     {
@@ -1345,6 +1374,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Lights are a big part of it, and its message is that good defeats evil."
     },
     {
@@ -1362,6 +1392,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Lent begins on Ash Wednesday and leads up to Easter."
     },
     {
@@ -1379,6 +1410,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Halloween is 31 October and Bonfire Night is 5 November."
     },
     {
@@ -1399,7 +1431,1133 @@
         0,
         3
       ],
+      "level": 1,
       "explain": "They fall on 5 and 11 November. Halloween is 31 October and Boxing Day 26 December."
+    },
+    {
+      "id": "customs.t1",
+      "facts": [
+        "customs.christmas"
+      ],
+      "type": "multi",
+      "stem": "On which TWO days do many Christians go to church to mark the birth of Jesus Christ?",
+      "options": [
+        "Christmas Eve",
+        "Boxing Day",
+        "Christmas Day",
+        "Hogmanay",
+        "Ash Wednesday",
+        "Shrove Tuesday",
+        "Good Friday"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Many Christians attend church on 24 or 25 December."
+    },
+    {
+      "id": "customs.t2",
+      "facts": [
+        "customs.christmas"
+      ],
+      "type": "single",
+      "stem": "On which date is the public holiday that celebrates the birth of Jesus Christ?",
+      "options": [
+        "24 December",
+        "26 December",
+        "25 December",
+        "31 December",
+        "1 January",
+        "6 January",
+        "30 November"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Christmas Day is 25 December. The day before is Christmas Eve and the day after is Boxing Day."
+    },
+    {
+      "id": "customs.t3",
+      "facts": [
+        "customs.christmas-meal"
+      ],
+      "type": "single",
+      "stem": "Roast turkey, followed by a rich fruit pudding, is the traditional meal for which day?",
+      "options": [
+        "Christmas Day",
+        "Easter Sunday",
+        "Shrove Tuesday",
+        "Bonfire Night",
+        "Halloween",
+        "Valentine's Day",
+        "April Fool's Day"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "A traditional Christmas meal also includes mince pies."
+    },
+    {
+      "id": "customs.t4",
+      "facts": [
+        "customs.boxing-day"
+      ],
+      "type": "single",
+      "stem": "What is the public holiday on 26 December called?",
+      "options": [
+        "Christmas Eve",
+        "Hogmanay",
+        "New Year's Eve",
+        "Boxing Day",
+        "Good Friday",
+        "Easter Monday",
+        "Ash Wednesday"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Boxing Day is the day after Christmas Day."
+    },
+    {
+      "id": "customs.t5",
+      "facts": [
+        "customs.hogmanay"
+      ],
+      "type": "single",
+      "stem": "Where in the UK is 2 January a public holiday?",
+      "options": [
+        "Only in England",
+        "Only in Scotland",
+        "Only in Wales",
+        "Only in Northern Ireland",
+        "In every part of the UK"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Scotland has this extra holiday after its Hogmanay celebrations. 1 January is a holiday throughout the UK."
+    },
+    {
+      "id": "customs.t6",
+      "facts": [
+        "customs.hogmanay"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Hogmanay is the Scottish name for Christmas Eve.",
+        "For some Scots, Hogmanay is a bigger holiday than Christmas.",
+        "Hogmanay is held in honour of Scotland's patron saint.",
+        "Hogmanay celebrates the beginning of the Scottish summer."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Hogmanay is the Scottish name for 31 December."
+    },
+    {
+      "id": "customs.t7",
+      "facts": [
+        "customs.new-year"
+      ],
+      "type": "single",
+      "stem": "When do New Year celebrations usually take place in the UK?",
+      "options": [
+        "On the night of 30 December",
+        "On the night of 31 December",
+        "On the night of 26 December",
+        "On the morning of 2 January",
+        "On the evening of 6 January"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "People celebrate on the night before New Year's Day, which is 1 January."
+    },
+    {
+      "id": "customs.t8",
+      "facts": [
+        "customs.shrove-tuesday"
+      ],
+      "type": "single",
+      "stem": "Why did people traditionally make pancakes on Shrove Tuesday?",
+      "options": [
+        "To celebrate the end of forty days of fasting",
+        "To mark the day when Jesus Christ was born",
+        "To give thanks for the first food of the harvest",
+        "To use up eggs, fat and milk before a fast",
+        "To feed visitors who came to church at Easter",
+        "To remember those who had died in wars"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The next day is Ash Wednesday, when Lent begins and Christians traditionally fasted."
+    },
+    {
+      "id": "customs.t9",
+      "facts": [
+        "customs.shrove-tuesday"
+      ],
+      "type": "tf",
+      "stem": "Pancake Day is the day after Lent ends.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Pancake Day, or Shrove Tuesday, is the day before Lent starts."
+    },
+    {
+      "id": "customs.t10",
+      "facts": [
+        "customs.lent"
+      ],
+      "type": "single",
+      "stem": "How did Christians traditionally prepare for Easter during Lent?",
+      "options": [
+        "By fasting",
+        "By giving presents",
+        "By lighting bonfires",
+        "By holding parades",
+        "By playing jokes",
+        "By sending cards",
+        "By decorating trees"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Lent is a time of reflection, and Christians traditionally fasted."
+    },
+    {
+      "id": "customs.t11",
+      "facts": [
+        "customs.lent"
+      ],
+      "type": "single",
+      "stem": "For how many days before Easter does Lent last?",
+      "options": [
+        "7",
+        "12",
+        "40",
+        "21",
+        "30",
+        "50",
+        "60"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Lent is the 40 days before Easter and begins on Ash Wednesday."
+    },
+    {
+      "id": "customs.t12",
+      "facts": [
+        "customs.easter"
+      ],
+      "type": "single",
+      "stem": "What do Christians celebrate on Easter Sunday?",
+      "options": [
+        "The birth of Jesus Christ",
+        "The death of Jesus Christ",
+        "The resurrection of Jesus Christ",
+        "The baptism of Jesus Christ",
+        "The marriage of Mary and Joseph",
+        "The beginning of Lent"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Easter Sunday celebrates Jesus rising from the dead. His death is remembered on Good Friday."
+    },
+    {
+      "id": "customs.t13",
+      "facts": [
+        "customs.easter"
+      ],
+      "type": "tf",
+      "stem": "Easter is celebrated on the same date every year.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The date changes, but it is always in March or April."
+    },
+    {
+      "id": "customs.t14",
+      "facts": [
+        "customs.easter-eggs"
+      ],
+      "type": "single",
+      "stem": "What do people give each other at Easter as a symbol of new life?",
+      "options": [
+        "Chocolate eggs",
+        "Red poppies",
+        "Mince pies",
+        "Carved pumpkins",
+        "Anonymous cards",
+        "Pancakes",
+        "Candles"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Easter eggs are a symbol of new life."
+    },
+    {
+      "id": "customs.t15",
+      "facts": [
+        "customs.diwali"
+      ],
+      "type": "single",
+      "stem": "What is one of the main themes of Diwali?",
+      "options": [
+        "The end of a month of fasting",
+        "The birth of a prophet",
+        "The sacrifice of a son",
+        "Good defeating evil",
+        "The beginning of winter",
+        "The remembrance of the war dead",
+        "The founding of a city"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Diwali, the Festival of Lights, celebrates good defeating evil and the gaining of knowledge."
+    },
+    {
+      "id": "customs.t16",
+      "facts": [
+        "customs.diwali"
+      ],
+      "type": "single",
+      "stem": "When in the year is Diwali normally celebrated?",
+      "options": [
+        "January or February",
+        "October or November",
+        "March or April",
+        "May or June",
+        "July or August"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Diwali is normally in October or November and lasts for five days."
+    },
+    {
+      "id": "customs.t17",
+      "facts": [
+        "customs.diwali-leicester"
+      ],
+      "type": "single",
+      "stem": "The English city of Leicester is famous for its celebration of which festival?",
+      "options": [
+        "Hanukkah",
+        "Diwali",
+        "Hogmanay",
+        "Burns Night",
+        "Shrove Tuesday",
+        "Halloween",
+        "Mothering Sunday"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Leicester has a famous Diwali celebration."
+    },
+    {
+      "id": "customs.t18",
+      "facts": [
+        "customs.hanukkah"
+      ],
+      "type": "single",
+      "stem": "What does Hanukkah remember?",
+      "options": [
+        "The prophet Ibrahim's sacrifice",
+        "The end of the month of Ramadan",
+        "The founding of the Sikh community",
+        "The Jews' struggle for religious freedom",
+        "The resurrection of Jesus Christ",
+        "The dead of the First World War"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "One candle is lit for each of the eight days of this Jewish festival."
+    },
+    {
+      "id": "customs.t19",
+      "facts": [
+        "customs.hanukkah"
+      ],
+      "type": "multi",
+      "stem": "In which TWO months does Hanukkah take place?",
+      "options": [
+        "February",
+        "November",
+        "April",
+        "December",
+        "June",
+        "July",
+        "September"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Hanukkah is in November or December and lasts for eight days."
+    },
+    {
+      "id": "customs.t20",
+      "facts": [
+        "customs.vaisakhi"
+      ],
+      "type": "single",
+      "stem": "What is the Khalsa, whose founding is celebrated at Vaisakhi?",
+      "options": [
+        "The Sikh community",
+        "The Muslim month of fasting",
+        "The Hindu new year",
+        "The Jewish candle stand",
+        "The Buddhist teachings",
+        "The Christian Lent fast"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Vaisakhi is a Sikh festival held on 14 April."
+    },
+    {
+      "id": "customs.t21",
+      "facts": [
+        "customs.vaisakhi"
+      ],
+      "type": "single",
+      "stem": "How do Sikhs celebrate Vaisakhi?",
+      "options": [
+        "With pancakes on the day before a fast",
+        "With a two-minute silence and wreaths",
+        "With parades, dancing and singing",
+        "With trick or treating and pumpkins",
+        "With jokes and tricks until midday",
+        "With anonymous cards and gifts"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Vaisakhi, or Baisakhi, is a lively Sikh festival on 14 April."
+    },
+    {
+      "id": "customs.t22",
+      "facts": [
+        "customs.eid-fitr"
+      ],
+      "type": "single",
+      "stem": "At the end of which month do Muslims celebrate Eid al-Fitr?",
+      "options": [
+        "Muharram",
+        "Rajab",
+        "Ramadan",
+        "Shaban",
+        "Safar",
+        "Rabi al-Awwal"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Eid al-Fitr celebrates the end of Ramadan, the month of fasting."
+    },
+    {
+      "id": "customs.t23",
+      "facts": [
+        "customs.eid-fitr"
+      ],
+      "type": "tf",
+      "stem": "At Eid al-Fitr, Muslims thank Allah for the strength to complete a month of fasting.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Eid al-Fitr is held at the end of Ramadan."
+    },
+    {
+      "id": "customs.t24",
+      "facts": [
+        "customs.eid-adha"
+      ],
+      "type": "single",
+      "stem": "Which prophet is remembered at Eid ul-Adha for being ready to sacrifice his son?",
+      "options": [
+        "Ibrahim",
+        "Muhammad",
+        "Musa",
+        "Isa",
+        "Nuh",
+        "Yusuf",
+        "Dawud"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Ibrahim was ready to obey God's order."
+    },
+    {
+      "id": "customs.t25",
+      "facts": [
+        "customs.eid-adha"
+      ],
+      "type": "single",
+      "stem": "What do many Muslims do as part of Eid ul-Adha?",
+      "options": [
+        "Fast for forty days",
+        "Light eight candles",
+        "Wear an ash cross",
+        "Sacrifice an animal",
+        "Carve a pumpkin",
+        "Give chocolate eggs",
+        "Lay wreaths"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "In Britain this must be done in a slaughterhouse."
+    },
+    {
+      "id": "customs.t26",
+      "facts": [
+        "customs.valentines"
+      ],
+      "type": "single",
+      "stem": "What do some people do on 14 February?",
+      "options": [
+        "Play tricks on their friends until midday",
+        "Send an unsigned card to someone they admire",
+        "Eat pancakes on the day before a long fast",
+        "Dress up and ask their neighbours for sweets",
+        "Give cards and presents to their mothers",
+        "Light fireworks after dark in their gardens"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "On Valentine's Day lovers exchange cards and gifts, and some cards are anonymous."
+    },
+    {
+      "id": "customs.t27",
+      "facts": [
+        "customs.april-fools"
+      ],
+      "type": "single",
+      "stem": "On which date do people in the UK play jokes on each other until midday?",
+      "options": [
+        "1 March",
+        "1 April",
+        "1 May",
+        "14 February",
+        "31 October",
+        "5 November",
+        "1 January"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "1 April is April Fool's Day."
+    },
+    {
+      "id": "customs.t28",
+      "facts": [
+        "customs.april-fools"
+      ],
+      "type": "tf",
+      "stem": "Newspapers and television sometimes carry false stories as jokes on 1 April.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is part of the fun of April Fool's Day."
+    },
+    {
+      "id": "customs.t29",
+      "facts": [
+        "customs.mothers-day"
+      ],
+      "type": "single",
+      "stem": "The date of Mothering Sunday depends on the date of which festival?",
+      "options": [
+        "Christmas",
+        "Halloween",
+        "Valentine's Day",
+        "Easter",
+        "Diwali",
+        "Vaisakhi",
+        "Hanukkah"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Mothering Sunday is three weeks before Easter."
+    },
+    {
+      "id": "customs.t30",
+      "facts": [
+        "customs.fathers-day"
+      ],
+      "type": "single",
+      "stem": "In which month is Father's Day in the UK?",
+      "options": [
+        "June",
+        "January",
+        "February",
+        "April",
+        "August",
+        "October",
+        "December"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is the third Sunday in June."
+    },
+    {
+      "id": "customs.t31",
+      "facts": [
+        "customs.halloween"
+      ],
+      "type": "single",
+      "stem": "Which of these do people carve and use as lanterns at Halloween?",
+      "options": [
+        "Potatoes",
+        "Coconuts",
+        "Pumpkins",
+        "Cabbages",
+        "Apples",
+        "Onions",
+        "Pineapples"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Halloween is on 31 October, when children also dress up to play trick or treat."
+    },
+    {
+      "id": "customs.t32",
+      "facts": [
+        "customs.halloween"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Halloween has its roots in a pagan festival.",
+        "Halloween has its roots in a Tudor battle.",
+        "Halloween has its roots in a royal wedding.",
+        "Halloween has its roots in a First World War ceremony."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The ancient festival marked the beginning of winter."
+    },
+    {
+      "id": "customs.t33",
+      "facts": [
+        "customs.bonfire-night"
+      ],
+      "type": "single",
+      "stem": "To which religious group did the plotters of 1605 belong?",
+      "options": [
+        "Puritans",
+        "Quakers",
+        "Catholics",
+        "Baptists",
+        "Methodists",
+        "Presbyterians",
+        "Anglicans"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Guy Fawkes and the other plotters were Catholics who wanted to kill the Protestant king."
+    },
+    {
+      "id": "customs.t34",
+      "facts": [
+        "customs.bonfire-night"
+      ],
+      "type": "single",
+      "stem": "Who was one of the men who tried to blow up the Houses of Parliament in 1605?",
+      "options": [
+        "Guy Fawkes",
+        "Oliver Cromwell",
+        "Thomas Becket",
+        "William Wallace",
+        "Wat Tyler",
+        "Francis Drake",
+        "Robert Walpole"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The failed plot is remembered on 5 November with fireworks and bonfires."
+    },
+    {
+      "id": "customs.t35",
+      "facts": [
+        "customs.remembrance-day"
+      ],
+      "type": "single",
+      "stem": "What happened on 11 November 1918?",
+      "options": [
+        "The First World War began",
+        "The Second World War began",
+        "The Second World War ended",
+        "The First World War ended",
+        "The Battle of the Somme began",
+        "The Battle of Britain began"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Remembrance Day is held on this date."
+    },
+    {
+      "id": "customs.t36",
+      "facts": [
+        "customs.remembrance-day"
+      ],
+      "type": "tf",
+      "stem": "Remembrance Day honours only those who died in the First World War.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "It began that way, but it now honours all who have died fighting for the UK and its allies."
+    },
+    {
+      "id": "customs.t37",
+      "facts": [
+        "customs.silence"
+      ],
+      "type": "single",
+      "stem": "At what time is a silence held on Remembrance Day?",
+      "options": [
+        "8.00 am",
+        "11.00 am",
+        "9.00 am",
+        "12.00 noon",
+        "3.00 pm",
+        "6.00 pm",
+        "9.00 pm"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The silence lasts for two minutes."
+    },
+    {
+      "id": "customs.t38",
+      "facts": [
+        "customs.poppies"
+      ],
+      "type": "single",
+      "stem": "Why were poppies chosen as the flower of Remembrance Day?",
+      "options": [
+        "They were a favourite flower of George V",
+        "They grew on First World War battlefields",
+        "They come into flower in early November",
+        "They were planted around the Cenotaph",
+        "They were on the badges of the soldiers",
+        "They were the national flower of Belgium"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "People wear these red flowers in the days before Remembrance Day."
+    },
+    {
+      "id": "customs.t39",
+      "facts": [
+        "customs.poppies",
+        "customs.bonfire-night"
+      ],
+      "type": "tf",
+      "stem": "People wear poppies in the days before Bonfire Night to remember the Gunpowder Plot.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Poppies are worn in memory of those who died in war, in the days before Remembrance Day."
+    },
+    {
+      "id": "customs.t40",
+      "facts": [
+        "customs.cenotaph"
+      ],
+      "type": "single",
+      "stem": "In which year was the Cenotaph in Whitehall unveiled?",
+      "options": [
+        "1815",
+        "1856",
+        "1902",
+        "1920",
+        "1935",
+        "1946",
+        "1953"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "It was unveiled two years after the end of the First World War."
+    },
+    {
+      "id": "customs.t41",
+      "facts": [
+        "customs.cenotaph"
+      ],
+      "type": "single",
+      "stem": "What is the Cenotaph in Whitehall?",
+      "options": [
+        "A memorial",
+        "A palace",
+        "A theatre",
+        "A museum",
+        "A prison",
+        "A cathedral",
+        "A bridge"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Wreaths are laid at the Cenotaph on Remembrance Day."
+    },
+    {
+      "id": "customs.t42",
+      "facts": [
+        "customs.bank-holidays"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Bank holidays are public holidays with no religious significance.",
+        "Bank holidays are days when banks stay open late.",
+        "Bank holidays are public holidays only for people who work in banks.",
+        "Bank holidays are public holidays that fall on a Sunday."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Banks and many other businesses close on these days."
+    },
+    {
+      "id": "customs.t43",
+      "facts": [
+        "customs.ni-boyne"
+      ],
+      "type": "single",
+      "stem": "Northern Ireland has a public holiday in July for the anniversary of which battle?",
+      "options": [
+        "The Battle of Hastings",
+        "The Battle of Trafalgar",
+        "The Battle of the Boyne",
+        "The Battle of Waterloo",
+        "The Battle of Culloden",
+        "The Battle of Agincourt",
+        "The Battle of the Somme"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The Battle of the Boyne was fought in 1690."
+    },
+    {
+      "id": "customs.t44",
+      "facts": [
+        "customs.public-hol-easter"
+      ],
+      "type": "tf",
+      "stem": "Good Friday is a public holiday in the UK.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Good Friday and Easter Monday are the two Easter public holidays."
+    },
+    {
+      "id": "customs.t45",
+      "facts": [
+        "customs.lights-compare",
+        "customs.diwali",
+        "customs.hanukkah"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Diwali lasts for eight days and Hanukkah for five days.",
+        "Diwali lasts for five days and Hanukkah for eight days.",
+        "Diwali and Hanukkah each last for eight days.",
+        "Diwali and Hanukkah each last for five days."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Diwali is celebrated by Hindus and Sikhs, and Hanukkah by Jews."
+    },
+    {
+      "id": "customs.t46",
+      "facts": [
+        "customs.father-christmas"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Young children believe that Father Christmas brings presents.",
+        "Young children believe that Father Christmas brings Easter eggs.",
+        "Young children believe that Father Christmas brings pumpkins.",
+        "Young children believe that Father Christmas brings fireworks."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "He is said to bring presents in the night before Christmas Day."
+    },
+    {
+      "id": "customs.t47",
+      "facts": [
+        "customs.new-year",
+        "customs.boxing-day"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these days are public holidays in the UK?",
+      "options": [
+        "New Year's Day",
+        "Valentine's Day",
+        "Halloween",
+        "Boxing Day",
+        "Shrove Tuesday",
+        "Ash Wednesday",
+        "Remembrance Day"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "New Year's Day is 1 January and Boxing Day is 26 December. The other days are marked, but are not public holidays."
+    },
+    {
+      "id": "customs.t48",
+      "facts": [
+        "customs.boxing-day"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Boxing Day is the day before Christmas Day.",
+        "Boxing Day is the day after Christmas Day.",
+        "Boxing Day is the day after New Year's Day.",
+        "Boxing Day is the day before Easter Sunday."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Boxing Day is on 26 December."
+    },
+    {
+      "id": "customs.t49",
+      "facts": [
+        "customs.mothers-day"
+      ],
+      "type": "tf",
+      "stem": "Mothering Sunday falls three weeks before Easter.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The date changes from year to year because the date of Easter does."
+    },
+    {
+      "id": "customs.t50",
+      "facts": [
+        "customs.lent"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Lent is the 40 days before Christmas.",
+        "Lent is the 40 days after Easter.",
+        "Lent is the 40 days after Christmas.",
+        "Lent is the 40 days before Easter."
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Lent begins on Ash Wednesday and leads up to Easter."
+    },
+    {
+      "id": "customs.t51",
+      "facts": [
+        "customs.shrove-tuesday"
+      ],
+      "type": "multi",
+      "stem": "Which TWO foods did people traditionally use up by making pancakes before Lent?",
+      "options": [
+        "Potatoes",
+        "Eggs",
+        "Rice",
+        "Milk",
+        "Carrots",
+        "Onions",
+        "Fish"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Eggs, fat and milk were used up before the fast."
+    },
+    {
+      "id": "customs.t52",
+      "facts": [
+        "customs.eid-fitr"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Eid al-Fitr celebrates the first day of Ramadan.",
+        "Eid al-Fitr celebrates the end of Lent.",
+        "Eid al-Fitr celebrates the end of Ramadan.",
+        "Eid al-Fitr celebrates the founding of the Khalsa."
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "It comes after a month of fasting. The founding of the Khalsa is celebrated by Sikhs at Vaisakhi."
     }
   ]
 }

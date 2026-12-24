@@ -30,7 +30,7 @@ export function Clue({ fact }: { fact: Fact }) {
   const p = usePicture(fact);
   return <span class="thumb">{p ? <Img file={p.file} alt={p.alt} eager /> : <span class="described">{fact.image?.alt}</span>}</span>;
 }
-/** The picture itself. Tap to see it large. */
+/** The picture itself. Tap to see it large, with a line on what is in it. */
 export function BigPicture({ fact, eager }: { fact: Fact; eager?: boolean }) {
   const [open, setOpen] = useState(false), p = usePicture(fact);
   if (!p) return null;

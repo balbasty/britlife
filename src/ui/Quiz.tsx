@@ -29,7 +29,7 @@ export function Feedback({ q, chosen, fact, correct, again }: { q: Item['q']; ch
       {!correct && again && <p class="soft">This one will come back shortly so you can have another go.</p>}
       <div class="recap">
         <Thumb fact={fact} />
-        <div><h4>{fact.title}</h4>{fact.cue && <p class="tell">{fact.cue}</p>}<p><FactText fact={fact} pins={pins} /></p></div>
+        <div><h4>{fact.title}</h4><p><FactText fact={fact} pins={pins} /></p></div>
       </div>
       <Hook fact={fact} />
       {other && <MixedUp fact={fact} other={other} />}
@@ -69,7 +69,7 @@ export function Quiz({ title, items, source, confidence, exit, onDone }: { title
   };
   const advance = () => {
     const rest = queue.slice(1);
-    if (!correct) rest.splice(Math.min(3, rest.length), 0, makeItem(content, store.state, item.factId, q.id));
+    if (!correct) rest.splice(Math.min(3, rest.length), 0, makeItem(content, store.state, item.factId, q.id, Math.random, item.level));
     if (!rest.length) { nudge(); return onDone([...results.current].map(([factId, first]) => ({ factId, first }))); }
     setQueue(rest); setStep(n => n + 1); setChosen([]); setSure(null); setRevealed(false);
   };

@@ -4,6 +4,7 @@ import { MAX_FILE, StateError, changeSettings, combineWith, dayKey, erase, repla
 import { saveCopy } from '../lib/save';
 import { store, useStore } from '../lib/store';
 import { available, deleteCopy, forgetPerson, nudge, useSync } from '../lib/sync';
+import { built, useUpdates } from '../lib/update';
 import { OfflineSection } from './Offline';
 import { SyncSection } from './Sync';
 import { Legal } from '../ui/Account';
@@ -37,6 +38,7 @@ export function Settings() {
           </section>
           <InstallSection />
           <OfflineSection />
+          <VersionRow />
           <p><a href="#/how">How this works, and the research behind it</a></p>
           <Legal />
         </div>
@@ -44,6 +46,15 @@ export function Settings() {
       </div>
     </div>
   );
+}
+
+/** Updating is automatic. This is for anyone who would like to be sure. */
+function VersionRow() {
+  const u = useUpdates(), at = built(), { ready, check, asked, wanted } = u?.status ?? { ready: null, check: 'unknown', asked: false, wanted: false }, busy = check === 'checking' || check === 'loading';
+  const says = ready ? 'New version ready' : check === 'loading' ? 'Getting a new version…' : check === 'checking' && asked ? 'Checking…' : check === 'failed' && asked ? 'Could not check. Try again when you are online' : check === 'current' ? 'Up to date' : u ? '' : 'Reload the page to get the newest version';
+  return <section class="version"><h2>App version</h2><div class="setting"><span class="grow"><span>{at ? date(at) : 'In development'}</span><small role="status">{says}</small></span>
+    {u && (ready ? <button type="button" class="btn main" disabled={wanted} onClick={() => u.now()}>{wanted ? 'Updating…' : 'Update'}</button> : <button type="button" class="btn" disabled={busy && asked} onClick={() => void u.look(true)}>Check for updates</button>)}</div>
+    <p class="soft">Updates arrive by themselves. Your progress stays.</p></section>;
 }
 
 function Data({ s }: { s: State }) {

@@ -6,7 +6,7 @@ export interface Content {
   questions: Map<string, Question>;
   topicOf: Map<string, Topic>; // fact id -> topic
   factsOf: Map<string, Fact[]>; // topic id -> facts in lesson order
-  questionsOf: Map<string, Question[]>; // fact id -> questions
+  questionsOf: Map<string, Question[]>; // fact id -> questions for lessons, reviews and quizzes: none of those kept for practice tests
   chapters: ChapterId[];
 }
 
@@ -19,13 +19,14 @@ export const CHAPTERS: Record<ChapterId, { title: string; short: string }> = {
 };
 
 const words = (x: unknown): x is string => typeof x === 'string' && x.trim() !== '';
-/** Pictures, extra places and cues are optional extras: one that is not in order is dropped, never the fact. */
+/** Tips, pictures, extra places and cues are optional extras: one that is not in order is dropped, never the fact. */
 function tidy(f: Fact): Fact {
-  const { places, image, cue, ...rest } = f, out: Fact = rest;
+  const { places, image, cue, hook, ...rest } = f, out: Fact = rest;
   const good = Array.isArray(places) ? places.filter((p: NamedPlace) => words(p?.name) && Number.isFinite(p.lat) && Number.isFinite(p.lon)) : [];
   if (good.length > 1) { out.places = good; out.place ??= good[0]; }
   if (image && /^[\w-][\w.-]*\.svg$/.test(image.file) && words(image.alt) && words(image.look)) out.image = image;
   if (words(cue)) out.cue = cue;
+  if (words(hook)) out.hook = hook;
   return out;
 }
 
@@ -38,9 +39,9 @@ export function buildContent(files: unknown[]): Content {
   for (const file of good) {
     const own = new Map(file.facts.map(f => [f.id, tidy(f)]));
     for (const q of file.questions) {
-      if (!q.facts?.length || !q.facts.every(id => own.has(id)) || !q.options?.length || !q.answer?.length) continue;
+      if (!q.facts?.length || !q.facts.every(id => own.has(id)) || !q.options?.length || !q.answer?.length || !q.answer.every(i => i in q.options)) continue;
       c.questions.set(q.id, q);
-      for (const id of q.facts) c.questionsOf.set(id, [...(c.questionsOf.get(id) ?? []), q]);
+      if (!q.test) for (const id of q.facts) c.questionsOf.set(id, [...(c.questionsOf.get(id) ?? []), q]);
     }
     const usable = (id: string) => own.has(id) && c.questionsOf.has(id);
     const topic = { ...file.topic, lessons: file.topic.lessons.map(l => ({ ...l, facts: l.facts.filter(usable) })).filter(l => l.facts.length) };

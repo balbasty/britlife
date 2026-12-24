@@ -7,7 +7,10 @@ export interface FactState {
   lastQ?: string; // question most recently shown for it
 }
 export interface QuestionState { n: number; right: number; last: number }
-export interface MockItem { q: string; a: number[] }
+/** Answered first time on facts not met before. `levels` splits them into easy, medium and hard; answers from before version 3 are only in the totals. */
+export interface Fresh { n: number; right: number; levels?: { n: number; right: number }[] }
+/** `met` when the fact was being remembered here at the time. `order` is what was on screen: indexes into the question's options, which may hold more. Tests from before version 3 have none. */
+export interface MockItem { q: string; a: number[]; order?: number[]; met?: true }
 export interface Mock { id: string; at: number; secs: number; score: number; items: MockItem[] }
 export interface ActiveMockItem extends MockItem { order: number[]; flag: boolean }
 export interface ActiveMock { id: string; startedAt: number; deadline: number; cur: number; items: ActiveMockItem[] }
@@ -17,27 +20,27 @@ export interface Settings {
   theme: 'system' | 'light' | 'dark'; text: 'normal' | 'large' | 'larger'; motion: 'system' | 'reduced'; shuffle: boolean;
 }
 export interface State {
-  v: 2; createdAt: number; updatedAt: number; backupAt: number | null;
+  v: 3; createdAt: number; updatedAt: number; backupAt: number | null;
   resetAt: number; // when progress was last erased on purpose, 0 for never
   prefsAt: number; // when the study settings last changed
   facts: Record<string, FactState>;
   questions: Record<string, QuestionState>;
-  /** Answers given to facts the app had not taught or scheduled yet: an estimate of prior knowledge. */
-  fresh: { n: number; right: number };
+  /** Answers outside practice tests to facts the app had not taught or scheduled yet: what this person knew already. */
+  fresh: Fresh;
   days: Record<string, Day>;
   mocks: Mock[];
   active: ActiveMock | null;
   settings: Settings;
 }
 
-export const VERSION = 2;
+export const VERSION = 3;
 export const MAX_FILE = 4 * 1024 * 1024;
 const MAX_MOCKS = 200;
 const MARK_MAX = Date.UTC(2100, 0, 1);
 
 export const defaultSettings = (): Settings => ({ testDate: null, goal: 20, session: 10, theme: 'system', text: 'normal', motion: 'system', shuffle: true });
 export function newState(now = Date.now()): State {
-  return { v: 2, createdAt: now, updatedAt: now, backupAt: null, resetAt: 0, prefsAt: 0, facts: {}, questions: {}, fresh: { n: 0, right: 0 }, days: {}, mocks: [], active: null, settings: defaultSettings() };
+  return { v: 3, createdAt: now, updatedAt: now, backupAt: null, resetAt: 0, prefsAt: 0, facts: {}, questions: {}, fresh: { n: 0, right: 0 }, days: {}, mocks: [], active: null, settings: defaultSettings() };
 }
 
 export class StateError extends Error {}
@@ -61,10 +64,12 @@ function record<T>(x: unknown, path: string, key: RegExp, max: number, read: (v:
   if (entries.length > max) bad(path);
   return Object.fromEntries(entries.map(([k, v]) => [str(k, path, key), read(v, `${path}.${k.slice(0, 40)}`)]));
 }
+const MAX_OPTIONS = 8; // written for one question. At most four are on screen
 const answers = (x: unknown, p: string) => {
-  const a = arr(x, p, 4).map(i => int(i, p, 0, 3));
+  const a = arr(x, p, 4).map(i => int(i, p, 0, MAX_OPTIONS - 1));
   return new Set(a).size === a.length ? a : bad(p);
 };
+const order = (x: unknown, p: string) => { const o = answers(x, p); return o.length < 2 ? bad(p) : o; };
 const isDate = (s: string) => DAY.test(s) && !Number.isNaN(Date.parse(s));
 
 function readFact(x: unknown, p: string): FactState {
@@ -90,13 +95,19 @@ function readSettings(x: unknown): Settings {
     motion: oneOf(o.motion, 'settings.motion', ['system', 'reduced']), shuffle: o.shuffle as boolean,
   };
 }
+function readFresh(x: unknown): Fresh {
+  const pair = (y: unknown, p: string) => { const o = obj(y, p), n = int(o.n, `${p}.n`, 0, 1e7); return { n, right: int(o.right, `${p}.right`, 0, n) }; };
+  const all = pair(x, 'fresh'), split = (x as Obj).levels;
+  if (split === undefined) return all;
+  const levels = arr(split, 'fresh.levels', 3).map(y => pair(y, 'fresh.levels')), sum = (k: 'n' | 'right') => levels.reduce((t, l) => t + l[k], 0);
+  return levels.length === 3 && sum('right') <= all.right && sum('n') - sum('right') <= all.n - all.right ? { ...all, levels } : bad('fresh.levels');
+}
 function readActive(x: unknown): ActiveMock | null {
   if (x === null) return null;
   const o = obj(x, 'active');
   const items = arr(o.items, 'active.items', 24).map((it, i) => {
-    const p = `active.items.${i}`, v = obj(it, p), order = answers(v.order, p);
-    if (order.length < 2 || order.some(k => k >= order.length)) bad(p);
-    return { q: str(v.q, p, ID), a: answers(v.a, p), order, flag: v.flag === true };
+    const p = `active.items.${i}`, v = obj(it, p);
+    return { q: str(v.q, p, ID), a: answers(v.a, p), order: order(v.order, p), flag: v.flag === true };
   });
   if (!items.length) bad('active.items');
   const startedAt = time(o.startedAt, 'active.startedAt'), deadline = time(o.deadline, 'active.deadline');
@@ -108,6 +119,8 @@ function readActive(x: unknown): ActiveMock | null {
 const migrations: Record<number, (old: Obj) => Obj> = {
   // Settings chosen before changes were dated should still win over untouched defaults on another device.
   1: old => ({ ...old, v: 2, resetAt: 0, prefsAt: STUDY.some(k => (old.settings as Obj | undefined)?.[k] !== defaultSettings()[k]) ? 1 : 0 }),
+  // Nothing to change. The number went up because an older app would take answers beyond the fourth option for damage.
+  2: old => ({ ...old, v: 3 }),
 };
 
 /** Rebuilds a state from untrusted data, field by field. Throws StateError on anything out of place; unknown fields are dropped. */
@@ -116,15 +129,13 @@ export function parseState(input: unknown): State {
   if (typeof o.v !== 'number' || !Number.isInteger(o.v) || o.v < 1) bad('version');
   if ((o.v as number) > VERSION) throw new NewerVersionError('This was saved by a newer version of the app. Reload the page to update, then try again.');
   while ((o.v as number) < VERSION) o = (migrations[o.v as number] ?? (() => bad('version')))(o);
-  const fresh = obj(o.fresh, 'fresh');
-  const n = int(fresh.n, 'fresh.n', 0, 1e7);
   const mocks = arr(o.mocks, 'mocks', MAX_MOCKS).map((x, i): Mock => {
     const p = `mocks.${i}`, m = obj(x, p);
-    const items = arr(m.items, p, 24).map(it => { const v = obj(it, p); return { q: str(v.q, p, ID), a: answers(v.a, p) }; });
+    const items = arr(m.items, p, 24).map(it => { const v = obj(it, p); return { q: str(v.q, p, ID), a: answers(v.a, p), ...(v.order === undefined ? {} : { order: order(v.order, p) }), ...(v.met === true ? { met: true as const } : {}) }; });
     return { id: str(m.id, p, /^[a-z0-9-]{1,64}$/i), at: time(m.at, p), secs: num(m.secs, p, 0, 3 * 3600), score: int(m.score, p, 0, items.length), items };
   });
   return {
-    v: 2, createdAt: time(o.createdAt, 'createdAt'), updatedAt: time(o.updatedAt, 'updatedAt'),
+    v: 3, createdAt: time(o.createdAt, 'createdAt'), updatedAt: time(o.updatedAt, 'updatedAt'),
     backupAt: o.backupAt === null ? null : time(o.backupAt, 'backupAt'),
     resetAt: num(o.resetAt, 'resetAt', 0, MARK_MAX), prefsAt: num(o.prefsAt, 'prefsAt', 0, MARK_MAX),
     facts: record(o.facts, 'facts', ID, 5000, readFact),
@@ -132,7 +143,7 @@ export function parseState(input: unknown): State {
       const q = obj(v, p), total = int(q.n, p, 0, 1e6);
       return { n: total, right: int(q.right, p, 0, total), last: time(q.last, p) };
     }),
-    fresh: { n, right: int(fresh.right, 'fresh.right', 0, n) },
+    fresh: readFresh(o.fresh),
     days: record(o.days, 'days', DAY, 5000, (v, p) => {
       const d = obj(v, p), total = int(d.n, p, 0, 1e5);
       return { n: total, right: int(d.right, p, 0, total), learned: int(d.learned, p, 0, 1e5) };
@@ -190,7 +201,7 @@ export function mergeStates(mine: State, theirs: State): State {
     }),
     questions: join(mine.questions, theirs.questions, (a, b) => higher(a, b, q => [q.n, q.last, q.right])),
     days: join(mine.days, theirs.days, (a, b) => ({ n: Math.max(a.n, b.n), right: Math.max(a.right, b.right), learned: Math.max(a.learned, b.learned) })),
-    fresh: higher(mine.fresh, theirs.fresh, f => [f.n, f.right]),
+    fresh: higher(mine.fresh, theirs.fresh, f => [f.n, f.right, ...[0, 1, 2].flatMap(i => [f.levels?.[i]?.n ?? 0, f.levels?.[i]?.right ?? 0])]),
     mocks: joinMocks(mine.mocks, theirs.mocks),
   };
 }

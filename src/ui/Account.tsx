@@ -13,11 +13,11 @@ export const GoogleMark = () => (
 );
 export const Legal = () => <p class="legal"><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a></p>;
 
-/** One tap to sign in, or to sign in again. With a live sign-in it opens the account panel. */
+/** One tap to sign in, or to sign in again. The bare icon says what it is for first. With a live sign-in it opens the account panel. */
 export function AccountButton({ small, onOpen }: { small?: boolean; onOpen: () => void }) {
   const s = useSync();
   if (!available) return null;
-  if (!s.connected) return <button type="button" class={small ? 'iconbtn' : 'login'} aria-label="Sign in with Google" title={small ? 'Sign in with Google' : undefined} onClick={signIn}><GoogleMark />{!small && <span>Sign in with Google</span>}</button>;
+  if (!s.connected) return <button type="button" class={small ? 'iconbtn' : 'login'} aria-label="Sign in with Google" aria-haspopup={small ? 'dialog' : undefined} title={small ? 'Sign in with Google' : 'Only to sync your progress between devices'} onClick={small ? onOpen : signIn}><GoogleMark />{!small && <span>Sign in with Google<small>Only to sync your progress</small></span>}</button>;
   const live = s.signedIn || s.busy, name = s.account?.name ?? 'Google account', email = s.account && s.account.email !== name ? s.account.email : null;
   const state = s.busy ? 'Syncing…' : !live ? 'Sign in again' : s.ask || s.problem ? 'Needs a look' : null;
   const says = [name, email, state ?? 'Signed in'].filter(Boolean).join(', ');
@@ -31,7 +31,12 @@ export function AccountButton({ small, onOpen }: { small?: boolean; onOpen: () =
 
 export function AccountPanel({ onClose }: { onClose: () => void }) {
   const s = useSync(), stuck = !s.busy && !!(s.ask || s.problem);
-  if (!s.connected) return null;
+  if (!s.connected) return (
+    <Dialog title="Sync your progress" onClose={onClose}>
+      <p>Signing in is optional and does one thing: it keeps your progress the same on all your devices.</p>
+      <p class="btnrow stack-btns"><button type="button" class="btn main" onClick={signIn}><GoogleMark /> Sign in with Google</button><button type="button" class="btn" onClick={onClose}>Not now</button></p>
+    </Dialog>
+  );
   return (
     <Dialog title="Your account" onClose={onClose}>
       <div class="account-panel">

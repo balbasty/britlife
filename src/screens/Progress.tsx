@@ -16,7 +16,7 @@ export function Progress() {
       <section class="ready">
         <div><h2 class="small">Chance of passing if you sat it today</h2>
           <p class="big">{r.enough ? readinessLabel(r.pass) : 'Not enough data yet'}</p></div>
-        <div><p>{r.enough ? `An estimate, not a promise. It expects about ${Math.round(r.expected)} right out of ${r.total}, from how well each fact should be holding up in your memory and allowing for lucky guesses on the rest.` : 'This appears once you have sat a practice test, or met 40 facts and answered 60 questions. Until then any number would be a guess.'}</p>
+        <div><p>{r.enough ? `An estimate, not a promise. It expects about ${Math.round(r.expected)} right out of ${r.total}, from how you answer, how hard the questions were, and how well each fact should be holding up in your memory. Practice tests here are set a little harder than the real one, and this allows for that.` : 'This appears once you have sat a practice test, or met 40 facts and answered 60 questions. Until then any number would be a guess.'}</p>
           <p class="soft">You have met {Math.round(r.coverage * 100)}% of the facts and answered {plural(r.answered, 'question')}.</p></div>
       </section>
       <div class="split">

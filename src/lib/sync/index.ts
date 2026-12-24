@@ -49,6 +49,7 @@ function setConfig(c: Config | null) {
   try { if (c) localStorage.setItem(CONFIG_KEY, JSON.stringify(c)); else localStorage.removeItem(CONFIG_KEY); } catch { /* sync still works until the page closes */ }
   set({ connected: !!c, lastAt: c?.lastAt ?? null, locked: !!c?.locked });
 }
+export const syncStatus = () => status;
 export function useSync(): Status {
   const [, tick] = useState(status);
   useEffect(() => { const on = () => tick(status); on(); listeners.add(on); return () => { listeners.delete(on); }; }, []);

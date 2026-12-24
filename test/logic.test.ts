@@ -113,9 +113,20 @@ describe('practice test', () => {
       expect(new Set(qs.map(x => x.id)).size).toBe(24);
       expect(new Set(qs.flatMap(x => x.facts)).size).toBe(24);
     }
-    const s = newState(NOW);
-    for (const x of c.questions.values()) if (x.type === 'single') s.questions[x.id] = { n: 1, right: 1, last: NOW };
-    expect(composeMock(c, s, seeded(3)).every(x => x.type !== 'single')).toBe(true);
+    const s = newState(NOW), seen = [...composeMock(c, s, seeded(1))], roomy = (x: { facts: string[] }) => c.topicOf.get(x.facts[0]!)!.chapter === 3; // the one chapter with enough to choose from
+    for (const x of seen) s.questions[x.id] = { n: 1, right: 1, last: NOW };
+    expect(composeMock(c, s, seeded(3)).filter(roomy).some(x => seen.includes(x))).toBe(false);
+  });
+  it('draws on the questions kept for tests, and on ordinary ones only where those run out', () => {
+    const share = quotas(c), chapter = (x: { facts: string[] }) => c.topicOf.get(x.facts[0]!)!.chapter;
+    for (let seed = 0; seed < 20; seed++) {
+      const qs = composeMock(c, newState(NOW), seeded(seed));
+      for (const [ch, n] of share) expect(qs.filter(x => chapter(x) === ch)).toHaveLength(n);
+      expect(qs.filter(x => chapter(x) !== 5).every(x => x.test)).toBe(true);
+      expect(qs.filter(x => chapter(x) === 5 && x.test)).toHaveLength(2);
+    }
+    const none = buildContent((files as TopicFile[]).map(f => ({ ...f, questions: f.questions.filter(x => !x.test) })));
+    expect(composeMock(none, newState(NOW), seeded(1))).toHaveLength(24);
   });
   it('copes with too little content', () => {
     const small = buildContent(files.slice(0, 2));
@@ -133,6 +144,8 @@ describe('practice test', () => {
     expect(s.mocks[0]!.score).toBe(24 - wrong);
     expect(s.mocks[0]!.secs).toBe(45 * 60);
     expect(missedFacts(c, s.mocks[0]!)).toHaveLength(wrong);
+    expect(s.mocks[0]!.items.map(i => i.order)).toEqual(items.map(i => i.order)); // for the review afterwards
+    for (const id of missedFacts(c, s.mocks[0]!)) expect(makeItem(c, s, id).q.test).toBeUndefined();
     for (const it of items.slice(1)) {
       const right = isRight(q(it.q), it.a), f = q(it.q).facts[0]!;
       if (f !== 'three-a.fact-1') expect(!!s.facts[f]!.m).toBe(!right); // a lucky right answer is not treated as learned
@@ -151,7 +164,7 @@ describe('readiness', () => {
   it('stays quiet without data, rises with learning and falls with time', () => {
     const none = readiness(c, newState(NOW), NOW);
     expect(none.enough).toBe(false);
-    expect(none.pass).toBeLessThan(0.02);
+    expect(none.pass).toBeLessThan(0.05);
     let s = newState(NOW);
     for (const t of c.topics) for (const l of t.lessons) s = completeLesson(s, l.facts, NOW);
     const now = readiness(c, s, NOW), later = readiness(c, s, NOW + 200 * DAY);

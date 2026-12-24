@@ -101,7 +101,6 @@
       "id": "sport.olympics-host",
       "title": "Three London Olympics",
       "text": "The UK has hosted the Olympic Games three times: **1908, 1948 and 2012**.",
-      "hook": "Add 40 to 1908 and you get 1948. Add 64 and you reach 2012. London lit the flame each time.",
       "emoji": "🔥",
       "importance": 3,
       "year": 1908,
@@ -118,7 +117,6 @@
       "id": "sport.london-2012",
       "title": "London 2012",
       "text": "**Stratford, in east London**, was the main site of the **2012** Games. Britain came **third** in the medal table. London also hosted the **2012 Paralympics**.",
-      "hook": "Old industrial land in the east turned into a stadium. Third place, like a bronze medal for the whole country.",
       "emoji": "🏟️",
       "importance": 3,
       "year": 2012,
@@ -133,7 +131,6 @@
       "id": "sport.guttmann",
       "title": "Origin of the Paralympics",
       "text": "The Paralympics have their origins in the work of **Dr Sir Ludwig Guttmann**, a **German refugee**, at **Stoke Mandeville** hospital in Buckinghamshire. He encouraged patients with **spinal injuries** to exercise and play sport.",
-      "hook": "Picture a hospital lawn where patients in wheelchairs draw bows and shoot arrows: that lawn became a world stadium.",
       "emoji": "♿",
       "importance": 3,
       "year": 1948,
@@ -149,7 +146,6 @@
       "id": "sport.famous-exports",
       "title": "Sports born in Britain",
       "text": "**Cricket, football, lawn tennis, golf and rugby** all began in Britain.",
-      "hook": "Britain packed a trunk for the world: a bat, two balls, a racket and a club.",
       "emoji": "🎽",
       "importance": 2,
       "image": {"file":"sport.famous-exports.svg","alt":"An open sea trunk on a quay, its lid lined with the Union Flag. Out of it stick a cricket bat, a wooden tennis racket, a golf club, a football and a rugby ball. A steamship waits behind.","look":"Britain packed a trunk for the world: cricket, tennis, golf, football and rugby."}
@@ -157,8 +153,7 @@
     {
       "id": "sport.cricket",
       "title": "Cricket and fair play",
-      "text": "**Cricket** began in **England**. Some matches last up to **five days** and can still end in a **draw**. It is linked with fair play, as in the phrase “it's just not cricket”.",
-      "hook": "Five days of white clothes, tea breaks and rain, then a handshake with no winner.",
+      "text": "**Cricket** began in **England**. Some matches last up to **five days** and can still end in a **draw**. It is linked with fair play (“it's just not cricket”), and “**rain stopped play**” is now an everyday phrase too.",
       "emoji": "🏏",
       "importance": 2,
       "image": {"file":"sport.cricket.svg","alt":"Two cricketers in white shake hands in the middle of the pitch. Behind them the sky is cut into five upright strips: sun, sun, cloud, rain and sun. Five cups of tea stand along the front.","look":"Five strips and five teas for five days, then a friendly handshake and no winner: a draw, and fair play."}
@@ -167,7 +162,6 @@
       "id": "sport.ashes",
       "title": "The Ashes",
       "text": "**The Ashes** is the famous series of cricket **Test matches** between **England and Australia**.",
-      "hook": "A tiny urn of ashes, claimed by two teams on opposite sides of the planet.",
       "emoji": "🏺",
       "importance": 3,
       "image": {"file":"sport.ashes.svg","alt":"A picture that reads the same way up both ways, like a playing card. A small brown urn sits in the middle. In the blue upper half stands a batsman in a navy cap beside a rose; in the golden lower half, upside down, one in a baggy green cap beside a kangaroo.","look":"One tiny urn between two sides of the planet: England above, Australia down under."}
@@ -176,7 +170,6 @@
       "id": "sport.football",
       "title": "Football, the favourite",
       "text": "**Football** is the UK's most popular sport. Its first **professional clubs** date from the late 19th century. There are separate leagues and national teams for **England, Scotland, Wales and Northern Ireland**.",
-      "hook": "One ball, four shirts: white, navy, red, green.",
       "emoji": "⚽",
       "importance": 2,
       "year": 1880,
@@ -186,8 +179,7 @@
     {
       "id": "sport.premier-league",
       "title": "The Premier League",
-      "text": "People all over the world watch the **English Premier League**, and many of the best players on the planet play in it.",
-      "hook": "A pub in Lagos, a café in Bangkok, a flat in Leeds: all watching the same match.",
+      "text": "People all over the world watch the **English Premier League**, and many of the best players on the planet play in it. **UEFA** is football's European body.",
       "emoji": "🏆",
       "importance": 2,
       "image": {"file":"sport.premier-league.svg","alt":"Three rooms side by side: a warm bar with a palm tree outside, a café with paper lanterns, and a flat with rain on the window. In each one a screen shows the very same moment of the same match, a ball flying into the net, and people throw up their arms.","look":"A pub in Lagos, a café in Bangkok, a flat in Leeds: the same goal at the same second, all over the world."}
@@ -196,7 +188,6 @@
       "id": "sport.world-cup-1966",
       "title": "World Cup 1966",
       "text": "England's men won the football **World Cup** in **1966**, when it was hosted in England. **Bobby Moore** was the captain.",
-      "hook": "1966: Bobby Moore lifted on his team-mates' shoulders at Wembley, gold trophy in hand. Two sixes, one star on the shirt.",
       "emoji": "🥇",
       "importance": 3,
       "year": 1966,
@@ -214,7 +205,6 @@
       "id": "sport.rugby",
       "title": "Rugby: two kinds",
       "text": "**Rugby** began in England in the early **19th century**. There are two types, **union and league**, with different rules. The best-known league club competition is the **Super League**.",
-      "hook": "Two brothers with the same egg-shaped ball who cannot agree on the rules.",
       "emoji": "🏉",
       "importance": 2,
       "year": 1823,
@@ -230,7 +220,6 @@
       "id": "sport.six-nations",
       "title": "The Six Nations",
       "text": "The **Six Nations Championship** is a **rugby union** competition between **England, Ireland, Scotland, Wales, France and Italy**.",
-      "hook": "Four home teams, then cross the Channel for France and keep going to Italy.",
       "emoji": "6️⃣",
       "importance": 3,
       "place": {
@@ -282,7 +271,6 @@
       "id": "sport.horse-racing",
       "title": "Racing and royalty",
       "text": "Horse racing in Britain goes back to **Roman times** and has a long link with royalty. Members of the Royal Family go to **Royal Ascot**, a five-day meeting in **Berkshire**.",
-      "hook": "Top hats and huge hats, a royal carriage rolling past the grandstand.",
       "emoji": "🏇",
       "importance": 3,
       "place": {
@@ -328,7 +316,6 @@
       "id": "sport.newmarket",
       "title": "Horse racing museum",
       "text": "There is a **national horse racing museum** in **Newmarket, Suffolk**.",
-      "hook": "New market, old horses.",
       "emoji": "🐴",
       "importance": 1,
       "place": {
@@ -342,7 +329,7 @@
       "id": "sport.golf",
       "title": "Golf: a Scottish game",
       "text": "Modern golf has its roots in **Scotland in the 15th century**. The Scottish town of **St Andrews** is called the **home of golf**.",
-      "hook": "Sheep-cropped grass by a cold sea, a stick and a pebble. St Andrew is the saint of Scotland and St Andrews the home of its game.",
+      "hook": "St Andrew is the saint of Scotland, and St Andrews is the home of its game.",
       "emoji": "⛳",
       "importance": 3,
       "year": 1457,
@@ -358,7 +345,7 @@
       "id": "sport.open",
       "title": "The Open Championship",
       "text": "**The Open Championship** is the only golf “Major” played **outside the United States**. A **different course** hosts it each year.",
-      "hook": "Three majors stay in America. The fourth is Open to travel, moving along the British coast.",
+      "hook": "Open to travel: a different course every year.",
       "emoji": "🏌️",
       "importance": 2,
       "image": {"file":"sport.open.svg","alt":"A small vintage car tows a caravan along a British cliff-top road, but the caravan is a whole golf green with a hole and a yellow flag, and a silver jug on the front. Far across the sea three more golf flags stay put beside a green statue with a torch.","look":"Three majors stay in America. The fourth, the Open, travels round the coast to a different course each year."}
@@ -367,7 +354,6 @@
       "id": "sport.tennis-origin",
       "title": "The first tennis club",
       "text": "**England** gave the world modern tennis in the late 19th century. **Leamington Spa** had the first tennis club, set up in **1872**.",
-      "hook": "Spa visitors put down the water glass and picked up a racket.",
       "emoji": "🎾",
       "importance": 2,
       "year": 1872,
@@ -382,7 +368,6 @@
       "id": "sport.wimbledon",
       "title": "Wimbledon",
       "text": "The world's **oldest tennis tournament** is the **Wimbledon Championships**, which is also the one **Grand Slam** played on **grass**. The host is the All England Lawn Tennis and Croquet Club.",
-      "hook": "Green grass, white clothes, red strawberries.",
       "emoji": "🍓",
       "importance": 3,
       "year": 1877,
@@ -399,7 +384,6 @@
       "id": "sport.skiing",
       "title": "Skiing",
       "text": "There are **five ski centres in Scotland**. Europe's longest **dry ski slope** is near **Edinburgh**.",
-      "hook": "Skiing without snow: a long bristly brush rolled down a hill outside Edinburgh.",
       "emoji": "⛷️",
       "importance": 1,
       "place": {
@@ -413,7 +397,7 @@
       "id": "sport.chichester",
       "title": "Chichester sails alone",
       "text": "**Sir Francis Chichester** sailed **single-handed around the world** in **1966/67**.",
-      "hook": "Same year as the World Cup: one man alone at sea while England celebrated.",
+      "hook": "He set sail in 1966, the summer England won the World Cup.",
       "emoji": "⛵",
       "importance": 2,
       "year": 1966,
@@ -439,7 +423,6 @@
       "id": "sport.macarthur",
       "title": "Ellen MacArthur",
       "text": "**Dame Ellen MacArthur** is a yachtswoman. On a **single-handed** voyage begun in **2004**, she set the record as the **fastest person** to sail round the world.",
-      "hook": "Her surname has an Arthur in it: a queen of the waves in place of a king.",
       "emoji": "🌊",
       "importance": 2,
       "year": 2004,
@@ -468,7 +451,6 @@
       "id": "sport.boat-race",
       "title": "The Boat Race",
       "text": "Each year **Oxford and Cambridge** Universities race each other in **rowing boats on the River Thames**.",
-      "hook": "Dark blue against light blue, eight oars each, cheered from the bridges.",
       "emoji": "🚣",
       "importance": 2,
       "place": {
@@ -500,7 +482,6 @@
       "id": "sport.motor-racing",
       "title": "Motor racing",
       "text": "Motor racing in the UK started in **1902**. A **Formula 1 Grand Prix** is held in the UK every year. British Formula 1 champions include **Damon Hill, Lewis Hamilton and Jenson Button**.",
-      "hook": "A brand-new Edwardian age, a brand-new noise: goggles on, engines roaring.",
       "emoji": "🏎️",
       "importance": 2,
       "year": 1902,
@@ -517,7 +498,6 @@
       "id": "sport.stewart",
       "title": "Jackie Stewart",
       "text": "**Sir Jackie Stewart**, a Scottish racing driver, won the **Formula 1** world championship **three times**.",
-      "hook": "Tartan band round his helmet, three trophies on the shelf.",
       "emoji": "🏁",
       "importance": 2,
       "year": 1969,
@@ -530,7 +510,6 @@
       "id": "sport.hoy",
       "title": "Chris Hoy",
       "text": "**Sir Chris Hoy** is a **Scottish cyclist** who won **six gold** and one silver **Olympic** medals, and 11 world championship titles.",
-      "hook": "Ahoy! Six gold coins and a silver one in the pirate's chest, and he pedals away with it.",
       "emoji": "🚴",
       "importance": 2,
       "year": 2012,
@@ -543,7 +522,6 @@
       "id": "sport.wiggins",
       "title": "Bradley Wiggins",
       "text": "In **2012**, cyclist **Bradley Wiggins** gave Britain its **first Tour de France win**. He also won Olympic golds in 2004, 2008 and 2012.",
-      "hook": "Picture famous sideburns above a yellow jersey in Paris, the same summer as the London Olympics.",
       "emoji": "💛",
       "importance": 3,
       "year": 2012,
@@ -555,7 +533,6 @@
       "id": "sport.bannister",
       "title": "The four-minute mile",
       "text": "In **1954** **Sir Roger Bannister** ran a **mile in under four minutes**. Nobody had done it before.",
-      "hook": "A junior doctor on a windy Oxford track, the stopwatch stopping at 3:59.4.",
       "emoji": "⏱️",
       "importance": 3,
       "year": 1954,
@@ -572,7 +549,7 @@
       "id": "sport.redgrave",
       "title": "Steve Redgrave",
       "text": "**Sir Steve Redgrave** won **gold medals in rowing** at **five Olympic Games in a row**.",
-      "hook": "The five Olympic rings, one for each gold: 1984, 1988, 1992, 1996, 2000.",
+      "hook": "The five Olympic rings, one for each Games.",
       "emoji": "🚣‍♂️",
       "importance": 3,
       "year": 1984,
@@ -585,7 +562,6 @@
       "id": "sport.holmes",
       "title": "Kelly Holmes",
       "text": "**Dame Kelly Holmes** won **two running gold medals** at the **2004** Olympics, in the **800 m and 1500 m**.",
-      "hook": "Holmes the detective hunted down two golds in one week. Wide eyes as she crossed the line.",
       "emoji": "🥇",
       "importance": 3,
       "year": 2004,
@@ -597,7 +573,6 @@
       "id": "sport.farah",
       "title": "Mo Farah",
       "text": "**Sir Mo Farah**, a distance runner **born in Somalia**, won gold in the **5,000 m and 10,000 m** at the **2012** Olympics. He was the first Briton to win Olympic gold in the 10,000 m.",
-      "hook": "Hands on his head making an M, the Mobot, after two long races. 10,000 is double 5,000: two golds.",
       "emoji": "🏃",
       "importance": 3,
       "year": 2012,
@@ -610,7 +585,7 @@
       "id": "sport.ennis",
       "title": "Jessica Ennis",
       "text": "**Dame Jessica Ennis** won gold in the **heptathlon** at the **2012** Olympics. The event combines **seven** track and field contests.",
-      "hook": "Hept = seven, like seven beads on a string: run, jump, throw, and again.",
+      "hook": "Hept means seven: seven events.",
       "emoji": "🤸",
       "importance": 3,
       "year": 2012,
@@ -622,7 +597,6 @@
       "id": "sport.grey-thompson",
       "title": "Tanni Grey-Thompson",
       "text": "**Baroness Tanni Grey-Thompson**, a wheelchair athlete, won **16 Paralympic medals**, including **11 golds**, over five Games. She also won the **London Marathon six times**.",
-      "hook": "16 medals, 11 golden, and then a seat in the House of Lords as a Baroness.",
       "emoji": "🦽",
       "importance": 3,
       "year": 1988,
@@ -654,7 +628,6 @@
       "id": "sport.simmonds",
       "title": "Ellie Simmonds",
       "text": "**Ellie Simmonds** won Paralympic golds for **swimming** in **2008 and 2012**. She was Britain's **youngest** team member at the 2008 Games.",
-      "hook": "A 13-year-old in Beijing: the smallest on the team bus, and bringing home gold.",
       "emoji": "🏊",
       "importance": 2,
       "year": 2008,
@@ -680,7 +653,6 @@
       "id": "sport.torvill-dean",
       "title": "Torvill and Dean",
       "text": "**Jayne Torvill and Christopher Dean** won gold for **ice dancing** at the **1984** Olympics, and four world championships in a row.",
-      "hook": "Purple costumes swirling to Boléro on the ice, a row of perfect sixes.",
       "emoji": "⛸️",
       "importance": 3,
       "year": 1984,
@@ -692,7 +664,6 @@
       "id": "sport.murray",
       "title": "Andy Murray",
       "text": "**Sir Andy Murray**, a **Scottish** tennis player, won the **US Open** in **2012**. He was the first British man to win a **Grand Slam singles** title **since 1936**. He also won Olympic gold and silver that year.",
-      "hook": "Seventy-six years of waiting, from black-and-white newsreel to colour, ended by a Scot in New York.",
       "emoji": "🎾",
       "importance": 3,
       "year": 2012,
@@ -705,7 +676,6 @@
       "id": "sport.stadiums",
       "title": "Major stadiums",
       "text": "Two major sports venues are **Cardiff's** **Millennium Stadium** and London's **Wembley Stadium**.",
-      "hook": "Wembley has its white arch, and Cardiff has a roof that shuts out the Welsh rain.",
       "emoji": "🏟️",
       "importance": 2,
       "year": 1999,
@@ -737,7 +707,6 @@
       "id": "sport.year-2012",
       "title": "One golden year",
       "text": "**2012** joins several stories: the **London Olympics**, **Wiggins** in the Tour de France, **Murray** at the US Open, and golds for **Farah** and **Ennis**.",
-      "hook": "One photo album labelled 2012: yellow jersey, tennis racket, long-distance shoes and a seven-event heptathlon.",
       "emoji": "✨",
       "importance": 2,
       "year": 2012,
@@ -763,6 +732,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "In 1908, 1948 and 2012, all in London."
     },
     {
@@ -782,6 +752,7 @@
         0,
         2
       ],
+      "level": 2,
       "explain": "London hosted in 1908, 1948 and 2012. 1966 was the football World Cup in England, and the 1936 Games were in Berlin."
     },
     {
@@ -800,6 +771,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The main Olympic site was in Stratford, east London. Wembley and Greenwich only hosted some events."
     },
     {
@@ -812,12 +784,13 @@
       "options": [
         "First",
         "Second",
-        "Tenth",
+        "Fourth",
         "Third"
       ],
       "answer": [
         3
       ],
+      "level": 3,
       "explain": "Britain came third."
     },
     {
@@ -836,6 +809,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Guttmann treated spinal injuries at Stoke Mandeville. Bannister was also a doctor, but is known for the four-minute mile."
     },
     {
@@ -854,6 +828,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Stoke Mandeville, in Buckinghamshire, had a unit for spinal injuries."
     },
     {
@@ -872,6 +847,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "Rugby began in England. Basketball and volleyball were invented in the United States, and judo in Japan."
     },
     {
@@ -890,6 +866,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Test matches can last up to five days and may still end in a draw."
     },
     {
@@ -908,6 +885,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "It is the Test series between England and Australia."
     },
     {
@@ -926,6 +904,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "The Ashes is a series of cricket Test matches."
     },
     {
@@ -942,6 +921,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Each nation has its own football team and leagues."
     },
     {
@@ -960,6 +940,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The English Premier League is a football league."
     },
     {
@@ -978,6 +959,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "England won in 1966, at Wembley. England hosted the European Championship in 1996 but did not win it."
     },
     {
@@ -990,13 +972,14 @@
       "options": [
         "Bobby Moore",
         "Ian Botham",
-        "Jackie Stewart",
-        "Roger Bannister"
+        "Bobby Charlton",
+        "Geoff Hurst"
       ],
       "answer": [
         0
       ],
-      "explain": "Bobby Moore was the captain. Ian Botham was a cricket captain."
+      "level": 2,
+      "explain": "Bobby Moore was the captain. Charlton and Hurst were in the same team, and Botham was a cricketer."
     },
     {
       "id": "sport.q15",
@@ -1015,6 +998,7 @@
         1,
         3
       ],
+      "level": 1,
       "explain": "Rugby union and rugby league have different rules. Test is a kind of international match."
     },
     {
@@ -1033,6 +1017,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "It is a rugby union tournament. The best-known rugby league competition is the Super League."
     },
     {
@@ -1052,6 +1037,7 @@
         2,
         3
       ],
+      "level": 1,
       "explain": "The six are England, Ireland, Scotland, Wales, France and Italy."
     },
     {
@@ -1070,6 +1056,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Royal Ascot is a five-day race meeting in Berkshire. The famous sailing event is at Cowes."
     },
     {
@@ -1088,6 +1075,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Ascot is in Berkshire. Suffolk has the horse racing museum, at Newmarket."
     },
     {
@@ -1106,6 +1094,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "The Grand National is at Aintree. Ascot hosts Royal Ascot."
     },
     {
@@ -1118,12 +1107,13 @@
       "options": [
         "Royal Ascot",
         "The Scottish Grand National",
-        "The Boat Race",
-        "The London Marathon"
+        "The St Leger",
+        "The Epsom Derby"
       ],
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Ayr is in Scotland and hosts the Scottish Grand National."
     },
     {
@@ -1142,6 +1132,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "The museum is at Newmarket in Suffolk. Aintree and Ayr are racecourses."
     },
     {
@@ -1160,6 +1151,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "St Andrews, in Fife on Scotland's east coast, is called the home of golf."
     },
     {
@@ -1178,6 +1170,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Golf goes back to 15th-century Scotland."
     },
     {
@@ -1190,12 +1183,13 @@
       "options": [
         "It is played at St Andrews every year",
         "It is only open to British players",
-        "It is the oldest race in Scotland",
+        "It is played twice in every year",
         "It is the only Major held outside the USA"
       ],
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "The other three Majors are American. The Open moves to a different course each year, so it is not always at St Andrews."
     },
     {
@@ -1214,6 +1208,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "It was in Leamington Spa. Wimbledon is where the famous championships are played."
     },
     {
@@ -1232,6 +1227,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Wimbledon is the only Grand Slam event played on grass."
     },
     {
@@ -1248,6 +1244,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "It is the oldest, and the only Grand Slam event on grass."
     },
     {
@@ -1266,6 +1263,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "It is on the edge of Edinburgh. Scotland also has five ski centres with natural snow."
     },
     {
@@ -1284,6 +1282,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "He sailed single-handed around the world in 1966/67."
     },
     {
@@ -1302,6 +1301,7 @@
       "answer": [
         0
       ],
+      "level": 3,
       "explain": "Knox-Johnston did it non-stop. Chichester's earlier voyage included a stop, and MacArthur's was much later."
     },
     {
@@ -1320,6 +1320,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "She set a record for sailing solo around the world."
     },
     {
@@ -1338,6 +1339,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Cowes is on the Isle of Wight. Henley is known for rowing."
     },
     {
@@ -1351,11 +1353,12 @@
         "Golf",
         "Sailing",
         "Horse racing",
-        "Skiing"
+        "Rowing"
       ],
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Cowes hosts a famous sailing event."
     },
     {
@@ -1374,6 +1377,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "The race is on the Thames in London, even though Cambridge itself lies on the Cam."
     },
     {
@@ -1393,6 +1397,7 @@
         0,
         1
       ],
+      "level": 1,
       "explain": "Hill and Button won Formula 1 titles, as did Lewis Hamilton. Hoy is a cyclist and Moore was a footballer."
     },
     {
@@ -1411,6 +1416,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "He won the Formula 1 world championship three times."
     },
     {
@@ -1429,6 +1435,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Hoy is a Scottish cyclist. The great Olympic rower is Sir Steve Redgrave."
     },
     {
@@ -1447,6 +1454,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Wiggins won it in 2012. Chris Hoy is a cyclist too, but raced on the track."
     },
     {
@@ -1465,6 +1473,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Bradley Wiggins won in 2012, the year of the London Olympics."
     },
     {
@@ -1483,6 +1492,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "He ran the first sub-four-minute mile in 1954."
     },
     {
@@ -1501,6 +1511,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Roger Bannister did it in 1954."
     },
     {
@@ -1519,6 +1530,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Redgrave won gold at five consecutive Games. Hoy's golds were in cycling."
     },
     {
@@ -1537,6 +1549,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "He was a rower, champion at five Games in a row."
     },
     {
@@ -1555,6 +1568,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "She won the 800 m and the 1500 m. The heptathlon champion was Jessica Ennis, in 2012."
     },
     {
@@ -1573,6 +1587,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "It was Dame Kelly Holmes. Jessica Ennis competed in the heptathlon."
     },
     {
@@ -1592,6 +1607,7 @@
         1,
         2
       ],
+      "level": 2,
       "explain": "Farah is a long-distance runner. The 800 m and 1500 m double was Kelly Holmes in 2004."
     },
     {
@@ -1610,6 +1626,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Mo Farah was born in Somalia and became an Olympic champion for Britain."
     },
     {
@@ -1628,6 +1645,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "She won the heptathlon. A triathlon has only three parts: swimming, cycling and running."
     },
     {
@@ -1646,6 +1664,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Hept- means seven. Five events is a pentathlon and ten a decathlon."
     },
     {
@@ -1664,6 +1683,7 @@
       "answer": [
         2
       ],
+      "level": 3,
       "explain": "She won 16 medals in total. Eleven of them were gold, and six is her number of London Marathon wins."
     },
     {
@@ -1682,6 +1702,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Baroness Grey-Thompson was a wheelchair athlete. Ellie Simmonds was a Paralympic swimmer."
     },
     {
@@ -1694,12 +1715,13 @@
       "options": [
         "Swimming",
         "Wheelchair racing",
-        "Rowing",
-        "Archery"
+        "Wheelchair tennis",
+        "Wheelchair basketball"
       ],
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "He won six Paralympic golds in wheelchair races, and the London Marathon as well."
     },
     {
@@ -1718,6 +1740,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "She was a swimmer, and the youngest member of the British team in 2008."
     },
     {
@@ -1736,6 +1759,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "He captained the England cricket team. The famous football captain was Bobby Moore."
     },
     {
@@ -1754,6 +1778,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "They were ice dancers, and also won four world championships in a row."
     },
     {
@@ -1765,14 +1790,15 @@
       "stem": "Who won Olympic gold for ice dancing in 1984?",
       "options": [
         "Torvill and Dean",
-        "Gilbert and Sullivan",
-        "Morecambe and Wise",
-        "Hill and Hamilton"
+        "Redgrave and Pinsent",
+        "Curry and Cousins",
+        "Hoy and Kenny"
       ],
       "answer": [
         0
       ],
-      "explain": "Torvill and Dean danced on ice. Gilbert and Sullivan wrote comic operas, and Morecambe and Wise were comedians."
+      "level": 1,
+      "explain": "Torvill and Dean danced on ice. Redgrave and Pinsent were rowers, and Hoy and Kenny were cyclists."
     },
     {
       "id": "sport.q58",
@@ -1790,6 +1816,7 @@
       "answer": [
         3
       ],
+      "level": 3,
       "explain": "The 2012 title was the US Open. His first Wimbledon win came a year later, in 2013."
     },
     {
@@ -1800,14 +1827,15 @@
       "type": "single",
       "stem": "Who became, in 2012, the first British man since 1936 to win a Grand Slam singles title?",
       "options": [
-        "Bradley Wiggins",
+        "Tim Henman",
         "Andy Murray",
-        "Mo Farah",
-        "Damon Hill"
+        "Greg Rusedski",
+        "Jeremy Bates"
       ],
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Andy Murray did it in tennis, at the US Open."
     },
     {
@@ -1826,6 +1854,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It is in the Welsh capital. Today it is called the Principality Stadium."
     },
     {
@@ -1844,6 +1873,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Murray won the US Open and Wiggins the Tour de France in 2012. Bannister ran in 1954 and Moore captained England in 1966."
     },
     {
@@ -1861,6 +1891,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The Open is one of golf's Majors. The UK's most famous tennis tournament is Wimbledon."
     },
     {
@@ -1877,6 +1908,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Sir Ludwig Guttmann encouraged patients with spinal injuries to play sport at Stoke Mandeville hospital."
     },
     {
@@ -1893,6 +1925,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The six are England, Ireland, Scotland, Wales, France and Italy."
     },
     {
@@ -1910,6 +1943,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "MacArthur sailed solo around the world. Holmes was a runner."
     },
     {
@@ -1926,6 +1960,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "It is run at Aintree, near Liverpool."
     },
     {
@@ -1942,6 +1977,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The Scottish town of St Andrews is even called the home of golf."
     },
     {
@@ -1958,6 +1994,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The Ashes is a series of cricket Test matches between England and Australia."
     },
     {
@@ -1975,6 +2012,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "She was a wheelchair athlete. Ellie Simmonds was a swimmer."
     },
     {
@@ -1991,6 +2029,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "He was the first Briton to win it."
     },
     {
@@ -2013,6 +2052,7 @@
         0,
         3
       ],
+      "level": 1,
       "explain": "Redgrave was a rower and Dean an ice dancer."
     },
     {
@@ -2033,7 +2073,1465 @@
         0,
         2
       ],
+      "level": 2,
       "explain": "Stewart was a racing driver and Bannister a runner."
+    },
+    {
+      "id": "sport.q73",
+      "facts": [
+        "sport.cricket"
+      ],
+      "type": "single",
+      "stem": "Which everyday phrase comes from cricket?",
+      "options": [
+        "“Below the belt”",
+        "“Rain stopped play”",
+        "“Moving the goalposts”",
+        "“On the ropes”"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "explain": "Rain often interrupts cricket matches. “Moving the goalposts” comes from football, and the other two from boxing."
+    },
+    {
+      "id": "sport.q74",
+      "facts": [
+        "sport.premier-league"
+      ],
+      "type": "single",
+      "stem": "What is UEFA?",
+      "options": [
+        "A tennis tournament",
+        "A London football stadium",
+        "Football's European body",
+        "A cricket club for women"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "explain": "UEFA is the European body for football."
+    },
+    {
+      "id": "sport.t1",
+      "facts": [
+        "sport.olympics-host"
+      ],
+      "type": "single",
+      "stem": "London hosted the Olympic Games in 1908 and 2012. In which other year did it host them?",
+      "options": [
+        "1924",
+        "1936",
+        "1948",
+        "1956",
+        "1966",
+        "1972",
+        "1984"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "London has hosted the Games three times: in 1908, 1948 and 2012."
+    },
+    {
+      "id": "sport.t2",
+      "facts": [
+        "sport.olympics-host"
+      ],
+      "type": "single",
+      "stem": "In which UK city were the 1908, 1948 and 2012 Olympic Games held?",
+      "options": [
+        "London",
+        "Manchester",
+        "Birmingham",
+        "Glasgow",
+        "Edinburgh",
+        "Cardiff",
+        "Liverpool"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "All three Games were held in London."
+    },
+    {
+      "id": "sport.t3",
+      "facts": [
+        "sport.london-2012"
+      ],
+      "type": "tf",
+      "stem": "London hosted the Paralympic Games in 2012 as well as the Olympic Games.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The 2012 Paralympics were also held in London."
+    },
+    {
+      "id": "sport.t4",
+      "facts": [
+        "sport.london-2012"
+      ],
+      "type": "single",
+      "stem": "Which event had its main site in Stratford, in east London?",
+      "options": [
+        "The 1908 Olympic Games",
+        "The 1948 Olympic Games",
+        "The 1966 football World Cup",
+        "The 2012 Olympic Games",
+        "The Wimbledon Championships",
+        "The Open Championship"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Stratford was the main site for the 2012 Olympics. The other events were held elsewhere."
+    },
+    {
+      "id": "sport.t5",
+      "facts": [
+        "sport.guttmann"
+      ],
+      "type": "single",
+      "stem": "Dr Sir Ludwig Guttmann came to Britain as a refugee from which country?",
+      "options": [
+        "Poland",
+        "Germany",
+        "Hungary",
+        "Italy",
+        "Spain",
+        "Russia",
+        "France"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Guttmann was a German refugee whose work at Stoke Mandeville hospital led to the Paralympics."
+    },
+    {
+      "id": "sport.t6",
+      "facts": [
+        "sport.guttmann"
+      ],
+      "type": "single",
+      "stem": "Dr Sir Ludwig Guttmann encouraged patients to play sport at Stoke Mandeville hospital. What kind of injuries did they have?",
+      "options": [
+        "Eye injuries",
+        "Spinal injuries",
+        "Burns",
+        "Lung injuries",
+        "Hearing loss",
+        "Head injuries",
+        "Hand injuries"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "He treated patients with spinal injuries, and the Paralympics grew from his work."
+    },
+    {
+      "id": "sport.t7",
+      "facts": [
+        "sport.famous-exports"
+      ],
+      "type": "multi",
+      "stem": "Which TWO sports began in Britain?",
+      "options": [
+        "Lawn tennis",
+        "Judo",
+        "Cricket",
+        "Basketball",
+        "Volleyball",
+        "Karate",
+        "Sumo wrestling"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Lawn tennis, cricket, football, golf and rugby all began in Britain."
+    },
+    {
+      "id": "sport.t8",
+      "facts": [
+        "sport.cricket"
+      ],
+      "type": "single",
+      "stem": "If someone says that something is “just not cricket”, what do they mean?",
+      "options": [
+        "It is not safe",
+        "It is not easy",
+        "It is not cheap",
+        "It is not fair",
+        "It is not modern",
+        "It is not serious"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Cricket is linked with the idea of fair play."
+    },
+    {
+      "id": "sport.t9",
+      "facts": [
+        "sport.ashes"
+      ],
+      "type": "single",
+      "stem": "What are the cricket games between England and Australia in the Ashes called?",
+      "options": [
+        "Test matches",
+        "Cup ties",
+        "Friendlies",
+        "Grands Prix",
+        "Majors",
+        "Play-offs",
+        "Regattas"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Ashes is a series of Test matches."
+    },
+    {
+      "id": "sport.t10",
+      "facts": [
+        "sport.football"
+      ],
+      "type": "single",
+      "stem": "When were the first professional football clubs formed in the UK?",
+      "options": [
+        "In the early 18th century",
+        "In the late 18th century",
+        "In the late 19th century",
+        "In the 1920s",
+        "In the 1950s",
+        "In the 17th century"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Professional football clubs date from the late 19th century."
+    },
+    {
+      "id": "sport.t11",
+      "facts": [
+        "sport.premier-league"
+      ],
+      "type": "tf",
+      "stem": "The English Premier League is watched only by people in England.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It has an audience all over the world, and many of the world's best players take part."
+    },
+    {
+      "id": "sport.t12",
+      "facts": [
+        "sport.world-cup-1966"
+      ],
+      "type": "single",
+      "stem": "In which country was the football World Cup held when England's men won it?",
+      "options": [
+        "West Germany",
+        "Mexico",
+        "England",
+        "Brazil",
+        "Italy",
+        "Spain",
+        "France"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "England hosted the World Cup in 1966 and won it."
+    },
+    {
+      "id": "sport.t13",
+      "facts": [
+        "sport.world-cup-1966"
+      ],
+      "type": "single",
+      "stem": "Bobby Moore led which team to victory in 1966?",
+      "options": [
+        "The England football team",
+        "The England cricket team",
+        "The England rugby team",
+        "The Scotland football team",
+        "The British Olympic rowing team",
+        "The Wales rugby team"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "He captained England when they won the football World Cup."
+    },
+    {
+      "id": "sport.t14",
+      "facts": [
+        "sport.rugby"
+      ],
+      "type": "single",
+      "stem": "The Super League is the best-known club competition in which sport?",
+      "options": [
+        "Rugby union",
+        "Football",
+        "Cricket",
+        "Rugby league",
+        "Hockey",
+        "Golf",
+        "Tennis"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Rugby has two types, union and league, and the Super League belongs to rugby league."
+    },
+    {
+      "id": "sport.t15",
+      "facts": [
+        "sport.six-nations"
+      ],
+      "type": "multi",
+      "stem": "Which TWO countries play in the Six Nations with England, Scotland, Wales and France?",
+      "options": [
+        "Spain",
+        "Ireland",
+        "Germany",
+        "Italy",
+        "Portugal",
+        "Australia",
+        "New Zealand",
+        "South Africa"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The six teams are England, Ireland, Scotland, Wales, France and Italy."
+    },
+    {
+      "id": "sport.t16",
+      "facts": [
+        "sport.six-nations"
+      ],
+      "type": "tf",
+      "stem": "The Six Nations Championship is a rugby league competition.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "It is a rugby union competition."
+    },
+    {
+      "id": "sport.t17",
+      "facts": [
+        "sport.horse-racing"
+      ],
+      "type": "single",
+      "stem": "How far back does the history of horse racing in Britain go?",
+      "options": [
+        "To Viking times",
+        "To Roman times",
+        "To the reign of Henry VIII",
+        "To the reign of Queen Anne",
+        "To the Victorian age",
+        "To the First World War"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "There has been horse racing in Britain since Roman times."
+    },
+    {
+      "id": "sport.t18",
+      "facts": [
+        "sport.horse-racing"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Royal Ascot is a sailing event on the Isle of Wight.",
+        "Royal Ascot is a horse racing event that lasts five days.",
+        "Royal Ascot is a tennis tournament played on grass.",
+        "Royal Ascot is a rowing race held on the River Thames."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is held in Berkshire and attended by members of the Royal Family."
+    },
+    {
+      "id": "sport.t19",
+      "facts": [
+        "sport.grand-national"
+      ],
+      "type": "single",
+      "stem": "Near which city is Aintree, where the Grand National is held?",
+      "options": [
+        "Manchester",
+        "Liverpool",
+        "Leeds",
+        "Newcastle",
+        "Sheffield",
+        "Birmingham",
+        "Edinburgh"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Aintree racecourse is near Liverpool."
+    },
+    {
+      "id": "sport.t20",
+      "facts": [
+        "sport.grand-national"
+      ],
+      "type": "multi",
+      "stem": "Which TWO places host the Grand National or the Scottish Grand National?",
+      "options": [
+        "Ascot",
+        "Newmarket",
+        "Aintree",
+        "Ayr",
+        "Epsom",
+        "Cheltenham",
+        "Doncaster"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The Grand National is run at Aintree and the Scottish Grand National at Ayr."
+    },
+    {
+      "id": "sport.t21",
+      "facts": [
+        "sport.golf"
+      ],
+      "type": "single",
+      "stem": "To which century can the modern game of golf in Scotland be traced back?",
+      "options": [
+        "The 11th century",
+        "The 13th century",
+        "The 17th century",
+        "The 15th century",
+        "The 18th century",
+        "The 19th century"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Golf goes back to 15th-century Scotland."
+    },
+    {
+      "id": "sport.t22",
+      "facts": [
+        "sport.golf"
+      ],
+      "type": "tf",
+      "stem": "The town known as the home of golf is in England.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is St Andrews, which is in Scotland."
+    },
+    {
+      "id": "sport.t23",
+      "facts": [
+        "sport.open"
+      ],
+      "type": "tf",
+      "stem": "The Open Championship in golf is played on the same course every year.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "A different course hosts it each year."
+    },
+    {
+      "id": "sport.t24",
+      "facts": [
+        "sport.tennis-origin"
+      ],
+      "type": "single",
+      "stem": "What was founded in Leamington Spa in 1872?",
+      "options": [
+        "The first tennis club",
+        "The first golf club",
+        "The first football club",
+        "The first cricket club",
+        "The first rowing club",
+        "The first rugby club"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Modern tennis began in England in the late 19th century, and the first club was in Leamington Spa."
+    },
+    {
+      "id": "sport.t25",
+      "facts": [
+        "sport.wimbledon"
+      ],
+      "type": "single",
+      "stem": "Which Grand Slam tennis tournament is played on grass?",
+      "options": [
+        "The US Open",
+        "The French Open",
+        "Wimbledon",
+        "The Australian Open",
+        "The Open Championship"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Wimbledon is the only Grand Slam tournament played on grass."
+    },
+    {
+      "id": "sport.t26",
+      "facts": [
+        "sport.wimbledon"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Wimbledon is the oldest tennis tournament in the world.",
+        "Wimbledon is the newest of the Grand Slam tournaments.",
+        "Wimbledon is a tennis tournament played on clay courts.",
+        "Wimbledon is a tennis tournament held every four years."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Wimbledon Championships are the oldest, and are played on grass every year."
+    },
+    {
+      "id": "sport.t27",
+      "facts": [
+        "sport.chichester"
+      ],
+      "type": "single",
+      "stem": "When did Sir Francis Chichester sail single-handed around the world?",
+      "options": [
+        "1936/37",
+        "1948/49",
+        "1966/67",
+        "1957/58",
+        "1976/77",
+        "1984/85",
+        "2004/05"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "He made the voyage in 1966/67. Sir Robin Knox-Johnston sailed round without stopping two years later."
+    },
+    {
+      "id": "sport.t28",
+      "facts": [
+        "sport.knox-johnston"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Sir Robin Knox-Johnston sailed round the world without stopping.",
+        "Sir Robin Knox-Johnston won rowing golds at five Olympic Games.",
+        "Sir Robin Knox-Johnston won the motor racing world championship.",
+        "Sir Robin Knox-Johnston ran a mile in under four minutes."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "In 1969 he became the first person to sail solo round the world without stopping."
+    },
+    {
+      "id": "sport.t29",
+      "facts": [
+        "sport.macarthur"
+      ],
+      "type": "single",
+      "stem": "What record did Dame Ellen MacArthur set on a voyage that began in 2004?",
+      "options": [
+        "Fastest person to sail round the world alone",
+        "First woman to row across the Atlantic Ocean",
+        "First person to sail to the North Pole alone",
+        "Oldest person to swim the English Channel",
+        "Youngest person to sail across the Pacific Ocean",
+        "First person to sail round Africa without stopping"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "She is a yachtswoman who set the record for a single-handed voyage round the world."
+    },
+    {
+      "id": "sport.t30",
+      "facts": [
+        "sport.cowes"
+      ],
+      "type": "single",
+      "stem": "Cowes is the home of a famous sailing event. On which island is it?",
+      "options": [
+        "The Isle of Man",
+        "Anglesey",
+        "Skye",
+        "The Isle of Wight",
+        "Jersey",
+        "Guernsey",
+        "Orkney"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Cowes, on the Isle of Wight, hosts the most famous sailing event in the UK."
+    },
+    {
+      "id": "sport.t31",
+      "facts": [
+        "sport.cowes",
+        "sport.boat-race"
+      ],
+      "type": "tf",
+      "stem": "The yearly race between Oxford and Cambridge Universities takes place at Cowes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Boat Race is a rowing race on the River Thames. Cowes is known for sailing."
+    },
+    {
+      "id": "sport.t32",
+      "facts": [
+        "sport.boat-race"
+      ],
+      "type": "multi",
+      "stem": "Which TWO universities race each other in rowing boats on the River Thames every year?",
+      "options": [
+        "Oxford",
+        "Durham",
+        "Edinburgh",
+        "Cambridge",
+        "Bristol",
+        "St Andrews",
+        "Warwick",
+        "Exeter"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Boat Race is between Oxford and Cambridge."
+    },
+    {
+      "id": "sport.t33",
+      "facts": [
+        "sport.motor-racing"
+      ],
+      "type": "single",
+      "stem": "In which year did motor racing start in the UK?",
+      "options": [
+        "1872",
+        "1902",
+        "1888",
+        "1927",
+        "1936",
+        "1948",
+        "1954"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "It began in 1902. A Formula 1 Grand Prix is held in the UK every year."
+    },
+    {
+      "id": "sport.t34",
+      "facts": [
+        "sport.stewart"
+      ],
+      "type": "single",
+      "stem": "How many times did Sir Jackie Stewart win the Formula 1 world championship?",
+      "options": [
+        "Once",
+        "Three times",
+        "Twice",
+        "Four times",
+        "Five times",
+        "Six times",
+        "Seven times"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "The Scottish driver was world champion three times."
+    },
+    {
+      "id": "sport.t35",
+      "facts": [
+        "sport.hoy"
+      ],
+      "type": "single",
+      "stem": "How many Olympic gold medals did the cyclist Sir Chris Hoy win?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Six",
+        "Eight",
+        "Nine",
+        "Eleven"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "He won six gold medals and one silver."
+    },
+    {
+      "id": "sport.t36",
+      "facts": [
+        "sport.wiggins"
+      ],
+      "type": "single",
+      "stem": "What was Bradley Wiggins the first British person to win?",
+      "options": [
+        "The Tour de France",
+        "The London Marathon",
+        "The Grand National",
+        "The Open Championship",
+        "The US Open",
+        "The Formula 1 world championship"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "He won it in 2012."
+    },
+    {
+      "id": "sport.t37",
+      "facts": [
+        "sport.wiggins"
+      ],
+      "type": "tf",
+      "stem": "Bradley Wiggins won Olympic gold medals as well as the Tour de France.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "He won Olympic golds in 2004, 2008 and 2012."
+    },
+    {
+      "id": "sport.t38",
+      "facts": [
+        "sport.bannister"
+      ],
+      "type": "single",
+      "stem": "Who was the first person to run a mile in under four minutes?",
+      "options": [
+        "Sebastian Coe",
+        "Steve Ovett",
+        "Roger Bannister",
+        "Harold Abrahams",
+        "Eric Liddell",
+        "Mo Farah",
+        "Linford Christie"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Bannister did it in 1954."
+    },
+    {
+      "id": "sport.t39",
+      "facts": [
+        "sport.redgrave"
+      ],
+      "type": "single",
+      "stem": "At how many Olympic Games in a row did the rower Sir Steve Redgrave win a gold medal?",
+      "options": [
+        "Two",
+        "Three",
+        "Five",
+        "Four",
+        "Six",
+        "Seven"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "He won gold at five consecutive Games."
+    },
+    {
+      "id": "sport.t40",
+      "facts": [
+        "sport.holmes"
+      ],
+      "type": "single",
+      "stem": "At which Olympic Games did Dame Kelly Holmes win two gold medals?",
+      "options": [
+        "2004",
+        "1984",
+        "1992",
+        "1996",
+        "2008",
+        "2012",
+        "2016"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "She won the 800 m and 1500 m in 2004."
+    },
+    {
+      "id": "sport.t41",
+      "facts": [
+        "sport.holmes"
+      ],
+      "type": "multi",
+      "stem": "In which TWO events did Dame Kelly Holmes win Olympic gold in 2004?",
+      "options": [
+        "100 metres",
+        "800 metres",
+        "1,500 metres",
+        "400 metres",
+        "5,000 metres",
+        "10,000 metres",
+        "The marathon"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "She won the 800 m and the 1500 m. Mo Farah's events in 2012 were the 5,000 m and 10,000 m."
+    },
+    {
+      "id": "sport.t42",
+      "facts": [
+        "sport.farah"
+      ],
+      "type": "single",
+      "stem": "Which athlete was the first Briton to win Olympic gold in the 10,000 metres?",
+      "options": [
+        "Roger Bannister",
+        "Sebastian Coe",
+        "Kelly Holmes",
+        "Mo Farah",
+        "Paula Radcliffe",
+        "Brendan Foster",
+        "David Weir"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Farah won the 10,000 m and the 5,000 m at the 2012 Olympics."
+    },
+    {
+      "id": "sport.t43",
+      "facts": [
+        "sport.ennis"
+      ],
+      "type": "single",
+      "stem": "Which British athlete won the Olympic heptathlon in 2012?",
+      "options": [
+        "Kelly Holmes",
+        "Jessica Ennis",
+        "Denise Lewis",
+        "Mary Peters",
+        "Paula Radcliffe",
+        "Sally Gunnell",
+        "Tanni Grey-Thompson"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Ennis won gold in this contest of seven track and field events."
+    },
+    {
+      "id": "sport.t44",
+      "facts": [
+        "sport.grey-thompson"
+      ],
+      "type": "single",
+      "stem": "Baroness Tanni Grey-Thompson won 16 Paralympic medals. How many of them were gold?",
+      "options": [
+        "3",
+        "11",
+        "5",
+        "7",
+        "9",
+        "13",
+        "15"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "She won 11 golds over five Paralympic Games."
+    },
+    {
+      "id": "sport.t45",
+      "facts": [
+        "sport.grey-thompson"
+      ],
+      "type": "single",
+      "stem": "Which event did Baroness Tanni Grey-Thompson win six times?",
+      "options": [
+        "The Tour de France",
+        "The Boat Race",
+        "The Grand National",
+        "The London Marathon",
+        "The US Open",
+        "The Olympic 10,000 metres"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "She was a wheelchair athlete who won the London Marathon six times."
+    },
+    {
+      "id": "sport.t46",
+      "facts": [
+        "sport.weir"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "David Weir won gold medals as a swimmer.",
+        "David Weir won gold medals as a wheelchair athlete.",
+        "David Weir won gold medals as a rower.",
+        "David Weir won gold medals as a cyclist."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "He won six gold medals over two Paralympic Games."
+    },
+    {
+      "id": "sport.t47",
+      "facts": [
+        "sport.simmonds"
+      ],
+      "type": "single",
+      "stem": "Who was the youngest member of the British team at the 2008 Paralympic Games?",
+      "options": [
+        "Ellie Simmonds",
+        "Tanni Grey-Thompson",
+        "David Weir",
+        "Sarah Storey",
+        "Lee Pearson",
+        "Danny Crates"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Simmonds won gold medals for swimming in 2008 and 2012."
+    },
+    {
+      "id": "sport.t48",
+      "facts": [
+        "sport.botham"
+      ],
+      "type": "single",
+      "stem": "Which England captain held English Test cricket records for both batting and bowling?",
+      "options": [
+        "Geoffrey Boycott",
+        "David Gower",
+        "Ian Botham",
+        "Len Hutton",
+        "Michael Atherton",
+        "Colin Cowdrey"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Botham captained the England cricket team and held many records with bat and ball."
+    },
+    {
+      "id": "sport.t49",
+      "facts": [
+        "sport.torvill-dean"
+      ],
+      "type": "single",
+      "stem": "How many world championships in a row did Jayne Torvill and Christopher Dean win?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five",
+        "Six",
+        "Seven",
+        "Eight"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "They won four in a row, as well as Olympic gold in 1984."
+    },
+    {
+      "id": "sport.t50",
+      "facts": [
+        "sport.torvill-dean"
+      ],
+      "type": "tf",
+      "stem": "Jayne Torvill and Christopher Dean won Olympic gold for ice dancing in 1984.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "They also won four world championships in a row."
+    },
+    {
+      "id": "sport.t51",
+      "facts": [
+        "sport.murray"
+      ],
+      "type": "multi",
+      "stem": "Which TWO did Andy Murray win in 2012?",
+      "options": [
+        "The US Open",
+        "An Olympic gold medal",
+        "Wimbledon",
+        "The French Open",
+        "The Australian Open",
+        "The Davis Cup",
+        "The Open Championship"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "His Olympic gold and his US Open title both came in 2012. His first Wimbledon title was in 2013."
+    },
+    {
+      "id": "sport.t52",
+      "facts": [
+        "sport.murray"
+      ],
+      "type": "tf",
+      "stem": "Before Andy Murray in 2012, no British man had won a Grand Slam singles title since 1936.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Murray ended the long wait by winning the US Open."
+    },
+    {
+      "id": "sport.t53",
+      "facts": [
+        "sport.stadiums"
+      ],
+      "type": "single",
+      "stem": "In which city is Wembley Stadium?",
+      "options": [
+        "London",
+        "Manchester",
+        "Birmingham",
+        "Cardiff",
+        "Liverpool",
+        "Glasgow",
+        "Leeds"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Wembley is in London. The Millennium Stadium is in Cardiff."
+    },
+    {
+      "id": "sport.t54",
+      "facts": [
+        "sport.year-2012",
+        "sport.farah",
+        "sport.ennis"
+      ],
+      "type": "multi",
+      "stem": "Which TWO athletes won gold medals for Britain at the 2012 Olympics?",
+      "options": [
+        "Mo Farah",
+        "Kelly Holmes",
+        "Jessica Ennis",
+        "Roger Bannister",
+        "Steve Redgrave",
+        "Jayne Torvill",
+        "Christopher Dean"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Farah won the 5,000 m and 10,000 m, and Ennis the heptathlon."
+    },
+    {
+      "id": "sport.t55",
+      "facts": [
+        "sport.cricket"
+      ],
+      "type": "single",
+      "stem": "The phrase “rain stopped play” is now used in everyday speech. Which sport does it come from?",
+      "options": [
+        "Cricket",
+        "Football",
+        "Rugby",
+        "Rowing",
+        "Horse racing",
+        "Swimming",
+        "Boxing"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is a cricket phrase: play stops when it rains."
+    },
+    {
+      "id": "sport.t56",
+      "facts": [
+        "sport.premier-league"
+      ],
+      "type": "single",
+      "stem": "Which organisation is the European body for football?",
+      "options": [
+        "NATO",
+        "The Council of Europe",
+        "BAFTA",
+        "UEFA",
+        "The Jockey Club",
+        "The All England Club",
+        "The Commonwealth"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "UEFA is football's European body."
+    },
+    {
+      "id": "sport.t57",
+      "facts": [
+        "sport.football"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Golf is the most popular sport in the UK.",
+        "Football is the most popular sport in the UK.",
+        "Rowing is the most popular sport in the UK.",
+        "Horse racing is the most popular sport in the UK."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Football is the UK's most popular sport."
+    },
+    {
+      "id": "sport.t58",
+      "facts": [
+        "sport.hoy",
+        "sport.wiggins"
+      ],
+      "type": "multi",
+      "stem": "Which TWO people are known for cycling?",
+      "options": [
+        "Chris Hoy",
+        "Steve Redgrave",
+        "Bradley Wiggins",
+        "Roger Bannister",
+        "Kelly Holmes",
+        "Bobby Moore",
+        "Ellie Simmonds"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Hoy won six Olympic golds in cycling, and Wiggins won the Tour de France in 2012."
+    },
+    {
+      "id": "sport.t59",
+      "facts": [
+        "sport.newmarket"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The national horse racing museum is in Newmarket.",
+        "The national horse racing museum is in Cardiff.",
+        "The national horse racing museum is in Belfast.",
+        "The national horse racing museum is in Wimbledon."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Newmarket is in Suffolk. Wimbledon is known for tennis."
+    },
+    {
+      "id": "sport.t60",
+      "facts": [
+        "sport.world-cup-1966"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Scotland's men have won the football World Cup.",
+        "Wales's men have won the football World Cup.",
+        "England's men have won the football World Cup.",
+        "Northern Ireland's men have won the football World Cup."
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "England's men won it in 1966. No other UK team has won the men's World Cup."
+    },
+    {
+      "id": "sport.t61",
+      "facts": [
+        "sport.skiing"
+      ],
+      "type": "tf",
+      "stem": "It is possible to ski at ski centres in Scotland.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "There are five ski centres in Scotland."
+    },
+    {
+      "id": "sport.t62",
+      "facts": [
+        "sport.olympics-host"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these Olympic Games were held in the UK?",
+      "options": [
+        "1936",
+        "1966",
+        "1948",
+        "1984",
+        "2012",
+        "2000",
+        "2004"
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The UK has hosted the Games in 1908, 1948 and 2012."
+    },
+    {
+      "id": "sport.t63",
+      "facts": [
+        "sport.simmonds"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Ellie Simmonds won Paralympic gold medals for swimming.",
+        "Ellie Simmonds won Paralympic gold medals for cycling.",
+        "Ellie Simmonds won Paralympic gold medals for rowing.",
+        "Ellie Simmonds won Paralympic gold medals for sailing."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "She won golds for swimming in 2008 and 2012."
+    },
+    {
+      "id": "sport.t64",
+      "facts": [
+        "sport.stadiums"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these are major sports venues in the UK?",
+      "options": [
+        "Wembley Stadium",
+        "The Millennium Stadium",
+        "Tate Modern",
+        "The Cenotaph",
+        "Westminster Abbey",
+        "The Eden Project",
+        "Dumfries House"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Wembley Stadium is in London and the Millennium Stadium is in Cardiff."
+    },
+    {
+      "id": "sport.t65",
+      "facts": [
+        "sport.botham"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Ian Botham captained the England football team.",
+        "Ian Botham captained the England cricket team.",
+        "Ian Botham captained the England rugby team.",
+        "Ian Botham captained the British rowing team."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Botham held many English Test cricket records for batting and bowling."
     }
   ]
 }

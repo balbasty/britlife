@@ -148,7 +148,6 @@
       "id": "arts.proms",
       "title": "The Proms",
       "text": "Every **summer** the **BBC** runs the **Proms**, **eight weeks** of orchestral concerts. It has done so since **1927**. The **Royal Albert Hall** in London is one of the venues, and the Last Night is shown on television.",
-      "hook": "Prom is short for promenade: people stand and stroll in front of the orchestra. Last Night: flags waving, everyone singing.",
       "emoji": "🎺",
       "importance": 3,
       "year": 1927,
@@ -165,7 +164,6 @@
       "id": "arts.purcell",
       "title": "Henry Purcell",
       "text": "**Henry Purcell** (1659–95) was organist at **Westminster Abbey**. He wrote church music and operas, and developed a British style **distinct from the rest of Europe**.",
-      "hook": "Purcell's pipes: the organ of Westminster Abbey filling the stone roof.",
       "emoji": "🎼",
       "importance": 2,
       "year": 1659,
@@ -183,7 +181,7 @@
       "id": "arts.handel",
       "title": "George Frideric Handel",
       "text": "**Handel** (1685–1759) was **German** by birth but took **British citizenship in 1727**. George I got his **Water Music**, George II got **Music for the Royal Fireworks**, and his **Messiah** is often sung at **Easter**.",
-      "hook": "A German composer for German-born kings: George I floats on Water, George II explodes in Fireworks. 1 for water, 2 for fire.",
+      "hook": "1 for water, 2 for fire: George I floats on the Water Music, George II gets the Fireworks.",
       "emoji": "👑",
       "importance": 3,
       "year": 1685,
@@ -209,7 +207,6 @@
       "id": "arts.elgar",
       "title": "Sir Edward Elgar",
       "text": "**Sir Edward Elgar** (1857–1934) came from near **Worcester**. The **Last Night of the Proms** usually features his **Land of Hope and Glory**, the first of his **Pomp and Circumstance Marches**.",
-      "hook": "Marching feet, a big moustache and a thousand flags swaying: ElGar, Glory.",
       "emoji": "🎖️",
       "importance": 3,
       "year": 1857,
@@ -227,7 +224,6 @@
       "id": "arts.vaughan-williams",
       "title": "Ralph Vaughan Williams",
       "text": "Traditional English **folk music** strongly influenced **Ralph Vaughan Williams** (1872–1958), a composer of orchestral and choral works.",
-      "hook": "He wrote down old songs from country singers and carried them into the concert hall like wild flowers in a hat.",
       "emoji": "🐦",
       "importance": 2,
       "year": 1872,
@@ -240,7 +236,6 @@
       "id": "arts.walton",
       "title": "Sir William Walton",
       "text": "**Sir William Walton** (1902–83) wrote film scores, opera and marches for the **coronations** of George VI and Elizabeth II. His best-known works include **Façade** and **Belshazzar's Feast**.",
-      "hook": "A king's feast (Belshazzar) for the man who wrote music for crowning kings and queens.",
       "emoji": "🎬",
       "importance": 2,
       "year": 1902,
@@ -253,7 +248,7 @@
       "id": "arts.britten",
       "title": "Benjamin Britten",
       "text": "**Peter Grimes** and **Billy Budd** are **operas** by **Benjamin Britten** (1913–76), and opera is what he is best known for. **A Young Person's Guide to the Orchestra** is another of his works. He founded the **Aldeburgh** festival in Suffolk.",
-      "hook": "Peter the fisherman, Billy the sailor, a festival by the sea: Britten smells of salt water.",
+      "hook": "Peter Grimes the fisherman, Billy Budd the sailor, a festival by the sea: Britten smells of salt water.",
       "emoji": "⚓",
       "importance": 3,
       "year": 1913,
@@ -271,7 +266,6 @@
       "id": "arts.pop-1960s",
       "title": "British pop since the 1960s",
       "text": "British pop music took the world by storm in the **1960s** with **The Beatles** and **The Rolling Stones**. **Punk** followed in the late 1970s, then boy and girl bands in the 1990s.",
-      "hook": "Play three posters on a bedroom wall: mop-top hair, a safety pin, matching outfits.",
       "emoji": "🎸",
       "importance": 3,
       "year": 1960,
@@ -282,7 +276,6 @@
       "id": "arts.music-festivals",
       "title": "Music festivals and venues",
       "text": "**Glastonbury**, **Creamfields** and the **Isle of Wight Festival** are summer music festivals. Big indoor venues include **The O2** in Greenwich, London, and the arena site in **Glasgow**.",
-      "hook": "Muddy boots and a tent at Glastonbury; dry feet under the white dome of The O2.",
       "emoji": "⛺",
       "importance": 2,
       "place": {
@@ -347,7 +340,6 @@
       "id": "arts.music-awards",
       "title": "Mercury Prize and Brit Awards",
       "text": "Each year the **Mercury Music Prize** picks the **best album** made in the UK and Ireland. The **Brit Awards**, also yearly, have categories such as best British group and solo artist.",
-      "hook": "Mercury is one planet, one winner: a single album. The Brits hand out a whole shelf of statuettes.",
       "emoji": "🏆",
       "importance": 2,
       "image": {"file":"arts.music-awards.svg","alt":"On a glowing stage one single planet, wearing a small winged helmet and circled by a black vinyl record like a ring, stands on a tall gold plinth. To the right is a shelf crowded with eight small golden statuettes holding shields.","look":"Mercury is one planet: one best album wins. The Brits hand out a whole shelf of statuettes."}
@@ -356,7 +348,6 @@
       "id": "arts.mousetrap",
       "title": "The Mousetrap",
       "text": "**The Mousetrap** opened in London's West End in **1952** and holds the record for the longest first run of any show. It is a murder mystery by **Agatha Christie**.",
-      "hook": "The trap snapped shut in 1952, the year Elizabeth II became Queen, and has not let go since.",
       "emoji": "🪤",
       "importance": 3,
       "year": 1952,
@@ -372,7 +363,6 @@
       "id": "arts.west-end",
       "title": "Theatreland",
       "text": "London's **West End**, also called **Theatreland**, is known for its many theatres.",
-      "hook": "Glowing signs shoulder to shoulder around Shaftesbury Avenue.",
       "emoji": "🎟️",
       "importance": 2,
       "place": {
@@ -386,7 +376,6 @@
       "id": "arts.gilbert-sullivan",
       "title": "Gilbert and Sullivan",
       "text": "**Gilbert and Sullivan** were a 19th-century **comic opera** team. **The Mikado**, **HMS Pinafore** and **The Pirates of Penzance** are all theirs.",
-      "hook": "A silly navy ship chased by silly pirates on the way to Japan.",
       "emoji": "🏴‍☠️",
       "importance": 3,
       "year": 1871,
@@ -413,7 +402,6 @@
       "id": "arts.pantomime",
       "title": "Pantomime",
       "text": "**Pantomimes** are light-hearted plays based on **fairy stories**, put on at **Christmas**. The **Dame** is a woman played by a **man**, and two actors may play a pantomime horse or cow.",
-      "hook": "Oh no it isn't! Oh yes it is! A man in a huge frock, and a horse with four human feet.",
       "emoji": "🐴",
       "importance": 3,
       "image": {"file":"arts.pantomime.svg","alt":"On a snowy Christmas stage stands a pantomime Dame: a man with a stubbly chin and moustache in an enormous pink frilly dress, a towering orange wig and huge spotted bow. Beside her a spotted pantomime horse grins; its four legs are baggy trousers ending in human shoes.","look":"Oh yes it is! A man in a huge frock, and a horse with two people's feet: panto at Christmas."}
@@ -422,7 +410,6 @@
       "id": "arts.fringe",
       "title": "Edinburgh Festival Fringe",
       "text": "The **Edinburgh Festival** takes place every **summer**. Its biggest part is the **Edinburgh Festival Fringe**, a showcase of mainly **theatre and comedy**, often **experimental**.",
-      "hook": "A fringe hangs off the edge: hundreds of odd little shows hanging off the main festival.",
       "emoji": "🎪",
       "importance": 3,
       "place": {
@@ -438,7 +425,6 @@
       "id": "arts.olivier-awards",
       "title": "Laurence Olivier Awards",
       "text": "The **Laurence Olivier Awards** are yearly prizes for **theatre** in London. They are named after a British actor best known for his roles in **Shakespeare** plays.",
-      "hook": "Olivier as Hamlet, staring at a trophy in place of the skull.",
       "emoji": "🎭",
       "importance": 2,
       "image": {"file":"arts.olivier-awards.svg","alt":"On a castle wall under a huge full moon a fair-haired prince in black velvet and a white collar holds out his hand and stares at it, but instead of a skull a shining gold theatre trophy stands there. The skull lies forgotten on the ground.","look":"Hamlet stares at a trophy instead of the skull: Olivier, the great Shakespeare actor, gave his name to the theatre prize."}
@@ -447,7 +433,6 @@
       "id": "arts.art-foreign",
       "title": "After the Reformation",
       "text": "In the Middle Ages most art was **religious**; much was destroyed at the Reformation. Later, painters from abroad such as **Holbein** and **Van Dyck** painted **portraits** of the powerful.",
-      "hook": "Church walls are whitewashed, so painters turn from saints to kings. Holbein, from Germany, gives us that wide Henry VIII.",
       "emoji": "🖼️",
       "importance": 2,
       "year": 1530,
@@ -461,7 +446,7 @@
       "id": "arts.gainsborough",
       "title": "Thomas Gainsborough",
       "text": "**Thomas Gainsborough** (1727–88) painted **portraits**, often of people in **country or garden** scenery.",
-      "hook": "A couple under an oak with their whole farm behind them. Gains-borough: rich people showing off their gains.",
+      "hook": "Gains-borough: rich people showing off their gains, with their own land behind them.",
       "emoji": "🌳",
       "importance": 3,
       "year": 1727,
@@ -479,7 +464,6 @@
       "id": "arts.allan",
       "title": "David Allan",
       "text": "**David Allan** (1744–96) was a **Scottish** painter, best known for portraits. One of his most famous works is **The Origin of Painting**.",
-      "hook": "The first painting ever, in the old legend, traces a shadow on a wall: Allan painted that story.",
       "emoji": "🏴",
       "importance": 1,
       "year": 1744,
@@ -492,7 +476,7 @@
       "id": "arts.turner",
       "title": "J. M. W. Turner",
       "text": "**Joseph Turner** (1775–1851) painted **landscapes** in a style that was modern for its time. He was influential, and is seen as the artist who **raised the status of landscape painting**.",
-      "hook": "A storm at sea dissolving into yellow light. He Turned landscape into great art.",
+      "hook": "Turner turned landscape into great art.",
       "emoji": "🌅",
       "importance": 3,
       "year": 1775,
@@ -510,7 +494,7 @@
       "id": "arts.constable",
       "title": "John Constable",
       "text": "**John Constable** (1776–1837) was a landscape painter best known for scenes of **Dedham Vale**, on the **Suffolk–Essex border**.",
-      "hook": "A constable on his quiet country beat: a hay cart in a river, clouds, Dedham Vale. Born one year after Turner.",
+      "hook": "A constable on his quiet country beat: Dedham Vale.",
       "emoji": "🌾",
       "importance": 3,
       "year": 1776,
@@ -528,7 +512,6 @@
       "id": "arts.pre-raphaelites",
       "title": "The Pre-Raphaelites",
       "text": "In the second half of the **19th century** the **Pre-Raphaelites**, including **Holman Hunt, Rossetti and Millais**, painted detailed **religious or literary** scenes in **bright colours**.",
-      "hook": "Ophelia floating in the water among flowers, every petal sharp and bright: that is by Millais.",
       "emoji": "🌹",
       "importance": 2,
       "year": 1848,
@@ -541,7 +524,6 @@
       "id": "arts.lavery",
       "title": "Sir John Lavery",
       "text": "**Sir John Lavery** (1856–1941) was a successful portrait painter from **Northern Ireland**. His work included painting the **Royal Family**.",
-      "hook": "Belfast boy to Buckingham Palace, brush in hand.",
       "emoji": "🎨",
       "importance": 1,
       "year": 1856,
@@ -559,7 +541,6 @@
       "id": "arts.moore",
       "title": "Henry Moore",
       "text": "**Henry Moore** (1898–1986) was an English **sculptor**, best known for his large **bronze abstract** works.",
-      "hook": "A giant bronze body lying on the grass with holes you could climb through. Moore bronze, please!",
       "emoji": "🗿",
       "importance": 3,
       "year": 1898,
@@ -577,7 +558,6 @@
       "id": "arts.petts",
       "title": "John Petts",
       "text": "Engravings and **stained glass** made the name of the **Welsh** artist **John Petts** (1914–91).",
-      "hook": "Coloured light through a chapel window in Wales.",
       "emoji": "🪟",
       "importance": 1,
       "year": 1914,
@@ -605,7 +585,6 @@
       "id": "arts.galleries",
       "title": "Famous galleries",
       "text": "London has three major galleries: **Tate Modern**, **Tate Britain** and the **National Gallery**. Edinburgh has the **National Gallery of Scotland**, and Wales has the **National Museum in Cardiff**.",
-      "hook": "Two Tates on the Thames: Britain in an old temple, Modern in an old power station.",
       "emoji": "🏛️",
       "importance": 2,
       "place": {
@@ -652,7 +631,6 @@
       "id": "arts.turner-prize",
       "title": "The Turner Prize",
       "text": "The **Turner Prize**, set up in **1984**, celebrates **contemporary art**. Four works are chosen for show each year. Past winners include **Damien Hirst** and **Richard Wright**.",
-      "hook": "Old Turner's name on very new art: Hirst's shark in a tank would have puzzled him.",
       "emoji": "🖌️",
       "importance": 3,
       "year": 1984,
@@ -662,7 +640,6 @@
       "id": "arts.medieval-buildings",
       "title": "Norman and medieval stone",
       "text": "The Tower of London's **White Tower** is a castle keep built by the **Normans**. Great medieval cathedrals include **Durham, Lincoln, Canterbury and Salisbury**.",
-      "hook": "Normans built thick and square, to frighten. Cathedral builders went up and up, to amaze.",
       "emoji": "🏰",
       "importance": 2,
       "year": 1078,
@@ -711,7 +688,6 @@
       "id": "arts.inigo-jones",
       "title": "Inigo Jones",
       "text": "**Inigo Jones** was a **17th-century** architect who took ideas from **classical** buildings. In Whitehall he designed the **Banqueting House**; at Greenwich, the **Queen's House**.",
-      "hook": "Indigo ink on his plans: columns copied from Italy, set down beside the Thames.",
       "emoji": "📐",
       "importance": 2,
       "year": 1616,
@@ -744,7 +720,6 @@
       "id": "arts.wren",
       "title": "Sir Christopher Wren",
       "text": "**Sir Christopher Wren** designed the new **St Paul's Cathedral** in London, in an ornate style, later in the 17th century.",
-      "hook": "A wren is a tiny bird: picture it nesting on top of a gigantic dome, built after the Great Fire.",
       "emoji": "⛪",
       "importance": 3,
       "year": 1675,
@@ -762,7 +737,7 @@
       "id": "arts.adam",
       "title": "Robert Adam",
       "text": "**Robert Adam** was a **Scottish** architect of the **18th century**. He designed interiors as well as exteriors, for example at **Dumfries House** in Scotland. His influence can be seen in cities such as **Bath**, with its **Royal Crescent**.",
-      "note": "The handbook links Adam's influence to Bath. The Royal Crescent itself was designed by John Wood the Younger.", "hook": "Adam, first man to dress a house from doorknob to ceiling.",
+      "note": "The handbook links Adam's influence to Bath. The Royal Crescent itself was designed by John Wood the Younger.",
       "emoji": "🏠",
       "importance": 2,
       "year": 1754,
@@ -794,7 +769,6 @@
       "id": "arts.gothic-revival",
       "title": "Gothic Revival",
       "text": "**19th-century** architects revived the **Gothic** look of the Middle Ages. Examples are the **Houses of Parliament**, **St Pancras Station** and the town halls of **Manchester and Sheffield**.",
-      "hook": "Victorians dressed a railway station like a cathedral: pointed arches, with trains.",
       "emoji": "🗼",
       "importance": 2,
       "year": 1840,
@@ -837,7 +811,6 @@
       "id": "arts.lutyens",
       "title": "Sir Edwin Lutyens",
       "text": "**Sir Edwin Lutyens** designed **New Delhi** as the seat of government in India, and many **war memorials**, including the **Cenotaph** in Whitehall.",
-      "hook": "One architect, two extremes: a whole city for the living, one plain stone for the dead.",
       "emoji": "🇮🇳",
       "importance": 3,
       "year": 1920,
@@ -868,7 +841,6 @@
       "id": "arts.modern-architects",
       "title": "Foster, Rogers and Hadid",
       "text": "**Dame Zaha Hadid**, **Sir Norman Foster** and **Lord (Richard) Rogers** are modern British architects with buildings around the world.",
-      "hook": "Foster's glass Gherkin, Rogers's pipes on the outside, Hadid's flowing curves.",
       "emoji": "🏙️",
       "importance": 2,
       "year": 1986,
@@ -882,7 +854,6 @@
       "id": "arts.capability-brown",
       "title": "Capability Brown",
       "text": "**Lancelot “Capability” Brown** was an **18th-century landscape architect** who made country house grounds look natural, with grass, trees and lakes. He told clients their land had **capabilities**.",
-      "hook": "He sizes up a field: “This has capabilities!” and orders a lake.",
       "emoji": "🌲",
       "importance": 3,
       "year": 1716,
@@ -895,7 +866,6 @@
       "id": "arts.jekyll",
       "title": "Gertrude Jekyll",
       "text": "**Gertrude Jekyll** often worked with the architect **Edwin Lutyens**, designing **colourful gardens** around the houses he designed.",
-      "hook": "He draws the house, she paints around it with flowers. The nicer Jekyll: no Mr Hyde.",
       "emoji": "🌸",
       "importance": 2,
       "year": 1843,
@@ -906,7 +876,6 @@
       "id": "arts.chelsea",
       "title": "Chelsea Flower Show",
       "text": "The **Chelsea Flower Show** is held every year and shows garden design from Britain and around the world.",
-      "hook": "Chelsea pensioners in scarlet coats among the roses.",
       "emoji": "💐",
       "importance": 2,
       "place": {
@@ -934,7 +903,6 @@
       "id": "arts.fashion",
       "title": "Fashion designers",
       "text": "Leading British fashion designers include **Mary Quant**, **Alexander McQueen** and **Vivienne Westwood**.",
-      "hook": "Quant cut hemlines short, Westwood dressed the punks, McQueen turned the catwalk into theatre.",
       "emoji": "👗",
       "importance": 2,
       "year": 1965,
@@ -945,7 +913,6 @@
       "id": "arts.austen",
       "title": "Jane Austen",
       "text": "**Jane Austen** (1775–1817) wrote **Pride and Prejudice** and **Sense and Sensibility**, novels about **marriage and family**.",
-      "hook": "A ballroom, a proud man, a sharp-tongued young woman. Her titles come in pairs, like couples.",
       "emoji": "💃",
       "importance": 3,
       "year": 1775,
@@ -963,7 +930,6 @@
       "id": "arts.dickens",
       "title": "Charles Dickens",
       "text": "**Charles Dickens** (1812–70) wrote **Oliver Twist** and **Great Expectations**. His characters entered everyday language: a mean person is a **Scrooge**, and a hopeful one is like **Mr Micawber**.",
-      "hook": "A thin boy holds up an empty bowl: please sir, may I have some more?",
       "emoji": "🎩",
       "importance": 3,
       "year": 1812,
@@ -976,7 +942,6 @@
       "id": "arts.stevenson",
       "title": "Robert Louis Stevenson",
       "text": "**Dr Jekyll and Mr Hyde**, **Treasure Island** and **Kidnapped** are all by **Robert Louis Stevenson** (1850–94).",
-      "hook": "A Scot with a treasure map: X marks the spot, a boy is kidnapped, a doctor drinks a potion.",
       "emoji": "🗺️",
       "importance": 3,
       "year": 1850,
@@ -1030,7 +995,6 @@
       "id": "arts.waugh",
       "title": "Evelyn Waugh",
       "text": "**Brideshead Revisited** is perhaps the best-known book by **Evelyn Waugh** (1903–66). His **satirical** novels include **Scoop** and **Decline and Fall**.",
-      "hook": "Evelyn is a man here. A reporter runs after a Scoop, down the drive of a great house, Brideshead.",
       "emoji": "📰",
       "importance": 2,
       "year": 1903,
@@ -1043,7 +1007,7 @@
       "id": "arts.greene",
       "title": "Graham Greene",
       "text": "**Religious beliefs** often influenced the novels of **Graham Greene** (1904–91). They include **Brighton Rock**, **Our Man in Havana**, **The Honorary Consul** and **The Heart of the Matter**.",
-      "hook": "A stick of Brighton rock, green all the way through, in the pocket of a spy in Havana.",
+      "hook": "A stick of Brighton rock, green all the way through.",
       "emoji": "🕵️",
       "importance": 2,
       "year": 1904,
@@ -1061,7 +1025,6 @@
       "id": "arts.amis",
       "title": "Sir Kingsley Amis",
       "text": "**Sir Kingsley Amis** (1922–95) was a novelist and poet who wrote more than 20 novels. The best known is **Lucky Jim**.",
-      "hook": "A clumsy young lecturer named Jim, always about to lose his job, and somehow lucky.",
       "emoji": "🎓",
       "importance": 1,
       "year": 1922,
@@ -1074,7 +1037,6 @@
       "id": "arts.rowling",
       "title": "J. K. Rowling",
       "text": "**J. K. Rowling** (born 1965) wrote the **Harry Potter** children's books, a huge international success. She now also writes for adults.",
-      "hook": "A lightning scar and a train from King's Cross.",
       "emoji": "⚡",
       "importance": 3,
       "year": 1997,
@@ -1091,7 +1053,6 @@
       "id": "arts.tolkien",
       "title": "The best-loved novel",
       "text": "In **2003**, **The Lord of the Rings** by **J. R. R. Tolkien** was voted the country's **best-loved novel**.",
-      "hook": "One ring to rule them all, one book to top the poll.",
       "emoji": "💍",
       "importance": 3,
       "year": 2003,
@@ -1116,7 +1077,6 @@
       "id": "arts.booker",
       "title": "The Booker Prize",
       "text": "Since **1968** the yearly **Booker Prize for Fiction** has gone to the best **fiction novel** whose author is from **Ireland, Zimbabwe or the Commonwealth**. **Hilary Mantel, Julian Barnes and Ian McEwan** have all won it.",
-      "hook": "A booker of a book: one novel, one winner, one dinner, every year.",
       "emoji": "📚",
       "importance": 3,
       "year": 1968,
@@ -1127,7 +1087,6 @@
       "id": "arts.poets-corner",
       "title": "Poets' Corner",
       "text": "Some poets are buried or remembered in **Poets' Corner** in **Westminster Abbey**.",
-      "hook": "A quiet corner of stone names, with Chaucer as the host and the other poets gathered round him.",
       "emoji": "🪦",
       "importance": 2,
       "place": {
@@ -1143,7 +1102,6 @@
       "id": "arts.early-poetry",
       "title": "Beowulf to Chaucer",
       "text": "The oldest poetry includes the **Anglo-Saxon** poem **Beowulf**, about a hero's battles against **monsters**. From the Middle Ages come **Chaucer's Canterbury Tales** and **Sir Gawain and the Green Knight**.",
-      "hook": "First a monster in the dark hall, then pilgrims telling jokes on the road to Canterbury.",
       "emoji": "🐉",
       "importance": 2,
       "year": 1000,
@@ -1162,7 +1120,6 @@
       "id": "arts.milton",
       "title": "Milton and Paradise Lost",
       "text": "**John Milton** (1608–74) wrote **Paradise Lost**, a long poem inspired by his **religious** views.",
-      "hook": "Adam, Eve, an apple and a snake, told by a poet who had gone blind.",
       "emoji": "🍎",
       "importance": 2,
       "year": 1667,
@@ -1174,7 +1131,6 @@
       "id": "arts.wordsworth",
       "title": "William Wordsworth",
       "text": "**William Wordsworth** (1770–1850) was a poet inspired by **nature**. His best-known poem is often called **The Daffodils**.",
-      "hook": "I wandered lonely as a cloud, then saw ten thousand yellow flowers dancing by a lake.",
       "emoji": "🌼",
       "importance": 3,
       "year": 1770,
@@ -1192,7 +1148,6 @@
       "id": "arts.blake-byron",
       "title": "Blake, Byron, Browning",
       "text": "**William Blake** wrote **The Tyger**, **Lord Byron** wrote **She Walks in Beauty**, and **Robert Browning** wrote **Home Thoughts from Abroad**.",
-      "hook": "Tyger tyger, burning bright; a Beauty for Byron; Browning is abroad and missing an English April.",
       "emoji": "🐯",
       "importance": 2,
       "year": 1794,
@@ -1205,7 +1160,7 @@
       "id": "arts.scott",
       "title": "Sir Walter Scott",
       "text": "**Scotland** inspired the poems of **Sir Walter Scott**, especially the old songs and tales of the **borders** with England. He also wrote **novels**, many set in Scotland.",
-      "hook": "Scott the Scot: his giant stone rocket of a monument towers over Edinburgh's main street.",
+      "hook": "Scott the Scot.",
       "emoji": "🏴",
       "importance": 2,
       "year": 1771,
@@ -1223,7 +1178,6 @@
       "id": "arts.war-poets",
       "title": "Owen and Sassoon",
       "text": "**Wilfred Owen** and **Siegfried Sassoon** wrote about their experiences in the **First World War**. Owen wrote **Anthem for Doomed Youth**.",
-      "hook": "A notebook, muddy, in a trench. Owen was killed one week before the guns stopped.",
       "emoji": "🪖",
       "importance": 3,
       "year": 1914,
@@ -1236,7 +1190,6 @@
       "id": "arts.later-poets",
       "title": "More poets to recognise",
       "text": "Famous 19th-century poets include **Keats, Shelley, Tennyson** and **Elizabeth Barrett Browning**. From the 20th century, remember **Ted Hughes, Sir John Betjeman, John Masefield** and **Sir Walter de la Mare**.",
-      "hook": "Two poets in one marriage: Elizabeth Barrett Browning and Robert Browning.",
       "emoji": "✒️",
       "importance": 1,
       "year": 1819,
@@ -1264,6 +1217,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "The Proms are eight weeks of orchestral music. Welsh poetry is celebrated at the Eisteddfod."
     },
     {
@@ -1275,13 +1229,14 @@
       "stem": "Which organisation has run the Proms since 1927?",
       "options": [
         "The BBC",
-        "The National Trust",
-        "The Royal Family",
-        "The Arts Theatre"
+        "The Arts Council",
+        "The British Council",
+        "The National Trust"
       ],
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The BBC organises the Proms and broadcasts the Last Night."
     },
     {
@@ -1300,6 +1255,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Purcell lived from 1659 to 1695. The other three composed in the 19th and 20th centuries."
     },
     {
@@ -1318,6 +1274,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Both are by Handel, who was born in Germany and became a British citizen."
     },
     {
@@ -1330,12 +1287,13 @@
       "options": [
         "Charles II",
         "George I",
-        "James II",
-        "Henry VIII"
+        "William III",
+        "George III"
       ],
       "answer": [
         1
       ],
+      "level": 3,
       "explain": "It was for George I. The Music for the Royal Fireworks was for his son, George II."
     },
     {
@@ -1354,6 +1312,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "The Planets is Holst's best-known work."
     },
     {
@@ -1372,6 +1331,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "The tune comes from Jupiter, part of The Planets. The other works are by Handel, Walton and Britten."
     },
     {
@@ -1390,6 +1350,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "It is Elgar's Pomp and Circumstance March No 1."
     },
     {
@@ -1408,6 +1369,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "It is a tradition of the Last Night of the Proms."
     },
     {
@@ -1426,6 +1388,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Vaughan Williams drew on English folk songs in his orchestral and choral music."
     },
     {
@@ -1444,6 +1407,7 @@
       "answer": [
         2
       ],
+      "level": 3,
       "explain": "Walton wrote both. Elgar's famous marches are Pomp and Circumstance, and he died before both coronations."
     },
     {
@@ -1462,6 +1426,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Britten wrote both. Sullivan is known for comic operas with W. S. Gilbert."
     },
     {
@@ -1481,6 +1446,7 @@
         0,
         2
       ],
+      "level": 2,
       "explain": "The Planets is by Holst and the Water Music is by Handel."
     },
     {
@@ -1500,6 +1466,7 @@
         1,
         3
       ],
+      "level": 1,
       "explain": "The Sex Pistols were a punk band of the 1970s, and the Spice Girls a girl group of the 1990s."
     },
     {
@@ -1518,6 +1485,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Punk arrived in the late 1970s, after the 1960s of the Beatles and before the boy and girl bands of the 1990s."
     },
     {
@@ -1529,13 +1497,14 @@
       "stem": "What kind of event is Glastonbury?",
       "options": [
         "A summer music festival",
-        "A horse race",
-        "A book prize",
+        "A horse racing meeting",
+        "A book festival",
         "A flower show"
       ],
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Glastonbury is one of the UK's big summer music festivals."
     },
     {
@@ -1554,6 +1523,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "It is a Welsh cultural festival, with performances mainly in Welsh."
     },
     {
@@ -1572,6 +1542,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It celebrates music, dance, art and poetry, largely in Welsh."
     },
     {
@@ -1590,6 +1561,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "It is an album prize. The Brit Awards cover several categories, such as best group."
     },
     {
@@ -1608,6 +1580,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "The Mousetrap holds the record. The Mikado is a 19th-century comic opera, and Cats and Evita are later musicals."
     },
     {
@@ -1626,6 +1599,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "It is a murder mystery by Agatha Christie. Conan Doyle wrote the Sherlock Holmes stories."
     },
     {
@@ -1639,11 +1613,12 @@
         "Sports stadiums",
         "Botanical gardens",
         "Theatres",
-        "Shipyards"
+        "Street markets"
       ],
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "It is known as Theatreland."
     },
     {
@@ -1662,6 +1637,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Gilbert wrote the words and Sullivan the music. Lloyd Webber and Rice wrote 20th-century musicals."
     },
     {
@@ -1681,6 +1657,7 @@
         2,
         3
       ],
+      "level": 2,
       "explain": "Peter Grimes is an opera by Britten and The Mousetrap is a play by Agatha Christie."
     },
     {
@@ -1699,6 +1676,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Lloyd Webber wrote the music. Tim Rice wrote words for Evita and Jesus Christ Superstar, not for these two."
     },
     {
@@ -1717,6 +1695,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Pantomimes are a Christmas tradition, enjoyed by families."
     },
     {
@@ -1735,6 +1714,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The Dame is one of the traditional comic characters."
     },
     {
@@ -1753,6 +1733,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "The Fringe is the biggest of the festivals held in Edinburgh each summer."
     },
     {
@@ -1764,13 +1745,14 @@
       "stem": "Which of these is mostly shown at the Edinburgh Festival Fringe?",
       "options": [
         "Theatre and comedy",
-        "Sailing and rowing",
-        "Gardens and flowers",
+        "Folk music and dancing",
+        "Painting and sculpture",
         "Films and film awards"
       ],
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The Fringe is known for theatre and comedy, much of it experimental."
     },
     {
@@ -1789,6 +1771,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "They are theatre awards. The Brit Awards are for pop music, and the Booker Prize for literature."
     },
     {
@@ -1805,6 +1788,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Church wall paintings and illustrated religious books were common, but many were lost after the Reformation."
     },
     {
@@ -1823,6 +1807,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "He painted people in country or garden settings. Bronze figures are by the sculptor Henry Moore."
     },
     {
@@ -1841,6 +1826,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Gainsborough worked in the 18th century. The other three were painting in the 20th."
     },
     {
@@ -1859,6 +1845,7 @@
       "answer": [
         3
       ],
+      "level": 3,
       "explain": "David Allan was Scottish. Petts was a Welsh artist, and Constable and Hunt were English."
     },
     {
@@ -1877,6 +1864,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Turner raised the status of landscape painting."
     },
     {
@@ -1893,6 +1881,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Turner painted landscapes in a modern style, and the Turner Prize is named after him."
     },
     {
@@ -1911,6 +1900,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Dedham Vale, on the Suffolk–Essex border, is Constable's subject. Turner was also a landscape painter, which is the trap."
     },
     {
@@ -1929,6 +1919,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Dedham Vale is in the east of England."
     },
     {
@@ -1939,7 +1930,7 @@
       "type": "single",
       "stem": "What were the Pre-Raphaelites?",
       "options": [
-        "A group of 1960s pop musicians",
+        "A group of 18th-century composers",
         "A group of 19th-century painters",
         "A school of medieval poets",
         "A family of architects"
@@ -1947,6 +1938,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "They painted detailed, brightly coloured pictures on religious or literary themes."
     },
     {
@@ -1958,13 +1950,14 @@
       "stem": "Which painter from Northern Ireland painted members of the Royal Family?",
       "options": [
         "Henry Moore",
-        "David Allan",
+        "Sir Edwin Landseer",
         "Sir John Lavery",
         "John Petts"
       ],
       "answer": [
         2
       ],
+      "level": 3,
       "explain": "Lavery was a successful portrait painter. Moore was an English sculptor."
     },
     {
@@ -1983,6 +1976,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "He made large abstract sculptures in bronze."
     },
     {
@@ -2001,6 +1995,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Moore was a sculptor. The others are known as painters."
     },
     {
@@ -2019,6 +2014,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "He worked in engraving and stained glass."
     },
     {
@@ -2037,6 +2033,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Hockney helped to shape pop art. Freud is known for portraits."
     },
     {
@@ -2055,6 +2052,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Freud, born in Germany, painted portraits."
     },
     {
@@ -2074,6 +2072,7 @@
         0,
         1
       ],
+      "level": 1,
       "explain": "St Pancras is a railway station and the Old Vic is a theatre."
     },
     {
@@ -2092,6 +2091,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It was set up in 1984 for contemporary art. Fiction has the Booker Prize."
     },
     {
@@ -2110,6 +2110,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "The Mercury is for music, the Booker for fiction and the Olivier for theatre."
     },
     {
@@ -2128,6 +2129,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "It was built by the Normans after 1066."
     },
     {
@@ -2146,6 +2148,7 @@
       "answer": [
         2
       ],
+      "level": 3,
       "explain": "It is by Inigo Jones. Wren came later in the same century, and Lutyens designed the Cenotaph, also in Whitehall."
     },
     {
@@ -2164,6 +2167,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "Wren rebuilt St Paul's after the Great Fire of 1666."
     },
     {
@@ -2182,6 +2186,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "St Paul's is his masterpiece. Durham is medieval, the Cenotaph is by Lutyens and Parliament is Victorian."
     },
     {
@@ -2200,6 +2205,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Adam designed both the building and its interior decoration."
     },
     {
@@ -2219,6 +2225,7 @@
         1,
         2
       ],
+      "level": 2,
       "explain": "The Queen's House is 17th century and classical, and the Royal Crescent is 18th century."
     },
     {
@@ -2237,6 +2244,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Lutyens designed it after the First World War. Inigo Jones's Whitehall building is the Banqueting House."
     },
     {
@@ -2255,6 +2263,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "He was responsible for New Delhi, in India."
     },
     {
@@ -2274,6 +2283,7 @@
         0,
         3
       ],
+      "level": 2,
       "explain": "Brown was a landscape designer and Chippendale a furniture maker, both in the 18th century."
     },
     {
@@ -2287,11 +2297,12 @@
         "Landscaped grounds of country houses",
         "Cathedrals and churches",
         "Ceramics and pottery",
-        "Women's fashion"
+        "Furniture for stately homes"
       ],
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "He was an 18th-century landscape architect. His nickname came from telling clients their land had capabilities."
     },
     {
@@ -2310,6 +2321,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "“Capability” Brown said land had capabilities. Repton followed him, and Jekyll worked later, with Lutyens."
     },
     {
@@ -2320,7 +2332,7 @@
       "type": "single",
       "stem": "Gertrude Jekyll was famous for designing what?",
       "options": [
-        "Mini-skirts",
+        "Stained glass",
         "Colourful gardens",
         "Furniture",
         "Cathedrals"
@@ -2328,6 +2340,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "She created gardens around houses by Edwin Lutyens."
     },
     {
@@ -2340,12 +2353,13 @@
       "options": [
         "The Mercury Prize",
         "The Chelsea Flower Show",
-        "The Eisteddfod",
-        "Royal Ascot"
+        "The National Eisteddfod",
+        "The Edinburgh Festival"
       ],
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The Chelsea Flower Show is held in London each year."
     },
     {
@@ -2364,6 +2378,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "Chippendale was an 18th-century furniture designer. Art Deco ceramics were by Clarice Cliff."
     },
     {
@@ -2382,6 +2397,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Clarice Cliff designed ceramics. Quant and Westwood designed clothes."
     },
     {
@@ -2401,6 +2417,7 @@
         0,
         2
       ],
+      "level": 1,
       "explain": "Cliff worked in ceramics and Conran in interiors."
     },
     {
@@ -2419,6 +2436,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Austen also wrote Sense and Sensibility."
     },
     {
@@ -2437,6 +2455,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "Her books are about marriage and family. Pirates are Stevenson's subject."
     },
     {
@@ -2455,6 +2474,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Both are by Dickens."
     },
     {
@@ -2473,6 +2493,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Scrooge is a miser. Mr Micawber is known for always being hopeful, and Mr Hyde is by Stevenson."
     },
     {
@@ -2491,6 +2512,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Stevenson also wrote Kidnapped and Dr Jekyll and Mr Hyde."
     },
     {
@@ -2510,6 +2532,7 @@
         1,
         3
       ],
+      "level": 2,
       "explain": "Oliver Twist is by Dickens and Scoop is by Evelyn Waugh."
     },
     {
@@ -2528,6 +2551,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Hardy's novels are set in the countryside. Dickens is known for city life."
     },
     {
@@ -2540,12 +2564,13 @@
       "options": [
         "Sir Arthur Conan Doyle",
         "Agatha Christie",
-        "Ian Fleming",
+        "Sir Walter Scott",
         "Graham Greene"
       ],
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Conan Doyle was a Scottish doctor. Agatha Christie wrote The Mousetrap."
     },
     {
@@ -2564,6 +2589,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "He was a Scottish doctor. The detective was his character, Sherlock Holmes."
     },
     {
@@ -2582,6 +2608,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Waugh also wrote Scoop and Decline and Fall."
     },
     {
@@ -2600,6 +2627,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Greene wrote both, along with The Heart of the Matter."
     },
     {
@@ -2618,6 +2646,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "It is Amis's best-known novel, published in 1954."
     },
     {
@@ -2636,6 +2665,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The series is by J. K. Rowling. Tolkien wrote The Lord of the Rings."
     },
     {
@@ -2654,6 +2684,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Her Harry Potter series was written for children, though adults love it too."
     },
     {
@@ -2672,6 +2703,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Tolkien's book came first in the 2003 vote."
     },
     {
@@ -2690,6 +2722,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It is by Tolkien. William Golding wrote Lord of the Flies, which has a similar title."
     },
     {
@@ -2709,6 +2742,7 @@
         2,
         3
       ],
+      "level": 2,
       "explain": "Golding won in 1983 and Pinter in 2005. Austen and Dickens died before the prize began in 1901."
     },
     {
@@ -2727,6 +2761,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "It is a yearly prize for fiction. The Turner Prize is for contemporary art."
     },
     {
@@ -2739,12 +2774,13 @@
       "options": [
         "Hilary Mantel",
         "Damien Hirst",
-        "Judi Dench",
-        "Gertrude Jekyll"
+        "J. K. Rowling",
+        "Agatha Christie"
       ],
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Mantel is a novelist. Damien Hirst won the Turner Prize for art."
     },
     {
@@ -2763,6 +2799,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Poets' Corner is part of Westminster Abbey in London."
     },
     {
@@ -2775,12 +2812,13 @@
       "options": [
         "An Anglo-Saxon poem about a hero and monsters",
         "A medieval play about a pilgrimage",
-        "A Victorian novel about a werewolf",
-        "A Norse prayer to the sea god"
+        "A Victorian novel about a hunt for treasure",
+        "A Norse saga about a voyage to Iceland"
       ],
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Beowulf is one of the oldest English poems. The pilgrims are in Chaucer's Canterbury Tales."
     },
     {
@@ -2799,6 +2837,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Milton was inspired by his religious views. He wrote it in the 17th century."
     },
     {
@@ -2817,6 +2856,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Wordsworth was inspired by nature in the Lake District."
     },
     {
@@ -2835,6 +2875,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "He wrote about nature. The First World War inspired Owen and Sassoon, a century later."
     },
     {
@@ -2853,6 +2894,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "“Tyger tyger, burning bright” is by Blake. Kipling wrote about a tiger too, but in The Jungle Book."
     },
     {
@@ -2871,6 +2913,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "It is by Lord Byron. Blake wrote The Tyger."
     },
     {
@@ -2889,6 +2932,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Scott wrote poems and novels, many of them set in Scotland."
     },
     {
@@ -2908,6 +2952,7 @@
         0,
         1
       ],
+      "level": 2,
       "explain": "Owen and Sassoon were soldiers in that war. Wordsworth and Browning lived in the century before."
     },
     {
@@ -2926,6 +2971,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Owen wrote it about the soldiers of the First World War."
     },
     {
@@ -2942,6 +2988,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Both were poets: Keats in the early 19th century, Hughes in the 20th."
     },
     {
@@ -2959,6 +3006,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "A booker writes books. Turner was a painter."
     },
     {
@@ -2976,6 +3024,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Lutyens designed it after the First World War. Wren had died in 1723."
     },
     {
@@ -2993,6 +3042,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Handel came from Germany and became a British citizen. Elgar was born near Worcester."
     },
     {
@@ -3010,6 +3060,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "He is best known for large bronze abstract works. Henry Purcell was the composer."
     },
     {
@@ -3026,6 +3077,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Holmes is a character created by Sir Arthur Conan Doyle."
     },
     {
@@ -3043,6 +3095,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "It is a summer event. Pantomimes belong to Christmas."
     },
     {
@@ -3059,6 +3112,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "He also wrote Kidnapped and Dr Jekyll and Mr Hyde."
     },
     {
@@ -3076,6 +3130,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It is by Jane Austen. Dickens wrote Oliver Twist and Great Expectations."
     },
     {
@@ -3093,6 +3148,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It is a murder mystery play by Agatha Christie."
     },
     {
@@ -3109,6 +3165,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The BBC has organised them since 1927."
     },
     {
@@ -3125,6 +3182,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "The hymn I vow to thee my country borrows its tune from one part of it, Jupiter."
     },
     {
@@ -3142,6 +3200,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "He was a landscape painter. Henry Moore made abstract sculptures."
     },
     {
@@ -3158,7 +3217,2180 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "He served in the war and wrote Anthem for Doomed Youth."
+    },
+    {
+      "id": "arts.t1",
+      "facts": [
+        "arts.proms"
+      ],
+      "type": "single",
+      "stem": "For how long do the Proms run each summer?",
+      "options": [
+        "One week",
+        "Two weeks",
+        "Eight weeks",
+        "Four weeks",
+        "Six weeks",
+        "Twelve weeks",
+        "Sixteen weeks"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "The Proms are eight weeks of orchestral concerts, organised by the BBC."
+    },
+    {
+      "id": "arts.t2",
+      "facts": [
+        "arts.proms"
+      ],
+      "type": "single",
+      "stem": "Which of these London venues hosts concerts in the Proms?",
+      "options": [
+        "The Royal Albert Hall",
+        "Wembley Stadium",
+        "The O2",
+        "The Old Vic",
+        "The Tower of London",
+        "Twickenham Stadium"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Royal Albert Hall is one of the venues for this summer season of orchestral music."
+    },
+    {
+      "id": "arts.t3",
+      "facts": [
+        "arts.purcell"
+      ],
+      "type": "single",
+      "stem": "At which church was the composer Henry Purcell the organist?",
+      "options": [
+        "St Paul's Cathedral",
+        "Canterbury Cathedral",
+        "Durham Cathedral",
+        "Westminster Abbey",
+        "Salisbury Cathedral",
+        "Lincoln Cathedral",
+        "York Minster"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Purcell (1659–95) was organist at Westminster Abbey and wrote church music and operas."
+    },
+    {
+      "id": "arts.t4",
+      "facts": [
+        "arts.handel"
+      ],
+      "type": "multi",
+      "stem": "Which TWO works are by George Frideric Handel?",
+      "options": [
+        "Messiah",
+        "The Planets",
+        "Music for the Royal Fireworks",
+        "Façade",
+        "Peter Grimes",
+        "The Mikado",
+        "Land of Hope and Glory"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Handel wrote Messiah, which is often sung at Easter, and the Fireworks music for George II."
+    },
+    {
+      "id": "arts.t5",
+      "facts": [
+        "arts.handel"
+      ],
+      "type": "single",
+      "stem": "In which year did the composer George Frideric Handel become a British citizen?",
+      "options": [
+        "1685",
+        "1727",
+        "1702",
+        "1745",
+        "1776",
+        "1801",
+        "1837"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Handel was born in Germany in 1685 and took British citizenship in 1727."
+    },
+    {
+      "id": "arts.t6",
+      "facts": [
+        "arts.holst"
+      ],
+      "type": "single",
+      "stem": "The tune of which hymn comes from Jupiter, part of Gustav Holst's The Planets?",
+      "options": [
+        "All things bright and beautiful",
+        "I vow to thee my country",
+        "The Lord's my shepherd",
+        "Onward, Christian soldiers",
+        "Abide with me",
+        "Amazing grace",
+        "Jerusalem"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "I vow to thee my country is sung to a tune adapted from Jupiter."
+    },
+    {
+      "id": "arts.t7",
+      "facts": [
+        "arts.walton",
+        "arts.holst"
+      ],
+      "type": "tf",
+      "stem": "Gustav Holst composed Belshazzar's Feast.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Belshazzar's Feast is by Sir William Walton. Holst's best-known work is The Planets."
+    },
+    {
+      "id": "arts.t8",
+      "facts": [
+        "arts.holst",
+        "arts.handel"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The Planets was written by Henry Purcell.",
+        "The Planets was written by Gustav Holst.",
+        "The Planets was written by Benjamin Britten.",
+        "The Planets was written by Sir Edward Elgar."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The Planets is Holst's best-known work."
+    },
+    {
+      "id": "arts.t9",
+      "facts": [
+        "arts.elgar"
+      ],
+      "type": "single",
+      "stem": "Land of Hope and Glory is the first of a set of marches by Sir Edward Elgar. What are the marches called?",
+      "options": [
+        "Crown Imperial",
+        "The Royal Fireworks",
+        "Belshazzar's Feast",
+        "Pomp and Circumstance",
+        "HMS Pinafore",
+        "Billy Budd",
+        "Façade"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "It is the first of the Pomp and Circumstance Marches, and is usually played at the Last Night of the Proms."
+    },
+    {
+      "id": "arts.t10",
+      "facts": [
+        "arts.elgar"
+      ],
+      "type": "single",
+      "stem": "Near which English city was the composer Sir Edward Elgar born?",
+      "options": [
+        "Worcester",
+        "Salisbury",
+        "Norwich",
+        "Lincoln",
+        "Durham",
+        "Exeter",
+        "Chester"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Elgar (1857–1934) came from near Worcester."
+    },
+    {
+      "id": "arts.t11",
+      "facts": [
+        "arts.vaughan-williams"
+      ],
+      "type": "single",
+      "stem": "What strongly influenced the music of Ralph Vaughan Williams?",
+      "options": [
+        "American jazz and blues",
+        "Italian comic operas",
+        "Traditional English folk music",
+        "Scottish military marches",
+        "German beer hall songs",
+        "Spanish guitar music"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Vaughan Williams (1872–1958) wrote orchestral and choral music with strong roots in English folk music."
+    },
+    {
+      "id": "arts.t12",
+      "facts": [
+        "arts.walton"
+      ],
+      "type": "multi",
+      "stem": "For the coronations of which TWO monarchs did Sir William Walton write marches?",
+      "options": [
+        "Victoria",
+        "George VI",
+        "Edward VII",
+        "Elizabeth II",
+        "George V",
+        "Charles III",
+        "William IV"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Walton lived from 1902 to 1983 and wrote marches for the coronations of George VI and Elizabeth II."
+    },
+    {
+      "id": "arts.t13",
+      "facts": [
+        "arts.britten"
+      ],
+      "type": "single",
+      "stem": "Benjamin Britten founded a music festival in which place?",
+      "options": [
+        "Glastonbury, in Somerset",
+        "Cheltenham, in Gloucestershire",
+        "Aldeburgh, in Suffolk",
+        "Harrogate, in Yorkshire",
+        "Llangollen, in Wales",
+        "Brighton, in Sussex",
+        "Edinburgh, in Scotland"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The Aldeburgh festival was founded by Britten, who is best known for his operas."
+    },
+    {
+      "id": "arts.t14",
+      "facts": [
+        "arts.britten"
+      ],
+      "type": "tf",
+      "stem": "Benjamin Britten is best known for writing operas.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "His operas include Peter Grimes and Billy Budd."
+    },
+    {
+      "id": "arts.t15",
+      "facts": [
+        "arts.pop-1960s"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The Beatles and The Rolling Stones became famous in the 1960s.",
+        "The Beatles and The Rolling Stones became famous in the 1940s.",
+        "The Beatles and The Rolling Stones were punk bands of the late 1970s.",
+        "The Beatles and The Rolling Stones were boy bands of the 1990s."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Both groups led British pop music in the 1960s. Punk came in the late 1970s, and boy and girl bands in the 1990s."
+    },
+    {
+      "id": "arts.t16",
+      "facts": [
+        "arts.pop-1960s"
+      ],
+      "type": "single",
+      "stem": "Which style of British music appeared in the late 1970s?",
+      "options": [
+        "Punk",
+        "Ragtime",
+        "Skiffle",
+        "Swing",
+        "Britpop",
+        "Grime",
+        "Dubstep"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Punk followed the pop music of the 1960s and came before the boy and girl bands of the 1990s."
+    },
+    {
+      "id": "arts.t17",
+      "facts": [
+        "arts.music-festivals"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these are summer music festivals?",
+      "options": [
+        "The Boat Race",
+        "Royal Ascot",
+        "Creamfields",
+        "The Isle of Wight Festival",
+        "The Grand National",
+        "The Chelsea Flower Show",
+        "Hogmanay"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Creamfields and the Isle of Wight Festival are both held in summer, as is Glastonbury."
+    },
+    {
+      "id": "arts.t18",
+      "facts": [
+        "arts.eisteddfod"
+      ],
+      "type": "single",
+      "stem": "In which language are most performances at the National Eisteddfod given?",
+      "options": [
+        "English",
+        "Scottish Gaelic",
+        "Irish",
+        "Welsh",
+        "Cornish",
+        "Latin",
+        "Scots"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is a yearly Welsh festival of music, dance, art and performance, mostly in Welsh."
+    },
+    {
+      "id": "arts.t19",
+      "facts": [
+        "arts.eisteddfod"
+      ],
+      "type": "tf",
+      "stem": "Poetry competitions are an important part of the National Eisteddfod of Wales.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The festival includes music, dance, art and performance as well as important poetry competitions."
+    },
+    {
+      "id": "arts.t20",
+      "facts": [
+        "arts.music-awards"
+      ],
+      "type": "single",
+      "stem": "Which yearly awards have categories such as best group and best solo artist?",
+      "options": [
+        "The Mercury Music Prize",
+        "The Brit Awards",
+        "The Laurence Olivier Awards",
+        "The Turner Prize",
+        "The Booker Prize",
+        "The Nobel Prize"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Brit Awards honour music in several categories. The Mercury Music Prize goes to one album."
+    },
+    {
+      "id": "arts.t21",
+      "facts": [
+        "arts.mousetrap"
+      ],
+      "type": "single",
+      "stem": "What kind of play is The Mousetrap?",
+      "options": [
+        "A comic opera",
+        "A murder mystery",
+        "A pantomime",
+        "A historical tragedy",
+        "A political satire",
+        "A musical",
+        "A war drama"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is a murder mystery by Agatha Christie."
+    },
+    {
+      "id": "arts.t22",
+      "facts": [
+        "arts.mousetrap"
+      ],
+      "type": "single",
+      "stem": "In which year did The Mousetrap open in London's West End?",
+      "options": [
+        "1922",
+        "1937",
+        "1945",
+        "1952",
+        "1968",
+        "1977",
+        "1984"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "It opened in 1952 and holds the record for the longest first run of any show."
+    },
+    {
+      "id": "arts.t23",
+      "facts": [
+        "arts.west-end"
+      ],
+      "type": "single",
+      "stem": "Which part of London is also known as Theatreland?",
+      "options": [
+        "The West End",
+        "The East End",
+        "Greenwich",
+        "Kensington",
+        "Canary Wharf",
+        "Wembley",
+        "Wimbledon"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The West End is known for its many theatres."
+    },
+    {
+      "id": "arts.t24",
+      "facts": [
+        "arts.gilbert-sullivan"
+      ],
+      "type": "single",
+      "stem": "In which century did Gilbert and Sullivan write their comic operas?",
+      "options": [
+        "The 15th century",
+        "The 16th century",
+        "The 19th century",
+        "The 17th century",
+        "The 18th century"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Their comic operas, such as The Mikado and HMS Pinafore, were written in the late 19th century."
+    },
+    {
+      "id": "arts.t25",
+      "facts": [
+        "arts.gilbert-sullivan"
+      ],
+      "type": "single",
+      "stem": "What did Gilbert and Sullivan write together?",
+      "options": [
+        "Murder mysteries",
+        "War poems",
+        "Comic operas",
+        "Church hymns",
+        "Detective novels",
+        "Symphonies",
+        "Fairy stories"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "They wrote comic operas, including The Pirates of Penzance."
+    },
+    {
+      "id": "arts.t26",
+      "facts": [
+        "arts.lloyd-webber"
+      ],
+      "type": "multi",
+      "stem": "Which TWO shows did Andrew Lloyd Webber write with Tim Rice?",
+      "options": [
+        "Evita",
+        "Cats",
+        "The Phantom of the Opera",
+        "Jesus Christ Superstar",
+        "The Mikado",
+        "HMS Pinafore",
+        "The Mousetrap"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Rice wrote the words for Evita and Jesus Christ Superstar. Lloyd Webber wrote Cats and The Phantom of the Opera without him."
+    },
+    {
+      "id": "arts.t27",
+      "facts": [
+        "arts.pantomime"
+      ],
+      "type": "tf",
+      "stem": "Pantomimes are usually based on fairy stories.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "They are light-hearted plays based on fairy stories, performed at Christmas."
+    },
+    {
+      "id": "arts.t28",
+      "facts": [
+        "arts.pantomime"
+      ],
+      "type": "single",
+      "stem": "Which traditional pantomime character is a woman played by a man?",
+      "options": [
+        "The Dame",
+        "The Fairy Godmother",
+        "The Principal Boy",
+        "The Villain",
+        "The Genie",
+        "The Princess"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Dame is a female character traditionally played by a man."
+    },
+    {
+      "id": "arts.t29",
+      "facts": [
+        "arts.fringe"
+      ],
+      "type": "single",
+      "stem": "The Fringe is the biggest part of which event?",
+      "options": [
+        "The National Eisteddfod",
+        "The Glastonbury Festival",
+        "The Chelsea Flower Show",
+        "The Edinburgh Festival",
+        "The Aldeburgh Festival",
+        "The Proms",
+        "The Isle of Wight Festival"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Edinburgh Festival is made up of several arts festivals, and the Fringe is the biggest."
+    },
+    {
+      "id": "arts.t30",
+      "facts": [
+        "arts.fringe"
+      ],
+      "type": "tf",
+      "stem": "The Edinburgh Festival Fringe is mainly a series of classical music concerts.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Fringe is mainly theatre and comedy, and much of it is experimental."
+    },
+    {
+      "id": "arts.t31",
+      "facts": [
+        "arts.olivier-awards"
+      ],
+      "type": "single",
+      "stem": "London's yearly theatre awards are named after which British actor?",
+      "options": [
+        "John Gielgud",
+        "Laurence Olivier",
+        "Ralph Richardson",
+        "Richard Burton",
+        "Alec Guinness",
+        "Charlie Chaplin",
+        "Peter O'Toole"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Olivier was a British actor best known for his roles in Shakespeare plays."
+    },
+    {
+      "id": "arts.t32",
+      "facts": [
+        "arts.art-foreign"
+      ],
+      "type": "multi",
+      "stem": "Which TWO painters came to Britain from abroad and painted portraits of the powerful?",
+      "options": [
+        "Gainsborough",
+        "Holbein",
+        "Van Dyck",
+        "Constable",
+        "Turner",
+        "Millais",
+        "Hockney"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "In the 16th and 17th centuries, many portraits in Britain were by foreign painters such as Holbein and Van Dyck."
+    },
+    {
+      "id": "arts.t33",
+      "facts": [
+        "arts.gainsborough"
+      ],
+      "type": "single",
+      "stem": "In which century did the portrait painter Thomas Gainsborough work?",
+      "options": [
+        "The 15th century",
+        "The 18th century",
+        "The 16th century",
+        "The 17th century",
+        "The 19th century",
+        "The 20th century"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Gainsborough lived from 1727 to 1788."
+    },
+    {
+      "id": "arts.t34",
+      "facts": [
+        "arts.gainsborough"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Thomas Gainsborough was a portrait painter.",
+        "Thomas Gainsborough was an abstract sculptor.",
+        "Thomas Gainsborough was a cathedral architect.",
+        "Thomas Gainsborough was a furniture maker."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "He painted portraits, often with the sitters in country or garden scenery."
+    },
+    {
+      "id": "arts.t35",
+      "facts": [
+        "arts.turner"
+      ],
+      "type": "single",
+      "stem": "Which artist is seen as having raised the status of landscape painting?",
+      "options": [
+        "Lucian Freud",
+        "John Lavery",
+        "Henry Moore",
+        "Joseph Turner",
+        "John Petts",
+        "Van Dyck",
+        "Holbein"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Turner (1775–1851) was an influential landscape painter whose style was modern for its time."
+    },
+    {
+      "id": "arts.t36",
+      "facts": [
+        "arts.turner",
+        "arts.constable"
+      ],
+      "type": "multi",
+      "stem": "Which TWO artists are best known for landscape paintings?",
+      "options": [
+        "Joseph Turner",
+        "John Constable",
+        "Lucian Freud",
+        "Henry Moore",
+        "Holbein",
+        "Van Dyck",
+        "John Lavery"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Turner and Constable were landscape painters born a year apart, in 1775 and 1776."
+    },
+    {
+      "id": "arts.t37",
+      "facts": [
+        "arts.constable"
+      ],
+      "type": "tf",
+      "stem": "John Constable is best known for his paintings of the Scottish Highlands.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "He is best known for landscapes of Dedham Vale, on the Suffolk–Essex border in England."
+    },
+    {
+      "id": "arts.t38",
+      "facts": [
+        "arts.pre-raphaelites"
+      ],
+      "type": "multi",
+      "stem": "Which TWO artists were members of the Pre-Raphaelites?",
+      "options": [
+        "Rossetti",
+        "Gainsborough",
+        "Millais",
+        "Constable",
+        "Hockney",
+        "Lavery",
+        "Holbein"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Rossetti, Millais and Holman Hunt were Pre-Raphaelites, painting in the second half of the 19th century."
+    },
+    {
+      "id": "arts.t39",
+      "facts": [
+        "arts.moore"
+      ],
+      "type": "single",
+      "stem": "The abstract sculptures that made Henry Moore famous are mostly made of which material?",
+      "options": [
+        "Bronze",
+        "Glass",
+        "Silver",
+        "Gold",
+        "Pottery",
+        "Wax",
+        "Iron"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Moore (1898–1986) is best known for his large bronze abstract works."
+    },
+    {
+      "id": "arts.t40",
+      "facts": [
+        "arts.freud-hockney"
+      ],
+      "type": "single",
+      "stem": "David Hockney was an important part of which art movement?",
+      "options": [
+        "Art Deco",
+        "Romanticism",
+        "Pop art",
+        "Impressionism",
+        "Gothic Revival",
+        "Pre-Raphaelite art",
+        "Surrealism"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Hockney helped to shape the pop art movement of the 1960s."
+    },
+    {
+      "id": "arts.t41",
+      "facts": [
+        "arts.galleries"
+      ],
+      "type": "single",
+      "stem": "In which city is the National Gallery of Scotland?",
+      "options": [
+        "Glasgow",
+        "Aberdeen",
+        "Edinburgh",
+        "Dundee",
+        "Inverness",
+        "Stirling",
+        "Perth"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is in Edinburgh, the Scottish capital."
+    },
+    {
+      "id": "arts.t42",
+      "facts": [
+        "arts.turner-prize"
+      ],
+      "type": "multi",
+      "stem": "Which TWO people have won the Turner Prize?",
+      "options": [
+        "Hilary Mantel",
+        "Damien Hirst",
+        "Julian Barnes",
+        "Richard Wright",
+        "Harold Pinter",
+        "Clarice Cliff",
+        "Henry Moore"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Hirst and Wright are both contemporary artists. The Turner Prize celebrates contemporary art."
+    },
+    {
+      "id": "arts.t43",
+      "facts": [
+        "arts.turner-prize"
+      ],
+      "type": "tf",
+      "stem": "The Turner Prize is awarded only for landscape painting.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "It celebrates contemporary art. Turner, whose name it bears, was a landscape painter."
+    },
+    {
+      "id": "arts.t44",
+      "facts": [
+        "arts.medieval-buildings"
+      ],
+      "type": "single",
+      "stem": "Who built the White Tower in the Tower of London?",
+      "options": [
+        "The Normans",
+        "The Romans",
+        "The Vikings",
+        "The Tudors",
+        "The Stuarts",
+        "The Victorians",
+        "The Anglo-Saxons"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The White Tower is a Norman castle keep, built after the conquest of 1066."
+    },
+    {
+      "id": "arts.t45",
+      "facts": [
+        "arts.inigo-jones"
+      ],
+      "type": "single",
+      "stem": "Which building at Greenwich was designed by Inigo Jones?",
+      "options": [
+        "St Paul's Cathedral",
+        "The White Tower",
+        "The Royal Crescent",
+        "The Queen's House",
+        "The O2",
+        "The Cenotaph",
+        "Dumfries House"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Inigo Jones designed the Queen's House at Greenwich in the 17th century."
+    },
+    {
+      "id": "arts.t46",
+      "facts": [
+        "arts.wren"
+      ],
+      "type": "single",
+      "stem": "In which century did Sir Christopher Wren design the new St Paul's Cathedral?",
+      "options": [
+        "The 14th century",
+        "The 17th century",
+        "The 15th century",
+        "The 16th century",
+        "The 19th century",
+        "The 20th century"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Wren designed it later in the 17th century, in an ornate style."
+    },
+    {
+      "id": "arts.t47",
+      "facts": [
+        "arts.adam"
+      ],
+      "type": "single",
+      "stem": "The influence of the architect Robert Adam can be seen in the Royal Crescent. In which city is it?",
+      "options": [
+        "Oxford",
+        "Bath",
+        "York",
+        "Chester",
+        "Norwich",
+        "Lincoln",
+        "Durham"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The Royal Crescent in Bath shows the 18th-century style that Adam influenced."
+    },
+    {
+      "id": "arts.t48",
+      "facts": [
+        "arts.gothic-revival"
+      ],
+      "type": "single",
+      "stem": "Which London railway station is an example of 19th-century Gothic architecture?",
+      "options": [
+        "Euston",
+        "Waterloo",
+        "King's Cross",
+        "St Pancras",
+        "Paddington",
+        "Victoria"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Like the Houses of Parliament, St Pancras Station copies the Gothic look of the Middle Ages."
+    },
+    {
+      "id": "arts.t49",
+      "facts": [
+        "arts.lutyens"
+      ],
+      "type": "single",
+      "stem": "As well as New Delhi, Sir Edwin Lutyens is known for designing many of which structures?",
+      "options": [
+        "War memorials",
+        "Railway bridges",
+        "Football stadiums",
+        "Town halls",
+        "Lighthouses",
+        "Cotton mills",
+        "Concert halls"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "His war memorials include the Cenotaph in Whitehall."
+    },
+    {
+      "id": "arts.t50",
+      "facts": [
+        "arts.lutyens",
+        "arts.wren"
+      ],
+      "type": "tf",
+      "stem": "Sir Edwin Lutyens designed the present St Paul's Cathedral in London.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "St Paul's is by Sir Christopher Wren. Lutyens designed New Delhi and the Cenotaph."
+    },
+    {
+      "id": "arts.t51",
+      "facts": [
+        "arts.modern-architects"
+      ],
+      "type": "single",
+      "stem": "Dame Zaha Hadid, Sir Norman Foster and Lord Rogers are known for their work in which field?",
+      "options": [
+        "Fashion",
+        "Literature",
+        "Architecture",
+        "Theatre",
+        "Sculpture",
+        "Classical music",
+        "Ceramics"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "All three are modern British architects with buildings around the world."
+    },
+    {
+      "id": "arts.t52",
+      "facts": [
+        "arts.capability-brown"
+      ],
+      "type": "single",
+      "stem": "Why was the landscape architect Lancelot Brown nicknamed “Capability”?",
+      "options": [
+        "He could plan a whole garden in a single day",
+        "He trained more gardeners than anyone else",
+        "He told clients that their land had capabilities",
+        "He never made drawings before he began work",
+        "He designed both the houses and their gardens",
+        "He took on the jobs that others had refused"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "He used the word capabilities when talking to clients about their land."
+    },
+    {
+      "id": "arts.t53",
+      "facts": [
+        "arts.capability-brown"
+      ],
+      "type": "tf",
+      "stem": "Capability Brown designed the grounds of country houses to look natural.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "In the 18th century he created natural-looking grounds with grass, trees and lakes."
+    },
+    {
+      "id": "arts.t54",
+      "facts": [
+        "arts.jekyll",
+        "arts.lutyens"
+      ],
+      "type": "single",
+      "stem": "With which architect did the garden designer Gertrude Jekyll often work?",
+      "options": [
+        "Edwin Lutyens",
+        "Christopher Wren",
+        "Inigo Jones",
+        "Robert Adam",
+        "Norman Foster",
+        "Richard Rogers",
+        "Zaha Hadid"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "She designed colourful gardens around the houses that Lutyens designed."
+    },
+    {
+      "id": "arts.t55",
+      "facts": [
+        "arts.chelsea"
+      ],
+      "type": "tf",
+      "stem": "The Chelsea Flower Show takes place once every four years.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is held every year, and shows garden design from Britain and around the world."
+    },
+    {
+      "id": "arts.t56",
+      "facts": [
+        "arts.designers"
+      ],
+      "type": "single",
+      "stem": "What was Sir Terence Conran known for designing in the 20th century?",
+      "options": [
+        "Cathedrals",
+        "War memorials",
+        "Landscape gardens",
+        "Interiors",
+        "Stained glass",
+        "Warships",
+        "Stage costumes"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Conran was an interior designer. Chippendale is known for furniture and Clarice Cliff for ceramics."
+    },
+    {
+      "id": "arts.t57",
+      "facts": [
+        "arts.fashion"
+      ],
+      "type": "single",
+      "stem": "Mary Quant, Alexander McQueen and Vivienne Westwood are known for designing what?",
+      "options": [
+        "Furniture",
+        "Clothes",
+        "Gardens",
+        "Ceramics",
+        "Buildings",
+        "Cars",
+        "Stage sets"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "All three are leading British fashion designers."
+    },
+    {
+      "id": "arts.t58",
+      "facts": [
+        "arts.austen"
+      ],
+      "type": "multi",
+      "stem": "Which TWO novels are by Jane Austen?",
+      "options": [
+        "Great Expectations",
+        "Far from the Madding Crowd",
+        "Pride and Prejudice",
+        "Sense and Sensibility",
+        "Brideshead Revisited",
+        "Jude the Obscure",
+        "Treasure Island",
+        "Lucky Jim"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Austen (1775–1817) wrote both of these novels about marriage and family."
+    },
+    {
+      "id": "arts.t59",
+      "facts": [
+        "arts.austen"
+      ],
+      "type": "single",
+      "stem": "Which novelist is best known for writing about marriage and family relationships?",
+      "options": [
+        "Robert Louis Stevenson",
+        "Jane Austen",
+        "Sir Arthur Conan Doyle",
+        "J. R. R. Tolkien",
+        "J. K. Rowling",
+        "Agatha Christie"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Austen's novels include Pride and Prejudice and Sense and Sensibility."
+    },
+    {
+      "id": "arts.t60",
+      "facts": [
+        "arts.dickens"
+      ],
+      "type": "single",
+      "stem": "If someone is described as being like Mr Micawber, what are they like?",
+      "options": [
+        "They are mean with money",
+        "They are often late",
+        "They are very lazy",
+        "They are always hopeful",
+        "They are always sad",
+        "They are easily angered",
+        "They are hard to trust"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Mr Micawber is a hopeful character created by Charles Dickens. A mean person is called a Scrooge."
+    },
+    {
+      "id": "arts.t61",
+      "facts": [
+        "arts.dickens"
+      ],
+      "type": "multi",
+      "stem": "Which TWO novels are by Charles Dickens?",
+      "options": [
+        "Oliver Twist",
+        "Sense and Sensibility",
+        "Kidnapped",
+        "Great Expectations",
+        "Scoop",
+        "Jude the Obscure",
+        "Brighton Rock",
+        "Lucky Jim"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Dickens (1812–70) wrote both of these novels."
+    },
+    {
+      "id": "arts.t62",
+      "facts": [
+        "arts.stevenson"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Charles Dickens wrote Kidnapped.",
+        "Robert Louis Stevenson wrote Kidnapped.",
+        "Thomas Hardy wrote Kidnapped.",
+        "Graham Greene wrote Kidnapped."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Stevenson (1850–94) also wrote Treasure Island and Dr Jekyll and Mr Hyde."
+    },
+    {
+      "id": "arts.t63",
+      "facts": [
+        "arts.hardy"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The novels of Thomas Hardy are mostly about life at sea.",
+        "The novels of Thomas Hardy are mostly about rural life.",
+        "The novels of Thomas Hardy are mostly about life at court.",
+        "The novels of Thomas Hardy are mostly about army life."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Hardy wrote about country life in novels such as Far from the Madding Crowd."
+    },
+    {
+      "id": "arts.t64",
+      "facts": [
+        "arts.conan-doyle"
+      ],
+      "type": "single",
+      "stem": "Sir Arthur Conan Doyle, who created Sherlock Holmes, came from which country?",
+      "options": [
+        "Scotland",
+        "England",
+        "Wales",
+        "Canada",
+        "Australia",
+        "The United States",
+        "New Zealand"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Conan Doyle was a Scottish doctor and writer."
+    },
+    {
+      "id": "arts.t65",
+      "facts": [
+        "arts.conan-doyle"
+      ],
+      "type": "tf",
+      "stem": "Sherlock Holmes was one of the first detectives in fiction.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Holmes, created by Sir Arthur Conan Doyle, was one of the first fictional detectives."
+    },
+    {
+      "id": "arts.t66",
+      "facts": [
+        "arts.waugh"
+      ],
+      "type": "multi",
+      "stem": "Which TWO novels are by Evelyn Waugh?",
+      "options": [
+        "Lucky Jim",
+        "Scoop",
+        "Decline and Fall",
+        "Our Man in Havana",
+        "The Heart of the Matter",
+        "The Honorary Consul",
+        "Jude the Obscure"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Both are satirical novels by Waugh, who also wrote Brideshead Revisited."
+    },
+    {
+      "id": "arts.t67",
+      "facts": [
+        "arts.greene"
+      ],
+      "type": "single",
+      "stem": "What often influenced the novels of Graham Greene?",
+      "options": [
+        "Folk music",
+        "Scottish legends",
+        "Religious beliefs",
+        "Garden design",
+        "Ancient history",
+        "Professional sport",
+        "Fairy stories"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Greene's novels, such as Brighton Rock, were often influenced by his religious beliefs."
+    },
+    {
+      "id": "arts.t68",
+      "facts": [
+        "arts.rowling"
+      ],
+      "type": "single",
+      "stem": "Which series of children's books was written by J. K. Rowling?",
+      "options": [
+        "The Chronicles of Narnia",
+        "Winnie-the-Pooh",
+        "Harry Potter",
+        "Paddington Bear",
+        "The Famous Five",
+        "Peter Rabbit",
+        "Thomas the Tank Engine"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Harry Potter books have been a huge international success."
+    },
+    {
+      "id": "arts.t69",
+      "facts": [
+        "arts.rowling"
+      ],
+      "type": "tf",
+      "stem": "J. K. Rowling writes books for adults as well as for children.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "She is best known for the Harry Potter children's books, but she now also writes for adults."
+    },
+    {
+      "id": "arts.t70",
+      "facts": [
+        "arts.tolkien"
+      ],
+      "type": "single",
+      "stem": "In a 2003 vote, The Lord of the Rings was chosen as the country's best-loved what?",
+      "options": [
+        "Novel",
+        "Poem",
+        "Stage play",
+        "Musical",
+        "Television series",
+        "Opera",
+        "Biography"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The book by J. R. R. Tolkien was voted the country's best-loved novel."
+    },
+    {
+      "id": "arts.t71",
+      "facts": [
+        "arts.tolkien"
+      ],
+      "type": "single",
+      "stem": "In which year was The Lord of the Rings voted the country's best-loved novel?",
+      "options": [
+        "1953",
+        "1968",
+        "1977",
+        "2003",
+        "1984",
+        "1997",
+        "2012"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "The vote took place in 2003."
+    },
+    {
+      "id": "arts.t72",
+      "facts": [
+        "arts.nobel"
+      ],
+      "type": "single",
+      "stem": "Which British playwright won the Nobel Prize in Literature?",
+      "options": [
+        "Agatha Christie",
+        "Harold Pinter",
+        "Noël Coward",
+        "Alan Ayckbourn",
+        "Joe Orton",
+        "Oscar Wilde"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Other British winners include the novelist Sir William Golding and the poet Seamus Heaney."
+    },
+    {
+      "id": "arts.t73",
+      "facts": [
+        "arts.booker"
+      ],
+      "type": "multi",
+      "stem": "Which TWO authors have won the Booker Prize for Fiction?",
+      "options": [
+        "Ian McEwan",
+        "Julian Barnes",
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Agatha Christie",
+        "Evelyn Waugh",
+        "Harold Pinter",
+        "Graham Greene"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "McEwan and Barnes have both won it, as has Hilary Mantel."
+    },
+    {
+      "id": "arts.t74",
+      "facts": [
+        "arts.booker"
+      ],
+      "type": "single",
+      "stem": "In which year was the Booker Prize for Fiction set up?",
+      "options": [
+        "1901",
+        "1968",
+        "1927",
+        "1948",
+        "1984",
+        "1997",
+        "2003"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "It dates from 1968 and is given each year for a fiction novel."
+    },
+    {
+      "id": "arts.t75",
+      "facts": [
+        "arts.poets-corner"
+      ],
+      "type": "single",
+      "stem": "Which people are honoured in a “Corner” named after them in Westminster Abbey?",
+      "options": [
+        "Painters",
+        "Architects",
+        "Explorers",
+        "Poets",
+        "Inventors",
+        "Footballers",
+        "Nurses"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Some poets are buried or remembered in Poets' Corner."
+    },
+    {
+      "id": "arts.t76",
+      "facts": [
+        "arts.early-poetry"
+      ],
+      "type": "multi",
+      "stem": "Which TWO poems date from the Middle Ages?",
+      "options": [
+        "The Canterbury Tales",
+        "Paradise Lost",
+        "Sir Gawain and the Green Knight",
+        "The Daffodils",
+        "The Tyger",
+        "She Walks in Beauty",
+        "Home Thoughts from Abroad"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Geoffrey Chaucer wrote The Canterbury Tales. Sir Gawain and the Green Knight is from the same period."
+    },
+    {
+      "id": "arts.t77",
+      "facts": [
+        "arts.milton"
+      ],
+      "type": "single",
+      "stem": "What inspired John Milton to write Paradise Lost?",
+      "options": [
+        "His religious views",
+        "His love of nature",
+        "His time as a soldier",
+        "His travels in Scotland",
+        "His work as a doctor",
+        "His marriage",
+        "His life as a farmer"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Paradise Lost is a long poem that Milton (1608–74) based on his religious views."
+    },
+    {
+      "id": "arts.t78",
+      "facts": [
+        "arts.wordsworth"
+      ],
+      "type": "single",
+      "stem": "Which of these poems is by William Wordsworth?",
+      "options": [
+        "The Tyger",
+        "She Walks in Beauty",
+        "The Daffodils",
+        "Paradise Lost",
+        "Anthem for Doomed Youth",
+        "Home Thoughts from Abroad",
+        "Beowulf"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Wordsworth (1770–1850) was inspired by nature."
+    },
+    {
+      "id": "arts.t79",
+      "facts": [
+        "arts.wordsworth",
+        "arts.war-poets"
+      ],
+      "type": "tf",
+      "stem": "William Wordsworth is known for his poems about the First World War.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Wordsworth died in 1850 and wrote about nature. Wilfred Owen and Siegfried Sassoon wrote about the war."
+    },
+    {
+      "id": "arts.t80",
+      "facts": [
+        "arts.blake-byron"
+      ],
+      "type": "single",
+      "stem": "Who wrote the poem Home Thoughts from Abroad?",
+      "options": [
+        "William Blake",
+        "Lord Byron",
+        "Robert Browning",
+        "William Wordsworth",
+        "Wilfred Owen",
+        "John Milton",
+        "Sir Walter Scott"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "It is by Browning. Blake wrote The Tyger and Byron wrote She Walks in Beauty."
+    },
+    {
+      "id": "arts.t81",
+      "facts": [
+        "arts.turner-prize",
+        "arts.booker",
+        "arts.music-awards",
+        "arts.olivier-awards"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The Turner Prize is awarded for contemporary art.",
+        "The Mercury Music Prize is awarded for theatre.",
+        "The Booker Prize is awarded for contemporary art.",
+        "The Laurence Olivier Awards are awarded for fiction."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Mercury is for a music album, the Booker for a fiction novel and the Olivier Awards for theatre."
+    },
+    {
+      "id": "arts.t82",
+      "facts": [
+        "arts.scott"
+      ],
+      "type": "single",
+      "stem": "Which part of the UK inspired much of Sir Walter Scott's poetry?",
+      "options": [
+        "Scotland",
+        "Wales",
+        "Northern Ireland",
+        "Cornwall",
+        "Yorkshire",
+        "Suffolk",
+        "Kent"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "He drew on the old songs and tales of the border country between Scotland and England."
+    },
+    {
+      "id": "arts.t83",
+      "facts": [
+        "arts.war-poets"
+      ],
+      "type": "single",
+      "stem": "Siegfried Sassoon and Wilfred Owen wrote about their experiences in which war?",
+      "options": [
+        "The Second World War",
+        "The Boer War",
+        "The Crimean War",
+        "The First World War",
+        "The Korean War",
+        "The Napoleonic Wars",
+        "The English Civil War"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Both poets fought in the First World War."
+    },
+    {
+      "id": "arts.t84",
+      "facts": [
+        "arts.war-poets"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Wilfred Owen wrote Anthem for Doomed Youth.",
+        "William Blake wrote Anthem for Doomed Youth.",
+        "Lord Byron wrote Anthem for Doomed Youth.",
+        "Robert Browning wrote Anthem for Doomed Youth."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Owen wrote it about the First World War. Blake, Byron and Browning all lived in earlier times."
+    },
+    {
+      "id": "arts.t85",
+      "facts": [
+        "arts.allan"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "David Allan was a Scottish composer.",
+        "David Allan was a Scottish novelist.",
+        "David Allan was a Scottish architect.",
+        "David Allan was a Scottish painter."
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "He is best known for portraits. One of his most famous works is The Origin of Painting."
+    },
+    {
+      "id": "arts.t86",
+      "facts": [
+        "arts.later-poets"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these people were poets?",
+      "options": [
+        "Tennyson",
+        "Gustav Holst",
+        "Ted Hughes",
+        "Henry Moore",
+        "Christopher Wren",
+        "Mary Quant",
+        "Robert Adam"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Tennyson wrote in the 19th century and Ted Hughes in the 20th."
+    },
+    {
+      "id": "arts.t87",
+      "facts": [
+        "arts.turner"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Joseph Turner is known for writing operas.",
+        "Joseph Turner is known for designing cathedrals.",
+        "Joseph Turner is known for painting landscapes.",
+        "Joseph Turner is known for making furniture."
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Turner raised the status of landscape painting."
+    },
+    {
+      "id": "arts.t88",
+      "facts": [
+        "arts.lavery"
+      ],
+      "type": "tf",
+      "stem": "Sir John Lavery was a painter from Northern Ireland.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "He was a successful portrait painter whose work included painting the Royal Family."
+    },
+    {
+      "id": "arts.t89",
+      "facts": [
+        "arts.petts"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "John Petts was a Welsh poet who wrote about nature.",
+        "John Petts was a Welsh artist who made stained glass.",
+        "John Petts was a Welsh composer who wrote operas.",
+        "John Petts was a Welsh architect who built castles."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "He was known for his engravings and stained glass."
+    },
+    {
+      "id": "arts.t90",
+      "facts": [
+        "arts.proms"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The Proms take place every summer.",
+        "The Proms take place every Christmas.",
+        "The Proms take place every Easter.",
+        "The Proms take place every four years."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Proms are eight weeks of orchestral concerts, held each summer."
+    },
+    {
+      "id": "arts.t91",
+      "facts": [
+        "arts.music-awards"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these are awards for music?",
+      "options": [
+        "The Turner Prize",
+        "The Booker Prize",
+        "The Brit Awards",
+        "The Nobel Prize in Literature",
+        "The Mercury Music Prize",
+        "The Victoria Cross",
+        "The Grand National"
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Turner Prize is for art, and the Booker Prize is for fiction."
+    },
+    {
+      "id": "arts.t92",
+      "facts": [
+        "arts.scott"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The poems of Sir Walter Scott were inspired by India.",
+        "The poems of Sir Walter Scott were inspired by the First World War.",
+        "The poems of Sir Walter Scott were inspired by Scotland.",
+        "The poems of Sir Walter Scott were inspired by the city of London."
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "He was inspired above all by the old songs and tales of the borders with England."
+    },
+    {
+      "id": "arts.t93",
+      "facts": [
+        "arts.austen"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Jane Austen was a novelist.",
+        "Jane Austen was a composer.",
+        "Jane Austen was a sculptor.",
+        "Jane Austen was an architect."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "She wrote Pride and Prejudice and Sense and Sensibility."
+    },
+    {
+      "id": "arts.t94",
+      "facts": [
+        "arts.inigo-jones",
+        "arts.adam"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these people were architects?",
+      "options": [
+        "Inigo Jones",
+        "Robert Adam",
+        "Henry Purcell",
+        "John Constable",
+        "William Walton",
+        "Jane Austen",
+        "Charles Dickens"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Inigo Jones worked in the 17th century and Robert Adam in the 18th."
+    },
+    {
+      "id": "arts.t95",
+      "facts": [
+        "arts.milton"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Paradise Lost is a comic opera.",
+        "Paradise Lost is a long poem.",
+        "Paradise Lost is a bronze sculpture.",
+        "Paradise Lost is a detective novel."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "John Milton wrote it, inspired by his religious views."
+    },
+    {
+      "id": "arts.t96",
+      "facts": [
+        "arts.tolkien"
+      ],
+      "type": "tf",
+      "stem": "The Lord of the Rings was written by Charles Dickens.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It was written by J. R. R. Tolkien."
+    },
+    {
+      "id": "arts.t97",
+      "facts": [
+        "arts.pantomime"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Pantomimes are usually put on at Easter.",
+        "Pantomimes are usually put on at Halloween.",
+        "Pantomimes are usually put on in the summer.",
+        "Pantomimes are usually put on at Christmas."
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Pantomimes are light-hearted plays based on fairy stories."
+    },
+    {
+      "id": "arts.t98",
+      "facts": [
+        "arts.medieval-buildings"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these buildings date from the Middle Ages?",
+      "options": [
+        "The Banqueting House",
+        "Durham Cathedral",
+        "Salisbury Cathedral",
+        "St Pancras Station",
+        "The present St Paul's Cathedral",
+        "The Queen's House",
+        "Wembley Stadium"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Both are great medieval cathedrals. The present St Paul's was designed in the 17th century."
+    },
+    {
+      "id": "arts.t99",
+      "facts": [
+        "arts.amis"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Sir Kingsley Amis was a painter and sculptor.",
+        "Sir Kingsley Amis was a conductor and composer.",
+        "Sir Kingsley Amis was a novelist and poet.",
+        "Sir Kingsley Amis was an architect and furniture maker."
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "His best-known novel is Lucky Jim."
     }
   ]
 }

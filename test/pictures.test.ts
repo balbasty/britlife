@@ -4,7 +4,7 @@ import { buildContent } from '../src/lib/content';
 import { makeItem } from '../src/lib/learning';
 import { confusedWith, contrastSets, cueDiff, lineUp } from '../src/lib/mixups';
 import { startMock } from '../src/lib/mock';
-import { adds, isPicture, pictureQuestion, pictureRounds, withPictures } from '../src/lib/pictures';
+import { isPicture, pictureQuestion, pictureRounds, withPictures } from '../src/lib/pictures';
 import { fit, labels, linkPlaces, oneAnswer, placesOf, spots, spread, type Box } from '../src/lib/places';
 import { newState } from '../src/lib/state';
 import type { Fact, TopicFile } from '../src/lib/types';
@@ -15,12 +15,12 @@ const at = (name: string, lat = 52, lon = -1, match?: string) => ({ name, lat, l
 const show = (f: { text: string; places: ReturnType<typeof at>[] }) => linkPlaces(f.text, f.places).map(p => (p.place === undefined ? p.runs.map(r => r.text).join('') : `[${p.place}:${p.runs.map(r => (r.bold ? `<${r.text}>` : r.text)).join('')}]`)).join('');
 
 describe('optional extras in the content', () => {
-  const build = (extra: object) => { const f = structuredClone(files[0]) as TopicFile; Object.assign(f.facts[1]!, { places: undefined, image: undefined, cue: undefined }, extra); return buildContent([f]).facts.get('one.fact-1')!; };
+  const build = (extra: object) => { const f = structuredClone(files[0]) as TopicFile; Object.assign(f.facts[1]!, { places: undefined, image: undefined, cue: undefined, hook: undefined }, extra); return buildContent([f]).facts.get('one.fact-1')!; };
   const image = { file: 'a.svg', alt: 'A', look: 'B' };
   it('drops what is not in order and keeps the fact', () => {
-    for (const bad of [{ image: 'x.svg' }, { image: { ...image, file: '../a.svg' } }, { image: { ...image, file: 'https://example.com/a.svg' } }, { image: { ...image, alt: '' } }, { image: { file: 'a.svg' } }, { places: 'York' }, { places: [at('York')] }, { places: [at('York'), { name: 'B' }] }, { cue: 4 }, { places: null, image: null }]) {
+    for (const bad of [{ image: 'x.svg' }, { image: { ...image, file: '../a.svg' } }, { image: { ...image, file: 'https://example.com/a.svg' } }, { image: { ...image, alt: '' } }, { image: { file: 'a.svg' } }, { places: 'York' }, { places: [at('York')] }, { places: [at('York'), { name: 'B' }] }, { cue: 4 }, { hook: ' ' }, { hook: 7 }, { places: null, image: null }]) {
       const f = build(bad);
-      expect(f.title).toBeTruthy(); expect(f.image ?? f.places ?? f.cue).toBeUndefined();
+      expect(f.title).toBeTruthy(); expect(f.image ?? f.places ?? f.cue ?? f.hook).toBeUndefined();
     }
     expect(build({ image, cue: 'c', places: [at('York'), at('Leeds')] })).toMatchObject({ image, cue: 'c', place: { name: 'York' } });
   });
@@ -101,9 +101,5 @@ describe('picture rounds', () => {
   it('never reaches a practice test', () => {
     const m = startMock(c, newState()).active!;
     expect(JSON.stringify(m)).not.toMatch(/svg|picture/);
-  });
-  it('keeps the hook only when the caption has not said it already', () => {
-    expect(adds('Six rings for six wives, and a letter to Rome torn up.', 'Six rings for six wives, and a torn letter to Rome')).toBe(false);
-    expect(adds('Think of a hungry lion at the gate.', 'Six rings for six wives')).toBe(true);
   });
 });

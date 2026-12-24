@@ -6,7 +6,7 @@ import { mkdirSync, readFileSync } from 'node:fs';
 import { SIZES, flag, launch, layoutFaults, option, serve } from './setup.mjs';
 
 const shots = option('--shots'), real = flag('--content') || (!!shots && !flag('--fixture'));
-const { server, base } = serve(real ? null : 'fixture');
+const { server, site, base } = serve(real ? null : 'fixture');
 const KEY = 'life-in-the-uk:state', lessonFacts = real ? JSON.parse(readFileSync(new URL('../content/early-britain.json', import.meta.url), 'utf8')).topic.lessons[0].facts : Array.from({ length: 5 }, (_, i) => `one.fact-${i}`);
 const browser = await launch();
 let checks = 0;
@@ -53,6 +53,33 @@ async function steps(size, viewport) {
   await context.addInitScript(() => { Object.defineProperty(navigator, 'standalone', { value: true }); }); await page.goto(`${base}#/settings`); await page.reload(); await page.locator('.offline').waitFor(); assert.equal(await page.locator('.install').count(), 0, 'nothing to install once installed'); await context.close();
 }
 
+/** New versions arrive by themselves, at a moment when nobody is in the middle of something. */
+async function updates(size, viewport) {
+  const context = await browser.newContext({ viewport }), topic = real ? 'early-britain' : 'three-a';
+  const tab = async route => { const page = await context.newPage(), t = { page, loads: 0, errors: [] }; page.on('load', () => t.loads++); page.on('pageerror', e => t.errors.push(String(e))); await page.goto(`${base}#/${route}`); await page.locator('.title, .question').first().waitFor(); return t; };
+  const publish = async (page, n, lag) => { site.worker = n; if (!lag) site.page = n; await page.evaluate(() => navigator.serviceWorker.getRegistration().then(r => r.update())); await page.waitForFunction(async v => (await caches.keys()).some(k => k.endsWith(`e${v}`)) && (await navigator.serviceWorker.getRegistration()).active?.state === 'activated', n); };
+  const edition = page => page.evaluate(() => Number(document.querySelector('script[src]').src.match(/\.e(\d+)\.js/)?.[1] ?? 1)), fits = async (page, name) => { assert.deepEqual(await layoutFaults(page), [], `${size} ${name}`); checks++; };
+  const back = page => page.evaluate(() => document.dispatchEvent(new Event('visibilitychange'))), note = page => page.locator('.strip-note.update');
+  const a = await tab('settings'), row = a.page.locator('.version');
+  // The first visit stores the app and does not reload.
+  await a.page.waitForFunction(() => navigator.serviceWorker.controller); await row.getByText('Up to date').waitFor({ timeout: 15000 }); await a.page.waitForTimeout(1500); assert.equal(a.loads, 1); assert.match(await row.textContent(), /\d+ \w+ 20\d\d/); await row.scrollIntoViewIfNeeded(); await fits(a.page, 'version'); await shoot(a.page, `version-${size}`);
+  site.down = true; await row.getByRole('button').click(); await row.getByText('Could not check').waitFor(); site.down = false; await row.getByRole('button').click(); await row.getByText('Up to date').waitFor();
+  // In a quiz: nothing happens until it is over, and then it asks. Another tab with half-typed text waits too.
+  await a.page.goto(`${base}#/quiz/${topic}`); await a.page.locator('.option').first().click(); const b = await tab('explore/facts'); await b.page.locator('input[type=search]').fill('half a w');
+  await publish(a.page, 2); await a.page.waitForTimeout(2500); assert.deepEqual([a.loads, b.loads], [1, 1]); assert.equal(await a.page.locator('.option.on').count(), 1); assert.equal(await b.page.locator('input[type=search]').inputValue(), 'half a w');
+  await a.page.locator('.session-top .iconbtn').click(); await note(a.page).waitFor(); await fits(a.page, 'update note'); await shoot(a.page, `update-note-${size}`); assert.equal(a.loads, 1);
+  await a.page.goto(`${base}#/settings`); await row.getByText('New version ready').waitFor(); assert.equal(await note(a.page).count(), 0); await row.scrollIntoViewIfNeeded(); await fits(a.page, 'version ready'); await shoot(a.page, `version-ready-${size}`); await a.page.goto(`${base}#/learn`);
+  const was = await a.page.evaluate(k => localStorage.getItem(k), KEY); await Promise.all([a.page.waitForEvent('load'), note(a.page).getByRole('button', { name: 'Update' }).click()]); await a.page.locator('.title').waitFor(); assert.equal(await edition(a.page), 2); assert.match(a.page.url(), /#\/learn$/); assert.equal(await a.page.evaluate(k => localStorage.getItem(k), KEY), was); await a.page.waitForTimeout(2500); assert.equal(a.loads, 2); assert.equal(await note(a.page).count(), 0);
+  // Put away, it is not mentioned again.
+  await b.page.goto(`${base}#/today`); await note(b.page).getByRole('button', { name: 'Not now' }).click(); await b.page.goto(`${base}#/learn`); await b.page.locator('.chapters').waitFor(); assert.equal(await note(b.page).count(), 0); assert.equal(b.loads, 1);
+  // Coming back to a plain page: it reloads itself, once, and stays where it was.
+  await b.page.goto(`${base}#/lesson/${topic}/0`); await b.page.locator('.session').waitFor(); await a.page.bringToFront(); await a.page.goto(`${base}#/how`); await a.page.locator('.how').waitFor(); await a.page.mouse.move(300, 400); await a.page.mouse.wheel(0, 300); await a.page.waitForFunction(() => scrollY > 100); await a.page.waitForTimeout(500); const y = await a.page.evaluate(() => scrollY); await back(a.page);
+  await Promise.all([a.page.waitForEvent('load'), publish(a.page, 3).catch(() => { /* the page went away under it */ })]); await a.page.locator('.title').waitFor(); assert.equal(await edition(a.page), 3); await a.page.waitForFunction(y => Math.abs(scrollY - y) < 150, y); await a.page.waitForTimeout(2500); assert.deepEqual([a.loads, b.loads], [3, 1]); assert.equal(await b.page.locator('.session').count(), 1);
+  // A server that still sends the old page does not make it go round in circles.
+  await back(a.page); await Promise.all([a.page.waitForEvent('load'), publish(a.page, 4, true).catch(() => { /* as above */ })]); await a.page.waitForTimeout(3500); assert.equal(a.loads, 4); assert.equal(await note(a.page).count(), 0); await a.page.goto(`${base}#/today`); await a.page.waitForTimeout(1500); assert.equal(a.loads, 4);
+  assert.deepEqual([...a.errors, ...b.errors], []); await context.close(); site.page = site.worker = 1; checks++;
+}
+
 for (const [size, width, height] of SIZES) {
   const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, hasTouch: size !== 'laptop', isMobile: size === 'phone', acceptDownloads: true });
   const page = await context.newPage(), problems = [], answers = new Map();
@@ -77,23 +104,30 @@ for (const [size, width, height] of SIZES) {
   /** Answers whatever is on screen, remembering right answers so that repeats are got right. */
   const answer = async (how = 'any') => {
     const labels = await page.locator('.option .label').allTextContents(), stem = await page.locator('.question h2').textContent();
-    const key = stem + [...labels].sort().join('|'), known = answers.get(key), two = await page.locator('.howmany').count();
-    const picks = known ? labels.flatMap((l, i) => (known.includes(l) ? [i] : [])) : two ? [0, 1] : [0];
+    const two = await page.locator('.howmany').count(), known = labels.flatMap((l, i) => (answers.get(stem)?.has(l) ? [i] : [])); // the wrong options differ from one time to the next
+    assert.equal(labels.length, labels.includes('True') || await page.locator('.option').count() === 2 ? 2 : 4); assert.equal(await page.getByText(/^(Easy|Medium|Hard)$/).count(), 0, 'no level beside a question');
+    const picks = known.length === (two ? 2 : 1) ? known : two ? [0, 1] : [0];
     for (const i of picks) if (size === 'laptop') await page.keyboard.press(String(i + 1)); else await page.locator('.option').nth(i).click();
     if (how === 'mock') return;
     if (how === 'sure') await press('Sure');
     if (size === 'laptop') await page.keyboard.press('Enter'); else await press('Check');
     await page.locator('.feedback').waitFor();
-    answers.set(key, await page.locator('.option.right .label').allTextContents());
+    answers.set(stem, new Set([...(answers.get(stem) ?? []), ...await page.locator('.option.right .label').allTextContents()]));
   };
-  const finishQuiz = async how => { for (let i = 0; i < 80; i++) { await answer(how); if (i === 0) { await fits('feedback'); await snap('feedback', ['light', 'dark']); } const b = page.locator('.session-actions .main'), last = (await b.textContent()) === 'Finish'; if (size === 'laptop') await page.keyboard.press('Enter'); else await b.click(); if (last || await page.locator('.finish').count()) return; } throw new Error('quiz never ended'); };
+  /** The note on what has changed is folded away, opens by keyboard, and is shown on demand only. */
+  let notes = 0;
+  const folded = async where => {
+    const note = page.locator(`${where} .note`); if (!await note.count() || notes++ > 1) return;
+    assert.equal(await note.locator('p').isVisible(), false); await note.locator('summary').focus(); await page.keyboard.press('Enter'); await note.locator('p').waitFor(); await fits('note opened'); await note.scrollIntoViewIfNeeded(); await snap(`note-open${where.replace('.', '-')}`, ['light', 'dark']); await page.keyboard.press('Enter'); assert.equal(await note.locator('p').isVisible(), false); await page.locator('.session-actions .main').focus();
+  };
+  const finishQuiz = async how => { for (let i = 0; i < 80; i++) { await answer(how); if (i === 0) { await fits('feedback'); await snap('feedback', ['light', 'dark']); } assert.equal(await page.locator('.feedback .tell, .feedback figcaption:not(.visuals figcaption)').count(), 0); await folded('.feedback'); const b = page.locator('.session-actions .main'), last = (await b.textContent()) === 'Finish'; if (size === 'laptop') await page.keyboard.press('Enter'); else await b.click(); if (last || await page.locator('.finish').count()) return; } throw new Error('quiz never ended'); };
 
   await open('today'); await fits('welcome'); await snap('welcome'); assert.equal(await page.locator('.installcard').count(), 0, 'no install card before a lesson');
   if (size === 'ipad') assert.equal(await page.locator('meta[http-equiv=Content-Security-Policy]').count(), 1);
   await page.locator('.hero').click();
   await fits('lesson intro'); await snap('lesson-intro');
   await press('Quiz me first'); await page.locator('.option').first().click(); if (await page.locator('.howmany').count()) await page.locator('.option').nth(1).click(); await press('Have a guess'); await fits('pretest'); await press('Show me the facts');
-  for (let i = 0; i < 8; i++) { await fits('card'); if (i === 1) await snap('lesson-card', ['light', 'dark']); const b = page.locator('.session-actions .main'), last = (await b.textContent()) === 'Now remember them'; await b.click(); if (last) break; }
+  for (let i = 0; i < 8; i++) { await fits('card'); assert.equal(await page.locator('.factcard .tell, .pic figcaption').count(), 0); await folded('.factcard'); if (i === 1) await snap('lesson-card', ['light', 'dark']); const b = page.locator('.session-actions .main'), last = (await b.textContent()) === 'Now remember them'; await b.click(); if (last) break; }
   await fits('question'); await snap('question', ['light', 'dark']);
   await finishQuiz(); await fits('lesson done'); await snap('lesson-done');
   const learned = Object.values((await state()).facts).filter(f => f.learned && f.m).length;
@@ -123,6 +157,13 @@ for (const [size, width, height] of SIZES) {
   await page.locator('.session-actions').getByRole('button', { name: 'Hand in' }).click(); await fits('hand in'); await page.locator('dialog').getByRole('button', { name: 'Hand in' }).click();
   await page.locator('.score').waitFor(); await fits('result'); await snap('result', ['light', 'dark']);
   { const s = await state(); assert.equal(s.active, null); assert.equal(s.mocks.length, 1); assert.equal(s.mocks[0].items.length, 24); assert.equal(Number((await page.locator('.score h1').textContent()).split(' ')[0]), s.mocks[0].score); }
+  // Which level each was, and filters by level and by right or wrong. Every question shows what was on screen.
+  { const list = page.locator('.marked > li'), n = () => list.count(), shown = (await state()).mocks[0].items; const all = page.locator('.filters').getByRole('button', { name: 'All', exact: true });
+    if (await all.count()) await all.click(); assert.equal(await n(), 24); assert.deepEqual(await list.evaluateAll(ls => ls.map(l => l.querySelectorAll('.seen li').length)), shown.map(i => i.order.length)); assert.ok(shown.every(i => i.a.every(k => i.order.includes(k))));
+    if (!real) assert.ok(shown.filter(i => /\.t\d+$/.test(i.q)).length >= 19, 'questions kept for tests');
+    if (await page.locator('.breakdown.three').count()) { const sums = await page.locator('.breakdown.three b').allTextContents(); let total = 0; for (const [i, name] of (await page.locator('.breakdown.three li > span:first-child').allTextContents()).entries()) { await press(name); total += await n(); assert.equal(await n(), Number(sums[i].split('/')[1])); await press('Right'); assert.equal(await n(), Number(sums[i].split('/')[0])); await fits(`${name}, right`); await all.click(); } assert.equal(total, 24); }
+    else assert.ok(real, 'the fixture has levels');
+    await page.locator('.filters').scrollIntoViewIfNeeded(); await fits('all answers'); await snap('result-list', ['light', 'dark']); await page.evaluate(() => scrollTo(0, 0)); }
   const missed = page.getByRole('button', { name: 'Practise what I missed' }); if (await missed.count()) { await missed.click(); await page.locator('.question').waitFor(); await fits('missed'); }
 
   // A test whose time ran out while the page was closed is marked on return.
@@ -161,7 +202,7 @@ for (const [size, width, height] of SIZES) {
     if (size === 'laptop') { await page.locator('.placelink').first().hover(); assert.deepEqual(await lit(), ['Exampleton', 'Exampleton one', '']); await page.mouse.move(2, 2); assert.deepEqual(await lit(), ['', '', '']); }
     await page.locator('.placelink').first().focus(); await page.keyboard.press('Tab'); assert.deepEqual(await lit(), ['Testbury', 'Testbury', '']); await page.keyboard.press('Enter'); await page.keyboard.press('Tab'); assert.equal((await lit())[0], 'York New');
     // Its picture opens large; Escape and the cross put it away and the lesson stays where it was.
-    await page.locator('.enlarge').click(); await page.locator('dialog.picture img').waitFor(); await fits('enlarged'); await snap('enlarged'); await page.keyboard.press('ArrowRight'); await page.keyboard.press('Escape'); await page.locator('dialog').waitFor({ state: 'detached' }); assert.equal(await page.locator('.count').textContent(), '1/4');
+    await page.locator('.enlarge').click(); await page.locator('dialog.picture img').waitFor(); assert.match(await page.locator('dialog.picture p').textContent(), /Count the dots/); await fits('enlarged'); await snap('enlarged'); await page.keyboard.press('ArrowRight'); await page.keyboard.press('Escape'); await page.locator('dialog').waitFor({ state: 'detached' }); assert.equal(await page.locator('.count').textContent(), '1/4');
     assert.match(await page.locator('.enlarge img').getAttribute('alt'), /one dots/); assert.ok(await page.locator('.enlarge img').evaluate(i => i.naturalWidth > 0 && Math.abs(i.width / i.height - 4 / 3) < 0.02));
     // The line-up opens over the lesson.
     await page.locator('.lookalikes').click(); await page.locator('dialog .members').waitFor(); await fits('line-up over a lesson'); await page.locator('dialog .check input').nth(3).check(); await page.getByRole('button', { name: 'Compare these 2' }).click(); assert.equal(await page.locator('.close > li').count(), 2); assert.deepEqual(await page.locator('.close mark').allTextContents(), ['one', 'three']); await fits('compare two'); await snap('compare-two', ['light', 'dark']);
@@ -182,7 +223,7 @@ for (const [size, width, height] of SIZES) {
           if (gallery) for (const alt of await page.locator('.option img').evaluateAll(is => is.map(x => x.alt))) assert.ok(!title.includes(alt));
           await page.waitForTimeout(80); await fits('picture question'); await snap(`picture-${gallery ? 'which' : 'name'}`, ['light', 'dark']);
         }
-        const pic = await page.locator('.picture-q').count(); if (size === 'laptop') await page.keyboard.press('1'); else await page.locator('.option').first().click(); await page.locator('.feedback').waitFor(); if (pic) { await fits('picture answer'); await snap('picture-answer', ['light', 'dark']); }
+        const pic = await page.locator('.picture-q').count(); if (size === 'laptop') { await page.waitForTimeout(100); await page.keyboard.press('1'); } else await page.locator('.option').first().click(); await page.locator('.feedback').waitFor(); if (pic) { await fits('picture answer'); await snap('picture-answer', ['light', 'dark']); }
         if (await page.locator('.mixed button').count() && !kinds.has('compared')) { await page.locator('.mixed button').click(); assert.equal(await page.locator('dialog .close > li').count(), 2); await fits('compare after a mix-up'); await snap('mixed-up'); await page.keyboard.press('Escape'); await page.locator('dialog').waitFor({ state: 'detached' }); kinds.add('compared'); }
       }
       await page.locator('.session-actions .main').click();
@@ -212,6 +253,13 @@ for (const [size, width, height] of SIZES) {
   await page.reload();
   const topic = await page.evaluate(() => location.hash) && (real ? 'early-britain' : 'three-a');
   for (const [route, name, themes] of [['today', 'today', ['light', 'dark']], ['learn', 'learn', ['light', 'dark']], [`topic/${topic}`, 'topic'], ['practise', 'practise', ['light', 'dark']], ['explore/map', 'explore-map', ['light', 'dark']], ['explore/timeline', 'explore-timeline', ['light', 'dark']], ['explore/facts', 'explore-facts'], ['progress', 'progress', ['light', 'dark']], ['how', 'how'], ['test-day', 'test-day', ['light', 'dark']], ['nowhere', 'not-found']]) { await open(route); await page.waitForTimeout(150); await fits(name); await snap(name, themes); }
+  // Practise: every way in is in sight at once, and so is the start of the mixed quiz. A level is kept to, or the page says there is none.
+  { await page.evaluate(() => scrollTo(0, 0)); await open('practise'); const inSight = async l => { const r = await l.boundingBox(); return r.y >= 0 && r.y + r.height <= height - (size === 'phone' ? 66 : 0); };
+    assert.equal(await page.locator('.tile').count(), 4); for (const l of [...await page.locator('.tile').all(), page.getByRole('heading', { name: 'Mixed quiz' })]) assert.ok(await inSight(l), 'in sight without scrolling');
+    const go = page.locator('.startbar .btn'); await page.locator('.themes label').first().click();
+    if (!real) { await press('Hard'); assert.match(await go.textContent(), /^Start \d hard questions? on 1 theme$/); assert.match(await page.locator('.startbar .soft').textContent(), /^Only \d facts? there/); await fits('few hard ones'); await snap('practise-hard', ['light', 'dark']);
+      const n = Number((await go.textContent()).match(/\d+/)[0]); await go.click(); await page.locator('.question').waitFor(); assert.match(page.url(), /\/hard$/); assert.equal(await page.locator('.count').textContent(), `0/${n}`); assert.doesNotMatch(await page.locator('.session').textContent(), /hard/i); await fits('hard quiz'); }
+    await open('quiz/nothing/easy'); await page.getByText('There are no easy questions there').waitFor(); await open('quiz/four/nonsense'); await page.locator('.title').waitFor(); assert.equal(await page.locator('.question').count(), 0); }
   // Test day: outside links open safely, and Today brings the page forward in the last week.
   await open('test-day'); for (const d of await page.locator('.testday summary').all()) await d.click(); await fits('test day opened'); await snap('test-day-open');
   { const out = await page.locator('.testday a[href^="http"]').evaluateAll(as => as.map(a => [a.target, a.rel, new URL(a.href).hostname])); assert.equal(out.length, 7); for (const [target, rel, host] of out) { assert.equal(target, '_blank'); assert.equal(rel, 'noopener noreferrer'); assert.ok(['www.gov.uk', 'www.lituktestbooking.co.uk', 'www.officiallifeintheuk.co.uk'].includes(host)); } }
@@ -245,7 +293,7 @@ for (const [size, width, height] of SIZES) {
   // Two tabs add to each other.
   const other = await context.newPage(); await other.goto(`${base}#/settings`); await other.getByRole('button', { name: '40', exact: true }).click(); await open('settings'); await press('Fixed'); { const s = await state(); assert.equal(s.settings.goal, 40); assert.equal(s.settings.shuffle, false); }
   assert.deepEqual(problems, []);
-  await everything(size, { width, height }); await steps(size, { width, height });
+  await everything(size, { width, height }); await steps(size, { width, height }); await updates(size, { width, height });
   console.log(`ok ${size} ${width}x${height}`);
   await context.close();
 }

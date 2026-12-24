@@ -20,10 +20,17 @@ describe('reading a state', () => {
   it.each<[string, (s: any) => void]>([
     ['prototype key', s => { s.facts = JSON.parse('{"__proto__":{"learned":1}}'); }], ['constructor key', s => { s.facts = { constructor: {} }; }], ['markup in an id', s => { s.facts = { 'a.<b>': {} }; }],
     ['non-finite number', s => { s.facts['a.x'].m.s = null; }], ['negative stability', s => { s.facts['a.x'].m.s = -1; }], ['more right than asked', s => { s.questions['a.q1'].right = 9; }], ['score above length', s => { s.mocks[0].score = 2; }],
-    ['bad answers', s => { s.mocks[0].items[0].a = [0, 0]; }], ['endless test', s => { s.active.deadline = 1e14; }], ['cursor out of range', s => { s.active.cur = 5; }], ['bad order', s => { s.active.items[0].order = [0, 3]; }],
+    ['bad answers', s => { s.mocks[0].items[0].a = [0, 0]; }], ['endless test', s => { s.active.deadline = 1e14; }], ['cursor out of range', s => { s.active.cur = 5; }], ['bad order', s => { s.active.items[0].order = [0, 8]; }], ['order with a repeat', s => { s.active.items[0].order = [1, 1]; }], ['order of one', s => { s.mocks[0].items[0].order = [1]; }], ['order too long', s => { s.mocks[0].items[0].order = [0, 1, 2, 3, 4]; }],
     ['bad date', s => { s.settings.testDate = '2026-99-99'; }], ['bad theme', s => { s.settings.theme = 'x"onload'; }], ['too many tests', s => { s.mocks = Array(201).fill(s.mocks[0]); }], ['missing part', s => { delete s.days; }], ['array for object', s => { s.facts = []; }], ['no version', s => { delete s.v; }],
   ])('rejects %s', (_, spoil) => { const s = copy(); spoil(s); expect(() => parseState(s)).toThrow(StateError); });
-  it('recognises newer versions', () => expect(() => parseState({ ...copy(), v: 3 })).toThrow(NewerVersionError));
+  it('recognises newer versions', () => expect(() => parseState({ ...copy(), v: 4 })).toThrow(NewerVersionError));
+  it('keeps which options were on screen, out of up to eight', () => {
+    const s = copy(); s.active.items[0].order = [7, 1, 4, 0]; s.active.items[0].a = [7]; s.mocks[0].items[0] = { q: 'a.t1', a: [6, 2], order: [2, 6, 5, 3] };
+    const back = parseState(s);
+    expect(back.active!.items[0]).toMatchObject({ order: [7, 1, 4, 0], a: [7] }); expect(back.mocks[0]!.items[0]).toEqual({ q: 'a.t1', a: [6, 2], order: [2, 6, 5, 3] });
+    expect(mergeStates(back, parseState(copy())).mocks[0]!.items[0]!.order).toEqual([2, 6, 5, 3]);
+  });
+  it('reads what version 2 saved', () => expect(parseState({ ...copy(), v: 2 })).toEqual(sample()));
   it('counts days by the calendar', () => expect(daysUntil('2026-04-01', new Date(2026, 2, 28, 23, 30).getTime())).toBe(4));
 });
 

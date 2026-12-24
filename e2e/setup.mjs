@@ -22,12 +22,18 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 export function serve(mode) {
   const ready = option('--dist'), out = ready ?? `dist-e2e/${process.pid}`; // --dist reuses a finished build, so that sizes can run side by side
   if (!ready) execFileSync(process.execPath, [join(root, 'node_modules/vite/bin/vite.js'), 'build', '--outDir', out, '--emptyOutDir', ...(mode ? ['--mode', mode] : [])], { cwd: root, stdio: ['ignore', 'ignore', 'inherit'], env: { ...process.env, NODE_ENV: 'production' } });
+  // A later edition is the same app under another name: its scripts are called something else and it is dated later. `page` can lag behind `worker`.
+  const site = { page: 1, worker: 1, down: false }, script = /(assets\/index-[\w-]+)\.js/g, named = (text, n) => (n === 1 ? text : text.replace(script, `$1.e${n}.js`));
   const server = createServer((req, res) => {
-    const p = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/^\/sub\//, '/');
-    try { const file = p === '/' ? '/index.html' : p, body = readFileSync(join(root, out, file)); res.writeHead(200, { 'content-type': TYPES[extname(file)] ?? 'application/octet-stream' }).end(body); } catch { res.writeHead(404).end(); }
+    const p = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/^\/sub\//, '/').replace(/\.e\d+\.js$/, '.js');
+    try { const file = p === '/' ? '/index.html' : p; let body = readFileSync(join(root, out, file));
+      if (file === '/index.html') body = named(String(body), site.page).replace(/(name="built" content=")[^"]*/, (all, a) => (site.page === 1 ? all : `${a}2031-02-0${site.page}T10:00:00Z`));
+      if (file === '/sw.js' && site.down) return res.writeHead(503).end();
+      if (file === '/sw.js') body = named(String(body), site.worker).replace(/VERSION = '(\w+)'/, `VERSION = '$1${site.worker === 1 ? '' : `e${site.worker}`}'`);
+      res.writeHead(200, { 'content-type': TYPES[extname(file)] ?? 'application/octet-stream' }).end(body); } catch { res.writeHead(404).end(); }
   }).listen(0);
   if (!ready) process.on('exit', () => rmSync(join(root, out), { recursive: true, force: true }));
-  return { server, base: `http://localhost:${server.address().port}/sub/` };
+  return { server, site, base: `http://localhost:${server.address().port}/sub/` };
 }
 /** Nothing scrolls sideways and every target is big enough to tap. Names inside a sentence and crowded map pins do each other's job, so they may be smaller. */
 export const layoutFaults = page => page.evaluate(() => [

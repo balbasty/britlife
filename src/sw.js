@@ -92,6 +92,7 @@ async function fillOnce() {
   await tell(report(TOTAL - left, left ? 'part' : 'done', left ? why : undefined));
 }
 self.addEventListener('message', e => {
+  if (e.data?.app === 'which') e.source?.postMessage({ app: { version: VERSION, files: FILES } }); // an open page finds out whether it is still the current one
   const ask = e.data?.pictures;
   if (ask === 'fill') e.waitUntil(filling ??= fillOnce());
   if (ask === 'look') e.waitUntil((async () => {

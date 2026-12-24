@@ -1,9 +1,12 @@
 import { useEffect, useRef } from 'preact/hooks';
 import { content } from './app-content';
+import { levelNamed } from './lib/learning';
 import { finishMock } from './lib/mock';
 import { replace, useRoute } from './lib/router';
 import { store, useStore } from './lib/store';
 import { nudge } from './lib/sync';
+import { firstPlace } from './lib/update';
+import type { Level } from './lib/types';
 import { Frame, NAV } from './ui/Frame';
 import { Explore } from './screens/Explore';
 import { How } from './screens/How';
@@ -51,13 +54,14 @@ export function App() {
     return () => clearInterval(t);
   }, [s.active?.id]);
   useEffect(() => {
-    if (page !== 'explore') scrollTo(0, 0);
+    const y = firstPlace();
+    if (page !== 'explore') scrollTo(0, y);
     document.title = `${NAV.find(n => n.path === page)?.name ?? TITLES[page] ?? 'Life in the UK'} · Life in the UK study companion`;
   }, [key]);
 
   switch (page) { // sessions fill the screen; everything else sits inside the navigation
     case 'lesson': if (content.topics.find(t => t.id === a)?.lessons[Number(b)]) return <LessonPage id={a} index={Number(b)} />; break;
-    case 'quiz': return <PracticeOr key={key} ids={a.split('+')} />;
+    case 'quiz': if (!b || levelNamed(b)) return <PracticeOr key={key} ids={a.split('+')} level={levelNamed(b) ?? undefined} />; break;
     case 'missed': return <PracticeQuiz key={key} ids={missedQuiz(a)} title="What you missed" exit={`#/result/${a}`} again={false} />;
     case 'review': return <Review />;
     case 'map-quiz': return <MapQuiz />;
@@ -69,7 +73,7 @@ export function App() {
     : page === 'mix-ups' ? <MixUps /> : page === 'mock' ? <MockPage /> : page === 'result' ? <Result id={a} /> : page === 'progress' ? <Progress /> : page === 'settings' ? <Settings /> : page === 'how' ? <How /> : page === 'test-day' ? <TestDay /> : <NotFound />;
   return <Frame key={page === 'explore' ? page : key} page={page}>{inner}</Frame>;
 }
-const PracticeOr = ({ ids }: { ids: string[] }) => {
+const PracticeOr = ({ ids, level }: { ids: string[]; level?: Level }) => {
   const topics = content.topics.filter(t => ids.includes(t.id));
-  return <PracticeQuiz ids={themeQuiz(topics.map(t => t.id))} title={topics.length === 1 ? topics[0]!.title : 'Mixed quiz'} exit="#/practise" again />;
+  return <PracticeQuiz ids={themeQuiz(topics.map(t => t.id), level)} level={level} title={topics.length === 1 ? topics[0]!.title : 'Mixed quiz'} exit="#/practise" again />;
 };

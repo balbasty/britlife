@@ -135,10 +135,10 @@ for (const [size, width, height] of SIZES) {
     await p.evaluate(t => { location.hash = t; }, `#/quiz/${flag('--content') ? 'early-britain' : 'three-a'}`); await p.locator('.option').first().waitFor();
     const known = new Map();
     for (let i = 0; i < 80; i++) {
-      const stem = await p.locator('.question h2').textContent(), labels = await p.locator('.option .label').allTextContents(), key = stem + [...labels].sort().join('|'), two = await p.locator('.howmany').count();
-      const picks = known.has(key) ? labels.flatMap((l, j) => (known.get(key).includes(l) ? [j] : [])) : two ? [0, 1] : [0];
+      const stem = await p.locator('.question h2').textContent(), labels = await p.locator('.option .label').allTextContents(), two = await p.locator('.howmany').count(), sure = labels.flatMap((l, j) => (known.get(stem)?.has(l) ? [j] : []));
+      const picks = sure.length === (two ? 2 : 1) ? sure : two ? [0, 1] : [0];
       for (const j of picks) await p.locator('.option').nth(j).click();
-      await a.press('Check'); await p.locator('.feedback').waitFor(); known.set(key, await p.locator('.option.right .label').allTextContents());
+      await a.press('Check'); await p.locator('.feedback').waitFor(); known.set(stem, new Set([...(known.get(stem) ?? []), ...await p.locator('.option.right .label').allTextContents()]));
       const m = p.locator('.session-actions .main'), last = await m.textContent() === 'Finish'; await m.click(); if (last) break;
     }
     await p.locator('.finish').waitFor(); assert.equal(google.calls.length, n); await p.waitForTimeout(4000); assert.ok(google.calls.length > n, 'quiet sync'); assert.deepEqual(google.state.questions, (await a.state()).questions); }
@@ -152,10 +152,10 @@ for (const [size, width, height] of SIZES) {
 
   // Files the app cannot use are left exactly as they are.
   { const [id, good] = [...google.files][0];
-    for (const [text, says] of [['{"app":"life-in-the-uk-progress","format":1,"state":{"v":2}}', /could not be read/], ['not json', /could not be read/], [good.replace('"v":2', '"v":3'), /newer version/]]) {
+    for (const [text, says] of [['{"app":"life-in-the-uk-progress","format":1,"state":{"v":3}}', /could not be read/], ['not json', /could not be read/], [good.replace('"v":3', '"v":4'), /newer version/]]) {
       google.files.set(id, text); const was = await a.state(); await a.press('Sync now'); await a.press('Sync now').catch(() => {}); await a.see(says); assert.equal(google.only, text); assert.deepEqual(await a.state(), was);
       if (text === 'not json') { await a.look('sync-damaged'); await a.press('Replace the copy in Drive'); await a.look('sync-replace'); await a.press('Leave it'); }
-      else if (/v":3/.test(text)) assert.equal(await a.page.getByRole('button', { name: 'Replace the copy in Drive' }).count(), 0);
+      else if (/v":4/.test(text)) assert.equal(await a.page.getByRole('button', { name: 'Replace the copy in Drive' }).count(), 0);
     }
     google.files.set(id, good); await a.press('Sync now'); await a.synced(); await a.page.locator('.sync .msg.bad').waitFor({ state: 'detached' }); }
 
@@ -208,7 +208,10 @@ for (const [size, width, height] of SIZES) {
   google.files.clear(); google.fail = null;
   const c = await device(['three-a.a']), config = () => c.page.evaluate(() => JSON.parse(localStorage.getItem('life-in-the-uk:sync'))), says = t => c.page.waitForFunction(x => [...document.querySelectorAll('.login, .gear button')].some(e => e.checkVisibility() && e.getAttribute('aria-label').includes(x)), t);
   const live = { id: 'open', startedAt: Date.now(), deadline: Date.now() + 2e6, cur: 0, items: [{ q: 'three-a.q1', a: [], order: [0, 1], flag: true }] }; await c.edit({ active: live }); await c.open('learn'); await c.page.reload(); await c.look('account-out', ['light', 'dark']);
-  assert.equal(await c.account.getAttribute('aria-label'), 'Sign in with Google'); await c.account.click(); await says('Ada Example, ada@example.org, Signed in'); assert.equal(new URL(c.page.url()).hash, '#/learn'); assert.equal(google.files.size, 1); assert.deepEqual((await c.state()).active, live); assert.equal(google.state.active, null);
+  assert.equal(await c.account.getAttribute('aria-label'), 'Sign in with Google');
+  if (size === 'phone') { const n = google.asked.length, box = c.page.locator('dialog'); await c.account.click(); await box.getByText('Signing in is optional and does one thing').waitFor(); await c.look('account-why', ['light', 'dark']); await c.press('Not now'); await box.waitFor({ state: 'detached' }); assert.equal(google.asked.length, n, 'nothing goes to Google yet'); await c.account.click(); await box.getByRole('button', { name: 'Sign in with Google' }).click(); }
+  else { await c.page.locator('.login').getByText('Only to sync your progress').waitFor(); await c.account.click(); }
+  await says('Ada Example, ada@example.org, Signed in'); assert.equal(new URL(c.page.url()).hash, '#/learn'); assert.equal(google.files.size, 1); assert.deepEqual((await c.state()).active, live); assert.equal(google.state.active, null);
   await c.look('account-in', ['light', 'dark']); await c.account.click(); await c.page.locator('dialog').getByText('ada@example.org').waitFor(); await c.look('account-panel', ['light', 'dark']); { const n = google.calls.length; await c.page.locator('dialog').getByRole('button', { name: 'Sync now' }).click(); await c.page.locator('dialog').getByText('Last synced just now').waitFor(); assert.ok(google.calls.length > n); } await c.press('Close');
   assert.ok(!JSON.stringify([await c.state(), google.only]).includes('example.org')); await c.clean();
   // After a reload the sign-in is gone, and it says so; one tap brings it back without choosing an account.

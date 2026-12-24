@@ -111,7 +111,6 @@
    "id": "law.law-for-all",
    "title": "One law for everybody",
    "text": "The law gives **equal treatment** to every person in the UK. It applies to all, **whoever they are** and **wherever they come from**.",
-   "hook": "The same speed camera flashes at the lorry, the limousine and the tourist's hire car.",
    "emoji": "📸",
    "importance": 2,
    "image": {"file":"law.law-for-all.svg","alt":"A big yellow speed camera flashes three times. The same white flash lands on a dusty lorry, a long black limousine and a small hire car with suitcases on its roof.","look":"Three very different drivers, one camera, exactly the same flash for each: the law treats everyone alike."}
@@ -120,7 +119,6 @@
    "id": "law.criminal-law",
    "title": "Criminal law",
    "text": "**Criminal law** is about **crimes**. They are usually investigated by the **police** (sometimes by a council or other authority), and the **courts punish** them.",
-   "hook": "Criminal = the state against you: a siren, a uniform, a dock.",
    "emoji": "🚓",
    "importance": 3,
    "image": {"file":"law.criminal-law.svg","alt":"An enormous blue police light glows over a wooden courtroom dock. In the dock stands a man in a striped jumper and eye mask with a sack beside him, and a police officer in a tall helmet stands on each side.","look":"Siren, uniform, dock: in criminal law the state itself is against you, and the court can punish you."}
@@ -129,7 +127,6 @@
    "id": "law.civil-law",
    "title": "Civil law",
    "text": "**Civil law** settles **disputes** between people or groups. Examples are **debt, housing, consumer rights** and **employment** problems.",
-   "hook": "Civil = person against person: a tenant, a landlord, a leaking roof and a folder of letters. No siren.",
    "emoji": "📁",
    "importance": 3,
    "image": {"file":"law.civil-law.svg","alt":"Rain drips through a hole in a ceiling. A tenant sits indoors under a yellow umbrella on one side of a table; the landlord with a big bunch of keys sits on the other. Between them stand a bucket and a tall stack of letters.","look":"Tenant against landlord, a leaking roof and a heap of letters: a dispute between people, and no police."}
@@ -138,7 +135,6 @@
    "id": "law.weapons-drugs",
    "title": "Weapons, drugs, racial crime",
    "text": "It is a crime to **carry a weapon** of any kind, **even for self-defence**. Selling or buying **illegal drugs** is a crime, and so is causing **harassment or alarm** because of someone's **religion or ethnic origin**.",
-   "hook": "\"It's only for protection\" does not work: the officer still puts the knife in the evidence bag.",
    "emoji": "🔪",
    "importance": 3,
    "image": {"file":"law.weapons-drugs.svg","alt":"Three clear evidence bags with red seals hang in a row on an orange wall. The first holds a pocket knife, the second some pills, the third a jagged black speech bubble. A hand in a blue glove is hanging up the knife.","look":"Three bags, three crimes: carrying a knife even “for protection”, dealing in drugs, and abuse about race or religion."}
@@ -147,7 +143,6 @@
    "id": "law.smoking-alcohol",
    "title": "Tobacco and alcohol rules",
    "text": "It is illegal to sell **tobacco** or **alcohol** to anyone **under 18**, or to **buy alcohol for** someone under 18. **Smoking** is banned in nearly all **enclosed public places**.",
-   "hook": "18 is the shopkeeper's magic number. And the smokers huddle outside the pub door in the rain.",
    "emoji": "🚭",
    "importance": 3,
    "contrast": "ages",
@@ -159,7 +154,6 @@
    "id": "law.police-role",
    "title": "What the police do",
    "text": "The police **protect life and property**, **prevent disturbances** (keep the peace), and **prevent and detect crime**.",
-   "hook": "Shield, calming hand, magnifying glass: protect, keep the peace, detect.",
    "emoji": "👮",
    "importance": 3,
    "image": {"file":"law.police-role.svg","alt":"A smiling police officer in a tall helmet has three arms. One holds a round shield over a little house and a child, one is raised palm down to calm things, and one holds a big magnifying glass over a trail of footprints.","look":"Three arms for three jobs: shield life and property, calm trouble, and look for clues to crime."}
@@ -168,7 +162,6 @@
    "id": "law.police-forces",
    "title": "Police forces",
    "text": "The police are organised into **separate forces**, each led by a **Chief Constable**. They are **independent of the government**.",
-   "hook": "A minister may phone, but cannot order an arrest: the Chief Constable holds the radio.",
    "emoji": "📻",
    "importance": 2,
    "image": {"file":"law.police-forces.svg","alt":"A map of Britain hangs on a red wall, cut into four big coloured pieces, each with its own small police cap. A senior officer with silver braid on his cap speaks into a radio. On his desk a telephone rings, but its cord has been cut.","look":"Each piece of the map has its own force and its own chief. The minister’s phone line is cut: government cannot give the orders."}
@@ -177,7 +170,6 @@
    "id": "law.pcc",
    "title": "Police and Crime Commissioners",
    "text": "Since **November 2012** the public in **England and Wales** has elected **Police and Crime Commissioners (PCCs)**. They set local police **priorities** and the **budget**, and **appoint the Chief Constable**.",
-   "hook": "The PCC holds the wallet and the wish list, and hires the chief. The chief catches the burglars.",
    "emoji": "🗳️",
    "importance": 2,
    "year": 2012,
@@ -188,7 +180,6 @@
    "id": "law.pcso",
    "title": "Community support officers",
    "text": "**Police community support officers (PCSOs)** **patrol the streets**, deal with the public and back up police at **crime scenes and major events**.",
-   "hook": "S for Support and Street: the friendly blue-and-white figure you meet outside the school gate.",
    "emoji": "🚶",
    "importance": 2,
    "image": {"file":"law.pcso.svg","alt":"Outside a red brick school a cheerful support officer in a yellow waistcoat and a flat cap with a bright blue band waves. Two children with satchels wave back from the school gate, and a dog trots by on the pavement.","look":"A blue band on the cap, a yellow waistcoat and a wave: the support officer walks the streets and knows everybody."}
@@ -197,7 +188,6 @@
    "id": "law.police-complaints",
    "title": "Police conduct and complaints",
    "text": "The police must **obey the law** too. Anyone can complain at a **police station**, by writing to the **Chief Constable**, or to an **independent body**.",
-   "hook": "Who guards the guards? They too can be written up: there is a form for the person in the uniform.",
    "emoji": "📝",
    "importance": 2,
    "note": "The handbook's names for some bodies are out of date. In England and Wales it is now the Independent Office for Police Conduct (IOPC). In Northern Ireland it is still the Police Ombudsman.",
@@ -207,7 +197,6 @@
    "id": "law.arrest",
    "title": "If you are arrested",
    "text": "If the police arrest you and take you to a station, an officer must **tell you the reason**, and you can **get legal advice**.",
-   "hook": "Two words at the desk: \"Why?\" gets an answer, \"Lawyer\" gets a phone call.",
    "emoji": "🚓",
    "importance": 2,
    "image": {"file":"law.arrest.svg","alt":"At a police station desk an arrested woman faces an officer. The officer’s speech bubble holds a picture of a bicycle. The woman already has a telephone at her ear, and its long curly cord leads up to a lawyer with a briefcase in a circle of light.","look":"Two rights at the desk: the officer tells her why (the bicycle), and the phone gets her a lawyer."}
@@ -216,7 +205,6 @@
    "id": "law.judiciary",
    "title": "Independent judges",
    "text": "**Judges** (together, the **judiciary**) **interpret the law** and make sure that **trials are fair**. The **government cannot interfere**. Judges can order a **public body** to change its ways or **pay compensation**.",
-   "hook": "A glass wall between Parliament and the courtroom: politicians can write the rules but cannot reach through to the judge.",
    "emoji": "👨‍⚖️",
    "importance": 3,
    "contrast": "courts",
@@ -227,7 +215,7 @@
    "id": "law.magistrates",
    "title": "Courts for minor crimes",
    "text": "**Minor** criminal cases go to a **Magistrates' Court** in England, Wales and Northern Ireland, and to a **Justice of the Peace Court** in **Scotland**.",
-   "hook": "Small crime, small court. In Scotland the small one is a \"JP\": think Just Petty.",
+   "hook": "In Scotland the small court is a \"JP\" court: think Just Petty.",
    "emoji": "🧑‍⚖️",
    "importance": 3,
    "contrast": "courts",
@@ -238,7 +226,6 @@
    "id": "law.who-are-magistrates",
    "title": "Who magistrates are",
    "text": "**Magistrates** and **Justices of the Peace** are **local people**. In England, Wales and Scotland they are usually **unpaid** and need **no legal qualifications**. In **Northern Ireland** a **paid, legally qualified** judge hears these cases instead.",
-   "hook": "Your baker by day, on the bench by appointment: three ordinary people with training but no law degree and no wage.",
    "emoji": "🥖",
    "importance": 2,
    "contrast": "courts",
@@ -249,7 +236,7 @@
    "id": "law.serious-crime",
    "title": "Courts for serious crimes",
    "text": "**Serious** offences go to the **Crown Court** in England, Wales and Northern Ireland. In **Scotland** they go to a **Sheriff Court**, and the most serious, such as **murder**, to the **High Court**.",
-   "hook": "Follow the hats. South of the border a crown. North of it a sheriff's badge, and for murder you climb \"high\" to the High Court.",
+   "hook": "Follow the badges: a crown in most of the UK, a sheriff's star in Scotland, and for murder there you climb \"high\" to the High Court.",
    "emoji": "🤠",
    "importance": 3,
    "contrast": "courts",
@@ -260,7 +247,7 @@
    "id": "law.jury-size",
    "title": "12 or 15 on a jury",
    "text": "A jury has **12 people** in England, Wales and Northern Ireland, and **15** in **Scotland**. The jury decides the **verdict**; the **judge** decides the **penalty**.",
-   "hook": "A dozen eggs in most of the UK. Scotland adds a rugby team: 15 players.",
+   "hook": "A dozen eggs in most of the UK. In Scotland, a rugby union team: 15.",
    "emoji": "🥚",
    "importance": 3,
    "contrast": "courts",
@@ -272,7 +259,6 @@
    "id": "law.youth-court",
    "title": "Youth Court",
    "text": "In England, Wales and Northern Ireland most cases against people aged **10 to 17** go to a **Youth Court**. The **public is not allowed in**, and the accused's **name and photo cannot be published**. Scotland uses the **Children's Hearings System**.",
-   "hook": "A closed door and a blurred face in the newspaper, so that a teenager's mistake does not follow them for life.",
    "emoji": "🧒",
    "importance": 3,
    "contrast": "ages",
@@ -284,7 +270,6 @@
    "id": "law.county-court",
    "title": "County Courts",
    "text": "Most **civil disputes** go to a **County Court**: getting money back, **personal injury**, **divorce**, other **family matters** and **breaches of contract**. In **Scotland** most go to the **Sheriff Court**.",
-   "hook": "County = accounts and couples: who owes what, and who is leaving whom. In Scotland the busy sheriff does this job as well.",
    "emoji": "💷",
    "importance": 3,
    "contrast": "courts",
@@ -296,7 +281,6 @@
    "id": "law.high-court-session",
    "title": "Bigger civil cases",
    "text": "More serious **civil** cases go to the **High Court** in England, Wales and Northern Ireland, and to the **Court of Session** in **Edinburgh** for **Scotland**.",
-   "hook": "The trap: \"High Court\" means big civil cases in London, but murder in Scotland. Scots with a big civil case have a \"session\" in Edinburgh.",
    "emoji": "🏛️",
    "importance": 2,
    "place": {
@@ -332,7 +316,6 @@
    "id": "law.small-claims",
    "title": "Small claims",
    "text": "The **small claims procedure** settles **minor disputes** informally, **without needing a lawyer**. In **England and Wales** it covers claims **under £10,000**.",
-   "hook": "No wigs: a judge and two people with receipts, either side of a table in an ordinary room.",
    "emoji": "🧾",
    "importance": 2,
    "note": "In Scotland (where it is now called \"simple procedure\") and Northern Ireland the limit is £5,000. Older handbook printings say £3,000.",
@@ -341,8 +324,7 @@
   {
    "id": "law.solicitors",
    "title": "Solicitors",
-   "text": "**Solicitors** are **trained lawyers** who give **legal advice**, take action for clients and **represent them in court**. Ask about **charges** first.",
-   "hook": "You solicit (ask for) help: a desk, a stack of files, and a clock that costs money.",
+   "text": "**Solicitors** are **trained lawyers** who give **legal advice**, take action for clients and **represent them in court**. **Citizens Advice** can help you find one. Ask about **charges** first.",
    "emoji": "💼",
    "importance": 2,
    "image": {"file":"law.solicitors.svg","alt":"A solicitor with glasses leans over a desk between two swaying towers of paper files, offering an open hand. Behind her an enormous clock pours a stream of gold coins out of its face.","look":"You ask, she advises and speaks for you in court. But the clock pours out money, so ask what it costs first."}
@@ -351,7 +333,6 @@
    "id": "law.rights-roots",
    "title": "Where British rights come from",
    "text": "Rights in Britain have deep roots in **Magna Carta** (1215), the **Habeas Corpus Act** (1679) and the **Bill of Rights** (1689).",
-   "hook": "A tree with three old roots, and the European Convention and Human Rights Act as its newest branches.",
    "emoji": "🌳",
    "importance": 2,
    "image": {"file":"law.rights-roots.svg","alt":"A tree seen with the earth cut away. Three thick old roots each hold something: a scroll with a red seal, a pair of opened handcuffs, and a crown. High up, two bright new branches carry a white dove with an olive branch and a blue book.","look":"Three old roots: Magna Carta, Habeas Corpus (no locking up without a judge) and the Bill of Rights over the crown. The newest branches: the dove of the European Convention and the book of the Human Rights Act."}
@@ -360,7 +341,6 @@
    "id": "law.echr-1950",
    "title": "European Convention, 1950",
    "text": "In **1950** the UK was **among the first countries to sign** the **European Convention on Human Rights**. British diplomats and lawyers helped to **draft** it.",
-   "hook": "Five years after the war, a British pen helps to write the promise \"never again\".",
    "emoji": "✒️",
    "importance": 3,
    "year": 1950,
@@ -370,7 +350,6 @@
    "id": "law.echr-rights",
    "title": "What the Convention protects",
    "text": "Its rights include the **right to life**, freedom from **torture** and **slavery**, a **fair trial**, freedom of **thought and religion**, and freedom of **expression**.",
-   "hook": "Travel up the body: heart beating (life), wrists unchained (no slavery), mouth open (expression), mind free (thought).",
    "emoji": "🧠",
    "importance": 2,
    "image": {"file":"law.echr-rights.svg","alt":"A woman lifts both arms with broken chains falling from her wrists. Her heart glows red, her mouth is open and a bubble of music notes and shapes flies out, and birds stream out of the top of her head into a violet sky.","look":"Read the body: heart beating (life), chains broken (no slavery), mouth open (free speech), birds from the mind (free thought and religion)."}
@@ -379,7 +358,6 @@
    "id": "law.human-rights-act",
    "title": "Human Rights Act 1998",
    "text": "The **Human Rights Act 1998** made the European Convention part of **UK law**. Public bodies, including the **government, police and courts**, must follow it.",
-   "hook": "For 48 years the promise sat in a frame on the wall. In 1998 it was taken down and put into the law book.",
    "emoji": "📘",
    "importance": 3,
    "year": 1998,
@@ -389,7 +367,6 @@
    "id": "law.equality-law",
    "title": "Protection from discrimination",
    "text": "UK law protects people from unfair treatment because of **age, disability, sex, pregnancy, race, religion, sexuality** or **marital status**, for example **at work**.",
-   "hook": "Nine or so labels go into the bin before the job interview starts. Only the skills are left on the table.",
    "emoji": "🟰",
    "importance": 3,
    "image": {"file":"law.equality-law.svg","alt":"Eight luggage labels tumble into a big red bin. They show a candle, a wheelchair, the male and female signs, a baby’s bottle, three faces in different skin tones, a church window, a rainbow heart and a wedding ring. On the table beside it a smiling job seeker sees only a spanner, a paintbrush and a laptop.","look":"All the labels go in the bin before the interview starts. Only what the person can do stays on the table."}
@@ -398,7 +375,6 @@
    "id": "law.domestic-violence",
    "title": "Domestic violence",
    "text": "**Domestic violence** is a **serious crime**. Violent partners can be prosecuted, **men or women, married or not**. A man who forces any woman, **including his wife**, to have sex can be charged with **rape**.",
-   "hook": "The front door is not a border: the law walks straight through it.",
    "emoji": "🏠",
    "importance": 3,
    "image": {"file":"law.domestic-violence.svg","alt":"Seen from a dark plum-coloured hallway, a front door stands wide open and warm light pours in. A police officer steps over the doorstep holding out a hand to a woman wrapped in a blanket. A wedding photo with cracked glass hangs on the wall.","look":"The law walks straight through the front door. A wedding photo on the wall is no protection for a violent partner."}
@@ -407,7 +383,6 @@
    "id": "law.refuge",
    "title": "Refuges and helplines",
    "text": "A person facing violence at home can stay in a safe place called a **refuge**. There is also a free **24-hour national helpline**, and the **police** can help.",
-   "hook": "A house whose address is kept quiet, with a light on all night and a phone that is always answered.",
    "emoji": "☎️",
    "importance": 2,
    "image": {"file":"law.refuge.svg","alt":"At night a small house glows among dark trees. Its roof is a gigantic red telephone receiver. One window is lit, a woman and child stand safe in the open doorway, and an arch of twenty-four stars curves over it.","look":"A hidden house with a phone for a roof, and twenty-four stars: a safe place, and a helpline that answers at every hour."}
@@ -416,7 +391,6 @@
    "id": "law.fgm",
    "title": "Female genital mutilation",
    "text": "**Female genital mutilation (FGM)** is **illegal** in the UK. It is also a crime to **take a girl abroad** for it to be done.",
-   "hook": "The law travels in the suitcase: buying a plane ticket does not get around it.",
    "emoji": "🛑",
    "importance": 3,
    "image": {"file":"law.fgm.svg","alt":"At an airport a red and white barrier has come down in front of a waiting aeroplane, and a boarding pass lies torn in two on a suitcase. A woman officer stands with one arm round a schoolgirl and her other palm raised to say stop.","look":"The barrier is down and the ticket is torn: the law protects her here, and it protects her from being taken abroad."}
@@ -425,7 +399,6 @@
    "id": "law.forced-marriage",
    "title": "Forced marriage",
    "text": "**Forced marriage**, where one or both people **do not or cannot consent**, is a **crime**. An **arranged marriage**, where **both agree**, is **legal**. **Forced Marriage Protection Orders** began in **2008** (Scotland: **2011**).",
-   "hook": "Two weddings side by side. In both, parents made the introduction, but in only one did the couple say \"yes\" freely.",
    "emoji": "💍",
    "importance": 3,
    "year": 2008,
@@ -435,7 +408,6 @@
    "id": "law.extremism",
    "title": "Reporting extremism",
    "text": "The handbook names **Al Qa'ida** and similar groups as the most serious **terrorist threat**, and also mentions **Northern Ireland-related terrorism**. If anyone tries to recruit you to an **extremist** cause, tell your **local police**.",
-   "hook": "A stranger offers you a cause and asks you to keep it secret. The secrecy is the alarm bell: pick up the phone to the police.",
    "emoji": "🚨",
    "importance": 2,
    "image": {"file":"law.extremism.svg","alt":"A faceless grey stranger puts a finger to where his lips would be and holds out a leaflet; above him a big red alarm bell is ringing. A young woman turns away from him and speaks into her phone, and a police car stands ready behind her.","look":"He says “keep it secret”, and that is the alarm bell. Do not take the leaflet: call the local police."}
@@ -444,7 +416,6 @@
    "id": "law.income-tax",
    "title": "What income tax covers",
    "text": "People pay tax on income: **wages, self-employment profits, taxable benefits, pensions**, and income from **property, savings and dividends**.",
-   "hook": "Wherever money flows in, whether from a boss, a tenant or a bank, there is a small tap on the pipe.",
    "emoji": "🚰",
    "importance": 2,
    "image": {"file":"law.income-tax.svg","alt":"Seven copper pipes run down a teal wall into one tank of gold coins. Each starts at a different source: a briefcase, a set of tools, a company car, a walking stick with grey glasses, a house to let, a piggy bank and a pie of shares. A small red tap on every pipe drips one coin.","look":"Seven ways money flows in: wages, self-employed profits, benefits, pensions, property, savings, dividends. Each pipe has a little tax tap."}
@@ -453,7 +424,6 @@
    "id": "law.tax-spending",
    "title": "What income tax pays for",
    "text": "Income tax helps to pay for **roads, education, the police** and the **armed forces**.",
-   "hook": "Your walk to school: you tread on tax, are taught by tax and are kept safe by tax.",
    "emoji": "🛣️",
    "importance": 2,
    "image": {"file":"law.tax-spending.svg","alt":"A child with a satchel walks along a road paved with gold coins towards a school. A police officer stands on one side of the road and a soldier on the other.","look":"Your walk to school on tax money: the road, the school, the police and the soldier are all paid from it."}
@@ -462,7 +432,7 @@
    "id": "law.paye",
    "title": "PAYE and self-assessment",
    "text": "**HM Revenue and Customs (HMRC)** collects tax. Under **Pay As You Earn (PAYE)** the **employer** takes it from wages. **Self-employed** people pay their own through **self-assessment**.",
-   "hook": "PAYE: the slice is gone before the cake reaches you. Self-employed: you get the whole cake and must cut the slice yourself.",
+   "hook": "PAYE: the slice is gone before the cake reaches you. Self-employed: you get the whole cake and cut the slice yourself.",
    "emoji": "🍰",
    "importance": 3,
    "image": {"file":"law.paye.svg","alt":"Two round cakes seen from above. On the left, on mint green, a hand in a business suit has already pulled a slice out of the cake as it reaches the worker’s waiting hands. On the right, on pink, a hand in a checked sleeve cuts a slice from a whole cake. A blue box with a gold crown and a slot waits for both slices.","look":"PAYE: the boss takes the tax slice before the cake reaches you. Self-employed: you cut the slice yourself. HMRC gets both."}
@@ -470,8 +440,7 @@
   {
    "id": "law.national-insurance",
    "title": "National Insurance",
-   "text": "**National Insurance Contributions** are paid by almost everyone in **paid work**. They help to fund the **state retirement pension** and the **NHS**.",
-   "hook": "Two piggy banks: one labelled \"when I am old\", the other \"when I am ill\".",
+   "text": "**National Insurance Contributions** are paid by almost everyone in **paid work**. **Self-employed** people pay their own. The money helps to fund the **state retirement pension** and the **NHS**.",
    "emoji": "🐷",
    "importance": 3,
    "image": {"file":"law.national-insurance.svg","alt":"Two china pigs with coin slots stand nose to nose, and a gold coin drops towards each. The purple one has a white bun of hair, glasses, a shawl and a walking stick; the turquoise one has a bandaged head, a thermometer in its mouth and a hot-water bottle.","look":"One pig for when you are old (the state pension), one for when you are ill (the NHS). National Insurance feeds both."}
@@ -480,7 +449,6 @@
    "id": "law.ni-number",
    "title": "National Insurance number",
    "text": "Your **National Insurance number** is a **unique personal number**. Young people in the UK are sent one **just before their 16th birthday**. It does **not by itself prove** that you may work.",
-   "hook": "A sixteenth-birthday card from the taxman: a string of letters and numbers that is yours for life.",
    "emoji": "🎂",
    "importance": 2,
    "contrast": "ages",
@@ -502,7 +470,6 @@
    "id": "law.driving-test",
    "title": "Getting a licence",
    "text": "You need a **provisional licence** to learn. To get a **full licence** you must pass a **theory test** and then a **practical test**.",
-   "hook": "Three gates in a row: provisional card, computer screen, examiner with a clipboard.",
    "emoji": "🚗",
    "importance": 2,
    "image": {"file":"law.driving-test.svg","alt":"A little red car sets off along a road through three tall gates in a row. The first gate carries a card with a photo, the second a computer screen, the third a clipboard with a pen. Beyond the last gate the sun rises over open road.","look":"Three gates in order: the provisional card, the theory test on a screen, the practical test with an examiner. Then the open road."}
@@ -511,7 +478,6 @@
    "id": "law.r-plate",
    "title": "R plates in Northern Ireland",
    "text": "In **Northern Ireland** new drivers must show an **\"R\" plate** (restricted driver) for the first **year** after they pass their test.",
-   "hook": "L for Learner everywhere, then R for Restricted in Northern Ireland: one full lap round the calendar.",
    "emoji": "🔰",
    "importance": 2,
    "image": {"file":"law.r-plate.svg","alt":"The back of a small white car fills a ring of twelve calendar pages coloured like the seasons. On its boot is a big square white plate with an orange-red letter R, and a green shamrock sits on its roof.","look":"The shamrock says Northern Ireland, the R plate says restricted driver. Once round the ring of twelve months, and off it comes."}
@@ -520,7 +486,7 @@
    "id": "law.licence-70",
    "title": "Licences after 70",
    "text": "A driving licence can be used until the age of **70**. After that it is valid for **three years** at a time.",
-   "hook": "At 70 a new rhythm starts: 70, 73, 76. Every three years there is a form to post.",
+   "hook": "At 70 the count changes to threes: 70, 73, 76.",
    "emoji": "🧓",
    "importance": 3,
    "contrast": "ages",
@@ -531,7 +497,6 @@
    "id": "law.foreign-licence",
    "title": "Driving on a foreign licence",
    "text": "With a licence from the **EU, Iceland, Liechtenstein or Norway** you can drive here for **as long as it is valid**. With one from **any other country** you can drive for up to **12 months**, and then need a **UK licence**.",
-   "hook": "A European licence keeps rolling. Any other is a 12-month calendar: tear off the last page and you need the UK card.",
    "emoji": "🌐",
    "importance": 2,
    "note": "This is the handbook's rule. The details depend on the country, your age and the vehicle, so check GOV.UK before you drive.",
@@ -541,7 +506,6 @@
    "id": "law.tax-insurance",
    "title": "Vehicle tax and insurance",
    "text": "A vehicle must be **registered with the DVLA** and its **vehicle tax** paid every year. It is a **serious offence** to drive **without insurance**.",
-   "hook": "The DVLA in Swansea keeps a card for every car in the land. No insurance? The car can be towed away.",
    "emoji": "🚙",
    "importance": 2,
    "place": {
@@ -556,7 +520,7 @@
    "id": "law.mot",
    "title": "The MOT test",
    "text": "If a vehicle is **over three years old**, it must pass an **MOT test every year**. In **Northern Ireland** the first MOT is at **four years**.",
-   "hook": "Triple the letters, triple the years: M-O-T, 1-2-3. Without the certificate the insurance may not count either.",
+   "hook": "Three letters, three years: M-O-T, 1-2-3.",
    "emoji": "🔧",
    "importance": 3,
    "image": {"file":"law.mot.svg","alt":"An orange car stands on a workshop lift with three birthday candles burning on its roof. A mechanic in blue overalls shines a torch underneath and holds a spanner. In the corner waits a small green car with a shamrock and four candles.","look":"Three candles on the roof: from its third birthday the car needs a check-up every year. In Northern Ireland, four candles."}
@@ -565,7 +529,6 @@
    "id": "law.seat-belts",
    "title": "Belts, helmets, phones",
    "text": "Everybody in a car should wear a **seat belt**, and motorcyclists must wear a **crash helmet**. **Sikh men wearing a turban** are exempt from the helmet rule. Drivers must not use a **hand-held phone**.",
-   "hook": "Click the belt, buckle the helmet, bury the phone in the glovebox.",
    "emoji": "🪖",
    "importance": 2,
    "image": {"file":"law.seat-belts.svg","alt":"A driver looks through a windscreen with a huge red seat belt across his chest, and a phone lies shut in the open glovebox. Beside the car ride two motorcyclists: one in a shiny yellow crash helmet, the other a bearded Sikh man in an orange turban.","look":"Click the belt, buckle the helmet, bury the phone in the glovebox. The turban is the one exception to the helmet rule."}
@@ -584,7 +547,6 @@
    "id": "law.drink-drive",
    "title": "Drinking, accidents, details",
    "text": "It is a crime to drive over the **alcohol limit** or while affected by **drugs**. After an accident you must **stop** and give your **name, address and other details** to the others involved.",
-   "hook": "Driving off after a bump is \"hit and run\". Stop, swap papers, take photos, and ring 999 if anyone is hurt.",
    "emoji": "🍺",
    "importance": 2,
    "image": {"file":"law.drink-drive.svg","alt":"A giant glass of beer stands in front, with a set of car keys sunk to the bottom of it. Behind it two cars have bumped nose to nose on a night road, and the two drivers have stopped to swap papers.","look":"Keys in the beer: no driving over the limit. After a bump, stop and swap your details."}
@@ -605,6 +567,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "It applies to everybody in the UK, whatever their nationality."
   },
   {
@@ -623,6 +586,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "Carrying a weapon is a crime. Debt, housing and faulty goods are normally civil matters."
   },
   {
@@ -632,7 +596,7 @@
     "law.civil-law"
    ],
    "type": "multi",
-   "stem": "Which TWO are examples of civil law matters?",
+   "stem": "Which TWO of these would be dealt with under civil law, not criminal law?",
    "options": [
     "Racially motivated harassment",
     "Debt",
@@ -643,6 +607,7 @@
     1,
     3
    ],
+   "level": 1,
    "explain": "Housing and debt disputes are between people or organisations. The other two are crimes."
   },
   {
@@ -661,6 +626,7 @@
    "answer": [
     2
    ],
+   "level": 2,
    "explain": "Employment disputes are settled under civil law. Criminal law punishes crimes."
   },
   {
@@ -677,6 +643,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "Carrying a weapon is a criminal offence, even if you say that it is for self-defence."
   },
   {
@@ -695,6 +662,7 @@
    "answer": [
     3
    ],
+   "level": 1,
    "explain": "It is a crime. Free speech does not cover harassment."
   },
   {
@@ -714,6 +682,7 @@
     1,
     2
    ],
+   "level": 1,
    "explain": "Tobacco sales to under-18s and indoor public smoking are illegal. Adults may drink at home and criticise freely."
   },
   {
@@ -725,13 +694,14 @@
    "stem": "A shop sells alcohol to a 17-year-old. Which statement is right?",
    "options": [
     "The shop is breaking the law",
-    "It is legal before 10 pm",
-    "It is legal if the buyer lives alone",
+    "It is legal if the drink is only beer",
+    "It is legal if a parent has agreed",
     "It is legal if the buyer has a job"
    ],
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "Alcohol may not be sold to anyone under 18, whatever their circumstances."
   },
   {
@@ -751,6 +721,7 @@
     1,
     3
    ],
+   "level": 1,
    "explain": "The police protect and investigate. Courts decide guilt and Parliament makes laws."
   },
   {
@@ -767,6 +738,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "Preventing disturbances, or keeping the peace, is one of their main duties."
   },
   {
@@ -785,6 +757,7 @@
    "answer": [
     3
    ],
+   "level": 2,
    "explain": "Each separate force is headed by a Chief Constable and is independent of the government."
   },
   {
@@ -796,13 +769,14 @@
    "stem": "What does a Police and Crime Commissioner do?",
    "options": [
     "Sets local police priorities and the police budget",
-    "Investigates murders personally",
-    "Commands the army in an emergency",
+    "Leads murder investigations in the area",
+    "Represents accused people in local courts",
     "Judges people accused of minor crimes"
    ],
    "answer": [
     0
    ],
+   "level": 2,
    "explain": "PCCs in England and Wales are elected to oversee the force. The Chief Constable runs its daily work."
   },
   {
@@ -815,12 +789,13 @@
    "options": [
     "Set the budget for the police",
     "Represent accused people in court",
-    "Patrol the streets and support police officers",
+    "Patrol streets and help the police",
     "Sit as judges in youth courts"
    ],
    "answer": [
     2
    ],
+   "level": 1,
    "explain": "PCSO stands for police community support officer."
   },
   {
@@ -837,6 +812,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "Anyone may complain, at a police station, to the Chief Constable or to an independent body."
   },
   {
@@ -855,6 +831,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "Judges interpret the law and make sure that trials are fair, independently of government."
   },
   {
@@ -871,6 +848,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "The judiciary is independent. The government cannot interfere with a judge's decisions."
   },
   {
@@ -889,6 +867,7 @@
    "answer": [
     3
    ],
+   "level": 2,
    "explain": "Magistrates handle minor crimes there. The other three courts are all Scottish."
   },
   {
@@ -907,6 +886,7 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "Scotland uses Justice of the Peace Courts. The other three have Magistrates' Courts."
   },
   {
@@ -923,6 +903,7 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "They are trained members of the local community and are usually unpaid."
   },
   {
@@ -941,6 +922,7 @@
    "answer": [
     0
    ],
+   "level": 3,
    "explain": "Scotland's most serious crimes go to the High Court. There is no Crown Court in Scotland, and the Court of Session is civil."
   },
   {
@@ -959,6 +941,7 @@
    "answer": [
     2
    ],
+   "level": 2,
    "explain": "Serious crimes go to the Crown Court. The County Court is for civil disputes and the Sheriff Court is Scottish."
   },
   {
@@ -977,6 +960,7 @@
    "answer": [
     3
    ],
+   "level": 2,
    "explain": "Scottish juries have 15 members. The figure for the rest of the UK is 12."
   },
   {
@@ -995,6 +979,7 @@
    "answer": [
     0
    ],
+   "level": 2,
    "explain": "The jury decides whether the person is guilty. The judge then decides the sentence."
   },
   {
@@ -1013,6 +998,7 @@
    "answer": [
     2
    ],
+   "level": 3,
    "explain": "People aged 10 to 17 normally go to the Youth Court. From 18 they are tried as adults."
   },
   {
@@ -1029,6 +1015,7 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "The accused young person's name and photograph cannot be published, and the public cannot attend."
   },
   {
@@ -1047,6 +1034,7 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "Breach of contract is a civil matter, so it goes to the County Court. The Crown Court tries serious crimes."
   },
   {
@@ -1065,6 +1053,7 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "The Sheriff Court handles most civil cases in Scotland, as well as many criminal ones. County Courts are not Scottish."
   },
   {
@@ -1083,6 +1072,7 @@
    "answer": [
     2
    ],
+   "level": 2,
    "explain": "The Court of Session is Scotland's senior civil court. The Old Bailey is a criminal court in London."
   },
   {
@@ -1096,11 +1086,12 @@
     "Settling minor disputes without needing a lawyer",
     "Applying for British citizenship",
     "Trying shoplifters under 18",
-    "Appealing against prison sentences"
+    "Appealing against a long prison sentence"
    ],
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "It is an informal way to settle minor civil disputes, so it is not used for crimes."
   },
   {
@@ -1119,6 +1110,7 @@
    "answer": [
     3
    ],
+   "level": 1,
    "explain": "Solicitors are trained lawyers. Verdicts belong to juries or magistrates."
   },
   {
@@ -1137,6 +1129,7 @@
    "answer": [
     2
    ],
+   "level": 3,
    "explain": "It was among the first to sign, in 1950. In 1998 the Convention became part of UK law through an Act."
   },
   {
@@ -1153,6 +1146,7 @@
    "answer": [
     0
    ],
+   "level": 2,
    "explain": "British diplomats and lawyers did much of the work of drafting it."
   },
   {
@@ -1164,15 +1158,16 @@
    "stem": "Which TWO rights are protected by the European Convention on Human Rights?",
    "options": [
     "Freedom of expression",
-    "The right to a rent-free home",
+    "The right to free health care",
     "The right to a fair trial",
-    "Freedom from paying taxes"
+    "The right to a paid job"
    ],
    "answer": [
     0,
     2
    ],
-   "explain": "A fair trial and free expression are both in the Convention. It gives nobody free rent or tax-free life."
+   "level": 2,
+   "explain": "A fair trial and free expression are both in the Convention. It does not promise anyone a job or free health care."
   },
   {
    "id": "law.q34",
@@ -1190,6 +1185,7 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "It brought Convention rights into UK law. The UK had signed the Convention much earlier, in 1950."
   },
   {
@@ -1200,14 +1196,15 @@
    "type": "single",
    "stem": "Who must follow the Human Rights Act in the way they treat people?",
    "options": [
-    "Only members of the House of Lords",
-    "Only foreign visitors to the UK",
-    "Only people who have been found guilty",
-    "Public bodies such as the police and the courts"
+    "Only judges in the highest courts",
+    "Only members of the armed forces",
+    "Only members of the House of Commons",
+    "Public bodies such as the police"
    ],
    "answer": [
     3
    ],
+   "level": 1,
    "explain": "The Act places duties on public bodies, including government, police and courts."
   },
   {
@@ -1218,16 +1215,17 @@
    "type": "multi",
    "stem": "Which TWO are protected by UK law against unfair discrimination?",
    "options": [
-    "Football team supported",
+    "Level of education",
     "Age",
-    "Taste in music",
+    "Work experience",
     "Disability"
    ],
    "answer": [
     1,
     3
    ],
-   "explain": "Age and disability are protected, with sex, race, religion and others. Personal tastes are not."
+   "level": 1,
+   "explain": "Age and disability are protected, with sex, race, religion and others. Education and work experience are not on the list."
   },
   {
    "id": "law.q37",
@@ -1245,6 +1243,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "Pregnancy and maternity are protected, whatever the size of the firm or the age of the applicant."
   },
   {
@@ -1261,6 +1260,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "It is a crime whether the couple are married or simply live together, and whether the victim is a man or a woman."
   },
   {
@@ -1279,6 +1279,7 @@
    "answer": [
     3
    ],
+   "level": 1,
    "explain": "Marriage makes no difference: sex without consent is rape."
   },
   {
@@ -1297,6 +1298,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "A refuge or shelter offers somewhere safe to live. Helplines and the police can help people to find one."
   },
   {
@@ -1313,6 +1315,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "FGM is illegal in the UK, and so is taking a girl abroad for it."
   },
   {
@@ -1331,6 +1334,7 @@
    "answer": [
     2
    ],
+   "level": 1,
    "explain": "No consent, belief or qualification makes FGM legal."
   },
   {
@@ -1347,6 +1351,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "Consent is the dividing line: arranged marriage is legal, forced marriage is a crime."
   },
   {
@@ -1365,6 +1370,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "It is the lack of consent. Couples introduced by their families may still agree freely."
   },
   {
@@ -1381,6 +1387,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "Income tax covers pensions and income from savings, as well as wages, profits and property."
   },
   {
@@ -1393,13 +1400,14 @@
    "options": [
     "Religious services",
     "The armed forces",
-    "Private golf clubs",
+    "Trade unions",
     "Education"
    ],
    "answer": [
     1,
     3
    ],
+   "level": 1,
    "explain": "Taxes fund public services such as education, roads, the police and the armed forces."
   },
   {
@@ -1418,6 +1426,7 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "Pay As You Earn means that the employer deducts tax and sends it to HMRC."
   },
   {
@@ -1428,14 +1437,15 @@
    "type": "single",
    "stem": "How do self-employed people in the UK normally pay their income tax?",
    "options": [
-    "Through a self-assessment tax return",
-    "Through the electoral register",
-    "Through their customers' wages",
-    "Through the DVLA"
+    "Through self-assessment",
+    "Through Pay As You Earn",
+    "Through their local council",
+    "Through their trade union"
    ],
    "answer": [
     0
    ],
+   "level": 2,
    "explain": "Self-employed people report their own income in a tax return. PAYE is for employees."
   },
   {
@@ -1454,6 +1464,7 @@
    "answer": [
     3
    ],
+   "level": 1,
    "explain": "It is not \"insurance\" for cars or homes. It helps to fund state benefits and services."
   },
   {
@@ -1464,12 +1475,13 @@
    "type": "statement",
    "stem": "Which of these statements is correct?",
    "options": [
-    "Self-employed people do not have to pay National Insurance.",
+    "Self-employed people do not have to pay National Insurance, even if they earn a high income.",
     "Almost everybody in paid work must pay National Insurance, including self-employed people."
    ],
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "Employees have it taken from their pay. Self-employed people pay it themselves."
   },
   {
@@ -1488,6 +1500,7 @@
    "answer": [
     2
    ],
+   "level": 2,
    "explain": "It is sent just before their 16th birthday, in time for a first job."
   },
   {
@@ -1506,6 +1519,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "It is 17 for cars and motorcycles. 16 is the age for a moped."
   },
   {
@@ -1524,6 +1538,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "A moped is allowed at 16. Cars and motorcycles need drivers of at least 17."
   },
   {
@@ -1543,6 +1558,7 @@
     0,
     1
    ],
+   "level": 1,
    "explain": "Learners take a theory test first and then a practical driving test, holding a provisional licence."
   },
   {
@@ -1561,6 +1577,7 @@
    "answer": [
     3
    ],
+   "level": 2,
    "explain": "It can be used until 70. After that it is renewed for three years at a time."
   },
   {
@@ -1579,6 +1596,7 @@
    "answer": [
     2
    ],
+   "level": 3,
    "explain": "Renewals are for three years at a time after 70."
   },
   {
@@ -1597,6 +1615,7 @@
    "answer": [
     0
    ],
+   "level": 2,
    "explain": "The general rule is 12 months, after which a UK licence is needed."
   },
   {
@@ -1613,6 +1632,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "Driving without insurance is a serious offence, whatever the condition of the car."
   },
   {
@@ -1631,6 +1651,7 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "After three years an MOT is needed every year. In Northern Ireland it starts at four years."
   },
   {
@@ -1642,13 +1663,14 @@
    "stem": "What is an MOT?",
    "options": [
     "A type of driving licence",
-    "A tax on new vehicles",
+    "A yearly tax on older vehicles",
     "A yearly test of an older vehicle",
     "A fine for speeding"
    ],
    "answer": [
     2
    ],
+   "level": 1,
    "explain": "The MOT checks that a vehicle more than three years old is roadworthy."
   },
   {
@@ -1665,6 +1687,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "The rule covers all roads, with an exemption for Sikh men wearing a turban."
   },
   {
@@ -1683,6 +1706,7 @@
    "answer": [
     3
    ],
+   "level": 1,
    "explain": "70 mph applies on motorways and dual carriageways. 60 mph is for single carriageways."
   },
   {
@@ -1701,6 +1725,7 @@
    "answer": [
     2
    ],
+   "level": 2,
    "explain": "Single carriageways are 60 mph. Limits of 70 mph apply to dual carriageways and motorways."
   },
   {
@@ -1711,14 +1736,15 @@
    "type": "single",
    "stem": "What must a driver do after being involved in a road accident?",
    "options": [
-    "Leave if nobody complains",
-    "Move the car away before anyone sees it",
-    "Drive straight home and wait for a letter",
+    "Leave the scene if nobody is hurt",
+    "Call their insurer before speaking to anyone",
+    "Drive home and report it to the DVLA",
     "Stop and exchange details with the others involved"
    ],
    "answer": [
     3
    ],
+   "level": 1,
    "explain": "You must stop and give your details. Driving away is an offence."
   },
   {
@@ -1729,14 +1755,15 @@
    "type": "single",
    "stem": "Somebody seems to be trying to recruit you to an extremist cause. What should you do?",
    "options": [
-    "Write to the Speaker of the House of Commons",
+    "Say nothing to anybody else",
     "Wait until a crime has taken place",
     "Tell your local police force",
-    "Report it to the DVLA"
+    "Contact HM Revenue and Customs"
    ],
    "answer": [
     2
    ],
+   "level": 1,
    "explain": "Your local police force should be told. There is no need to wait for a crime: preventing crime is part of the job of the police."
   },
   {
@@ -1753,6 +1780,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "It is an offence to buy alcohol for someone under 18, as well as to sell it to them."
   },
   {
@@ -1763,15 +1791,16 @@
    "type": "single",
    "stem": "What can judges do if they find that a public body is not respecting someone's legal rights?",
    "options": [
-    "Close Parliament until it agrees",
-    "Call a general election",
-    "Dismiss the Prime Minister",
+    "Change the law without asking Parliament",
+    "Order the police to close it down",
+    "Dismiss the minister responsible for it",
     "Order it to change its practices"
    ],
    "answer": [
     3
    ],
-   "explain": "Judges can order the body to change its practices, to pay compensation, or both. They cannot call elections or dismiss ministers."
+   "level": 2,
+   "explain": "Judges can order the body to change its practices, to pay compensation, or both. They cannot change Acts of Parliament or dismiss ministers."
   },
   {
    "id": "law.q68",
@@ -1787,6 +1816,7 @@
    "answer": [
     0
    ],
+   "level": 3,
    "explain": "A District Judge or Deputy District Judge hears them. Unpaid local magistrates do this job in England and Wales."
   },
   {
@@ -1799,12 +1829,13 @@
    "options": [
     "Through the Children's Hearings System",
     "Through the County Court",
-    "Through the National Citizen Service",
+    "Through the Youth Court",
     "Through the Court of Session"
    ],
    "answer": [
     0
    ],
+   "level": 2,
    "explain": "Scotland has Children's Hearings, not Youth Courts. The Court of Session deals with serious civil cases."
   },
   {
@@ -1813,16 +1844,17 @@
     "law.forced-marriage"
    ],
    "type": "single",
-   "stem": "What can a court issue to protect someone who is at risk of being forced to marry?",
+   "stem": "What can a court issue to protect a person whose family is trying to make them marry against their will?",
    "options": [
-    "A provisional licence",
-    "A small claims form",
+    "An Anti-Social Behaviour Order",
+    "A Compulsory Purchase Order",
     "A Forced Marriage Protection Order",
-    "A self-assessment return"
+    "A Deportation Order"
    ],
    "answer": [
     2
    ],
+   "level": 1,
    "explain": "These orders were introduced in 2008 in England, Wales and Northern Ireland, and similar ones followed in Scotland in 2011."
   },
   {
@@ -1839,6 +1871,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "The handbook says that EU licences can be used for as long as they are valid. The 12-month limit is for most other countries."
   },
   {
@@ -1858,6 +1891,7 @@
     1,
     2
    ],
+   "level": 1,
    "explain": "The police must explain the reason for the arrest, and the person can seek legal advice."
   },
   {
@@ -1877,6 +1911,7 @@
     1,
     2
    ],
+   "level": 2,
    "explain": "Both limited the power of the monarch. The Domesday Book was a survey of land, and the Treaty of Rome set up the EEC."
   },
   {
@@ -1895,7 +1930,2009 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "The R (restricted) plate is a rule in Northern Ireland. Learners in every part of the UK use L plates, or D plates in Wales."
+  },
+  {
+   "id": "law.t1",
+   "facts": [
+    "law.law-for-all"
+   ],
+   "type": "single",
+   "stem": "Who has to obey the law in the UK?",
+   "options": [
+    "Everyone except foreign visitors",
+    "Everyone except government ministers",
+    "Everyone, wherever they come from",
+    "Everyone except the armed forces",
+    "Everyone except serving police officers",
+    "Everyone except people aged under 18"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The law applies to every person in the UK, whoever they are and wherever they come from."
+  },
+  {
+   "id": "law.t2",
+   "facts": [
+    "law.criminal-law"
+   ],
+   "type": "single",
+   "stem": "Who usually investigates a crime in the UK?",
+   "options": [
+    "The police",
+    "Members of a jury",
+    "Solicitors",
+    "Magistrates",
+    "Members of Parliament",
+    "The House of Lords",
+    "High Court judges"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The police usually investigate crimes, although a council or another authority sometimes does. The courts then decide on punishment."
+  },
+  {
+   "id": "law.t3",
+   "facts": [
+    "law.criminal-law",
+    "law.weapons-drugs"
+   ],
+   "type": "single",
+   "stem": "Someone is accused of selling illegal drugs. Which type of law applies, and who decides the punishment if they are guilty?",
+   "options": [
+    "Civil law, and the courts",
+    "Criminal law, and the police",
+    "Civil law, and the police",
+    "Criminal law, and the courts",
+    "Criminal law, and the government",
+    "Civil law, and the local council"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Selling illegal drugs is a crime, so it falls under criminal law. The police investigate, but only the courts can punish."
+  },
+  {
+   "id": "law.t4",
+   "facts": [
+    "law.civil-law"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these would normally be dealt with under civil law?",
+   "options": [
+    "A refund for faulty goods",
+    "A burglary at a house",
+    "An unfair dismissal claim",
+    "An assault outside a pub",
+    "The theft of a car",
+    "Carrying a knife in the street",
+    "The sale of illegal drugs",
+    "A racially motivated attack"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Consumer rights and employment disputes are civil matters. The others are crimes, so criminal law applies."
+  },
+  {
+   "id": "law.t5",
+   "facts": [
+    "law.civil-law"
+   ],
+   "type": "tf",
+   "stem": "A disagreement between a tenant and a landlord about rent is normally a matter for the criminal law.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Housing disputes are settled under civil law. Criminal law is about crimes."
+  },
+  {
+   "id": "law.t6",
+   "facts": [
+    "law.weapons-drugs"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these are criminal offences in the UK?",
+   "options": [
+    "Criticising the government",
+    "Buying illegal drugs",
+    "Being late with a loan payment",
+    "Carrying a weapon for self-defence",
+    "Choosing not to vote",
+    "Changing your religion",
+    "Joining a trade union",
+    "Marrying someone of another faith"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Both buying and selling illegal drugs are crimes, and self-defence is no excuse for carrying a weapon."
+  },
+  {
+   "id": "law.t7",
+   "facts": [
+    "law.weapons-drugs"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Harassing someone because of their ethnic origin is a crime.",
+    "Harassing someone because of their ethnic origin is a crime only if they are injured.",
+    "Harassing someone because of their ethnic origin is a civil matter, not a crime.",
+    "Harassing someone because of their ethnic origin is legal if it happens in private."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Causing harassment, alarm or distress because of someone's religion or ethnic origin is a criminal offence, even if nobody is injured."
+  },
+  {
+   "id": "law.t8",
+   "facts": [
+    "law.smoking-alcohol"
+   ],
+   "type": "single",
+   "stem": "Where is smoking against the law in the UK?",
+   "options": [
+    "In all private homes",
+    "In nearly all enclosed public places",
+    "In all private gardens",
+    "On all public footpaths",
+    "On all beaches and in all parks",
+    "In all streets in towns and cities"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The ban covers nearly all enclosed public places. It does not cover private homes or streets."
+  },
+  {
+   "id": "law.t9",
+   "facts": [
+    "law.smoking-alcohol"
+   ],
+   "type": "tf",
+   "stem": "A shop may sell alcohol to a 16-year-old who has a parent's written permission.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Selling alcohol to anyone under 18 is illegal, and a parent's permission makes no difference."
+  },
+  {
+   "id": "law.t10",
+   "facts": [
+    "law.police-role"
+   ],
+   "type": "tf",
+   "stem": "It is the job of the police to decide the punishment of people found guilty of a crime.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The police prevent and detect crime, protect life and property, and keep the peace. Punishment is for the courts."
+  },
+  {
+   "id": "law.t11",
+   "facts": [
+    "law.police-role"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The police have a duty to pass new criminal laws.",
+    "The police have a duty to protect life and property.",
+    "The police have a duty to choose the members of a jury.",
+    "The police have a duty to settle disputes over debt."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Protecting life and property is one of the main duties of the police, with keeping the peace and preventing and detecting crime."
+  },
+  {
+   "id": "law.t12",
+   "facts": [
+    "law.police-forces"
+   ],
+   "type": "single",
+   "stem": "What is the relationship between the police and the government in the UK?",
+   "options": [
+    "The police take orders from the Prime Minister",
+    "The police are independent of the government",
+    "The police are part of the armed forces",
+    "The police are led by the Home Secretary",
+    "The police answer to the House of Lords",
+    "The police are part of the civil service"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The police are organised into separate forces, each under a Chief Constable, and are independent of the government."
+  },
+  {
+   "id": "law.t13",
+   "facts": [
+    "law.pcc",
+    "law.police-forces"
+   ],
+   "type": "single",
+   "stem": "Under the system introduced in England and Wales in November 2012, who appoints the Chief Constable of a police force?",
+   "options": [
+    "The Home Secretary",
+    "The Prime Minister",
+    "The local magistrates",
+    "The Police and Crime Commissioner",
+    "The leader of the local council",
+    "The monarch",
+    "The Speaker of the House of Commons"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Police and Crime Commissioners, elected by the public, appoint the Chief Constable and set the police budget and priorities."
+  },
+  {
+   "id": "law.t14",
+   "facts": [
+    "law.pcso"
+   ],
+   "type": "single",
+   "stem": "Who patrols the streets and helps police officers at crime scenes and major events?",
+   "options": [
+    "Police community support officers",
+    "Police and Crime Commissioners",
+    "Justices of the Peace",
+    "Youth Court judges",
+    "Court of Session judges",
+    "Members of a jury"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "This is the work of PCSOs. Police and Crime Commissioners are elected to set priorities and the budget, not to patrol."
+  },
+  {
+   "id": "law.t15",
+   "facts": [
+    "law.police-complaints"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these are ways to make a complaint about the police?",
+   "options": [
+    "Asking a jury to look into it",
+    "Going to a police station",
+    "Writing to the Chief Constable",
+    "Writing to HM Revenue and Customs",
+    "Contacting the DVLA",
+    "Applying to a Youth Court",
+    "Contacting the electoral registration office"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Anyone can complain at a police station, by writing to the Chief Constable or to an independent body."
+  },
+  {
+   "id": "law.t16",
+   "facts": [
+    "law.arrest"
+   ],
+   "type": "tf",
+   "stem": "When someone is arrested and taken to a police station, an officer must tell them the reason.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The person must be told why they have been arrested, and they can seek legal advice."
+  },
+  {
+   "id": "law.t17",
+   "facts": [
+    "law.judiciary"
+   ],
+   "type": "single",
+   "stem": "What are all the judges in the UK called when they are considered as a group?",
+   "options": [
+    "The jury",
+    "The Cabinet",
+    "The judiciary",
+    "The constabulary",
+    "The civil service",
+    "The electorate",
+    "The clergy"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Judges are together called the judiciary. A jury is made up of members of the public."
+  },
+  {
+   "id": "law.t18",
+   "facts": [
+    "law.judiciary"
+   ],
+   "type": "multi",
+   "stem": "A judge finds that a public body has not respected someone's legal rights. Which TWO things can the judge order it to do?",
+   "options": [
+    "Pay compensation",
+    "Hold a general election",
+    "Change an Act of Parliament",
+    "Change its practices",
+    "Dismiss a government minister",
+    "Pay higher taxes",
+    "Hand its powers to the police"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Judges can order a public body to change its practices, to pay compensation, or both."
+  },
+  {
+   "id": "law.t19",
+   "facts": [
+    "law.magistrates"
+   ],
+   "type": "single",
+   "stem": "Which court would normally hear a minor criminal case in Northern Ireland?",
+   "options": [
+    "A Justice of the Peace Court",
+    "A Sheriff Court",
+    "A County Court",
+    "A Magistrates' Court",
+    "A Crown Court",
+    "The Court of Session"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 3,
+   "test": true,
+   "explain": "Northern Ireland has Magistrates' Courts, like England and Wales. Justice of the Peace Courts and Sheriff Courts are Scottish."
+  },
+  {
+   "id": "law.t20",
+   "facts": [
+    "law.magistrates"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "In Wales, minor criminal cases go to a Magistrates' Court.",
+    "In Scotland, minor criminal cases go to a Magistrates' Court.",
+    "In England, minor criminal cases go to a Justice of the Peace Court.",
+    "In Wales, minor criminal cases go to a Sheriff Court."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "England, Wales and Northern Ireland have Magistrates' Courts. Scotland uses Justice of the Peace Courts for minor cases."
+  },
+  {
+   "id": "law.t21",
+   "facts": [
+    "law.who-are-magistrates"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these are normally true of magistrates in England and Wales?",
+   "options": [
+    "They are elected by local voters",
+    "They must be former police officers",
+    "They come from the local community",
+    "They need no legal qualifications",
+    "They must hold a law degree",
+    "They receive a judge's salary",
+    "They are chosen by the accused person"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Magistrates are local people who are usually unpaid and do not need legal qualifications."
+  },
+  {
+   "id": "law.t22",
+   "facts": [
+    "law.serious-crime"
+   ],
+   "type": "single",
+   "stem": "In Scotland, which court deals with serious criminal offences that are less serious than murder?",
+   "options": [
+    "A Crown Court",
+    "The Court of Session",
+    "A Sheriff Court",
+    "A County Court",
+    "A Magistrates' Court",
+    "A Youth Court",
+    "A Justice of the Peace Court"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 3,
+   "test": true,
+   "explain": "Serious cases go to a Sheriff Court, and the most serious go to the High Court. Crown Courts do not exist in Scotland."
+  },
+  {
+   "id": "law.t23",
+   "facts": [
+    "law.serious-crime"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Crown Courts hear serious criminal cases in Scotland.",
+    "Crown Courts hear serious criminal cases in Northern Ireland.",
+    "Crown Courts hear minor criminal cases in Wales.",
+    "Crown Courts hear most civil disputes in England."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "England, Wales and Northern Ireland use Crown Courts for serious crimes. Scotland uses Sheriff Courts and the High Court."
+  },
+  {
+   "id": "law.t24",
+   "facts": [
+    "law.jury-size"
+   ],
+   "type": "single",
+   "stem": "How many people sit on the jury in a Crown Court trial in England?",
+   "options": [
+    "15",
+    "12",
+    "10",
+    "9",
+    "6",
+    "18",
+    "20"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "A jury has 12 members in England, Wales and Northern Ireland. It has 15 in Scotland."
+  },
+  {
+   "id": "law.t25",
+   "facts": [
+    "law.jury-size"
+   ],
+   "type": "tf",
+   "stem": "The jury in a criminal trial in Scotland has more members than a jury in England.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "A Scottish jury has 15 members, and a jury in England has 12."
+  },
+  {
+   "id": "law.t26",
+   "facts": [
+    "law.youth-court"
+   ],
+   "type": "multi",
+   "stem": "Which TWO rules apply when a young person is on trial in a Youth Court in England?",
+   "options": [
+    "The public cannot attend",
+    "The accused's name cannot be published",
+    "The police cannot give evidence",
+    "The case must be heard at a school",
+    "The accused can choose the judge",
+    "The accused cannot be found guilty",
+    "The jury must be under 18"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The public is not allowed into a Youth Court, and the accused's name and photograph cannot be published."
+  },
+  {
+   "id": "law.t27",
+   "facts": [
+    "law.county-court"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these would normally be heard in a County Court in England?",
+   "options": [
+    "A claim for a personal injury",
+    "A murder trial",
+    "A breach of contract",
+    "A charge of selling drugs",
+    "A burglary by a 15-year-old",
+    "A charge of carrying a weapon",
+    "A serious assault"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "County Courts deal with civil disputes. The others are crimes and go to criminal courts."
+  },
+  {
+   "id": "law.t28",
+   "facts": [
+    "law.county-court",
+    "law.serious-crime"
+   ],
+   "type": "tf",
+   "stem": "In Scotland, a Sheriff Court can deal with both civil and criminal cases.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Sheriff Courts hear most civil disputes in Scotland as well as serious criminal offences."
+  },
+  {
+   "id": "law.t29",
+   "facts": [
+    "law.high-court-session"
+   ],
+   "type": "single",
+   "stem": "Two companies in Scotland have a serious dispute over a large amount of money. Which court would normally hear the case?",
+   "options": [
+    "The Court of Session",
+    "The High Court",
+    "The Crown Court",
+    "A County Court",
+    "A Magistrates' Court",
+    "A Justice of the Peace Court"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 3,
+   "test": true,
+   "explain": "More serious civil cases in Scotland go to the Court of Session in Edinburgh. In Scotland the High Court is for the most serious crimes."
+  },
+  {
+   "id": "law.t30",
+   "facts": [
+    "law.small-claims"
+   ],
+   "type": "single",
+   "stem": "What is the general upper limit for claims under the small claims procedure in England and Wales?",
+   "options": [
+    "£500",
+    "£1,000",
+    "£10,000",
+    "£2,000",
+    "£25,000",
+    "£50,000",
+    "£100,000"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 3,
+   "test": true,
+   "explain": "In England and Wales the procedure covers claims under £10,000. It is less formal and does not need a lawyer."
+  },
+  {
+   "id": "law.t31",
+   "facts": [
+    "law.solicitors"
+   ],
+   "type": "single",
+   "stem": "Who is trained to give people legal advice and represent them in court?",
+   "options": [
+    "A solicitor",
+    "A juror",
+    "A Chief Constable",
+    "A local councillor",
+    "A police community support officer",
+    "A Police and Crime Commissioner",
+    "A Member of Parliament"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Solicitors are trained lawyers. They charge for their work, so it is wise to ask about the cost first."
+  },
+  {
+   "id": "law.t32",
+   "facts": [
+    "law.rights-roots"
+   ],
+   "type": "single",
+   "stem": "Which law of 1679 is one of the historical roots of individual rights in Britain?",
+   "options": [
+    "The Bill of Rights",
+    "Magna Carta",
+    "The Act of Supremacy",
+    "The Habeas Corpus Act",
+    "The Act of Union",
+    "The Reform Act",
+    "The Human Rights Act"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 3,
+   "test": true,
+   "explain": "The Habeas Corpus Act dates from 1679. Magna Carta is from 1215 and the Bill of Rights from 1689."
+  },
+  {
+   "id": "law.t33",
+   "facts": [
+    "law.echr-1950"
+   ],
+   "type": "single",
+   "stem": "Which agreement was the UK among the first countries to sign in 1950?",
+   "options": [
+    "The Treaty of Versailles",
+    "The European Convention on Human Rights",
+    "The Treaty of Rome",
+    "The Charter of the United Nations",
+    "The Belfast (Good Friday) Agreement",
+    "The Maastricht Treaty",
+    "The Treaty of Paris"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The UK was among the first to sign the Convention, in 1950. The others are from other years."
+  },
+  {
+   "id": "law.t34",
+   "facts": [
+    "law.echr-rights"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these are rights in the European Convention on Human Rights?",
+   "options": [
+    "Freedom to carry a weapon",
+    "Freedom from slavery",
+    "Freedom from paying debts",
+    "Freedom of thought and religion",
+    "Freedom to choose your own judge",
+    "The right to a state pension at 60",
+    "The right to a free place at university"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The Convention protects basic rights such as life, a fair trial, free expression, religion, and freedom from torture and slavery."
+  },
+  {
+   "id": "law.t35",
+   "facts": [
+    "law.human-rights-act"
+   ],
+   "type": "single",
+   "stem": "In which year was the Act passed that made the European Convention on Human Rights part of UK law?",
+   "options": [
+    "1950",
+    "1998",
+    "1945",
+    "1973",
+    "1984",
+    "2008",
+    "2012"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 3,
+   "test": true,
+   "explain": "The Human Rights Act was passed in 1998. The UK had signed the Convention much earlier, in 1950."
+  },
+  {
+   "id": "law.t36",
+   "facts": [
+    "law.human-rights-act",
+    "law.echr-1950"
+   ],
+   "type": "tf",
+   "stem": "The UK signed the European Convention on Human Rights many years before it became part of UK law.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The UK signed it in 1950, but it was made part of UK law by the Human Rights Act 1998."
+  },
+  {
+   "id": "law.t37",
+   "facts": [
+    "law.equality-law"
+   ],
+   "type": "single",
+   "stem": "Which of these reasons for refusing someone a job would normally be against the law?",
+   "options": [
+    "The person's lack of experience",
+    "The person's poor references",
+    "The person's low exam results",
+    "The person's religion",
+    "The person's late arrival at the interview",
+    "The person's lack of computer skills"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The law protects people from unfair treatment because of religion, age, disability, sex, race and other characteristics."
+  },
+  {
+   "id": "law.t38",
+   "facts": [
+    "law.equality-law"
+   ],
+   "type": "multi",
+   "stem": "On which TWO of these grounds does UK law protect people from unfair treatment at work?",
+   "options": [
+    "Previous salary",
+    "Marital status",
+    "Pregnancy",
+    "Level of education",
+    "Driving record",
+    "Choice of newspaper",
+    "Length of work experience"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Marital status and pregnancy are protected, along with age, disability, sex, race, religion and sexuality."
+  },
+  {
+   "id": "law.t39",
+   "facts": [
+    "law.domestic-violence"
+   ],
+   "type": "tf",
+   "stem": "A woman who is violent towards her husband can be prosecuted.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Domestic violence is a serious crime whether the violent partner is a man or a woman."
+  },
+  {
+   "id": "law.t40",
+   "facts": [
+    "law.domestic-violence"
+   ],
+   "type": "single",
+   "stem": "An unmarried couple live together and one is violent towards the other. What is the position under UK law?",
+   "options": [
+    "The violent partner can be prosecuted",
+    "The police can act only for married couples",
+    "The matter is private and outside the law",
+    "The matter is dealt with only by civil law",
+    "The police can act only after a second attack",
+    "The victim must leave before the police can act"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Domestic violence is a serious crime, whether the couple are married or not."
+  },
+  {
+   "id": "law.t41",
+   "facts": [
+    "law.refuge"
+   ],
+   "type": "tf",
+   "stem": "The national helpline for people facing domestic violence is open only during office hours.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The free helpline is open 24 hours a day. The police can also help, and a refuge offers a safe place to stay."
+  },
+  {
+   "id": "law.t42",
+   "facts": [
+    "law.fgm"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "It is a crime to take a girl out of the UK for female genital mutilation.",
+    "Female genital mutilation is legal in the UK if the parents agree.",
+    "Female genital mutilation is legal in the UK if a doctor does it.",
+    "Female genital mutilation is illegal in the UK, but arranging it abroad is allowed."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Female genital mutilation is illegal in the UK, and so is taking a girl abroad for it."
+  },
+  {
+   "id": "law.t43",
+   "facts": [
+    "law.forced-marriage"
+   ],
+   "type": "single",
+   "stem": "What is the main difference between an arranged marriage and a forced marriage?",
+   "options": [
+    "In an arranged marriage, both people are over 30",
+    "In an arranged marriage, a court gives permission",
+    "In an arranged marriage, both people agree",
+    "In an arranged marriage, the families are not involved",
+    "In an arranged marriage, the wedding is held abroad",
+    "In an arranged marriage, the couple have the same faith"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Consent makes the difference. An arranged marriage is legal when both people agree to it, but forced marriage is a crime."
+  },
+  {
+   "id": "law.t44",
+   "facts": [
+    "law.forced-marriage"
+   ],
+   "type": "single",
+   "stem": "When were Forced Marriage Protection Orders introduced in England, Wales and Northern Ireland?",
+   "options": [
+    "1948",
+    "1968",
+    "1978",
+    "2008",
+    "1988",
+    "1998",
+    "2018"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 3,
+   "test": true,
+   "explain": "They were introduced in 2008. Similar orders followed in Scotland in 2011."
+  },
+  {
+   "id": "law.t45",
+   "facts": [
+    "law.income-tax"
+   ],
+   "type": "multi",
+   "stem": "On which TWO of these do people in the UK normally pay income tax?",
+   "options": [
+    "Rent received from a property",
+    "Money borrowed from a bank",
+    "A refund from a shop",
+    "Profits from self-employment",
+    "A National Lottery prize",
+    "A small birthday present",
+    "The return of money lent to a friend"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Income tax covers wages, self-employed profits, pensions, and income from property, savings and dividends."
+  },
+  {
+   "id": "law.t46",
+   "facts": [
+    "law.tax-spending"
+   ],
+   "type": "single",
+   "stem": "Which of these is paid for with money from income tax?",
+   "options": [
+    "The National Lottery prize fund",
+    "Private health insurance",
+    "The police",
+    "Church of England services",
+    "Trade union membership",
+    "Private driving lessons"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Income tax helps to pay for public services such as the police, roads, education and the armed forces."
+  },
+  {
+   "id": "law.t47",
+   "facts": [
+    "law.paye"
+   ],
+   "type": "tf",
+   "stem": "Under Pay As You Earn, employees must send their own income tax to HM Revenue and Customs every month.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The employer takes the tax from wages and sends it to HMRC. Self-employed people pay their own tax through self-assessment."
+  },
+  {
+   "id": "law.t48",
+   "facts": [
+    "law.paye"
+   ],
+   "type": "single",
+   "stem": "Which body collects income tax in the UK?",
+   "options": [
+    "The Bank of England",
+    "HM Revenue and Customs",
+    "The Home Office",
+    "The House of Commons",
+    "The Crown Prosecution Service",
+    "The Department for Education",
+    "The Electoral Commission"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "HM Revenue and Customs, or HMRC, collects income tax."
+  },
+  {
+   "id": "law.t49",
+   "facts": [
+    "law.national-insurance"
+   ],
+   "type": "single",
+   "stem": "National Insurance is normally paid by which group of people?",
+   "options": [
+    "Almost everyone in paid work",
+    "Everyone who owns a home",
+    "Everyone aged 18 or over",
+    "Everyone who drives a car",
+    "Everyone who uses the NHS",
+    "Everyone born in the UK"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Almost everybody in paid work pays National Insurance, including self-employed people."
+  },
+  {
+   "id": "law.t50",
+   "facts": [
+    "law.national-insurance"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these do National Insurance Contributions help to pay for?",
+   "options": [
+    "The BBC",
+    "The National Trust",
+    "The NHS",
+    "The state retirement pension",
+    "The National Lottery",
+    "Private car insurance",
+    "Trade unions"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "National Insurance helps to fund the NHS and benefits such as the state retirement pension."
+  },
+  {
+   "id": "law.t51",
+   "facts": [
+    "law.ni-number"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "A National Insurance number by itself proves that someone may work in the UK.",
+    "A National Insurance number does not by itself prove that someone may work in the UK.",
+    "A National Insurance number is shared by everyone in the same family.",
+    "A National Insurance number changes each time someone starts a new job."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Each person has their own unique number, but it is not by itself proof of the right to work."
+  },
+  {
+   "id": "law.t52",
+   "facts": [
+    "law.driving-age"
+   ],
+   "type": "single",
+   "stem": "What is the minimum age for riding a moped in the UK?",
+   "options": [
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "21"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Mopeds are allowed from 16. Drivers of cars and motorcycles must be at least 17."
+  },
+  {
+   "id": "law.t53",
+   "facts": [
+    "law.driving-age"
+   ],
+   "type": "tf",
+   "stem": "The minimum age is the same for driving a car and for riding a motorcycle.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "It is 17 for both. Only a moped can be ridden at 16."
+  },
+  {
+   "id": "law.t54",
+   "facts": [
+    "law.driving-test"
+   ],
+   "type": "single",
+   "stem": "What must someone have before they start learning to drive on public roads in the UK?",
+   "options": [
+    "A provisional driving licence",
+    "A theory test certificate",
+    "A National Insurance number",
+    "A British passport",
+    "A full licence from another country",
+    "An MOT certificate in their name"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Learners need a provisional licence. They then take a theory test and a practical test to get a full licence."
+  },
+  {
+   "id": "law.t55",
+   "facts": [
+    "law.r-plate"
+   ],
+   "type": "single",
+   "stem": "What does an \"R\" plate on a car in Northern Ireland show?",
+   "options": [
+    "The driver has not yet passed the test",
+    "The driver is more than 70 years old",
+    "The driver has a licence from abroad",
+    "The driver has recently passed the test",
+    "The car has been hired by the driver",
+    "The car has not passed its MOT test"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "New drivers in Northern Ireland show an \"R\" plate, for restricted driver, for one year after passing the test."
+  },
+  {
+   "id": "law.t56",
+   "facts": [
+    "law.licence-70"
+   ],
+   "type": "tf",
+   "stem": "People in the UK are not allowed to drive after the age of 70.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Drivers can carry on after 70, but they must renew their licence every three years."
+  },
+  {
+   "id": "law.t57",
+   "facts": [
+    "law.licence-70"
+   ],
+   "type": "single",
+   "stem": "A driver in the UK renews their licence on turning 70. At what age must it next be renewed?",
+   "options": [
+    "71",
+    "73",
+    "72",
+    "74",
+    "75",
+    "77",
+    "80"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 3,
+   "test": true,
+   "explain": "From 70, a licence is valid for three years at a time, so the next renewal is at 73."
+  },
+  {
+   "id": "law.t58",
+   "facts": [
+    "law.foreign-licence"
+   ],
+   "type": "single",
+   "stem": "According to the official handbook, a driving licence from which of these countries can be used in the UK for as long as it is valid?",
+   "options": [
+    "Australia",
+    "Norway",
+    "India",
+    "Canada",
+    "Brazil",
+    "Nigeria",
+    "The United States"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The rule covers licences from the EU, Iceland, Liechtenstein and Norway. Drivers from other countries can use theirs for up to 12 months."
+  },
+  {
+   "id": "law.t59",
+   "facts": [
+    "law.tax-insurance"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these are legal requirements for driving a car on UK roads?",
+   "options": [
+    "The car is registered with the DVLA",
+    "The driver has motor insurance",
+    "The driver owns the car",
+    "The car was made in the UK",
+    "The driver is a British citizen",
+    "The car is less than ten years old",
+    "The driver has passed a first aid test"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Cars must be registered with the DVLA, and driving without insurance is a serious offence."
+  },
+  {
+   "id": "law.t60",
+   "facts": [
+    "law.mot"
+   ],
+   "type": "tf",
+   "stem": "A six-year-old car must pass an MOT test every year.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Once a vehicle is over three years old, or four in Northern Ireland, it needs an MOT every year."
+  },
+  {
+   "id": "law.t61",
+   "facts": [
+    "law.mot"
+   ],
+   "type": "single",
+   "stem": "How old is a car in Northern Ireland when it must have its first MOT test?",
+   "options": [
+    "One year",
+    "Two years",
+    "Three years",
+    "Four years",
+    "Five years",
+    "Six years",
+    "Ten years"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 3,
+   "test": true,
+   "explain": "The first MOT is due at four years in Northern Ireland. In the rest of the UK it is due at three years."
+  },
+  {
+   "id": "law.t62",
+   "facts": [
+    "law.seat-belts"
+   ],
+   "type": "single",
+   "stem": "Who does not have to wear a crash helmet when riding a motorcycle in the UK?",
+   "options": [
+    "Sikh men wearing a turban",
+    "Riders aged over 70",
+    "Passengers on the back seat",
+    "Riders with a full licence",
+    "Riders on country roads",
+    "Riders on journeys under a mile"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Sikh men wearing a turban are exempt. Other riders and passengers must wear a helmet."
+  },
+  {
+   "id": "law.t63",
+   "facts": [
+    "law.speed-limits"
+   ],
+   "type": "single",
+   "stem": "What is the usual speed limit for cars in built-up areas in England?",
+   "options": [
+    "10 mph",
+    "40 mph",
+    "30 mph",
+    "50 mph",
+    "60 mph",
+    "70 mph"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The usual limit in built-up areas is 30 mph, unless signs show another limit."
+  },
+  {
+   "id": "law.t64",
+   "facts": [
+    "law.speed-limits"
+   ],
+   "type": "multi",
+   "stem": "On which TWO types of road is the usual speed limit for cars 70 mph?",
+   "options": [
+    "Motorways",
+    "Single carriageways",
+    "Dual carriageways",
+    "Roads in built-up areas",
+    "Narrow country lanes",
+    "Roads outside schools",
+    "Roads through villages"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The limit is 70 mph on motorways and dual carriageways, and 60 mph on single carriageways."
+  },
+  {
+   "id": "law.t65",
+   "facts": [
+    "law.drink-drive"
+   ],
+   "type": "single",
+   "stem": "What must a driver give to the other people involved after a road accident?",
+   "options": [
+    "Their bank account number",
+    "Their National Insurance number",
+    "Their passport number",
+    "Their name and address",
+    "Their employer's telephone number",
+    "A payment towards the repairs"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Drivers must stop and give their name, address and other details to the others involved."
+  },
+  {
+   "id": "law.q75",
+   "facts": [
+    "law.solicitors"
+   ],
+   "type": "single",
+   "stem": "Which organisation can help you to find a solicitor?",
+   "options": [
+    "Citizens Advice",
+    "The Electoral Commission",
+    "The DVLA",
+    "HM Revenue and Customs"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "explain": "Citizens Advice can help you to find a solicitor. The DVLA deals with drivers and vehicles, and HMRC with tax."
+  },
+  {
+   "id": "law.t66",
+   "facts": [
+    "law.solicitors"
+   ],
+   "type": "single",
+   "stem": "Someone needs legal help but does not know any solicitors. Who could help them to find one?",
+   "options": [
+    "HM Revenue and Customs",
+    "The National Trust",
+    "The DVLA",
+    "The Bank of England",
+    "The Council of Europe",
+    "The local polling station",
+    "Citizens Advice"
+   ],
+   "answer": [
+    6
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Citizens Advice can help people to find a solicitor."
+  },
+  {
+   "id": "law.q76",
+   "facts": [
+    "law.national-insurance"
+   ],
+   "type": "single",
+   "stem": "How do self-employed people normally pay National Insurance?",
+   "options": [
+    "Their trade union pays it for them",
+    "Their customers pay it for them",
+    "Their local council pays it for them",
+    "They pay their own contributions"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 1,
+   "explain": "Employees have it taken from their wages, but self-employed people pay their own."
+  },
+  {
+   "id": "law.t67",
+   "facts": [
+    "law.national-insurance"
+   ],
+   "type": "single",
+   "stem": "A self-employed plumber makes a good profit. Who is responsible for paying her National Insurance Contributions?",
+   "options": [
+    "Her solicitor",
+    "Her customers",
+    "The plumber herself",
+    "Her local council",
+    "Her trade union",
+    "Her bank"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Self-employed people are responsible for paying their own contributions."
+  },
+  {
+   "id": "law.t68",
+   "facts": [
+    "law.law-for-all"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The law does not apply to members of the government.",
+    "The law applies equally to everyone in the UK.",
+    "The law does not apply to visitors from other countries.",
+    "The law applies only to people with British citizenship."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The law gives equal treatment to all, whoever they are and wherever they come from."
+  },
+  {
+   "id": "law.t69",
+   "facts": [
+    "law.jury-size"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "In a Crown Court trial, the victim decides the verdict.",
+    "In a Crown Court trial, the jury decides the verdict.",
+    "In a Crown Court trial, the jury decides the penalty.",
+    "In a Crown Court trial, the police decide the verdict."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The jury decides whether the accused is guilty. If so, the judge decides the penalty."
+  },
+  {
+   "id": "law.t70",
+   "facts": [
+    "law.youth-court"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "In England, Youth Courts deal with the divorces of young couples.",
+    "In England, Youth Courts deal with most cases against people aged 10 to 17.",
+    "In England, Youth Courts deal with disputes between parents and schools.",
+    "In England, Youth Courts deal with most cases against people aged 18 to 25."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Youth Courts are for young people aged 10 to 17 who are accused of a crime. Adults go to other courts."
+  },
+  {
+   "id": "law.t71",
+   "facts": [
+    "law.small-claims"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The small claims procedure is only for claims over £100,000.",
+    "The small claims procedure can be used without a lawyer.",
+    "The small claims procedure can be used only by companies.",
+    "The small claims procedure is used to try serious crimes."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "It is an informal way to settle minor disputes, without needing a lawyer."
+  },
+  {
+   "id": "law.t72",
+   "facts": [
+    "law.human-rights-act"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The Human Rights Act does not apply to the government.",
+    "The police must follow the Human Rights Act.",
+    "The Human Rights Act does not apply to the courts.",
+    "The Human Rights Act applies only to private companies."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "All public bodies must follow the Act, including the government, the police and the courts."
+  },
+  {
+   "id": "law.t73",
+   "facts": [
+    "law.refuge"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The national domestic violence helpline is free but open only on weekdays.",
+    "The national domestic violence helpline is open all day but callers must pay.",
+    "The national domestic violence helpline is free and open 24 hours a day.",
+    "The national domestic violence helpline can be used only by married people."
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The helpline is free and can be called at any time."
+  },
+  {
+   "id": "law.t74",
+   "facts": [
+    "law.income-tax"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Income tax is paid on money borrowed from a bank.",
+    "Income tax is paid only on wages from an employer.",
+    "Income tax is not paid on any kind of pension.",
+    "Income tax is paid on profits from self-employment."
+   ],
+   "answer": [
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Many kinds of income are taxed, including wages, self-employment profits and pensions. A loan is not income."
+  },
+  {
+   "id": "law.t75",
+   "facts": [
+    "law.paye"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Under Pay As You Earn, the employer takes tax from wages.",
+    "Under Pay As You Earn, the council takes tax from households.",
+    "Under Pay As You Earn, the shop takes tax from customers.",
+    "Under Pay As You Earn, the bank takes tax from savings."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The employer takes income tax from an employee's wages and passes it to HM Revenue and Customs."
+  },
+  {
+   "id": "law.t76",
+   "facts": [
+    "law.driving-age"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The normal minimum age for driving a car is 17.",
+    "The normal minimum age for riding a motorcycle is 14.",
+    "The normal minimum age for driving a car is 21.",
+    "The normal minimum age for riding a moped is 18."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The ages are 17 for a car or a motorcycle and 16 for a moped."
+  },
+  {
+   "id": "law.t77",
+   "facts": [
+    "law.licence-70"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Drivers aged over 70 must renew their licence every six months.",
+    "Drivers aged over 70 must renew their licence every three years.",
+    "Drivers aged over 70 can keep the same licence for life.",
+    "Drivers aged over 70 must stop driving and return their licence."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "A licence can be used until the age of 70. After that it is valid for three years at a time."
+  },
+  {
+   "id": "law.t78",
+   "facts": [
+    "law.tax-insurance"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "It is legal to drive a car without insurance on short journeys.",
+    "It is legal to drive a car without insurance if it is taxed.",
+    "It is legal to drive an unregistered car if it is insured.",
+    "It is a serious offence to drive a car without insurance."
+   ],
+   "answer": [
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Insurance, registration with the DVLA and vehicle tax are all required, however short the journey."
+  },
+  {
+   "id": "law.t79",
+   "facts": [
+    "law.mot"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "A car that is one year old needs an MOT test every month.",
+    "A car that is five years old needs an MOT test every year.",
+    "A car needs an MOT test only when it is sold.",
+    "A car needs only one MOT test in its lifetime."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Cars more than three years old (four in Northern Ireland) need an MOT test every year."
+  },
+  {
+   "id": "law.t80",
+   "facts": [
+    "law.drink-drive"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "It is legal to drive over the alcohol limit on quiet roads.",
+    "It is legal to drive away from an accident without giving any details.",
+    "It is a crime to drive while affected by drugs.",
+    "It is legal to drive over the alcohol limit for less than a mile."
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Driving while affected by drugs or over the alcohol limit is a crime. After an accident a driver must stop and give their details."
+  },
+  {
+   "id": "law.t81",
+   "facts": [
+    "law.county-court"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "In England, Crown Courts deal with breaches of contract.",
+    "In England, County Courts deal with murder trials.",
+    "In England, Youth Courts deal with divorce cases.",
+    "In England, County Courts deal with claims for personal injury."
+   ],
+   "answer": [
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "A personal injury claim is a civil matter, so it goes to a County Court. Murder is tried in a Crown Court."
+  },
+  {
+   "id": "law.t82",
+   "facts": [
+    "law.arrest"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "A person who has been arrested can get legal advice only if they are a British citizen.",
+    "A person who has been arrested can get legal advice at the police station.",
+    "A person who has been arrested can get legal advice only after the trial.",
+    "A person who has been arrested has no right to know the reason."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Anyone who is arrested must be told the reason and can get legal advice."
+  },
+  {
+   "id": "law.t83",
+   "facts": [
+    "law.pcso"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are part of the work of police community support officers?",
+   "options": [
+    "Sentencing people in court",
+    "Appointing the Chief Constable",
+    "Choosing members of a jury",
+    "Setting the police budget",
+    "Supporting police at major events",
+    "Defending people in court",
+    "Patrolling the streets"
+   ],
+   "answer": [
+    4,
+    6
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "They patrol the streets and support police officers. Police and Crime Commissioners set the budget, and judges pass sentence."
+  },
+  {
+   "id": "law.t84",
+   "facts": [
+    "law.solicitors"
+   ],
+   "type": "multi",
+   "stem": "Which TWO things can a solicitor do for a client?",
+   "options": [
+    "Cancel a sentence they were given",
+    "Order the police to release them",
+    "Change the law for them",
+    "Appoint the judge for their case",
+    "Represent them in court",
+    "Decide the verdict in their case",
+    "Give them legal advice"
+   ],
+   "answer": [
+    4,
+    6
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Solicitors are trained lawyers who advise and represent people. They do not make court decisions."
+  },
+  {
+   "id": "law.t85",
+   "facts": [
+    "law.seat-belts"
+   ],
+   "type": "multi",
+   "stem": "Which TWO statements about safety on UK roads are correct?",
+   "options": [
+    "Only new motorcyclists need to wear a helmet",
+    "Motorcyclists need a helmet only at night",
+    "Drivers must not use a hand-held phone",
+    "Seat belts are only for the driver",
+    "Children in a car do not need any seat belt",
+    "Passengers in a car should wear a seat belt",
+    "Drivers may use a hand-held phone on quiet roads"
+   ],
+   "answer": [
+    2,
+    5
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Everybody in a car should wear a seat belt, and hand-held phones must not be used while driving."
+  },
+  {
+   "id": "law.t86",
+   "facts": [
+    "law.refuge"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are there to help people who face violence at home?",
+   "options": [
+    "The DVLA",
+    "HM Revenue and Customs",
+    "A 24-hour national helpline",
+    "The National Trust",
+    "The Electoral Commission",
+    "A polling station",
+    "A refuge"
+   ],
+   "answer": [
+    2,
+    6
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "A refuge is a safe place to stay, and the national helpline gives free help at any time. The police can help too."
+  },
+  {
+   "id": "law.t87",
+   "facts": [
+    "law.serious-crime"
+   ],
+   "type": "multi",
+   "stem": "Which TWO courts in Scotland hear criminal cases?",
+   "options": [
+    "A County Court",
+    "The Court of Session",
+    "The High Court",
+    "A Sheriff Court",
+    "A Youth Court",
+    "A Crown Court",
+    "A Magistrates' Court"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "level": 3,
+   "test": true,
+   "explain": "Sheriff Courts hear serious cases and the High Court hears the most serious, such as murder. The Court of Session is for civil cases, and the others are not found in Scotland."
+  },
+  {
+   "id": "law.t88",
+   "facts": [
+    "law.jury-size"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are true of the jury in a Crown Court trial in England?",
+   "options": [
+    "It decides the verdict",
+    "It must include a solicitor",
+    "It is chosen by the police",
+    "It has 12 members",
+    "It has 15 members",
+    "It is made up of judges",
+    "It decides the penalty"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "Twelve jurors decide the verdict, and the judge decides the penalty. A Scottish jury has 15 members."
+  },
+  {
+   "id": "law.t89",
+   "facts": [
+    "law.ni-number"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are true of a National Insurance number?",
+   "options": [
+    "It is only for British citizens",
+    "It does not by itself prove a right to work",
+    "It has to be renewed every year",
+    "It is different for each person",
+    "It is first sent out at the age of 21",
+    "It changes with each new job",
+    "It is shared by a married couple"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The number is unique to one person, but having one does not by itself prove that someone may work in the UK."
+  },
+  {
+   "id": "law.t90",
+   "facts": [
+    "law.extremism"
+   ],
+   "type": "tf",
+   "stem": "If someone tries to recruit you to an extremist cause, you should tell the local police.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The police should be told about any attempt to recruit people to an extremist cause."
+  },
+  {
+   "id": "law.t91",
+   "facts": [
+    "law.speed-limits"
+   ],
+   "type": "tf",
+   "stem": "The usual speed limit for cars is the same on single carriageways as on motorways.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "It is 60 mph on single carriageways and 70 mph on motorways and dual carriageways."
   }
  ]
 }

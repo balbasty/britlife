@@ -162,7 +162,7 @@ describe('syncing', () => {
     c.before.write = () => { d.s = { ...d.s, facts: { ...d.s.facts, 'c.z': { learned: 1 } } }; };
     await run(c, d); expect(Object.keys(d.s.facts)).toHaveLength(3); await run(c, d); expect(Object.keys(stored(c).facts)).toHaveLength(3);
   });
-  it.each<[string, () => unknown, unknown]>([['damaged', () => '{"app":', StateError], ['foreign', () => '{"app":"x"}', StateError], ['newer state', async () => (await exportState(newState(1))).replace('"v":2', '"v":9'), NewerVersionError], ['newer file', async () => (await exportState(newState(1))).replace('"format":1', '"format":2'), NewerVersionError]])('leaves a %s copy alone', async (_, make, type) => {
+  it.each<[string, () => unknown, unknown]>([['damaged', () => '{"app":', StateError], ['foreign', () => '{"app":"x"}', StateError], ['newer state', async () => (await exportState(newState(1))).replace('"v":3', '"v":9'), NewerVersionError], ['newer file', async () => (await exportState(newState(1))).replace('"format":1', '"format":2'), NewerVersionError]])('leaves a %s copy alone', async (_, make, type) => {
     const c = new Cloud(), text = (await make()) as string, d = device(withFact('b.y')), was = d.s; c.put(await exportState(withFact('a.x'))); c.put(text);
     await expect(run(c, d)).rejects.toThrow(type as typeof StateError); expect([...c.files.values()][1]).toBe(text); expect(c.calls).not.toContain('write'); expect(c.calls).not.toContain('remove'); expect(d.s).toBe(was);
   });

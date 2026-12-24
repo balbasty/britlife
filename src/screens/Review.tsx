@@ -1,9 +1,10 @@
 import { useState } from 'preact/hooks';
 import { content, setOf } from '../app-content';
-import { dueFacts, interleave, makeItem, nextDue, practiceFacts, type Item } from '../lib/learning';
+import { LEVELS, dueFacts, interleave, makeItem, nextDue, practiceFacts, type Item } from '../lib/learning';
 import { withPictures } from '../lib/pictures';
 import { missedFacts } from '../lib/mock';
 import { store, useStore } from '../lib/store';
+import type { Level } from '../lib/types';
 import { Rich, Title, plural } from '../ui/bits';
 import { Thumb } from '../ui/Picture';
 import { Quiz, type Outcome } from '../ui/Quiz';
@@ -11,7 +12,7 @@ import { Frame } from '../ui/Frame';
 import { Session } from '../ui/Session';
 
 const topicOf = (id: string) => content.topicOf.get(id)!;
-const items = (ids: string[]): Item[] => ids.map(id => makeItem(content, store.state, id));
+const items = (ids: string[], level?: Level): Item[] => ids.map(id => makeItem(content, store.state, id, undefined, Math.random, level));
 
 function Done({ outcome, exit, more }: { outcome: Outcome[]; exit: string; more: { label: string; act: () => void } | null }) {
   const missed = outcome.filter(o => !o.first).map(o => content.facts.get(o.factId)!), right = outcome.length - missed.length;
@@ -42,13 +43,13 @@ export function Review() {
   return <Quiz key={run.n} title="Review" items={run.items} source="review" confidence exit="#/today" onDone={setOutcome} />;
 }
 
-/** Mixed quiz on chosen themes ("a+b"), one contrast set, or what a mock test showed up. */
-export function PracticeQuiz({ ids, title, exit, again }: { ids: () => string[]; title: string; exit: string; again: boolean }) {
-  const [run, setRun] = useState(() => ({ n: 0, items: items(ids()) }));
+/** Mixed quiz on chosen themes ("a+b"), one contrast set, or what a mock test showed up. The level, if one was asked for, is not mentioned while the questions are. */
+export function PracticeQuiz({ ids, title, exit, again, level }: { ids: () => string[]; title: string; exit: string; again: boolean; level?: Level }) {
+  const [run, setRun] = useState(() => ({ n: 0, items: items(ids(), level) }));
   const [outcome, setOutcome] = useState<Outcome[] | null>(null);
-  if (!run.items.length) return <Frame page="practise"><Title sub="There are no questions for that yet.">Nothing to practise here</Title><p><a class="btn main" href={exit}>Back</a></p></Frame>;
-  if (outcome) return <Done outcome={outcome} exit={exit} more={again ? { label: `Another ${plural(run.items.length, 'question')}`, act: () => { setRun({ n: run.n + 1, items: items(ids()) }); setOutcome(null); } } : null} />;
+  if (!run.items.length) return <Frame page="practise"><Title sub={level ? `There are no ${LEVELS[level].toLowerCase()} questions there. Try another level or theme.` : 'There are no questions for that yet.'}>Nothing to practise here</Title><p><a class="btn main" href={exit}>Back</a></p></Frame>;
+  if (outcome) return <Done outcome={outcome} exit={exit} more={again ? { label: `Another ${plural(run.items.length, 'question')}`, act: () => { setRun({ n: run.n + 1, items: items(ids(), level) }); setOutcome(null); } } : null} />;
   return <Quiz key={run.n} title={title} items={run.items} source="practice" confidence exit={exit} onDone={setOutcome} />;
 }
-export const themeQuiz = (topicIds: string[]) => () => practiceFacts(content, store.state, topicIds, store.state.settings.session);
+export const themeQuiz = (topicIds: string[], level?: Level) => () => practiceFacts(content, store.state, topicIds, store.state.settings.session, Date.now(), Math.random, level);
 export const missedQuiz = (mockId: string) => () => { const m = store.state.mocks.find(x => x.id === mockId); return m ? interleave(missedFacts(content, m), id => topicOf(id).id) : []; };

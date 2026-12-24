@@ -8,7 +8,9 @@ import { render } from 'preact';
 import { App } from './app';
 import { startOffline } from './lib/offline';
 import { resume } from './lib/sync';
+import { startUpdates } from './lib/update';
 
 render(<App />, document.getElementById('app')!);
 resume();
 startOffline();
+startUpdates();

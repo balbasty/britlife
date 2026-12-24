@@ -48,5 +48,5 @@ function Close({ facts }: { facts: Fact[] }) {
 }
 function Shown({ fact }: { fact: Fact }) {
   const p = usePicture(fact);
-  return <figure>{p ? <><BigPicture fact={fact} eager /><figcaption>{p.look}</figcaption></> : <Thumb fact={fact} />}</figure>;
+  return <figure>{p ? <BigPicture fact={fact} eager /> : <Thumb fact={fact} />}</figure>;
 }

@@ -1,6 +1,7 @@
 import { Fragment, type ComponentChildren } from 'preact';
-import { useState } from 'preact/hooks';
+import { useLayoutEffect, useState } from 'preact/hooks';
 import { RESCUE_KEY, store } from '../lib/store';
+import { useUpdates } from '../lib/update';
 import { AccountButton, AccountPanel, SignInNotice } from './Account';
 import { Icon, type IconName } from './bits';
 
@@ -20,7 +21,7 @@ export function Frame({ page, children }: { page: string; children: ComponentChi
         <ul>{NAV.map(n => <Fragment key={n.path}>{n.path === 'settings' && <li class="extra account"><AccountButton onOpen={open} /></li>}<li class={`${n.extra ? 'extra' : ''} nav-${n.path}`}><a href={`#/${n.path}`} aria-current={page === n.path || n.also?.includes(page) ? 'page' : undefined}><Icon name={n.icon} /><span>{n.name}</span></a></li></Fragment>)}</ul>
       </nav>
       <div class="gear"><AccountButton small onOpen={open} /><a class="iconbtn" href="#/settings" aria-label="Settings" aria-current={page === 'settings' ? 'page' : undefined}><Icon name="settings" /></a></div>
-      <main id="main"><SaveNotice /><SignInNotice page={page} /><div class="page">{children}</div></main>
+      <main id="main"><SaveNotice /><UpdateNotice page={page} /><SignInNotice page={page} /><div class="page">{children}</div></main>
       {panel && <AccountPanel onClose={() => setPanel(false)} />}
     </div>
   );
@@ -31,5 +32,11 @@ function SaveNotice() {
     : store.status === 'full' ? 'This browser has run out of storage, so new progress is not being saved. Save a copy from Settings before you close the page.'
     : store.status === 'unavailable' ? 'This browser is not letting the app save, perhaps because of private browsing. Progress lasts until you close the page.'
     : store.rescued ? 'Your saved progress could not be read, so you are starting fresh. The unreadable data has been kept in this browser under ' + RESCUE_KEY + '. If you have a copy, load it from Settings.' : null;
-  return text && <p class="strip-note" role="alert"><Icon name="info" size={20} /> <span>{text}</span></p>;
+  return text && <p class="strip-note" role="alert"><Icon name="info" size={20} /> <span class="grow">{text}{store.status === 'newer' && <> <button type="button" class="btn small" onClick={() => location.reload()}>Reload</button></>}</span></p>;
+}
+/** Decided as a page opens, so that nothing moves under a finger. Most of the time the app updates unseen and this never shows. */
+function UpdateNotice({ page }: { page: string }) {
+  const u = useUpdates(), [show, setShow] = useState(false);
+  useLayoutEffect(() => { setShow(page !== 'settings' && !!u?.offer()); }, []);
+  return u && show && <div class="strip-note update" role="status"><p class="grow"><b>New version ready</b></p><button type="button" class="btn small" disabled={u.status.wanted} onClick={() => u.now()}>{u.status.wanted ? 'Updating…' : 'Update'}</button><button type="button" class="iconbtn" aria-label="Not now" onClick={() => { u.close(); setShow(false); }}><Icon name="close" size={20} /></button></div>;
 }

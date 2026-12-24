@@ -37,7 +37,7 @@ export function SyncSection() {
   const note = <p class="msg" role="status">{s.note && <><Icon name="tick" size={20} /> <span>{s.note}</span></>}</p>;
   if (!s.connected) return (
     <section class="sync"><h2>Sync between devices</h2>
-      <p>Optional. Keep a copy in your own Google Drive, so your phone, tablet and laptop share the same progress.</p>
+      <p>Optional. Keep a copy in your own Google Drive, so your phone, tablet and laptop share the same progress. Signing in is for this and nothing else.</p>
       <ul class="bullets">
         <li>The app can use only its own hidden folder in your Drive. It cannot see your files or contacts.</li>
         <li>It can see the name and email of the account you sign in with, and shows them so you know which one it is. They stay on this device.</li>

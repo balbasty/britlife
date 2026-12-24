@@ -16,7 +16,7 @@ interface Fact {
   id: string;            // "<topic-id>.<slug>", stable for ever: progress is stored against it
   title: string;         // 2-6 words
   text: string;          // 1-2 short sentences; the testable fact, key words in **bold**
-  hook: string;          // vivid image, association, word-play or cause-and-effect that makes it stick. Must be true or obviously a mnemonic
+  hook?: string;          // vivid image, association, word-play or cause-and-effect that makes it stick. Must be true or obviously a mnemonic
   emoji: string;         // one emoji that is a visual cue
   importance: 1|2|3;     // 3 = very commonly tested
   year?: number; yearEnd?: number;                 // negative = BC. Put on every dateable fact
@@ -31,6 +31,8 @@ interface Question {
   type: "single"|"multi"|"tf"|"statement";
   stem: string; options: string[];
   answer: number[];      // indexes into options
+  level: 1|2|3;          // 1 easy, 2 medium, 3 hard. Never shown while a question is being asked
+  test?: true;           // kept for practice tests only, with an id of "<topic-id>.t<n>"
   explain: string;       // 1-2 sentences: why right, and why the tempting wrong one is wrong
 }
 ```
@@ -96,3 +98,21 @@ cue?: string;         // 2-5 words that set this fact apart in its contrast set:
 - Plain static SVG: no script, style element, text, image, external reference, animation or event attribute.
 - Every fact in a set of look-alikes gets a `cue`, unique within the set.
 - Drawn by code: the kit is `scripts/pictures/kit.mjs` (its header shows how), one spec file per set in `scripts/pictures/sets/`. `node scripts/draw-pictures.mjs <set> --apply` writes the SVGs and the `image` and `cue` fields. Never edit an SVG by hand. Always look at the contact sheets from `scripts/pictures/sheet.mjs`.
+
+## Levels, practice-test questions and tips
+
+**Levels.** 1: most people living in the UK would get it without studying, or the options give it away. 2: needs the handbook,
+but one clear association is enough. 3: an exact date, number or name, or options that are all easily confused. Judge the question
+with its options, not the fact.
+
+**Spare wrong answers.** A question may hold more wrong options than are shown: `single` and `multi` 4 to 8 options (4 shown),
+`statement` 2 to 5 (2 shown). The right ones (1, 2 and 1 of them) are always shown and the wrong ones are drawn at random, so the same question comes out
+differently each time. Every wrong option must therefore work with any other: no "all of the above", no two that mean the same,
+none that is arguably right. Spares go at the end of `options`: saved answers refer to options by position, so existing ones keep theirs.
+
+**Practice-test questions** (`test: true`) are never used in lessons, reviews or quizzes, so a test score shows knowledge and not
+recognition. They ask from a different angle than the fact's other questions, in the plain wording of an exam, with no hint in the
+stem and with spare wrong answers. They do not count towards the questions each fact must have.
+
+**Tips** (`hook`) are optional. Keep one only when it is really good: a sound-alike, a pattern in the numbers, or an image that ties the
+name to the answer. Leave it out when the fact is basic, or when the tip restates the fact, sets a scene or is a stretch. No tip is better than a weak one.

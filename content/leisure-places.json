@@ -127,7 +127,6 @@
       "id": "leisure-places.gardening",
       "title": "A nation of gardeners",
       "text": "Many people love **gardening**. Those without enough space can rent an **allotment**, a piece of land where they grow fruit and vegetables.",
-      "hook": "A patchwork of tiny plots beside the railway line, each with a shed and a row of beans.",
       "emoji": "🪴",
       "importance": 2,
       "image": {"file":"leisure-places.gardening.svg","alt":"Tiny garden plots lie side by side like a stitched patchwork quilt, each with rows of plants or a little shed, between blocks of flats and a passing train. In the front patch a small gardener heaves an enormous carrot out of the soil.","look":"No garden at the flat? Rent one square of the patchwork, an allotment, and pull up your own carrot."}
@@ -136,7 +135,6 @@
       "id": "leisure-places.gardens-england",
       "title": "Gardens of England",
       "text": "Famous gardens in England include **Kew Gardens**, **Sissinghurst** and **Hidcote**.",
-      "hook": "A glass palace full of palms at Kew; a tower and white roses at Sissinghurst.",
       "emoji": "🌺",
       "importance": 2,
       "place": {
@@ -171,7 +169,6 @@
       "id": "leisure-places.gardens-scotland",
       "title": "Gardens of Scotland",
       "text": "Famous gardens in Scotland include **Crathes Castle** and **Inveraray Castle**.",
-      "hook": "In Scotland the gardens come with castles attached.",
       "emoji": "🏰",
       "importance": 1,
       "place": {
@@ -199,7 +196,6 @@
       "id": "leisure-places.gardens-wales-ni",
       "title": "Bodnant and Mount Stewart",
       "text": "**Bodnant Garden** is in **Wales** and **Mount Stewart** is in **Northern Ireland**.",
-      "hook": "Bodnant has a long tunnel of yellow flowers. Mount Stewart looks over a calm sea lough.",
       "emoji": "🌿",
       "importance": 2,
       "place": {
@@ -229,7 +225,6 @@
       "id": "leisure-places.rose",
       "title": "England: the rose",
       "text": "The flower of **England** is the **rose**.",
-      "hook": "The red and white roses that fought a war were joined into one Tudor rose.",
       "emoji": "🌹",
       "importance": 3,
       "contrast": "national-flowers",
@@ -240,7 +235,6 @@
       "id": "leisure-places.thistle",
       "title": "Scotland: the thistle",
       "text": "The flower of **Scotland** is the **thistle**.",
-      "hook": "A tough purple plant with spikes: legend says invaders trod on one barefoot and yelled.",
       "emoji": "🌵",
       "importance": 3,
       "contrast": "national-flowers",
@@ -251,7 +245,7 @@
       "id": "leisure-places.daffodil",
       "title": "Wales: the daffodil",
       "text": "The flower of **Wales** is the **daffodil**.",
-      "hook": "It blooms around St David's Day, 1 March. DAFFodil and DAFydd, the Welsh form of David.",
+      "hook": "DAFFodil and DAFydd, the Welsh form of David.",
       "emoji": "🌼",
       "importance": 3,
       "contrast": "national-flowers",
@@ -273,7 +267,7 @@
       "id": "leisure-places.food-england",
       "title": "Roast beef and Yorkshire pudding",
       "text": "**Roast beef** with potatoes, vegetables and **Yorkshire puddings** is a traditional dish of **England**. **Fish and chips** are also popular.",
-      "contrast": "foods", "hook": "A Yorkshire pudding is a crisp cup of batter: pour the gravy in, no custard.",
+      "contrast": "foods",
       "emoji": "🍖",
       "importance": 3,
       "place": {
@@ -288,7 +282,7 @@
       "id": "leisure-places.food-wales",
       "title": "Welsh cakes",
       "text": "**Welsh cakes** are a traditional snack from **Wales**, made from flour, dried fruit and spices, and served **hot or cold**.",
-      "contrast": "foods", "hook": "Little round cakes hissing on a flat iron pan while it rains in the valley.",
+      "contrast": "foods",
       "emoji": "🍪",
       "importance": 2,
       "place": {
@@ -303,7 +297,7 @@
       "id": "leisure-places.food-scotland",
       "title": "Haggis",
       "text": "**Haggis** is a traditional food of **Scotland**. The filling of **oatmeal, onions, suet and offal** is packed into a sheep's **stomach**.",
-      "contrast": "foods", "hook": "A round, steaming parcel piped to the table by a man in a kilt.",
+      "contrast": "foods",
       "emoji": "🐑",
       "importance": 3,
       "place": {
@@ -318,7 +312,7 @@
       "id": "leisure-places.food-ni",
       "title": "Ulster fry",
       "text": "The **Ulster fry** is a traditional fried meal from **Northern Ireland**. On the plate: **eggs, bacon and sausage**, **black and white pudding**, **mushrooms and tomatoes**, plus two breads, **potato and soda**.",
-      "contrast": "foods", "hook": "A frying pan so full that even the bread is fried.",
+      "contrast": "foods",
       "emoji": "🍳",
       "importance": 2,
       "place": {
@@ -333,7 +327,6 @@
       "id": "leisure-places.shopping",
       "title": "Shops and Sundays",
       "text": "Most shops open **seven days a week**, with shorter hours on **Sundays and public holidays**. Many towns also have a **market** on one or more days.",
-      "hook": "On Sunday the shutters come up late and go down early.",
       "emoji": "🛍️",
       "importance": 1,
       "image": {"file":"leisure-places.shopping.svg","alt":"A street of seven little shops in a row. Six have bright awnings and open doors. The seventh is still half hidden behind its metal shutter, with a small, low sun above it. In front, a striped market stall is piled with fruit.","look":"Seven shops for seven days. The last one is Sunday: shutter up late, down early."}
@@ -342,7 +335,6 @@
       "id": "leisure-places.first-films",
       "title": "First films shown",
       "text": "The UK's first **public** film showing was in **1896**.",
-      "hook": "Victoria is still Queen, and a train steams towards a gasping audience on a flickering sheet.",
       "emoji": "🎞️",
       "importance": 2,
       "year": 1896,
@@ -357,7 +349,6 @@
       "id": "leisure-places.chaplin",
       "title": "Charlie Chaplin",
       "text": "**Sir Charles (Charlie) Chaplin** became famous in **silent films** for his **tramp** character. He was one of many British actors who made a career in **Hollywood**.",
-      "hook": "A bowler hat, a cane, a wobbly walk, and not one word.",
       "emoji": "🎩",
       "importance": 3,
       "year": 1914,
@@ -368,7 +359,7 @@
       "id": "leisure-places.ealing",
       "title": "Ealing Studios",
       "text": "**Ealing Studios**, in west London, can claim to be the world's **oldest continuously working film studio**.",
-      "hook": "Ealing keeps the reel wheeling: the cameras have rolled there since 1902.",
+      "hook": "Ealing keeps the reel wheeling.",
       "emoji": "🎬",
       "importance": 2,
       "year": 1902,
@@ -385,7 +376,6 @@
       "id": "leisure-places.hitchcock",
       "title": "Alfred Hitchcock",
       "text": "British studios did well in the **1930s**. **Sir Alexander Korda** and **Sir Alfred Hitchcock** were leading directors; Hitchcock later left for **Hollywood**. He directed **The 39 Steps** (1935).",
-      "hook": "Thirty-nine steps down into the dark, one creak each: that is suspense.",
       "emoji": "🔪",
       "importance": 2,
       "year": 1935,
@@ -394,8 +384,7 @@
     {
       "id": "leisure-places.lean",
       "title": "Sir David Lean",
-      "text": "**Sir David Lean** directed **Brief Encounter** (1945) and **Lawrence of Arabia** (1962). **The Third Man** (1949) was directed by **Carol Reed**.",
-      "hook": "Lean goes from a small station tea room to an endless desert with a camel on the horizon.",
+      "text": "**Sir David Lean** directed **Brief Encounter** (1945) and **Lawrence of Arabia** (1962). **The Third Man** (1949) was directed by **Carol Reed**. **Ridley Scott** is another British film director.",
       "emoji": "🐪",
       "importance": 2,
       "year": 1945,
@@ -406,7 +395,6 @@
       "id": "leisure-places.film-titles",
       "title": "British film classics",
       "text": "Other famous British films include **Chariots of Fire** (1981), **The Killing Fields** (1984), **Four Weddings and a Funeral** (1994) and **Touching the Void** (2003).",
-      "hook": "Run on a beach, flee a war, dance at a wedding, dangle from a rope.",
       "emoji": "🍿",
       "importance": 1,
       "year": 1981,
@@ -417,7 +405,6 @@
       "id": "leisure-places.film-franchises",
       "title": "Bond and Potter",
       "text": "Two of the highest-earning **film franchises** ever were made in the UK: **Harry Potter** and **James Bond**, the spy created by the author **Ian Fleming**. British studios are also known for **special effects** and animation.",
-      "hook": "A wand in one hand, a martini in the other.",
       "emoji": "🧙",
       "importance": 2,
       "year": 1962,
@@ -433,7 +420,6 @@
       "id": "leisure-places.nick-park",
       "title": "Nick Park",
       "text": "**Nick Park** makes **animated films** and has **four Oscars**. Three of them are for **Wallace and Gromit** films.",
-      "hook": "A clay man, a clever clay dog and a lot of cheese.",
       "emoji": "🧀",
       "importance": 3,
       "year": 1990,
@@ -445,7 +431,6 @@
       "id": "leisure-places.bafta",
       "title": "BAFTAs",
       "text": "The **British Academy Film Awards**, or **BAFTAs**, are held every year and are the British equivalent of the **Oscars**.",
-      "hook": "A golden mask in place of a golden man.",
       "emoji": "🎭",
       "importance": 3,
       "place": {
@@ -459,7 +444,7 @@
       "id": "leisure-places.oscar-actors",
       "title": "British Oscar winners",
       "text": "**Kate Winslet, Tilda Swinton, Dame Judi Dench, Colin Firth** and **Sir Anthony Hopkins** are all British actors with an Oscar.",
-      "note": "The Titanic is only a memory aid for Kate Winslet. Her Oscar was for The Reader.", "hook": "A stammering king, a cannibal, a queen, a woman from the Titanic and an ice-cool lawyer walk down one red carpet.",
+      "note": "The Titanic is only a memory aid for Kate Winslet. Her Oscar was for The Reader.",
       "emoji": "🏆",
       "importance": 2,
       "year": 1991,
@@ -470,7 +455,6 @@
       "id": "leisure-places.satire",
       "title": "Jesters, Punch and Private Eye",
       "text": "Laughing at the powerful is an old tradition. Medieval kings had **jesters**, the magazine **Punch** began in the **1840s**, and **Private Eye** continues **satire** today.",
-      "hook": "From a fool with bells on his hat, to a cartoon, to an eye at the keyhole.",
       "emoji": "🃏",
       "importance": 2,
       "year": 1841,
@@ -481,7 +465,6 @@
       "id": "leisure-places.music-hall",
       "title": "Music hall",
       "text": "In the **19th century** people often went to the **music halls**, where comedians were popular. This kind of theatre was common until **television** took over as the UK's main entertainment.",
-      "hook": "Sing-along, laugh-along, then one day everyone stays at home on the sofa.",
       "emoji": "🎤",
       "importance": 2,
       "year": 1850,
@@ -493,7 +476,7 @@
       "id": "leisure-places.python",
       "title": "Monty Python",
       "text": "**Monty Python's Flying Circus**, first shown in **1969**, brought in a new type of progressive comedy.",
-      "hook": "A giant foot comes down and squashes everything. Same year as the Moon landing.",
+      "hook": "Same year as the Moon landing: 1969.",
       "emoji": "🦶",
       "importance": 3,
       "year": 1969,
@@ -503,7 +486,6 @@
       "id": "leisure-places.double-acts",
       "title": "Morecambe and Wise",
       "text": "Television made stars of comedy double acts such as **Morecambe and Wise**. **Stand-up** comedy, a solo comedian talking to a live audience, has become popular in recent years.",
-      "hook": "Two men in one flat, one with his glasses crooked, dancing out with a skip.",
       "emoji": "👓",
       "importance": 2,
       "year": 1968,
@@ -514,7 +496,6 @@
       "id": "leisure-places.bbc",
       "title": "The BBC",
       "text": "The **BBC** started radio broadcasts in **1922** and is now the **world's largest broadcaster**. No other media organisation is **wholly state-funded** yet **independent of government**. Its money comes mainly from the **TV licence**.",
-      "hook": "The state holds the door open, but may not touch the microphone.",
       "emoji": "📻",
       "importance": 3,
       "year": 1922,
@@ -529,7 +510,6 @@
       "id": "leisure-places.soaps",
       "title": "Popular programmes",
       "text": "**EastEnders** and **Coronation Street** are popular British soap operas, shown regularly on TV.",
-      "hook": "One street in the north, one square in the east of London, and constant arguments at the bar.",
       "emoji": "📺",
       "importance": 1,
       "year": 1960,
@@ -550,7 +530,6 @@
       "id": "leisure-places.tv-concessions",
       "title": "Licence help",
       "text": "The handbook gives two TV licence discounts: **free** for people **over 75**, and **50% off** for **blind** people. Both must be applied for.",
-      "hook": "Seventy-five candles: free. Eyes closed: half price.",
       "emoji": "👴",
       "importance": 2,
       "contrast": "ages",
@@ -562,7 +541,6 @@
       "id": "leisure-places.pubs",
       "title": "Public houses",
       "text": "**Pubs** (public houses) are an important part of UK **social life**. Many hold a **pub quiz**, and **pool** and **darts** are traditional pub games. They usually open from **11 am**, or **12 noon on Sundays**.",
-      "hook": "Two pints, one pencil, and an argument over question seven.",
       "emoji": "🍺",
       "importance": 2,
       "image": {"file":"leisure-places.pubs.svg","alt":"A huge dartboard hangs on a burgundy pub wall like a clock. Two darts stick out of it as clock hands, pointing to eleven o’clock. On the bar below stand two foaming pints, a quiz sheet with ticks and one stubby pencil, and coloured pool balls.","look":"The darts are clock hands: eleven o’clock, the pub is open. Two pints, one pencil, let the quiz begin."}
@@ -571,7 +549,6 @@
       "id": "leisure-places.alcohol-18",
       "title": "Alcohol: 18",
       "text": "You must be **18 or over** to **buy alcohol** in a pub, shop or anywhere else.",
-      "hook": "18: picture the 1 as a bottle and the 8 as two glasses stacked.",
       "emoji": "🔞",
       "importance": 3,
       "contrast": "ages",
@@ -582,7 +559,6 @@
       "id": "leisure-places.meal-16",
       "title": "Wine or beer with a meal: 16",
       "text": "At **16** you may have **beer or wine with a meal** in a restaurant or hotel, as long as someone **over 18** is with you.",
-      "hook": "Sweet sixteen: a plate, a small glass and a grown-up at the table. Take any one away and it is not allowed.",
       "emoji": "🍽️",
       "importance": 2,
       "contrast": "ages",
@@ -593,7 +569,6 @@
       "id": "leisure-places.pub-14",
       "title": "Children in pubs: 14",
       "text": "Some pubs allow people **under 18** in with an **adult**. The licensee may let **14-year-olds** into the bar, but they cannot drink alcohol.",
-      "hook": "The landlord nods at the fourteen-year-old: come in, but it's lemonade.",
       "emoji": "🚪",
       "importance": 1,
       "contrast": "ages",
@@ -605,7 +580,6 @@
       "id": "leisure-places.betting",
       "title": "Betting and gambling: 18",
       "text": "You must be **18 or over** to enter **betting shops or gambling clubs**. The **National Lottery**, with draws every week, is also only for people aged 18 or over.",
-      "hook": "Same door policy as buying a pint: 18.",
       "emoji": "🎰",
       "importance": 3,
       "contrast": "ages",
@@ -617,7 +591,6 @@
       "id": "leisure-places.pet-cruelty",
       "title": "Treating pets well",
       "text": "Many people keep **pets** such as cats and dogs. Being **cruel** to a pet, or **neglecting** it, is **against the law**.",
-      "hook": "A judge in a wig frowning over an empty food bowl.",
       "emoji": "🐱",
       "importance": 2,
       "image": {"file":"leisure-places.pet-cruelty.svg","alt":"A stern judge in a curled white wig and red robe leans over a high bench and frowns down at an empty red food bowl. In front of the bench, seen from behind, a thin cat and a small dog wait side by side.","look":"An empty bowl lands you in front of the judge: being cruel to a pet, or neglecting it, is a crime."}
@@ -626,7 +599,6 @@
       "id": "leisure-places.dog-collar",
       "title": "Dogs: collar with details",
       "text": "A dog out in a **public place** must wear a **collar** that gives its **owner's name and address**.",
-      "hook": "The tag says who I belong to and where I sleep. The law cares about the owner's name, not the dog's.",
       "emoji": "🐕",
       "importance": 3,
       "image": {"file":"leisure-places.dog-collar.svg","alt":"A big friendly brown dog looks straight at us, tongue out. From its red collar hangs an oversized shiny gold disc engraved with a little person and a house with a front door.","look":"Read the tag: who I belong to, and where I live. The dog’s own name is not what the law asks for."}
@@ -635,7 +607,6 @@
       "id": "leisure-places.dog-control",
       "title": "Dogs: control and clean up",
       "text": "Owners must keep their dog **under control** in public and **clean up** after it.",
-      "hook": "A lead in one hand, a little bag in the other.",
       "emoji": "💩",
       "importance": 3,
       "image": {"file":"leisure-places.dog-control.svg","alt":"A gigantic grey dog sits perfectly still on a park path, taller than the trees. Beside it stands its tiny owner, a woman in a pink coat, holding the tight red lead in one hand and a little tied-up bag in the other. A bin waits next to her.","look":"However big the dog: lead in one hand, little bag in the other."}
@@ -644,7 +615,6 @@
       "id": "leisure-places.vets",
       "title": "Vets and charities",
       "text": "**Vaccinations** and medical treatment for pets come from **veterinary surgeons (vets)**. **Charities** can help people who cannot pay a vet.",
-      "hook": "The NHS is for people: the hamster has to pay.",
       "emoji": "💉",
       "importance": 1,
       "image": {"file":"leisure-places.vets.svg","alt":"On a mint green treatment table sits a giant hamster with a bandaged ear, bravely holding out one coin. A gloved hand in a white sleeve brings a syringe from the right. On the left a stethoscope hangs, and a kind hand drops coins into a charity tin with a paw print on it.","look":"No NHS for hamsters: the vet has to be paid. If you cannot, a charity’s tin may help."}
@@ -653,7 +623,7 @@
       "id": "leisure-places.national-parks",
       "title": "Fifteen national parks",
       "text": "**England, Scotland and Wales** have **15 national parks** between them. These areas are protected, but people also **live and work** in them.",
-      "hook": "10 in England, 3 in Wales, 2 in Scotland: 10 + 3 + 2 = 15. None in Northern Ireland.",
+      "hook": "10 in England, 3 in Wales, 2 in Scotland: 10 + 3 + 2 = 15.",
       "emoji": "🏞️",
       "importance": 3,
       "contrast": "landmarks",
@@ -664,7 +634,6 @@
       "id": "leisure-places.footpaths",
       "title": "Out in the countryside",
       "text": "The UK countryside is crossed by a wide network of **public footpaths**. **Hill walking, mountaineering and mountain biking** are widely available too.",
-      "hook": "A little yellow arrow on a gate says: yes, you may walk through this field.",
       "emoji": "🥾",
       "importance": 1,
       "image": {"file":"leisure-places.footpaths.svg","alt":"A wooden waymark post stands large in front with a round disc and a big yellow arrow. Behind it an open gate lets a sandy path wind through green fields, past a walker with a stick and a mountain biker, up to grey crags where a small climber hangs on a rope.","look":"The yellow arrow says yes, you may walk through this field: on foot, on a mountain bike, or up a rope."}
@@ -673,7 +642,6 @@
       "id": "leisure-places.national-trust",
       "title": "The National Trust",
       "text": "**Three volunteers** started the **National Trust** in **1895**. It works to **preserve** important buildings, coastline and countryside. More than **61,000 volunteers** now help to run it.",
-      "hook": "Three friends plant one acorn in 1895. Today the oak tree has 61,000 leaves.",
       "emoji": "🌳",
       "importance": 3,
       "year": 1895,
@@ -701,7 +669,6 @@
       "id": "leisure-places.london-eye",
       "title": "The London Eye",
       "text": "The **London Eye** is a **Ferris wheel** on the **southern bank of the Thames**, **443 feet (135 m)** tall. It was built to mark the **new millennium** and is part of the New Year celebrations.",
-      "hook": "A giant eye opening beside the river on the first morning of 2000. 4-4-3: four, four, then three at the top.",
       "emoji": "🎡",
       "importance": 3,
       "year": 2000,
@@ -718,7 +685,6 @@
       "id": "leisure-places.tower-of-london",
       "title": "The Tower of London",
       "text": "**William the Conqueror**, king from **1066**, began the **Tower of London**. Today it displays the **Crown Jewels**, and its tour guides are the **Yeoman Warders**, or **Beefeaters**.",
-      "hook": "A guard in red and gold, fed on beef, between you and the crowns.",
       "emoji": "👑",
       "importance": 3,
       "year": 1066,
@@ -735,7 +701,7 @@
       "id": "leisure-places.eden-project",
       "title": "The Eden Project",
       "text": "The **Eden Project** is in **Cornwall**, in south-west England. Its giant **greenhouses, called biomes**, hold **plants from all over the world**. It is also a charity running environmental and social projects.",
-      "hook": "Giant soap bubbles in an old clay pit with a rainforest steaming inside: a new Garden of Eden.",
+      "hook": "A garden with plants from the whole world: a new Garden of Eden.",
       "emoji": "🫧",
       "importance": 3,
       "year": 2001,
@@ -783,7 +749,6 @@
       "id": "leisure-places.snowdonia",
       "title": "Snowdonia",
       "text": "**Snowdonia** is a national park in **North Wales** (838 square miles). Its best-known landmark is **Snowdon**, the **highest mountain in Wales**.",
-      "hook": "Snow-down on the highest roof in Wales, with a little train puffing to the top.",
       "emoji": "⛰️",
       "importance": 3,
       "place": {
@@ -800,7 +765,6 @@
       "id": "leisure-places.loch-lomond",
       "title": "Loch Lomond and the Trossachs",
       "text": "**Loch Lomond and the Trossachs** is a national park of **720 square miles** in the **west of Scotland**. For **fresh water**, nowhere in **mainland Britain** is bigger than **Loch Lomond** itself.",
-      "hook": "You take the high road and I'll take the low road, by the bonnie banks of the biggest loch.",
       "emoji": "🛶",
       "importance": 3,
       "year": 2002,
@@ -817,7 +781,7 @@
       "id": "leisure-places.giants-causeway",
       "title": "The Giant's Causeway",
       "text": "The **Giant's Causeway**, on the **north-east coast of Northern Ireland**, is a land formation of **columns** made from cooling **volcanic lava** about **50 million years ago**.",
-      "hook": "Six-sided stepping stones. Legend: the giant Finn McCool built them to stomp across to Scotland.",
+      "hook": "Legend: the giant Finn McCool built the columns as stepping stones to Scotland.",
       "emoji": "🪨",
       "importance": 3,
       "place": {
@@ -833,7 +797,6 @@
       "id": "leisure-places.edinburgh-castle",
       "title": "Edinburgh Castle",
       "text": "**Edinburgh Castle** towers over the Scottish capital, **Edinburgh**. Its story starts in the early Middle Ages.",
-      "hook": "A fortress on a dead volcano, watching the city below, with a gun fired at one o'clock.",
       "emoji": "🏰",
       "importance": 3,
       "place": {
@@ -857,13 +820,14 @@
       "stem": "What is an allotment?",
       "options": [
         "A public park with a playground",
-        "A share in a football club",
+        "A shared garden for a block of flats",
         "Rented land for growing fruit and vegetables",
-        "A weekly payment to pensioners"
+        "A fenced field for keeping horses"
       ],
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "People rent an allotment to grow food, often because they have little or no garden at home."
     },
     {
@@ -882,6 +846,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Kew Gardens is one of England's famous gardens."
     },
     {
@@ -901,6 +866,7 @@
         0,
         2
       ],
+      "level": 3,
       "explain": "Crathes and Inveraray are Scottish castles with gardens. Hidcote and Sissinghurst are in England."
     },
     {
@@ -919,6 +885,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Mount Stewart is in Northern Ireland. The famous Welsh garden is Bodnant."
     },
     {
@@ -937,6 +904,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The rose is England's flower. The daffodil is Welsh, the thistle Scottish and the shamrock Northern Irish."
     },
     {
@@ -955,6 +923,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The rose stands for England."
     },
     {
@@ -973,6 +942,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "It is the prickly thistle. Heather covers the Scottish hills but is not the national flower."
     },
     {
@@ -991,6 +961,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The thistle stands for Scotland."
     },
     {
@@ -1009,6 +980,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "The daffodil is the Welsh flower. The poppy is worn for Remembrance Day."
     },
     {
@@ -1027,6 +999,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "The daffodil stands for Wales."
     },
     {
@@ -1045,6 +1018,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The three-leaved shamrock stands for Northern Ireland."
     },
     {
@@ -1063,6 +1037,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "The shamrock is linked with St Patrick and Northern Ireland."
     },
     {
@@ -1081,6 +1056,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "They are baked batter served with roast beef, vegetables and gravy, not a dessert."
     },
     {
@@ -1099,6 +1075,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Roast beef is English. Scotland has haggis, Wales has Welsh cakes and Northern Ireland has the Ulster fry."
     },
     {
@@ -1117,6 +1094,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Welsh cakes are a sweet snack. The oats and offal belong to haggis."
     },
     {
@@ -1135,6 +1113,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "Haggis is Scottish."
     },
     {
@@ -1153,6 +1132,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It is filled with offal, suet, onions and oatmeal. The fried breakfast is the Ulster fry."
     },
     {
@@ -1171,6 +1151,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The Ulster fry includes soda bread and potato bread along with bacon and eggs."
     },
     {
@@ -1187,6 +1168,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Most open seven days a week, but trading time on Sundays and public holidays is generally reduced."
     },
     {
@@ -1205,6 +1187,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "It was in 1896, late in Queen Victoria's reign. In 1936 the BBC began regular television broadcasts."
     },
     {
@@ -1223,6 +1206,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Chaplin made his name with the tramp. Hitchcock was a director."
     },
     {
@@ -1241,6 +1225,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "His famous tramp character appeared in silent films."
     },
     {
@@ -1259,6 +1244,7 @@
       "answer": [
         3
       ],
+      "level": 3,
       "explain": "Ealing, in west London, makes this claim. The others are well-known studios but younger."
     },
     {
@@ -1277,6 +1263,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Hitchcock was a major British director who later worked in Hollywood."
     },
     {
@@ -1295,6 +1282,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "Lean directed it in 1962. Carol Reed made The Third Man."
     },
     {
@@ -1306,11 +1294,12 @@
       "stem": "Which of these statements is correct?",
       "options": [
         "Chariots of Fire and Four Weddings and a Funeral are British films.",
-        "Chariots of Fire and Four Weddings and a Funeral are British operas."
+        "Chariots of Fire and Four Weddings and a Funeral are British soap operas."
       ],
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Both are well-known British films, from 1981 and 1994."
     },
     {
@@ -1330,6 +1319,7 @@
         1,
         3
       ],
+      "level": 1,
       "explain": "Star Trek and Toy Story are American productions."
     },
     {
@@ -1348,6 +1338,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Wallace and Gromit are the clay characters in his animated films."
     },
     {
@@ -1366,6 +1357,7 @@
       "answer": [
         2
       ],
+      "level": 3,
       "explain": "He has won four, three of them for Wallace and Gromit films."
     },
     {
@@ -1377,13 +1369,14 @@
       "stem": "What are the BAFTAs?",
       "options": [
         "British film awards",
-        "British gardening awards",
+        "British theatre awards",
         "British book awards",
         "British pop music awards"
       ],
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "They are the British equivalent of the Oscars. Pop music has the Brit Awards."
     },
     {
@@ -1402,6 +1395,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "BAFTAs are for film. The Brits are for pop music and the Oliviers for theatre."
     },
     {
@@ -1420,6 +1414,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Dame Judi Dench is an actor. Hadid was an architect, Mantel a novelist and Westwood a fashion designer."
     },
     {
@@ -1438,6 +1433,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Punch began in the 1840s. Private Eye is also satirical, but dates from the 20th century."
     },
     {
@@ -1456,6 +1452,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "Music hall declined as television took over in British homes."
     },
     {
@@ -1474,6 +1471,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Despite the name, it was a comedy programme that introduced a new style of humour in 1969."
     },
     {
@@ -1492,6 +1490,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "It first appeared on television in 1969."
     },
     {
@@ -1510,6 +1509,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "They were a much-loved television double act. The ice dancers were Torvill and Dean."
     },
     {
@@ -1528,6 +1528,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Money from TV licences pays for the BBC, which shows no advertisements on its UK channels."
     },
     {
@@ -1546,6 +1547,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "The BBC began broadcasting on radio in 1922."
     },
     {
@@ -1562,6 +1564,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It is state-funded, but it is independent of the government."
     },
     {
@@ -1580,6 +1583,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Both are long-running television drama series."
     },
     {
@@ -1591,13 +1595,14 @@
       "stem": "What do you need to have if you watch television at home in the UK?",
       "options": [
         "A broadcasting permit",
-        "A media passport",
+        "A satellite contract",
         "A television licence",
         "A council certificate"
       ],
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "A TV licence is required, and money from it pays for the BBC."
     },
     {
@@ -1614,6 +1619,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "One licence covers all the equipment in one home, but separate tenants of rooms each need their own."
     },
     {
@@ -1632,6 +1638,7 @@
       "answer": [
         0
       ],
+      "level": 3,
       "explain": "The fine can be up to £1,000."
     },
     {
@@ -1650,6 +1657,7 @@
       "answer": [
         3
       ],
+      "level": 3,
       "explain": "Blind people get half off. The free licence was linked with age, not blindness."
     },
     {
@@ -1669,6 +1677,7 @@
         2,
         3
       ],
+      "level": 1,
       "explain": "Pool and darts fit indoors in a pub. Cricket and polo need a field."
     },
     {
@@ -1687,6 +1696,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The minimum age is 18, in pubs and shops. 21 is the American age."
     },
     {
@@ -1703,6 +1713,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "You must be 18 to buy alcohol anywhere, including supermarkets."
     },
     {
@@ -1721,6 +1732,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "Only wine or beer, and only with a meal. Buying alcohol is for over-18s."
     },
     {
@@ -1737,6 +1749,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Young people may be allowed in with an adult, but that does not mean they may drink alcohol."
     },
     {
@@ -1755,6 +1768,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "You must be 18, the same age as for buying alcohol."
     },
     {
@@ -1766,13 +1780,14 @@
       "stem": "Which of these must you be 18 to do?",
       "options": [
         "Go into a gambling club",
-        "Own a mobile phone",
-        "Watch a football match",
-        "Visit a national park"
+        "Ride a moped",
+        "Take a part-time job",
+        "Take a driving test"
       ],
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Betting shops and gambling clubs are only for people aged 18 and over."
     },
     {
@@ -1789,6 +1804,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Both cruelty and neglect are illegal."
     },
     {
@@ -1807,6 +1823,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "The law asks for the owner's name and address. The dog's own name is not required."
     },
     {
@@ -1823,6 +1840,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "This is a legal requirement for dogs in public."
     },
     {
@@ -1841,6 +1859,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "Owners must keep the dog under control and clean up after it."
     },
     {
@@ -1860,6 +1879,7 @@
         0,
         1
       ],
+      "level": 1,
       "explain": "Most dogs do not need a muzzle, and dog licences ended in Great Britain in the 1980s."
     },
     {
@@ -1878,6 +1898,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Vets treat animals. Charities may help owners who cannot afford the cost."
     },
     {
@@ -1896,6 +1917,7 @@
       "answer": [
         2
       ],
+      "level": 3,
       "explain": "There are 15: ten in England, three in Wales and two in Scotland."
     },
     {
@@ -1914,6 +1936,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "The 15 national parks are in England, Wales and Scotland."
     },
     {
@@ -1930,6 +1953,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Footpaths let people walk across the countryside, including over private farmland."
     },
     {
@@ -1941,13 +1965,14 @@
       "stem": "What does the National Trust do?",
       "options": [
         "Runs the National Lottery",
-        "Gives out the National Eisteddfod prizes",
-        "Preserves important buildings and countryside",
+        "Organises the national sports teams",
+        "Preserves buildings and countryside",
         "Manages the national debt"
       ],
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "It is a charity that looks after buildings, coast and countryside."
     },
     {
@@ -1966,6 +1991,7 @@
       "answer": [
         0
       ],
+      "level": 3,
       "explain": "It was founded in 1895 by three volunteers."
     },
     {
@@ -1984,6 +2010,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "Big Ben is the nickname of the great bell. People often use it for the whole clock tower."
     },
     {
@@ -2002,6 +2029,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "It was named Elizabeth Tower in 2012. The Victoria Tower stands at the other end of the building, and the White Tower is in the Tower of London."
     },
     {
@@ -2020,6 +2048,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It is a large Ferris wheel on the south bank of the Thames."
     },
     {
@@ -2038,6 +2067,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "It was part of the celebrations for the year 2000. The Diamond Jubilee gave the Elizabeth Tower its name."
     },
     {
@@ -2056,6 +2086,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "The Crown Jewels are at the Tower. Westminster Abbey is where coronations take place."
     },
     {
@@ -2074,6 +2105,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Beefeaters give tours of the Tower and tell its history."
     },
     {
@@ -2092,6 +2124,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "It is in Cornwall, in the far south-west of England."
     },
     {
@@ -2105,11 +2138,12 @@
         "Historic racing cars",
         "Plants from around the world",
         "Modern sculptures",
-        "Rare farm animals"
+        "Rare animals from around the world"
       ],
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The biomes are huge greenhouses."
     },
     {
@@ -2128,6 +2162,7 @@
       "answer": [
         2
       ],
+      "level": 2,
       "explain": "The Lake District is the largest in England."
     },
     {
@@ -2146,6 +2181,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Windermere is the largest there. Wastwater was voted the favourite view, Loch Lomond is in Scotland and Lough Neagh is in Northern Ireland."
     },
     {
@@ -2164,6 +2200,7 @@
       "answer": [
         2
       ],
+      "level": 1,
       "explain": "Snowdon is in Snowdonia. Ben Nevis is in Scotland, Scafell Pike in England and Slieve Donard in Northern Ireland."
     },
     {
@@ -2182,6 +2219,7 @@
       "answer": [
         0
       ],
+      "level": 2,
       "explain": "Snowdonia is a national park in the north of Wales."
     },
     {
@@ -2200,6 +2238,7 @@
       "answer": [
         3
       ],
+      "level": 2,
       "explain": "By surface area it is Loch Lomond. Loch Ness is deeper and holds more water, but it is not as wide a stretch."
     },
     {
@@ -2218,6 +2257,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It is in the west of Scotland. Loch is the Scottish word for lake."
     },
     {
@@ -2236,6 +2276,7 @@
       "answer": [
         1
       ],
+      "level": 2,
       "explain": "It is on the coast of Northern Ireland. Similar rock can be seen in Scotland, which is where the legend of the giant's path comes from."
     },
     {
@@ -2254,6 +2295,7 @@
       "answer": [
         3
       ],
+      "level": 1,
       "explain": "The columns formed as lava cooled. The giants belong to legend."
     },
     {
@@ -2272,6 +2314,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Edinburgh is the capital, and its castle stands on a rock above the city."
     },
     {
@@ -2280,7 +2323,7 @@
         "leisure-places.edinburgh-castle"
       ],
       "type": "tf",
-      "stem": "Edinburgh Castle is in Wales.",
+      "stem": "Edinburgh Castle is in the Highlands of Scotland.",
       "options": [
         "True",
         "False"
@@ -2288,6 +2331,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It is in Edinburgh, the capital of Scotland."
     },
     {
@@ -2304,6 +2348,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "Big Ben is the nickname of the great bell at the Houses of Parliament."
     },
     {
@@ -2320,6 +2365,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "It is in Cornwall."
     },
     {
@@ -2337,6 +2383,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "The prickly thistle is Scottish. The daffodil blooms for St David's Day in Wales."
     },
     {
@@ -2353,6 +2400,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "It is a natural volcanic formation in Northern Ireland."
     },
     {
@@ -2370,6 +2418,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "Ulster is a name linked with Northern Ireland. Haggis is Scottish."
     },
     {
@@ -2386,6 +2435,7 @@
       "answer": [
         0
       ],
+      "level": 1,
       "explain": "It is in North Wales and includes Snowdon, the highest mountain in Wales."
     },
     {
@@ -2402,6 +2452,7 @@
       "answer": [
         1
       ],
+      "level": 1,
       "explain": "It was built as part of the celebrations for the new millennium."
     },
     {
@@ -2422,6 +2473,7 @@
         1,
         2
       ],
+      "level": 2,
       "explain": "Loch Lomond is in Scotland and Lough Neagh in Northern Ireland."
     },
     {
@@ -2442,6 +2494,7 @@
         0,
         3
       ],
+      "level": 1,
       "explain": "Snowdonia is in Wales and the Eden Project in Cornwall, England."
     },
     {
@@ -2462,7 +2515,1499 @@
         0,
         2
       ],
+      "level": 1,
       "explain": "The minimum age is 18 for both buying alcohol and entering a betting shop."
+    },
+    {
+      "id": "leisure-places.q92",
+      "facts": [
+        "leisure-places.lean"
+      ],
+      "type": "single",
+      "stem": "Who is Ridley Scott?",
+      "options": [
+        "A landscape painter",
+        "A film director",
+        "A racing driver",
+        "A crime novelist"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "explain": "Ridley Scott is a British film director, as Sir David Lean and Carol Reed were."
+    },
+    {
+      "id": "leisure-places.t1",
+      "facts": [
+        "leisure-places.gardening"
+      ],
+      "type": "single",
+      "stem": "What is the name for a piece of land that people rent to grow fruit and vegetables?",
+      "options": [
+        "A village green",
+        "An arboretum",
+        "An allotment",
+        "A nature reserve",
+        "A conservatory",
+        "A public park"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "People who do not have enough space at home can rent an allotment."
+    },
+    {
+      "id": "leisure-places.t2",
+      "facts": [
+        "leisure-places.gardens-england"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these famous gardens are in England?",
+      "options": [
+        "Sissinghurst",
+        "Bodnant Garden",
+        "Hidcote",
+        "Mount Stewart",
+        "Crathes Castle",
+        "Inveraray Castle"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Sissinghurst and Hidcote are in England. Bodnant is in Wales, Mount Stewart in Northern Ireland, and Crathes and Inveraray in Scotland."
+    },
+    {
+      "id": "leisure-places.t3",
+      "facts": [
+        "leisure-places.gardens-wales-ni"
+      ],
+      "type": "single",
+      "stem": "Which of these famous gardens is in Wales?",
+      "options": [
+        "Bodnant Garden",
+        "Mount Stewart",
+        "Hidcote",
+        "Sissinghurst",
+        "Kew Gardens",
+        "Crathes Castle",
+        "Inveraray Castle"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Bodnant Garden is in Wales. Mount Stewart is in Northern Ireland."
+    },
+    {
+      "id": "leisure-places.t4",
+      "facts": [
+        "leisure-places.rose",
+        "leisure-places.shamrock"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The rose is the flower of England and the shamrock is the flower of Northern Ireland.",
+        "The thistle is the flower of England and the rose is the flower of Scotland.",
+        "The daffodil is the flower of England and the shamrock is the flower of Wales.",
+        "The shamrock is the flower of England and the rose is the flower of Northern Ireland."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The rose is England's flower and the shamrock Northern Ireland's. Scotland has the thistle and Wales the daffodil."
+    },
+    {
+      "id": "leisure-places.t5",
+      "facts": [
+        "leisure-places.thistle",
+        "leisure-places.shamrock"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these are national symbols of countries in the UK?",
+      "options": [
+        "The bluebell",
+        "The thistle",
+        "The sunflower",
+        "The shamrock",
+        "The tulip",
+        "The primrose",
+        "The lily"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The thistle is the flower of Scotland and the shamrock is the flower of Northern Ireland."
+    },
+    {
+      "id": "leisure-places.t6",
+      "facts": [
+        "leisure-places.daffodil"
+      ],
+      "type": "single",
+      "stem": "Which of these pairs correctly matches a flower with its country?",
+      "options": [
+        "The thistle and England",
+        "The rose and Scotland",
+        "The shamrock and Wales",
+        "The daffodil and Wales",
+        "The rose and Northern Ireland",
+        "The daffodil and Scotland",
+        "The thistle and Northern Ireland"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The daffodil is the flower of Wales, the thistle of Scotland, the rose of England and the shamrock of Northern Ireland."
+    },
+    {
+      "id": "leisure-places.t7",
+      "facts": [
+        "leisure-places.food-england"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these are traditionally served with roast beef in England?",
+      "options": [
+        "Haggis",
+        "Yorkshire puddings",
+        "Potatoes",
+        "Welsh cakes",
+        "Soda bread",
+        "Black pudding",
+        "Dried fruit"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Roast beef is served with potatoes, vegetables and Yorkshire puddings. Haggis is Scottish, and soda bread and black pudding belong to the Ulster fry."
+    },
+    {
+      "id": "leisure-places.t8",
+      "facts": [
+        "leisure-places.food-wales"
+      ],
+      "type": "tf",
+      "stem": "Welsh cakes are always served hot.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "They can be eaten hot or cold. They are made from flour, dried fruit and spices."
+    },
+    {
+      "id": "leisure-places.t9",
+      "facts": [
+        "leisure-places.food-scotland"
+      ],
+      "type": "single",
+      "stem": "Which traditional dish is a sheep's stomach filled with offal, suet, onions and oatmeal?",
+      "options": [
+        "Black pudding",
+        "Haggis",
+        "Ulster fry",
+        "Shepherd's pie",
+        "Cornish pasty",
+        "Welsh rarebit",
+        "Yorkshire pudding"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Haggis is a traditional dish of Scotland."
+    },
+    {
+      "id": "leisure-places.t10",
+      "facts": [
+        "leisure-places.food-ni"
+      ],
+      "type": "multi",
+      "stem": "Which TWO kinds of bread are part of an Ulster fry?",
+      "options": [
+        "Soda bread",
+        "Garlic bread",
+        "Rye bread",
+        "Potato bread",
+        "Pitta bread",
+        "Naan bread",
+        "Malt bread"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "An Ulster fry includes soda bread and potato bread, with eggs, bacon, sausage, black and white pudding, mushrooms and tomatoes."
+    },
+    {
+      "id": "leisure-places.t11",
+      "facts": [
+        "leisure-places.first-films"
+      ],
+      "type": "tf",
+      "stem": "The first public film showing in the UK took place in the 20th century.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "It took place in 1896, at the end of the 19th century."
+    },
+    {
+      "id": "leisure-places.t12",
+      "facts": [
+        "leisure-places.chaplin"
+      ],
+      "type": "single",
+      "stem": "For which character is the film actor Charlie Chaplin best known?",
+      "options": [
+        "A spy",
+        "A tramp",
+        "A detective",
+        "A pirate",
+        "A wizard",
+        "A teacher",
+        "A cowboy"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Chaplin became famous for his tramp character in silent films."
+    },
+    {
+      "id": "leisure-places.t13",
+      "facts": [
+        "leisure-places.chaplin"
+      ],
+      "type": "single",
+      "stem": "Where did Charlie Chaplin and many other British film actors go to make their careers?",
+      "options": [
+        "Paris",
+        "Berlin",
+        "Sydney",
+        "Hollywood",
+        "Dublin",
+        "Rome",
+        "Mumbai"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Chaplin was one of many British actors who made a career in Hollywood, in the United States."
+    },
+    {
+      "id": "leisure-places.t14",
+      "facts": [
+        "leisure-places.ealing"
+      ],
+      "type": "single",
+      "stem": "In which city are Ealing Studios, which may be the world's oldest working film studio?",
+      "options": [
+        "London",
+        "Manchester",
+        "Edinburgh",
+        "Cardiff",
+        "Belfast",
+        "Birmingham",
+        "Bristol"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Ealing is in west London."
+    },
+    {
+      "id": "leisure-places.t15",
+      "facts": [
+        "leisure-places.hitchcock"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these people were leading British film directors in the 1930s?",
+      "options": [
+        "Nick Park",
+        "Ian Fleming",
+        "Sir Alexander Korda",
+        "Sir Alfred Hitchcock",
+        "Colin Firth",
+        "Ernie Wise",
+        "Sir Anthony Hopkins"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Korda and Hitchcock were leading directors of the 1930s. Nick Park makes films too, but he was not born until 1958."
+    },
+    {
+      "id": "leisure-places.t16",
+      "facts": [
+        "leisure-places.lean"
+      ],
+      "type": "single",
+      "stem": "Which of these films was directed by Sir David Lean?",
+      "options": [
+        "The 39 Steps",
+        "The Third Man",
+        "Brief Encounter",
+        "The Killing Fields",
+        "Chariots of Fire",
+        "Touching the Void",
+        "Four Weddings and a Funeral"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Lean directed Brief Encounter in 1945. The 39 Steps was by Hitchcock and The Third Man by Carol Reed."
+    },
+    {
+      "id": "leisure-places.t17",
+      "facts": [
+        "leisure-places.film-franchises"
+      ],
+      "type": "single",
+      "stem": "Which author created the character James Bond?",
+      "options": [
+        "Sir Arthur Conan Doyle",
+        "Agatha Christie",
+        "J K Rowling",
+        "Ian Fleming",
+        "Graham Greene",
+        "Evelyn Waugh",
+        "Robert Louis Stevenson"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "James Bond is the spy created by Ian Fleming. Conan Doyle created Sherlock Holmes."
+    },
+    {
+      "id": "leisure-places.t18",
+      "facts": [
+        "leisure-places.nick-park"
+      ],
+      "type": "single",
+      "stem": "What kind of films is Nick Park known for making?",
+      "options": [
+        "Silent films",
+        "War films",
+        "Animated films",
+        "Spy films",
+        "Horror films",
+        "Historical dramas"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Nick Park makes animated films, including the Wallace and Gromit films."
+    },
+    {
+      "id": "leisure-places.t19",
+      "facts": [
+        "leisure-places.nick-park"
+      ],
+      "type": "single",
+      "stem": "Which film-maker has won four Oscars, three of them for Wallace and Gromit films?",
+      "options": [
+        "Ridley Scott",
+        "Nick Park",
+        "David Lean",
+        "Carol Reed",
+        "Alexander Korda",
+        "Alfred Hitchcock"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Nick Park has won four Oscars for his animated films."
+    },
+    {
+      "id": "leisure-places.t20",
+      "facts": [
+        "leisure-places.bafta"
+      ],
+      "type": "tf",
+      "stem": "The British Academy Film Awards are held every year.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The awards, known as the BAFTAs, are held every year and are the British equivalent of the Oscars."
+    },
+    {
+      "id": "leisure-places.t21",
+      "facts": [
+        "leisure-places.oscar-actors"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these people are British actors who have won an Oscar?",
+      "options": [
+        "Colin Firth",
+        "Tilda Swinton",
+        "David Hockney",
+        "Hilary Mantel",
+        "Damien Hirst",
+        "J K Rowling",
+        "Ian Rankin",
+        "Zaha Hadid"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Firth and Swinton are both actors with an Oscar. The others are known for art, books or architecture."
+    },
+    {
+      "id": "leisure-places.t22",
+      "facts": [
+        "leisure-places.satire"
+      ],
+      "type": "single",
+      "stem": "Which of these magazines continues the British tradition of satire today?",
+      "options": [
+        "Private Eye",
+        "Radio Times",
+        "Country Life",
+        "New Scientist",
+        "Vogue",
+        "The Lancet"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Private Eye is a satirical magazine. The tradition goes back to medieval jesters and to Punch, which began in the 1840s."
+    },
+    {
+      "id": "leisure-places.t23",
+      "facts": [
+        "leisure-places.music-hall"
+      ],
+      "type": "single",
+      "stem": "In which of these centuries were music halls a popular form of entertainment in Britain?",
+      "options": [
+        "The 14th century",
+        "The 15th century",
+        "The 19th century",
+        "The 16th century",
+        "The 17th century"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "People often went to music halls in the 19th century. They were common until television took their place."
+    },
+    {
+      "id": "leisure-places.t24",
+      "facts": [
+        "leisure-places.python"
+      ],
+      "type": "single",
+      "stem": "Which television comedy, first shown in 1969, introduced a new kind of progressive humour?",
+      "options": [
+        "Monty Python's Flying Circus",
+        "Coronation Street",
+        "EastEnders",
+        "Doctor Who",
+        "Fawlty Towers",
+        "Blackadder",
+        "The Office"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Monty Python's Flying Circus was first shown in 1969. The others began earlier or later."
+    },
+    {
+      "id": "leisure-places.t25",
+      "facts": [
+        "leisure-places.double-acts"
+      ],
+      "type": "single",
+      "stem": "What is stand-up comedy?",
+      "options": [
+        "A pair of comedians singing on television",
+        "A group of actors performing a funny play",
+        "A cartoonist drawing jokes for a magazine",
+        "A solo comedian talking to a live audience",
+        "An actor telling a story without any words",
+        "A team of people answering quiz questions"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "In stand-up, one comedian talks to a live audience. Morecambe and Wise were a double act."
+    },
+    {
+      "id": "leisure-places.t26",
+      "facts": [
+        "leisure-places.bbc"
+      ],
+      "type": "single",
+      "stem": "What makes the BBC different from other media organisations?",
+      "options": [
+        "It is state-funded and run by the government",
+        "It is state-funded but independent of government",
+        "It is funded by adverts but run by Parliament",
+        "It broadcasts on radio but not on television",
+        "It is owned by the National Trust",
+        "It can be watched only in the UK"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The BBC is wholly state-funded, mainly through the TV licence, yet it is independent of the government."
+    },
+    {
+      "id": "leisure-places.t27",
+      "facts": [
+        "leisure-places.bbc"
+      ],
+      "type": "tf",
+      "stem": "The BBC is the largest broadcaster in the world.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The BBC started radio broadcasts in 1922 and is now the largest broadcaster in the world."
+    },
+    {
+      "id": "leisure-places.t28",
+      "facts": [
+        "leisure-places.tv-licence"
+      ],
+      "type": "single",
+      "stem": "A family watches television on three different sets in their house. How many television licences do they need?",
+      "options": [
+        "None",
+        "One",
+        "Two",
+        "Three",
+        "Four",
+        "Six"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "One licence covers all the equipment in one home."
+    },
+    {
+      "id": "leisure-places.t29",
+      "facts": [
+        "leisure-places.tv-licence"
+      ],
+      "type": "tf",
+      "stem": "A person who watches television only on a computer does not need a television licence.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "A licence is needed to watch television on any device, including a computer."
+    },
+    {
+      "id": "leisure-places.t30",
+      "facts": [
+        "leisure-places.tv-concessions"
+      ],
+      "type": "single",
+      "stem": "Who can apply for a 50% reduction in the cost of a television licence?",
+      "options": [
+        "Students",
+        "Self-employed people",
+        "People under 25",
+        "Blind people",
+        "People who live alone",
+        "New parents",
+        "NHS workers"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Blind people can apply for a licence at half price."
+    },
+    {
+      "id": "leisure-places.t31",
+      "facts": [
+        "leisure-places.pubs"
+      ],
+      "type": "tf",
+      "stem": "Pubs usually open later in the day on Sundays than on other days.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "They usually open at 11 am, but at 12 noon on Sundays."
+    },
+    {
+      "id": "leisure-places.t32",
+      "facts": [
+        "leisure-places.alcohol-18"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The minimum age for buying alcohol is 16 in pubs and 18 in shops.",
+        "The minimum age for buying alcohol is 18 in both pubs and shops.",
+        "The minimum age for buying alcohol is 21 in both pubs and shops.",
+        "The minimum age for buying alcohol is 18 in pubs and 16 in shops."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "You must be 18 or over to buy alcohol in a pub, a shop or anywhere else."
+    },
+    {
+      "id": "leisure-places.t33",
+      "facts": [
+        "leisure-places.meal-16"
+      ],
+      "type": "single",
+      "stem": "A 16-year-old is having a meal in a hotel with an adult. Which of these drinks may they have?",
+      "options": [
+        "Wine",
+        "Whisky",
+        "Gin",
+        "Vodka",
+        "Rum",
+        "Brandy"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "At 16, people may drink wine or beer with a meal when they are with someone over 18. Spirits are not allowed."
+    },
+    {
+      "id": "leisure-places.t34",
+      "facts": [
+        "leisure-places.betting"
+      ],
+      "type": "tf",
+      "stem": "A 16-year-old may go into a betting shop if a parent goes too.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Nobody under 18 may enter a betting shop or gambling club, with or without a parent."
+    },
+    {
+      "id": "leisure-places.t35",
+      "facts": [
+        "leisure-places.betting"
+      ],
+      "type": "single",
+      "stem": "What has been the minimum age for playing the National Lottery since 2021?",
+      "options": [
+        "14",
+        "15",
+        "18",
+        "16",
+        "17",
+        "21",
+        "25"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "It has been 18 since 2021. It used to be 16."
+    },
+    {
+      "id": "leisure-places.t36",
+      "facts": [
+        "leisure-places.pet-cruelty"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "It is illegal to be cruel to a pet or to neglect it.",
+        "It is illegal to be cruel to a pet, but legal to neglect it.",
+        "It is illegal to be cruel to a pet only in a public place.",
+        "It is illegal to neglect a farm animal, but legal to neglect a pet."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Both cruelty and neglect are against the law."
+    },
+    {
+      "id": "leisure-places.t37",
+      "facts": [
+        "leisure-places.dog-collar"
+      ],
+      "type": "single",
+      "stem": "Where must a dog wear a collar showing its owner's name and address?",
+      "options": [
+        "In its own home",
+        "In its owner's car",
+        "In a boarding kennel",
+        "In public places",
+        "In its owner's garden",
+        "At a vet's surgery"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The rule applies when the dog is out in a public place."
+    },
+    {
+      "id": "leisure-places.t38",
+      "facts": [
+        "leisure-places.dog-control"
+      ],
+      "type": "tf",
+      "stem": "A dog's owner must keep it under control in a public place.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Owners must keep their dog under control in public, and must clean up after it."
+    },
+    {
+      "id": "leisure-places.t39",
+      "facts": [
+        "leisure-places.national-parks"
+      ],
+      "type": "single",
+      "stem": "Which of these best describes a national park in the UK?",
+      "options": [
+        "A protected area where nobody may live",
+        "A royal garden open for one day a year",
+        "A protected area where people live and work",
+        "A sports ground used by national teams",
+        "A large public garden in a city centre",
+        "A private estate closed to visitors"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "National parks are protected countryside that everyone can visit, and people also live and work in them."
+    },
+    {
+      "id": "leisure-places.t40",
+      "facts": [
+        "leisure-places.national-trust"
+      ],
+      "type": "single",
+      "stem": "Who founded the National Trust in 1895?",
+      "options": [
+        "Queen Victoria",
+        "Three volunteers",
+        "The Church of England",
+        "The Prime Minister",
+        "Two film directors",
+        "The House of Lords",
+        "A group of army officers"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Three volunteers set it up in 1895, and more than 61,000 volunteers now help to run it."
+    },
+    {
+      "id": "leisure-places.t41",
+      "facts": [
+        "leisure-places.national-trust"
+      ],
+      "type": "tf",
+      "stem": "The National Trust depends partly on the work of volunteers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "More than 61,000 volunteers help to run the National Trust."
+    },
+    {
+      "id": "leisure-places.t42",
+      "facts": [
+        "leisure-places.big-ben"
+      ],
+      "type": "single",
+      "stem": "In 2012 the clock tower at the Houses of Parliament was given its present name. What did this mark?",
+      "options": [
+        "The Queen's Diamond Jubilee",
+        "The London Olympic Games",
+        "The new millennium",
+        "The end of the Second World War",
+        "The birth of a royal child",
+        "The opening of the London Eye"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "It was named the Elizabeth Tower for the Diamond Jubilee of Queen Elizabeth II."
+    },
+    {
+      "id": "leisure-places.t43",
+      "facts": [
+        "leisure-places.big-ben"
+      ],
+      "type": "single",
+      "stem": "What is the nickname of the great bell in the clock at the Houses of Parliament?",
+      "options": [
+        "Black Rod",
+        "Great Tom",
+        "Big Ben",
+        "Old George",
+        "Great Paul",
+        "Long John"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Big Ben is the name of the bell, although many people use it for the whole tower."
+    },
+    {
+      "id": "leisure-places.t44",
+      "facts": [
+        "leisure-places.london-eye"
+      ],
+      "type": "single",
+      "stem": "About how tall is the London Eye?",
+      "options": [
+        "443 feet (135 m)",
+        "143 feet (44 m)",
+        "243 feet (74 m)",
+        "643 feet (196 m)",
+        "843 feet (257 m)",
+        "1,043 feet (318 m)"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "The London Eye is a Ferris wheel 443 feet, or 135 metres, tall."
+    },
+    {
+      "id": "leisure-places.t45",
+      "facts": [
+        "leisure-places.london-eye"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The London Eye is in the grounds of the Tower of London.",
+        "The London Eye is on the southern bank of the River Thames.",
+        "The London Eye is on the roof of the Houses of Parliament.",
+        "The London Eye is in the gardens at Kew."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The London Eye is a Ferris wheel on the southern bank of the Thames, built to mark the new millennium."
+    },
+    {
+      "id": "leisure-places.t46",
+      "facts": [
+        "leisure-places.tower-of-london"
+      ],
+      "type": "single",
+      "stem": "Which king began the building of the Tower of London?",
+      "options": [
+        "Henry VIII",
+        "Alfred the Great",
+        "Richard III",
+        "William the Conqueror",
+        "Edward I",
+        "Charles II",
+        "King John"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "William the Conqueror, who became king in 1066, began the Tower."
+    },
+    {
+      "id": "leisure-places.t47",
+      "facts": [
+        "leisure-places.tower-of-london"
+      ],
+      "type": "single",
+      "stem": "Who gives tours of the Tower of London to visitors?",
+      "options": [
+        "Chelsea Pensioners",
+        "Yeoman Warders",
+        "Grenadier Guards",
+        "Justices of the Peace",
+        "Town criers",
+        "Royal Marines"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The Yeoman Warders, also known as Beefeaters, are the tour guides."
+    },
+    {
+      "id": "leisure-places.t48",
+      "facts": [
+        "leisure-places.eden-project"
+      ],
+      "type": "single",
+      "stem": "What are the giant greenhouses at the Eden Project called?",
+      "options": [
+        "Allotments",
+        "Biomes",
+        "Orangeries",
+        "Pavilions",
+        "Causeways",
+        "Observatories"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The greenhouses are called biomes. They hold plants from all over the world."
+    },
+    {
+      "id": "leisure-places.t49",
+      "facts": [
+        "leisure-places.eden-project"
+      ],
+      "type": "single",
+      "stem": "Which attraction in Cornwall has plants from all over the world in giant greenhouses?",
+      "options": [
+        "Kew Gardens",
+        "Bodnant Garden",
+        "Sissinghurst",
+        "The Eden Project",
+        "Mount Stewart"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Eden Project is in Cornwall. Kew Gardens is in London."
+    },
+    {
+      "id": "leisure-places.t50",
+      "facts": [
+        "leisure-places.lake-district"
+      ],
+      "type": "single",
+      "stem": "Which lake did television viewers vote Britain's favourite view in 2007?",
+      "options": [
+        "Wastwater",
+        "Windermere",
+        "Loch Lomond",
+        "Loch Ness",
+        "Lough Neagh",
+        "Ullswater",
+        "Derwentwater"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "Wastwater won the vote. Windermere is the largest lake in the Lake District."
+    },
+    {
+      "id": "leisure-places.t51",
+      "facts": [
+        "leisure-places.snowdonia"
+      ],
+      "type": "single",
+      "stem": "In which national park is the highest mountain in Wales?",
+      "options": [
+        "The Brecon Beacons",
+        "The Pembrokeshire Coast",
+        "Snowdonia",
+        "The Lake District",
+        "The Cairngorms",
+        "The Peak District",
+        "Dartmoor"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Snowdon, the highest mountain in Wales, is in Snowdonia, in North Wales."
+    },
+    {
+      "id": "leisure-places.t52",
+      "facts": [
+        "leisure-places.loch-lomond"
+      ],
+      "type": "single",
+      "stem": "Which of these national parks is in Scotland?",
+      "options": [
+        "Snowdonia",
+        "The Lake District",
+        "The Peak District",
+        "Loch Lomond and the Trossachs",
+        "The New Forest",
+        "The Pembrokeshire Coast"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is in the west of Scotland and covers 720 square miles."
+    },
+    {
+      "id": "leisure-places.t53",
+      "facts": [
+        "leisure-places.giants-causeway"
+      ],
+      "type": "single",
+      "stem": "Which natural feature on the coast of Northern Ireland is made of columns of volcanic rock?",
+      "options": [
+        "Land's End",
+        "Stonehenge",
+        "The Giant's Causeway",
+        "The White Cliffs of Dover",
+        "John O'Groats",
+        "Lough Neagh"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Giant's Causeway was formed by cooling lava about 50 million years ago."
+    },
+    {
+      "id": "leisure-places.t54",
+      "facts": [
+        "leisure-places.giants-causeway"
+      ],
+      "type": "single",
+      "stem": "About how long ago was the Giant's Causeway formed?",
+      "options": [
+        "4,000 years ago",
+        "50 million years ago",
+        "50,000 years ago",
+        "500,000 years ago",
+        "5 million years ago",
+        "500 million years ago"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "The columns were made by cooling volcanic lava about 50 million years ago."
+    },
+    {
+      "id": "leisure-places.t55",
+      "facts": [
+        "leisure-places.edinburgh-castle"
+      ],
+      "type": "single",
+      "stem": "In which period does the history of Edinburgh Castle begin?",
+      "options": [
+        "The early Middle Ages",
+        "The Tudor period",
+        "The Georgian period",
+        "The Victorian period",
+        "The reign of the Stuarts",
+        "The early 20th century"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The castle's story goes back to the early Middle Ages."
+    },
+    {
+      "id": "leisure-places.t56",
+      "facts": [
+        "leisure-places.lean"
+      ],
+      "type": "single",
+      "stem": "Which of these people is a British film director?",
+      "options": [
+        "Norman Foster",
+        "Henry Moore",
+        "Ridley Scott",
+        "Graham Greene",
+        "Steve Redgrave",
+        "Benjamin Britten",
+        "Mary Quant"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Ridley Scott directs films. Norman Foster is an architect, and Graham Greene was a novelist."
+    },
+    {
+      "id": "leisure-places.t57",
+      "facts": [
+        "leisure-places.shopping"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Most shops in the UK are closed all day on Sundays.",
+        "Most shops in the UK are closed all day on Saturdays.",
+        "Most shops in the UK open only on weekdays.",
+        "Most shops in the UK are open every day of the week."
+      ],
+      "answer": [
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Most shops open every day, with shorter hours on Sundays and public holidays."
+    },
+    {
+      "id": "leisure-places.t58",
+      "facts": [
+        "leisure-places.film-titles"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these are British films?",
+      "options": [
+        "Coronation Street",
+        "Chariots of Fire",
+        "Touching the Void",
+        "The Planets",
+        "Private Eye",
+        "The Daffodils",
+        "Anthem for Doomed Youth"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Chariots of Fire came out in 1981 and Touching the Void in 2003. Coronation Street is a television soap opera."
+    },
+    {
+      "id": "leisure-places.t59",
+      "facts": [
+        "leisure-places.vets"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "All treatment by vets is free of charge in the UK.",
+        "Pets in the UK may be vaccinated only by a doctor.",
+        "Some charities help people who cannot pay a vet.",
+        "Only dogs and cats can be treated by vets in the UK."
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Vets normally charge for treatment, but charities can help people who cannot pay."
+    },
+    {
+      "id": "leisure-places.t60",
+      "facts": [
+        "leisure-places.footpaths"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Public footpaths are found only in UK cities.",
+        "Many public footpaths cross the UK countryside.",
+        "Public footpaths may be used only by land owners.",
+        "Walkers need a licence to use public footpaths."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "A wide network of public footpaths is open to everyone who wants to walk in the countryside."
+    },
+    {
+      "id": "leisure-places.t61",
+      "facts": [
+        "leisure-places.national-parks",
+        "leisure-places.lake-district",
+        "leisure-places.snowdonia"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these are national parks?",
+      "options": [
+        "The London Eye",
+        "Kew Gardens",
+        "The Eden Project",
+        "The Lake District",
+        "Snowdonia",
+        "Edinburgh Castle",
+        "Wembley Stadium"
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Lake District is in England and Snowdonia is in Wales. Kew Gardens and the Eden Project are places to see plants, not national parks."
+    },
+    {
+      "id": "leisure-places.t62",
+      "facts": [
+        "leisure-places.gardening"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "An allotment is land rented for growing fruit and vegetables.",
+        "An allotment is land set aside for playing team sports.",
+        "An allotment is land where dogs may run without a lead.",
+        "An allotment is land that is protected as a national park."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "People who do not have enough space at home can rent an allotment."
+    },
+    {
+      "id": "leisure-places.t63",
+      "facts": [
+        "leisure-places.pub-14"
+      ],
+      "type": "tf",
+      "stem": "People under 18 are never allowed inside a pub, even with an adult.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Some pubs allow people under 18 in with an adult, but they cannot buy alcohol."
+    },
+    {
+      "id": "leisure-places.t64",
+      "facts": [
+        "leisure-places.ealing"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Ealing Studios is an art gallery in Cardiff.",
+        "Ealing Studios is a radio station in Belfast.",
+        "Ealing Studios is a film studio in London.",
+        "Ealing Studios is a concert hall in Glasgow."
+      ],
+      "answer": [
+        2
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "It is in west London, and can claim to be the world's oldest continuously working film studio."
+    },
+    {
+      "id": "leisure-places.t65",
+      "facts": [
+        "leisure-places.soaps"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these are British television soap operas?",
+      "options": [
+        "EastEnders",
+        "Private Eye",
+        "The Mousetrap",
+        "Coronation Street",
+        "HMS Pinafore",
+        "Brief Encounter",
+        "Monty Python's Flying Circus"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Both are popular and are shown regularly on television."
+    },
+    {
+      "id": "leisure-places.t66",
+      "facts": [
+        "leisure-places.music-hall"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Music halls were popular before television.",
+        "Music halls were first opened in the 1990s.",
+        "Music halls were used only for church music.",
+        "Music halls were places where films were made."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "People often went to the music halls in the 19th century. Television later took their place."
+    },
+    {
+      "id": "leisure-places.t67",
+      "facts": [
+        "leisure-places.tower-of-london"
+      ],
+      "type": "multi",
+      "stem": "Which TWO would a visitor see at the Tower of London?",
+      "options": [
+        "Poets' Corner",
+        "The Crown Jewels",
+        "The Cenotaph",
+        "The Yeoman Warders",
+        "The Turner Prize",
+        "The Chelsea Flower Show",
+        "The Last Night of the Proms"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Crown Jewels are on show there, and the Yeoman Warders give tours. Poets' Corner is in Westminster Abbey."
+    },
+    {
+      "id": "leisure-places.t68",
+      "facts": [
+        "leisure-places.lake-district"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The Lake District is in Scotland.",
+        "The Lake District is in England.",
+        "The Lake District is in Wales.",
+        "The Lake District is in Northern Ireland."
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "The Lake District is England's largest national park."
     }
   ]
 }

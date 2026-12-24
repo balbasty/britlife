@@ -1,7 +1,6 @@
 import { useState } from 'preact/hooks';
 import { content, setOf } from '../app-content';
 import { setName } from '../lib/mixups';
-import { adds } from '../lib/pictures';
 import { isDated } from '../lib/timeline';
 import type { Fact } from '../lib/types';
 import { Dialog, Emoji, Icon, Rich, hue } from './bits';
@@ -11,13 +10,10 @@ import { MiniTimeline } from './MiniTimeline';
 import { BigPicture, usePicture } from './Picture';
 
 export const factHue = (f: Fact) => hue(content.topicOf.get(f.id)!.chapter);
-/** The picture's caption and the memory hook as one short note. `captioned` when the caption already sits under the picture. */
-export function Hook({ fact, captioned = false }: { fact: Fact; captioned?: boolean }) {
-  const look = usePicture(fact)?.look, extra = !look || adds(fact.hook, look);
-  if (captioned && look && !extra) return null;
-  return <p class="hook"><span class="tag">{captioned && look ? 'Remember it' : 'Picture it'}</span> {look && !captioned && <>{look.replace(/([^.!?…])$/, '$1.')} </>}{extra && <Rich text={fact.hook} />}</p>;
-}
-export const Note = ({ text }: { text: string }) => <aside class="note"><span class="tag">Since the handbook</span> <Rich text={text} /></aside>;
+/** A tip for remembering, for the few facts that have a really good one. */
+export const Hook = ({ fact }: { fact: Fact }) => (fact.hook ? <p class="hook"><span class="tag">Remember it</span> <Rich text={fact.hook} /></p> : null);
+/** Where the world has moved on from the handbook. Folded away: it is not what the test asks. */
+export const Note = ({ text }: { text: string }) => <details class="note"><summary>What’s changed since the handbook</summary><p><Rich text={text} /></p></details>;
 export function Visuals({ fact, pins }: { fact: Fact; pins: Pins }) {
   if (!pins.places.length && !isDated(fact)) return null;
   return <div class="visuals">{pins.places.length > 0 && <FactMap pins={pins} />}{isDated(fact) && <MiniTimeline fact={fact} />}</div>;
@@ -38,12 +34,11 @@ export function FactCard({ fact, level = 2, spot, lineup = true }: { fact: Fact;
   const H = level === 2 ? 'h2' : 'h3', pins = usePins(fact, spot !== undefined && pinsMatter(fact) ? spot : null), picture = usePicture(fact), seen = pins.places.length > 0 || isDated(fact);
   return (
     <article class={`factcard ${factHue(fact)} ${picture ? 'pictured' : seen ? 'has-visuals' : ''}`}>
-      {picture ? <figure class="pic"><BigPicture fact={fact} /><figcaption>{picture.look}</figcaption></figure> : <div class="cue"><Emoji e={fact.emoji} /></div>}
+      {picture ? <div class="pic"><BigPicture fact={fact} /></div> : <div class="cue"><Emoji e={fact.emoji} /></div>}
       <div class="says">
         <H>{fact.title}</H>
-        {fact.cue && <p class="tell">{fact.cue}</p>}
         <p class="text"><FactText fact={fact} pins={pins} /></p>
-        <Hook fact={fact} captioned />
+        <Hook fact={fact} />
         {fact.note && <Note text={fact.note} />}
         {lineup && <LineupButton fact={fact} />}
       </div>

@@ -7,9 +7,14 @@ export interface NamedPlace extends Place { match?: string }
 /** `alt` never names the answer. `quiz` means the picture alone is enough to tell which one of its set it is. */
 export interface Picture { file: string; alt: string; look: string; quiz?: boolean }
 export interface Fact {
-  id: string; title: string; text: string; hook: string; emoji: string; importance: 1 | 2 | 3;
+  id: string; title: string; text: string; hook?: string; emoji: string; importance: 1 | 2 | 3;
   year?: number; yearEnd?: number; yearLabel?: string; place?: Place; contrast?: string; note?: string;
   places?: NamedPlace[]; image?: Picture; cue?: string;
 }
-export interface Question { id: string; facts: string[]; type: 'single' | 'multi' | 'tf' | 'statement'; stem: string; options: string[]; answer: number[]; explain: string }
+export type Level = 1 | 2 | 3;
+/** `options` may hold spare wrong ones: see `optionOrder`. `test` questions appear only in practice tests, so that a score shows knowledge and not recognition. */
+export interface Question {
+  id: string; facts: string[]; type: 'single' | 'multi' | 'tf' | 'statement'; stem: string; options: string[]; answer: number[]; explain: string;
+  level?: Level; test?: true;
+}
 export interface TopicFile { topic: Topic; facts: Fact[]; questions: Question[] }

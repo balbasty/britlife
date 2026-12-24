@@ -51,8 +51,7 @@
   {
    "id": "values.five-principles",
    "title": "Five fundamental principles",
-   "text": "British life rests on **five** principles: **democracy**, **individual liberty**, the **rule of law**, **tolerance** of other faiths and beliefs, and **participation in community life**.",
-   "hook": "Count them on one hand. Thumb: a ballot. First finger: a judge's gavel. Middle: a bird flying free. Ring: hands of different faiths clasped. Little finger: neighbours at a street party.",
+   "text": "British life rests on **five** principles: **democracy**, **individual liberty**, the **rule of law**, **tolerance** of other faiths and beliefs, and **participation in community life**. They are based on **history and traditions**, and protected by law, customs and expectations.",
    "emoji": "🖐️",
    "importance": 3,
    "image": {"file":"values.five-principles.svg","alt":"A giant open hand rises in front of green rays. A round badge sits on each of its five fingertips: a voting paper with a cross, a judge’s hammer, a white bird in flight, two clasped hands of different skin colours, and a party cake under bunting.","look":"Five principles, five fingers: vote on the thumb, then the law’s hammer, a free bird, clasped hands for tolerance, and a street party cake."}
@@ -61,7 +60,6 @@
    "id": "values.no-extremism",
    "title": "No place for extremism",
    "text": "**Extremism** and **intolerance** have no place in British society.",
-   "hook": "Picture the shared house with a sign on the door: every faith welcome in, hatred left outside.",
    "emoji": "🚫",
    "importance": 2,
    "image": {"file":"values.no-extremism.svg","alt":"A woman in the doorway of a bright house swings a giant broom and sweeps a heap of spiky black balls with angry eyes off the step. Neighbours of different ages and faiths watch from the lit windows.","look":"Everyone in the house belongs; hatred, the spiky black burrs, is swept off the step."}
@@ -70,7 +68,6 @@
    "id": "values.rule-of-law",
    "title": "The rule of law",
    "text": "Everyone must follow the law, and it applies **equally to everyone**, whoever they are. It is one of the five principles.",
-   "hook": "Lady Justice above London's Old Bailey holds level scales: a duke and a dustman weigh the same.",
    "emoji": "⚖️",
    "importance": 2,
    "image": {"file":"values.rule-of-law.svg","alt":"A golden coach with a coronet on its roof and a duke at the window waits beside a green dustcart driven by a dustman. Both have stopped at the same huge red traffic light, which has a small golden Lady Justice with level scales on top.","look":"The duke’s golden coach and the dustman’s lorry must stop at the same red light."}
@@ -79,7 +76,6 @@
    "id": "values.community-life",
    "title": "Participation in community life",
    "text": "Taking **part in the community**, such as volunteering or voting, is a fundamental principle, not just a hobby.",
-   "hook": "Four of the principles protect you. This one needs you out of the armchair: roll up your sleeves and join the street party.",
    "emoji": "🧑‍🤝‍🧑",
    "importance": 2,
    "image": {"file":"values.community-life.svg","alt":"A big purple armchair stands empty with its slippers left behind. The person who sat there has rolled up her sleeves and is carrying a cake to a long table in the street, where neighbours wave under rows of bunting.","look":"The armchair is empty: she has rolled up her sleeves and joined the street party."}
@@ -88,7 +84,6 @@
    "id": "values.respect-law",
    "title": "Respect and obey the law",
    "text": "Everybody living here should **obey the law** and respect **other people's rights**, including their right to hold their **own opinions**.",
-   "hook": "Two people argue over a pub table, then shake hands: you may dislike the opinion, but not the right to hold it.",
    "emoji": "📜",
    "importance": 2,
    "image": {"file":"values.respect-law.svg","alt":"In a dark green pub two people face each other across a table with two glasses of beer. Their speech bubbles clash, red triangles against blue dots, but below them their hands are clasped in a big handshake.","look":"The opinions in the bubbles clash, but the hands still shake: everyone has the right to their own."}
@@ -97,7 +92,6 @@
    "id": "values.fairness",
    "title": "Treat others with fairness",
    "text": "One of your responsibilities is to **treat others with fairness**.",
-   "hook": "Think of the British queue: no pushing in, the same turn for everybody.",
    "emoji": "🧍",
    "importance": 2,
    "image": {"file":"values.fairness.svg","alt":"A tidy queue at a pink and mint ice cream van. A tiny girl is at the front and gets her cone first. A very tall guardsman in a bearskin hat waits behind her, then an old lady with a stick, a man in a suit, a cook and, last of all, a corgi.","look":"The smallest is first in the queue, so even the giant guardsman waits his turn."}
@@ -106,7 +100,6 @@
    "id": "values.family",
    "title": "Look after yourself and family",
    "text": "You are expected to **look after yourself and your family**.",
-   "hook": "The aeroplane oxygen-mask rule: see to yourself and those beside you, so that others need not.",
    "emoji": "👨‍👩‍👧",
    "importance": 2,
    "image": {"file":"values.family.svg","alt":"Inside an aeroplane yellow oxygen masks hang from the ceiling. A father already has his own mask on and is holding a second mask to the face of the little girl beside him, while her grandmother wears a third.","look":"His own mask first, then his family’s: look after yourself and those beside you."}
@@ -115,7 +108,6 @@
    "id": "values.area",
    "title": "Look after your area",
    "text": "You should look after **the area where you live** and **the environment**.",
-   "hook": "Rings growing outwards: self, family, street, planet. This one is the street and the planet.",
    "emoji": "🌳",
    "importance": 2,
    "image": {"file":"values.area.svg","alt":"A small green and blue planet with a whole street wrapped round the top: houses, trees and a lamp post. A neighbour sweeps the pavement, another picks up litter, and a giant hand waters it all from a red watering can.","look":"Care for your street and you care for the planet it stands on."}
@@ -124,7 +116,6 @@
    "id": "values.belief-speech",
    "title": "Freedom of belief and speech",
    "text": "Everyone in the UK has **freedom of belief and religion** and **freedom of speech**.",
-   "hook": "One open door to a church, mosque, temple or none, and one soapbox: Speakers' Corner in Hyde Park is the living picture of it.",
    "emoji": "🗣️",
    "importance": 3,
    "place": {
@@ -138,7 +129,6 @@
    "id": "values.no-discrimination",
    "title": "Freedom from unfair discrimination",
    "text": "People in the UK have **freedom from unfair discrimination**.",
-   "hook": "Imagine a blindfold on the person handing out jobs and homes: they see the application, not the applicant's race or sex.",
    "emoji": "🙈",
    "importance": 2,
    "image": {"file":"values.no-discrimination.svg","alt":"A person with a white blindfold sits at a desk against a purple wall, holding out a house key in one hand and a briefcase in the other. Five hands of different skin colours reach up with five identical envelopes.","look":"Blindfolded, you see only the envelope, never the person: jobs and homes must be handed out fairly."}
@@ -147,7 +137,6 @@
    "id": "values.fair-trial",
    "title": "Right to a fair trial",
    "text": "Everyone has the right to a **fair trial**.",
-   "hook": "Freedom from discrimination guards you in the street; a fair trial guards you in the courtroom.",
    "emoji": "👩‍⚖️",
    "importance": 2,
    "image": {"file":"values.fair-trial.svg","alt":"A judge in a white wig and red robe sits at a high bench with a hand cupped behind each enormous ear. Two barristers in wigs, one on either side, speak at the same time with speech bubbles of the same size. A small figure waits in the dock between them.","look":"The judge cups an ear to each side: both are heard equally before anyone decides."}
@@ -156,7 +145,6 @@
    "id": "values.join-election",
    "title": "Taking part in elections",
    "text": "People in the UK have a right to **take part in electing a government**.",
-   "hook": "Of all the freedoms, this one fits in your hand: a stubby pencil in a polling booth.",
    "emoji": "🗳️",
    "importance": 2,
    "image": {"file":"values.join-election.svg","alt":"A giant hand with a very short pencil on a string marks a bold cross in the box on a voting paper. The paper runs away into the distance like a road and ends at a shiny black front door with a fanlight.","look":"Your cross is the first step on the road to the black door: voters choose the government with a stubby pencil."}
@@ -165,7 +153,7 @@
    "id": "values.test-format",
    "title": "The Life in the UK Test",
    "text": "The test has **24 questions** in **45 minutes**. You need **75%** (**18** right) to pass.",
-   "hook": "24 is the hours in a day, 45 minutes is one half of a football match, and 18 is the age you come of age: \"18 to be an adult citizen\".",
+   "hook": "24 is the hours in a day, 45 minutes is half a football match, and 18 is the age you become an adult.",
    "emoji": "📝",
    "importance": 3,
    "image": {"file":"values.test-format.svg","alt":"A football pitch seen from above with twenty-four balls laid out in four rows of six. Three whole rows, eighteen balls, are gold with ticks and the last row of six is plain. A huge stopwatch beside them is shaded three quarters of the way round.","look":"24 balls, 18 of them ticked, and a half-time watch at 45 minutes: three quarters of the balls, three quarters of the clock."}
@@ -174,7 +162,6 @@
    "id": "values.english",
    "title": "Proving your English",
    "text": "To settle permanently or become a citizen you must speak and read **English** and show that you understand **life in the UK**.",
-   "hook": "Two tickets at the barrier: one stamped \"language\", the other \"life\". You need both.",
    "emoji": "🔤",
    "importance": 2,
    "note": "The usual minimum has been level B1 in speaking and listening. On many routes it rises to B2 for settlement applications made from 26 March 2027, so check GOV.UK before you apply.",
@@ -184,7 +171,6 @@
    "id": "values.test-language",
    "title": "Language of the test",
    "text": "The test is normally taken in **English**. Special arrangements can be made to take it in **Welsh** or **Scottish Gaelic**.",
-   "hook": "Three voices in the exam room: English by default, plus the two Celtic languages of Britain's west and north.",
    "emoji": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
    "importance": 2,
    "image": {"file":"values.test-language.svg","alt":"Three animals sit a computer test wearing headsets. A big golden lion with a rose in its speech bubble sits in front. Behind it a red dragon has a daffodil in its bubble and a white unicorn has a thistle.","look":"The lion’s English is the usual voice; the Welsh dragon and Scottish unicorn may use Welsh or Scottish Gaelic by arrangement."}
@@ -193,7 +179,6 @@
    "id": "values.ceremony",
    "title": "The citizenship ceremony",
    "text": "New citizens attend a **citizenship ceremony** and swear or affirm **loyalty to the King**.",
-   "hook": "You stand in a local hall, say the promise aloud, and the word \"applicant\" drops away.",
    "emoji": "👑",
    "importance": 3,
    "note": "The handbook was written under Queen Elizabeth II. Since September 2022 the monarch has been King Charles III.",
@@ -203,7 +188,7 @@
    "id": "values.pledge",
    "title": "The citizen's pledge",
    "text": "At the ceremony new citizens also make a **pledge**: to be loyal to the **UK**, respect its **rights and freedoms**, uphold its **democratic values** and **obey its laws**.",
-   "hook": "Two promises in one morning: the first is to a person (the King), the second to a place (the UK).",
+   "hook": "Two promises: the first is to a person (the King), the second to a place (the UK).",
    "emoji": "🤝",
    "importance": 2,
    "image": {"file":"values.pledge.svg","alt":"A large hand rests flat on a golden map of the United Kingdom, as if swearing an oath on it. Down the left side are four round seals: a heart, a flying bird, a voting paper and a judge’s hammer.","look":"Hand on the map, not the crown: this promise is to the country, with four seals for loyalty, freedoms, democracy and law."}
@@ -218,15 +203,16 @@
    "type": "single",
    "stem": "Which of these is a fundamental principle of British life?",
    "options": [
-    "Owning your own home",
-    "Regular churchgoing",
+    "Property ownership",
+    "Religious unity",
     "Individual liberty",
-    "Compulsory military service"
+    "Political neutrality"
    ],
    "answer": [
     2
    ],
-   "explain": "Individual liberty is one of the five principles. The others listed are not required of anyone in the UK."
+   "level": 2,
+   "explain": "Individual liberty is one of the five principles. People are free to own property, follow a faith or take sides in politics, but none of these is a principle."
   },
   {
    "id": "values.q2",
@@ -237,14 +223,15 @@
    "stem": "Which TWO are among the fundamental principles of British life?",
    "options": [
     "A single national religion",
-    "Government by the wealthiest",
-    "Tolerance of those with different faiths and beliefs",
+    "Equal incomes for everyone",
+    "Tolerance of different faiths",
     "Democracy"
    ],
    "answer": [
     2,
     3
    ],
+   "level": 1,
    "explain": "Democracy and tolerance are two of the five. The UK has religious freedom, so nobody has to share one national religion."
   },
   {
@@ -261,6 +248,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "There is no place for extremism or intolerance, whatever reason is given. Freedom of belief is not freedom to mistreat others."
   },
   {
@@ -279,6 +267,7 @@
    "answer": [
     3
    ],
+   "level": 1,
    "explain": "Nobody is above the law, including judges and police, and it covers everybody in the UK, not only citizens."
   },
   {
@@ -289,13 +278,14 @@
    "type": "statement",
    "stem": "Which of these statements is correct?",
    "options": [
-    "Participation in community life is a legal duty with a fine for those who refuse.",
+    "Participation in community life is a legal duty that all new citizens must carry out.",
     "Participation in community life is one of the fundamental principles of British life."
    ],
    "answer": [
     1
    ],
-   "explain": "It is a shared value rather than a law, so nobody is fined for staying at home."
+   "level": 2,
+   "explain": "It is a shared value rather than a law, so nobody can be punished for staying at home."
   },
   {
    "id": "values.q6",
@@ -305,7 +295,7 @@
    "type": "single",
    "stem": "Which of these is a responsibility of everyone living in the UK?",
    "options": [
-    "To respect the rights of others, including their opinions",
+    "To respect other people's opinions",
     "To join the armed forces",
     "To belong to a political party",
     "To attend a place of worship"
@@ -313,6 +303,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "Respecting others' rights is a shared duty. Joining a party, a faith or the forces is a personal choice."
   },
   {
@@ -329,6 +320,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "Fair treatment of others is one of the responsibilities that go with the UK's freedoms."
   },
   {
@@ -342,14 +334,15 @@
    "options": [
     "Looking after the area in which you live",
     "Displaying the national flag at home",
-    "Reporting your neighbours' opinions",
+    "Attending your local council's meetings",
     "Looking after yourself and your family"
    ],
    "answer": [
     0,
     3
    ],
-   "explain": "Caring for family and for your area are both responsibilities. Flying a flag is optional, and opinions are free."
+   "level": 1,
+   "explain": "Caring for family and for your area are both responsibilities. Flying a flag and going to council meetings are optional."
   },
   {
    "id": "values.q9",
@@ -359,16 +352,17 @@
    "type": "multi",
    "stem": "Which TWO freedoms does living in the UK offer?",
    "options": [
-    "Freedom to ignore laws you disagree with",
+    "Freedom from jury service",
     "Freedom of speech",
-    "Freedom from paying tax",
+    "Freedom from income tax",
     "Freedom of belief and religion"
    ],
    "answer": [
     1,
     3
    ],
-   "explain": "Speech and belief are protected. Everyone still has to pay the taxes they owe and obey the law."
+   "level": 1,
+   "explain": "Speech and belief are protected. Paying tax and serving on a jury when called are duties, not things you may simply refuse."
   },
   {
    "id": "values.q10",
@@ -384,6 +378,7 @@
    "answer": [
     1
    ],
+   "level": 1,
    "explain": "Freedom of belief covers any faith or no faith, and there is no such register."
   },
   {
@@ -400,6 +395,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "It is one of the freedoms shared by all who live in the UK, alongside free speech and a fair trial."
   },
   {
@@ -410,15 +406,16 @@
    "type": "single",
    "stem": "Which right protects a person who has been accused of a crime in the UK?",
    "options": [
-    "The right to choose the punishment",
+    "The right to choose the jury",
     "The right to a fair trial",
-    "The right to set the date of the verdict",
+    "The right to choose the sentence",
     "The right to choose the judge"
    ],
    "answer": [
     1
    ],
-   "explain": "A fair trial is guaranteed. The accused does not choose the judge or the sentence."
+   "level": 1,
+   "explain": "A fair trial is guaranteed. The accused does not choose the judge, the jury or the sentence."
   },
   {
    "id": "values.q13",
@@ -428,15 +425,16 @@
    "type": "single",
    "stem": "How can people in the UK take part in choosing their government?",
    "options": [
-    "By applying to the King",
-    "By passing a civil service exam",
-    "By paying a fee to a party",
+    "By writing to the monarch",
+    "By joining the civil service",
+    "By paying council tax",
     "By voting in elections"
    ],
    "answer": [
     3
    ],
-   "explain": "A right to join in electing the government is one of the freedoms. Neither the monarch nor a fee is involved."
+   "level": 1,
+   "explain": "A right to join in electing the government is one of the freedoms. Neither the monarch nor the civil service chooses it."
   },
   {
    "id": "values.q14",
@@ -454,6 +452,7 @@
    "answer": [
     1
    ],
+   "level": 2,
    "explain": "There are 24 questions. The other familiar numbers are 18, the pass mark, and 45, the minutes allowed."
   },
   {
@@ -472,6 +471,7 @@
    "answer": [
     2
    ],
+   "level": 2,
    "explain": "You need 75%, which is 18 correct answers out of 24."
   },
   {
@@ -484,13 +484,14 @@
    "options": [
     "That they can speak and read English",
     "That they have British relatives",
-    "That they can drive",
+    "That they have a university degree",
     "That they own a home"
    ],
    "answer": [
     0
    ],
-   "explain": "Applicants need English and knowledge of life in the UK. Property, driving and British relatives are not general requirements."
+   "level": 1,
+   "explain": "Applicants need English and knowledge of life in the UK. Property, a degree and British relatives are not general requirements."
   },
   {
    "id": "values.q17",
@@ -509,6 +510,7 @@
     0,
     3
    ],
+   "level": 2,
    "explain": "Welsh and Scottish Gaelic can be arranged. Cornish and Urdu are spoken in the UK but are not offered."
   },
   {
@@ -527,6 +529,7 @@
    "answer": [
     0
    ],
+   "level": 1,
    "explain": "The promise is made to the monarch, now King Charles III, because the monarch is head of state."
   },
   {
@@ -543,6 +546,7 @@
    "answer": [
     0
    ],
+   "level": 2,
    "explain": "You may swear (a religious oath) or affirm (without a religious element); both are valid."
   },
   {
@@ -554,15 +558,799 @@
    "stem": "Which TWO things do new citizens promise in the pledge at a citizenship ceremony?",
    "options": [
     "To join the armed forces",
-    "To uphold the UK's democratic values",
-    "To give up all other languages",
-    "To respect the UK's rights and freedoms"
+    "To uphold democratic values",
+    "To vote in every election",
+    "To respect rights and freedoms"
    ],
    "answer": [
     1,
     3
    ],
-   "explain": "The pledge covers loyalty, rights and freedoms, democratic values and the law. Nobody has to serve in the forces or give up a language."
+   "level": 2,
+   "explain": "The pledge covers loyalty, rights and freedoms, democratic values and the law. It does not mention voting or the armed forces."
+  },
+  {
+   "id": "values.q21",
+   "facts": [
+    "values.five-principles"
+   ],
+   "type": "single",
+   "stem": "What are the fundamental principles of British life based on?",
+   "options": [
+    "A vote held every ten years",
+    "The wishes of the Prime Minister",
+    "History and traditions",
+    "The teachings of a single Church"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "explain": "They grew out of the country's history and traditions. They were not chosen in a vote or by one leader or Church."
+  },
+  {
+   "id": "values.t1",
+   "facts": [
+    "values.five-principles"
+   ],
+   "type": "multi",
+   "stem": "Democracy and the rule of law are two of the fundamental principles of British life. Which TWO others belong with them?",
+   "options": [
+    "Economic growth",
+    "Individual liberty",
+    "Regular worship",
+    "Participation in community life",
+    "National service",
+    "Personal wealth",
+    "Political neutrality"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The five are democracy, the rule of law, individual liberty, tolerance of other faiths and beliefs, and participation in community life."
+  },
+  {
+   "id": "values.t2",
+   "facts": [
+    "values.five-principles"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Tolerance of those with different faiths is a fundamental principle of British life.",
+    "Sharing one national religion is a fundamental principle of British life.",
+    "Loyalty to one political party is a fundamental principle of British life.",
+    "Serving in the armed forces is a fundamental principle of British life."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Tolerance is one of the five principles. Religion, party politics and joining the forces are matters of personal choice."
+  },
+  {
+   "id": "values.t3",
+   "facts": [
+    "values.no-extremism"
+   ],
+   "type": "single",
+   "stem": "According to the principles of British life, which of these has no place in British society?",
+   "options": [
+    "Political debate",
+    "Religious belief",
+    "Extremism",
+    "Peaceful protest",
+    "Criticism of the government",
+    "Trade union membership"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "There is no place for extremism or intolerance. Belief and disagreement are protected by freedom of religion and freedom of speech."
+  },
+  {
+   "id": "values.t4",
+   "facts": [
+    "values.rule-of-law"
+   ],
+   "type": "tf",
+   "stem": "Under the rule of law, members of the government do not have to obey the laws passed by Parliament.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The law applies equally to everyone, whoever they are, including those in government."
+  },
+  {
+   "id": "values.t5",
+   "facts": [
+    "values.community-life"
+   ],
+   "type": "single",
+   "stem": "A resident gives up every Saturday to help at a local food bank. Which fundamental principle does this best show?",
+   "options": [
+    "Participation in community life",
+    "The rule of law",
+    "Individual liberty",
+    "Democracy",
+    "Tolerance of other faiths"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Giving time to help others locally is taking part in community life, one of the five principles."
+  },
+  {
+   "id": "values.t6",
+   "facts": [
+    "values.respect-law"
+   ],
+   "type": "single",
+   "stem": "Your neighbour holds a political opinion that you strongly disagree with. What are you expected to do?",
+   "options": [
+    "Report your neighbour to the council",
+    "Report your neighbour to the police",
+    "Ask your neighbour to withdraw it",
+    "Respect your neighbour's right to hold it",
+    "Stop all contact with your neighbour",
+    "Demand a public apology for it"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Everybody living in the UK should respect the rights of others, including their right to their own opinions."
+  },
+  {
+   "id": "values.t7",
+   "facts": [
+    "values.fairness"
+   ],
+   "type": "single",
+   "stem": "Which of these is a responsibility of everyone who lives in the UK?",
+   "options": [
+    "Carrying an identity card",
+    "Treating others with fairness",
+    "Joining a trade union",
+    "Serving as a school governor",
+    "Attending council meetings",
+    "Serving in the armed forces",
+    "Belonging to a political party"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Treating others fairly is a responsibility shared by everyone. Joining a union, a party or a governing body is a choice."
+  },
+  {
+   "id": "values.t8",
+   "facts": [
+    "values.family"
+   ],
+   "type": "tf",
+   "stem": "People living in the UK are expected to look after themselves and their families.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Looking after yourself and your family is one of the responsibilities of life in the UK."
+  },
+  {
+   "id": "values.t9",
+   "facts": [
+    "values.area"
+   ],
+   "type": "single",
+   "stem": "Which responsibility does a person meet by clearing litter from their street?",
+   "options": [
+    "Respecting other people's opinions",
+    "Looking after the area where they live",
+    "Looking after their own family",
+    "Taking part in electing a government",
+    "Upholding freedom of speech"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "People should look after the area where they live and the environment."
+  },
+  {
+   "id": "values.t10",
+   "facts": [
+    "values.belief-speech"
+   ],
+   "type": "single",
+   "stem": "A person publicly criticises a government policy. Which freedom gives them the right to do this?",
+   "options": [
+    "Freedom of religion",
+    "Freedom from unfair discrimination",
+    "The right to a fair trial",
+    "Freedom of speech",
+    "The right to vote"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Freedom of speech covers criticism of the government. Freedom of religion protects what people believe and how they worship."
+  },
+  {
+   "id": "values.t11",
+   "facts": [
+    "values.belief-speech",
+    "values.fair-trial"
+   ],
+   "type": "multi",
+   "stem": "Which TWO is everyone living in the UK entitled to?",
+   "options": [
+    "Freedom of belief",
+    "A guaranteed job",
+    "A fair trial",
+    "A British passport",
+    "A home of their own",
+    "Exemption from tax",
+    "Free public transport"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Freedom of belief and the right to a fair trial belong to everyone who lives in the UK. A passport is only for citizens."
+  },
+  {
+   "id": "values.t12",
+   "facts": [
+    "values.no-discrimination"
+   ],
+   "type": "single",
+   "stem": "An employer refuses to consider any applicant of a particular race. Which freedom does this go against?",
+   "options": [
+    "Freedom from unfair discrimination",
+    "Freedom of speech",
+    "Freedom of belief and religion",
+    "The right to a fair trial",
+    "The right to take part in elections"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "People in the UK have freedom from unfair discrimination, so they cannot be turned away because of their race."
+  },
+  {
+   "id": "values.t13",
+   "facts": [
+    "values.fair-trial"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Only British citizens have the right to a fair trial.",
+    "Everyone in the UK has the right to a fair trial.",
+    "Only people with no criminal record have the right to a fair trial.",
+    "Only people who can pay for a lawyer have the right to a fair trial."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The right belongs to everyone, whatever their nationality, past or income."
+  },
+  {
+   "id": "values.t14",
+   "facts": [
+    "values.join-election"
+   ],
+   "type": "tf",
+   "stem": "Taking part in the election of a government is one of the rights offered by life in the UK.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Joining in the election of a government is one of the rights that the UK offers."
+  },
+  {
+   "id": "values.t15",
+   "facts": [
+    "values.test-format"
+   ],
+   "type": "single",
+   "stem": "How many questions must a candidate answer correctly to pass the Life in the UK Test?",
+   "options": [
+    "12",
+    "15",
+    "18",
+    "16",
+    "20",
+    "21",
+    "24"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The pass mark is 75%, which is 18 of the 24 questions."
+  },
+  {
+   "id": "values.t16",
+   "facts": [
+    "values.test-format"
+   ],
+   "type": "single",
+   "stem": "How long do candidates have to complete the Life in the UK Test?",
+   "options": [
+    "20 minutes",
+    "30 minutes",
+    "45 minutes",
+    "60 minutes",
+    "75 minutes",
+    "90 minutes"
+   ],
+   "answer": [
+    2
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "There are 45 minutes for 24 questions. The figure of 75 belongs to the pass mark, which is 75%."
+  },
+  {
+   "id": "values.t17",
+   "facts": [
+    "values.english"
+   ],
+   "type": "multi",
+   "stem": "Which TWO things must people normally show before they can settle permanently in the UK?",
+   "options": [
+    "Ownership of a home",
+    "A full driving licence",
+    "Knowledge of life in the UK",
+    "Ability to speak and read English",
+    "A university degree",
+    "Membership of a trade union",
+    "A close relative who is British"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "People need to know about life in the UK and to speak and read English. Property, a degree and British relatives are not general requirements."
+  },
+  {
+   "id": "values.t18",
+   "facts": [
+    "values.test-language"
+   ],
+   "type": "tf",
+   "stem": "The Life in the UK Test can only be taken in English.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "It is normally taken in English, but special arrangements can be made for Welsh or Scottish Gaelic."
+  },
+  {
+   "id": "values.t19",
+   "facts": [
+    "values.ceremony"
+   ],
+   "type": "single",
+   "stem": "At which event do new citizens swear or affirm loyalty to the King?",
+   "options": [
+    "A citizenship ceremony",
+    "The State Opening of Parliament",
+    "Trooping the Colour",
+    "The Changing of the Guard",
+    "A Remembrance Day service",
+    "The Lord Mayor's Show"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The promise of loyalty is made at a citizenship ceremony, which new citizens attend."
+  },
+  {
+   "id": "values.t20",
+   "facts": [
+    "values.ceremony"
+   ],
+   "type": "tf",
+   "stem": "New citizens swear or affirm loyalty to the Prime Minister at their citizenship ceremony.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The loyalty is to the King, who is head of state, and not to the Prime Minister or the government."
+  },
+  {
+   "id": "values.t21",
+   "facts": [
+    "values.pledge"
+   ],
+   "type": "single",
+   "stem": "In the citizen's pledge, which is separate from the promise to the King, to what do new citizens give their loyalty?",
+   "options": [
+    "The Church of England",
+    "The House of Lords",
+    "The armed forces",
+    "The United Kingdom",
+    "The Commonwealth",
+    "The European Union",
+    "Their local council"
+   ],
+   "answer": [
+    3
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The pledge is to be loyal to the UK, respect its rights and freedoms, uphold its democratic values and obey its laws."
+  },
+  {
+   "id": "values.t22",
+   "facts": [
+    "values.five-principles"
+   ],
+   "type": "single",
+   "stem": "How are the fundamental principles of British life protected?",
+   "options": [
+    "By law, customs and expectations",
+    "By the armed forces alone",
+    "By treaties with other countries",
+    "By the rules of the Church of England",
+    "By the monarch's personal orders",
+    "By the leaders of political parties"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The principles are protected by law, and also by customs and by what people expect of each other."
+  },
+  {
+   "id": "values.t23",
+   "facts": [
+    "values.no-extremism"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "There is no place in British society for religion.",
+    "There is no place in British society for extremism.",
+    "There is no place in British society for volunteering.",
+    "There is no place in British society for political debate."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Extremism and intolerance have no place in British society. Religion, volunteering and debate are all free and welcome."
+  },
+  {
+   "id": "values.t24",
+   "facts": [
+    "values.no-extremism"
+   ],
+   "type": "multi",
+   "stem": "Which TWO of these have no place in British society?",
+   "options": [
+    "Peaceful protest",
+    "Extremism",
+    "Religious belief",
+    "Intolerance",
+    "Volunteering",
+    "Political debate",
+    "Freedom of speech"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "British society has no place for extremism or intolerance."
+  },
+  {
+   "id": "values.t25",
+   "facts": [
+    "values.community-life"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Volunteering is one way to take part in community life.",
+    "Volunteering is open only to people who have retired.",
+    "Volunteering is open only to people born in the UK.",
+    "Volunteering is something every adult must do by law."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Anyone can choose to volunteer. It is a good way to take part in the community, but the law does not require it."
+  },
+  {
+   "id": "values.t26",
+   "facts": [
+    "values.test-format"
+   ],
+   "type": "tf",
+   "stem": "Candidates have 45 minutes to complete the Life in the UK Test.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The test has 24 questions, to be answered in 45 minutes."
+  },
+  {
+   "id": "values.t27",
+   "facts": [
+    "values.area"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Only council workers are expected to look after the area where they live.",
+    "Only home owners are expected to look after the area where they live.",
+    "Everyone is expected to help look after the area where they live.",
+    "Only British citizens are expected to look after the area where they live."
+   ],
+   "answer": [
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Looking after your area and the environment is a responsibility of everyone living in the UK."
+  },
+  {
+   "id": "values.t28",
+   "facts": [
+    "values.respect-law",
+    "values.fairness"
+   ],
+   "type": "multi",
+   "stem": "Which TWO is everyone living in the UK expected to do?",
+   "options": [
+    "Obey the law",
+    "Join a political party",
+    "Treat others with fairness",
+    "Go to church",
+    "Serve in the armed forces",
+    "Learn to speak Welsh",
+    "Buy their own home"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Obeying the law and treating others with fairness are responsibilities shared by everyone."
+  },
+  {
+   "id": "values.t29",
+   "facts": [
+    "values.ceremony",
+    "values.pledge"
+   ],
+   "type": "multi",
+   "stem": "Which TWO things do new citizens do at their citizenship ceremony?",
+   "options": [
+    "Take the Life in the UK Test",
+    "Vote for their Member of Parliament",
+    "Swear or affirm loyalty to the King",
+    "Swear loyalty to the Prime Minister",
+    "Make a pledge to the UK",
+    "Join the Church of England",
+    "Sit an English language exam"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "level": 2,
+   "test": true,
+   "explain": "The ceremony includes loyalty to the King and a pledge to the UK. The test and proof of English come earlier."
+  },
+  {
+   "id": "values.t30",
+   "facts": [
+    "values.no-discrimination"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "Freedom from unfair discrimination is for everyone in the UK.",
+    "Freedom from unfair discrimination is only for British citizens.",
+    "Freedom from unfair discrimination is only for people in work.",
+    "Freedom from unfair discrimination is only for people over 18."
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Everyone living in the UK is entitled to this freedom, whatever their nationality, job or age."
+  },
+  {
+   "id": "values.t31",
+   "facts": [
+    "values.belief-speech",
+    "values.no-discrimination"
+   ],
+   "type": "multi",
+   "stem": "Which TWO freedoms do people have in the UK?",
+   "options": [
+    "Freedom of speech",
+    "Freedom from unfair discrimination",
+    "Freedom from paying tax",
+    "Freedom to ignore court orders",
+    "Freedom to drive without a licence",
+    "Freedom from all criticism",
+    "Freedom to choose which laws to obey"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Both are freedoms that life in the UK offers. Everyone must still obey the law."
+  },
+  {
+   "id": "values.t32",
+   "facts": [
+    "values.english"
+   ],
+   "type": "tf",
+   "stem": "People who want to become British citizens must normally show that they can speak and read English.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "They must normally show this as well as knowledge of life in the UK."
+  },
+  {
+   "id": "values.t33",
+   "facts": [
+    "values.pledge"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "New citizens promise to serve in the armed forces.",
+    "New citizens promise to obey the laws of the UK.",
+    "New citizens promise to vote in every election.",
+    "New citizens promise to give up their religion."
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Obeying the UK's laws is part of the pledge. Military service, voting and religion are not."
+  },
+  {
+   "id": "values.t34",
+   "facts": [
+    "values.community-life"
+   ],
+   "type": "multi",
+   "stem": "Which TWO are examples of taking part in community life?",
+   "options": [
+    "Going on holiday abroad",
+    "Voting in an election",
+    "Volunteering for a local charity",
+    "Shopping online",
+    "Watching television at home",
+    "Saving money in a bank",
+    "Learning to drive"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "Voting and volunteering are both ways to take part in the community."
+  },
+  {
+   "id": "values.t35",
+   "facts": [
+    "values.no-extremism",
+    "values.five-principles"
+   ],
+   "type": "tf",
+   "stem": "Intolerance of other faiths is one of the fundamental principles of British life.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "The principle is tolerance of other faiths and beliefs. Intolerance has no place in British society."
+  },
+  {
+   "id": "values.t36",
+   "facts": [
+    "values.test-language"
+   ],
+   "type": "statement",
+   "stem": "Which of these statements is correct?",
+   "options": [
+    "The Life in the UK Test is normally taken in Welsh.",
+    "The Life in the UK Test is normally taken in Scottish Gaelic.",
+    "The Life in the UK Test is normally taken in Latin.",
+    "The Life in the UK Test is normally taken in English."
+   ],
+   "answer": [
+    3
+   ],
+   "level": 1,
+   "test": true,
+   "explain": "English is usual. Special arrangements can be made to take it in Welsh or Scottish Gaelic."
   }
  ]
 }
