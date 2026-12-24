@@ -186,7 +186,7 @@ for (const [size, width, height] of SIZES) {
   // Ordering and map rounds, by touch or keyboard.
   await open('timeline-quiz'); await fits('timeline quiz'); await snap('timeline-quiz'); await page.locator('.gapslot button').first().focus(); await page.keyboard.press('Enter'); await fits('timeline quiz answer'); await snap('timeline-quiz-answer'); await press('Continue');
   await open('map-quiz'); await fits('map quiz'); await snap('map-quiz'); await page.locator('.pin').first().click(); await fits('map quiz answer'); await snap('map-quiz-answer', ['light', 'dark']); await press('Continue');
-  await open('mix-ups'); await fits('mix-ups'); await snap('mix-ups'); await page.locator('.rows a').first().click(); await fits('compare'); await snap('compare'); await press('Tell them apart'); await fits('drill'); await snap('drill');
+  await open('mix-ups'); await fits('mix-ups'); await snap('mix-ups'); await page.locator('.linecards a').first().click(); await page.locator('.session .members').waitFor(); await fits('compare'); await snap('compare'); await press('Tell them apart'); await fits('drill'); await snap('drill');
 
   // Several places in one fact: names and pins point at each other, by mouse, touch and keyboard.
   if (!real) {
@@ -212,7 +212,7 @@ for (const [size, width, height] of SIZES) {
   }
   // Picture rounds: nothing is recorded, and the answer is not given away beforehand.
   if (await page.evaluate(async () => (await (await fetch('./sw.js')).text()).includes('.svg":'))) {
-    await open(real ? 'mix-ups/monarchs' : 'mix-ups/four'); await page.locator('.members').waitFor(); await fits('line-up'); await snap('line-up', ['light', 'dark']);
+    await open('mix-ups'); await open(real ? 'mix-ups/monarchs' : 'mix-ups/four'); await page.locator('.members').waitFor(); await fits('line-up'); await snap('line-up', ['light', 'dark']);
     const was = JSON.stringify(await state()); await press('Tell them apart'); const kinds = new Set();
     for (let i = 0; i < 12 && await page.locator('.session-actions .main').textContent() === 'Continue'; i++) {
       if (await page.locator('.match').count()) { const n = await page.locator('.clue-card').count(); for (let a = 0; a < n; a++) { await page.locator('.name').nth(a).click(); for (let b = 0; b < n; b++) await page.locator('.clue-card').nth(b).click({ force: true }); } }
@@ -273,7 +273,22 @@ for (const [size, width, height] of SIZES) {
   await page.locator('.panel:not(.idle)').waitFor(); await fits('map panel'); await snap('explore-map-open');
   await open('explore/timeline'); await page.locator('.band').nth(5).click(); await page.locator('.era li button').first().click(); await fits('timeline open'); await snap('explore-timeline-open');
   await open('explore/facts'); await page.locator('input[type=search]').fill(real ? 'henry' : 'item b'); assert.ok(await page.locator('.facts li').count() > 0); await page.locator('.facts summary').first().click(); await fits('fact open');
-  await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); for (const r of ['today', 'learn', 'practise', 'explore/map', 'explore/timeline', 'progress', 'settings', 'review', 'test-day']) { await open(r); await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); await fits(`${r} in larger text`); }
+  await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); for (const r of ['today', 'learn', 'practise', 'explore/map', 'explore/timeline', 'explore/line-ups', `explore/line-ups/${real ? 'monarchs' : 'four'}`, 'progress', 'settings', 'review', 'test-day']) { await open(r); await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); await fits(`${r} in larger text`); }
+
+  // Line-ups in Explore: a list that keeps its place, each one on a page of its own, and practice that leads back to it.
+  await page.evaluate(() => { document.documentElement.dataset.text = 'normal'; }); await open('explore/map'); await page.locator('.tabs a', { hasText: 'Line-ups' }).click(); await page.locator('.linecards').first().waitFor();
+  const rows = () => page.locator('.tabs a').evaluateAll(as => new Set(as.map(a => Math.round(a.getBoundingClientRect().top))).size), hash = () => new URL(page.url()).hash, at = () => page.evaluate(() => scrollY);
+  assert.equal(await page.locator('.tabs a').count(), 4); assert.equal(await rows(), 1, 'the tabs share one row'); assert.ok(await page.locator('.linepics img').evaluateAll(is => is.every(i => i.loading === 'lazy'))); assert.deepEqual(await page.locator('.linepics .thumb').evaluateAll(ts => ts.filter(t => { const r = t.getBoundingClientRect(); return Math.abs(r.width / r.height - 4 / 3) > 0.05; }).length), 0, 'pictures keep their shape'); await fits('line-ups'); await snap('explore-line-ups', ['light', 'dark']);
+  const cards = page.locator('.linecards a'), pick = await cards.count() - 2, second = await cards.nth(pick).getAttribute('href'), name = await cards.nth(pick).locator('b').textContent(); await cards.nth(pick).evaluate(e => e.scrollIntoView({ block: 'center' })); await page.waitForTimeout(100); const y = await at(); if (real) assert.ok(y > 100, 'scrolled down');
+  const returned = async how => { await page.locator('.linecards').first().waitFor(); await page.waitForTimeout(150); assert.ok(Math.abs(await at() - y) < 3, `${how} returns to ${y}, not ${await at()}`); };
+  const opened = async () => { await page.waitForFunction(n => document.title.startsWith(`${n} ·`), name); await page.locator('.lineup-page .members').waitFor(); assert.equal(hash(), second); assert.equal(await page.locator('.frame').count(), 1); assert.equal(await at(), 0); };
+  await cards.nth(pick).click(); await opened(); await fits('open line-up'); await page.goBack(); await returned('the browser');
+  await cards.nth(pick).click(); await opened(); await page.locator('.lineup-page > .backlink').click(); await returned('the link');
+  await cards.nth(pick).click(); await opened(); await page.getByRole('link', { name: 'Tell them apart' }).click(); await page.locator('.session').waitFor(); assert.equal(await page.locator('.members').count(), 0, 'straight into practice'); await fits('practice from Explore'); await page.locator('.session-top .iconbtn').click(); await opened(); await page.locator('.lineup-page > .backlink').click(); await returned('the link after practice');
+  await cards.nth(pick).click(); await opened(); await page.locator('.turn .after').click(); await page.waitForFunction(h => location.hash !== h, second); assert.notEqual(hash(), second); await page.locator('.turn a').first().click(); await page.waitForFunction(h => location.hash === h, second); await opened();
+  await open(`explore/line-ups/${real ? 'monarchs' : 'four'}`); await fits('line-up page'); await snap('explore-line-up', ['light', 'dark']); await page.locator('.members .check input').nth(0).check(); await page.locator('.members .check input').nth(1).check(); await page.getByRole('button', { name: 'Compare these 2' }).click(); await fits('compare in Explore'); await snap('explore-compare'); await page.getByRole('button', { name: 'The whole line-up' }).click(); await page.locator('.member-open').first().click(); await page.locator('.lineup .factcard').waitFor(); await fits('fact in Explore'); await snap('explore-line-up-fact');
+  await open('explore/line-ups/nowhere'); assert.ok(await cards.count() > 1, 'an unknown one gives the list');
+  if (size === 'phone') { await page.setViewportSize({ width: 320, height: 640 }); for (const text of ['normal', 'larger']) for (const r of ['explore/line-ups', `explore/line-ups/${real ? 'henry-wives' : 'four'}`, 'explore/map']) { await open(r); await page.evaluate(t => { document.documentElement.dataset.text = t; }, text); await fits(`${r} at 320, ${text} text`); await snap(`narrow-${text}-${r.replace(/\//g, '-')}`); } await page.setViewportSize({ width, height }); await open('explore/line-ups'); await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); assert.equal(await rows(), 1, 'one row in larger text'); await page.evaluate(() => { document.documentElement.dataset.text = 'normal'; }); }
 
   // Terms and privacy are plain pages of their own, with links both ways.
   for (const [name, h1] of [['privacy', 'Privacy'], ['terms', 'Terms']]) {

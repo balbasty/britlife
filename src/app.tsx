@@ -1,8 +1,9 @@
-import { useEffect, useRef } from 'preact/hooks';
-import { content } from './app-content';
+import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
+import { content, sets } from './app-content';
 import { levelNamed } from './lib/learning';
+import { setName } from './lib/mixups';
 import { finishMock } from './lib/mock';
-import { replace, useRoute } from './lib/router';
+import { forgetPlaces, keptPlace, replace, useRoute } from './lib/router';
 import { store, useStore } from './lib/store';
 import { nudge } from './lib/sync';
 import { firstPlace } from './lib/update';
@@ -53,10 +54,11 @@ export function App() {
     const t = setInterval(check, 1000);
     return () => clearInterval(t);
   }, [s.active?.id]);
-  useEffect(() => {
-    const y = firstPlace();
-    if (page !== 'explore') scrollTo(0, y);
-    document.title = `${NAV.find(n => n.path === page)?.name ?? TITLES[page] ?? 'Life in the UK'} · Life in the UK study companion`;
+  useLayoutEffect(() => { // before anything is painted, so that coming back to a list does not flash its top
+    const y = firstPlace(), lineups = page === 'mix-ups' || (page === 'explore' && a === 'line-ups'), set = lineups && sets.find(x => x.id === (page === 'explore' ? b : a));
+    if (!lineups) forgetPlaces();
+    if (page !== 'explore' || lineups) scrollTo(0, y || (set ? 0 : keptPlace(page === 'explore' ? `${page}/${a}` : page)));
+    document.title = `${set ? setName(set.id) : NAV.find(n => n.path === page)?.name ?? TITLES[page] ?? 'Life in the UK'} · Life in the UK study companion`;
   }, [key]);
 
   switch (page) { // sessions fill the screen; everything else sits inside the navigation
@@ -66,10 +68,10 @@ export function App() {
     case 'review': return <Review />;
     case 'map-quiz': return <MapQuiz />;
     case 'timeline-quiz': return <TimelineQuiz />;
-    case 'mix-ups': if (a) return <MixUpSet key={a} id={a} />; break;
+    case 'mix-ups': if (a) return <MixUpSet key={key} id={a} drill={b === 'drill'} />; break;
     case 'mock': if (s.active) return <MockPage />; break;
   }
-  const inner = page === 'today' ? <Today /> : page === 'learn' ? <Learn /> : page === 'topic' ? <TopicPage id={a} /> : page === 'practise' ? <Practise /> : page === 'explore' ? <Explore tab={a} />
+  const inner = page === 'today' ? <Today /> : page === 'learn' ? <Learn /> : page === 'topic' ? <TopicPage id={a} /> : page === 'practise' ? <Practise /> : page === 'explore' ? <Explore tab={a} id={b} />
     : page === 'mix-ups' ? <MixUps /> : page === 'mock' ? <MockPage /> : page === 'result' ? <Result id={a} /> : page === 'progress' ? <Progress /> : page === 'settings' ? <Settings /> : page === 'how' ? <How /> : page === 'test-day' ? <TestDay /> : <NotFound />;
   return <Frame key={page === 'explore' ? page : key} page={page}>{inner}</Frame>;
 }

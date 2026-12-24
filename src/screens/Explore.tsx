@@ -1,22 +1,25 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { content, dated } from '../app-content';
+import { content, dated, sets } from '../app-content';
 import { CHAPTERS } from '../lib/content';
 import { cluster, placesOf, spots, type Spot } from '../lib/places';
 import { project } from '../lib/grid';
+import { setName } from '../lib/mixups';
 import { ERAS, eraOf, evenPosition, truePosition, yearText } from '../lib/timeline';
 import type { ChapterId, Fact } from '../lib/types';
 import { Emoji, Icon, Rich, Title, hue, plural } from '../ui/bits';
 import { FactCard, factHue } from '../ui/FactView';
+import { Lineup } from '../ui/Lineup';
+import { LineupList, groups } from '../ui/LineupList';
 import { Thumb } from '../ui/Picture';
 import { MapView } from '../ui/UkMap';
 
-const TABS = [['map', 'Map'], ['timeline', 'Timeline'], ['facts', 'All facts']] as const;
-export function Explore({ tab }: { tab: string }) {
+const TABS = [['map', 'Map'], ['timeline', 'Timeline'], ['line-ups', 'Line-ups'], ['facts', 'All facts']] as const;
+export function Explore({ tab, id }: { tab: string; id: string }) {
   const at = TABS.some(t => t[0] === tab) ? tab : 'map';
   return (
     <div class={`explore explore-${at}`}>
       <div class="explore-head"><Title>Explore</Title><nav class="tabs" aria-label="Explore by">{TABS.map(([id, name]) => <a key={id} href={`#/explore/${id}`} aria-current={at === id ? 'page' : undefined}>{name}</a>)}</nav></div>
-      {at === 'map' ? <MapTab /> : at === 'timeline' ? <TimelineTab /> : <FactsTab />}
+      {at === 'map' ? <MapTab /> : at === 'timeline' ? <TimelineTab /> : at === 'line-ups' ? <LineupsTab id={id} /> : <FactsTab />}
     </div>
   );
 }
@@ -98,6 +101,24 @@ function TimelineTab() {
       </div>
       {open ? <Panel title={yearText(open)} facts={[open]} onClose={() => setOpen(null)} />
         : <section class="panel idle"><h2>{plural(shown.length, 'date')}, one line</h2><p class="soft">Choose an event to see its story, its place on the map, and what came just before and after.</p></section>}
+    </div>
+  );
+}
+
+const LINEUPS = 'explore/line-ups';
+function LineupsTab({ id }: { id: string }) {
+  const set = sets.find(s => s.id === id);
+  if (!set) return <><p class="soft">Open a line-up to see people, places and dates that are easily mixed up, side by side.</p><LineupList base={LINEUPS} /></>;
+  const order = groups.flatMap(g => g.sets), at = order.findIndex(s => s.id === id), before = order[at - 1], after = order[at + 1];
+  return (
+    <div class="lineup-page">
+      <a class="backlink" href={`#/${LINEUPS}`}><Icon name="back" size={20} /> All line-ups</a>
+      <div class="lineup-head"><h2>{setName(id)} <small>{plural(set.facts.length, 'fact')}</small></h2><a class="btn main" href={`#/mix-ups/${id}/drill`}>Tell them apart</a></div>
+      <Lineup key={id} set={set} />
+      <nav class="turn" aria-label="More line-ups">
+        {before && <a href={`#/${LINEUPS}/${before.id}`}><Icon name="back" /><span><small>Previous</small><b>{setName(before.id)}</b></span></a>}
+        {after && <a class="after" href={`#/${LINEUPS}/${after.id}`}><span><small>Next</small><b>{setName(after.id)}</b></span><Icon name="next" /></a>}
+      </nav>
     </div>
   );
 }

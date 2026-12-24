@@ -13,6 +13,21 @@ export const SET_NAMES: Record<string, string> = {
 };
 export const setName = (id: string) => SET_NAMES[id] ?? id.replace(/-/g, ' ').replace(/^./, s => s.toUpperCase());
 
+const LAST_GROUP = 'More line-ups';
+/** Where each set is listed. One that is missing here still turns up, under the last heading. */
+export const SET_GROUPS: Record<string, string[]> = {
+  People: ['monarchs', 'henry-wives', 'prime-ministers', 'reformers', 'explorers', 'inventors', 'scientists', 'sports-people'],
+  'Writers and artists': ['authors', 'poets', 'composers', 'artists', 'architects'],
+  'Events and eras': ['ages', 'invaders', 'battles', 'wars', 'civil-war-side'],
+  Places: ['landmarks', 'capitals'],
+  'Government and law': ['parliaments', 'courts', 'voting-rights', 'world-bodies'],
+  'Customs and numbers': ['patron-saints', 'national-flowers', 'festivals', 'foods', 'population', 'emergency-money'],
+};
+export function groupSets<T extends { id: string }>(sets: T[]): { name: string; sets: T[] }[] {
+  const placed = new Set(Object.values(SET_GROUPS).flat());
+  return [...Object.entries(SET_GROUPS).map(([name, ids]) => ({ name, sets: ids.flatMap(id => sets.filter(s => s.id === id)) })), { name: LAST_GROUP, sets: sets.filter(s => !placed.has(s.id)) }].filter(g => g.sets.length);
+}
+
 export function contrastSets(c: Content, min = 2): { id: string; facts: Fact[] }[] {
   const sets = new Map<string, Fact[]>();
   for (const f of c.facts.values()) if (f.contrast) sets.set(f.contrast, [...(sets.get(f.contrast) ?? []), f]);

@@ -1,8 +1,9 @@
+import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import files from './fixture';
 import { buildContent } from '../src/lib/content';
 import { makeItem } from '../src/lib/learning';
-import { confusedWith, contrastSets, cueDiff, lineUp } from '../src/lib/mixups';
+import { SET_GROUPS, confusedWith, contrastSets, cueDiff, groupSets, lineUp } from '../src/lib/mixups';
 import { startMock } from '../src/lib/mock';
 import { isPicture, pictureQuestion, pictureRounds, withPictures } from '../src/lib/pictures';
 import { fit, labels, linkPlaces, oneAnswer, placesOf, spots, spread, type Box } from '../src/lib/places';
@@ -101,5 +102,19 @@ describe('picture rounds', () => {
   it('never reaches a practice test', () => {
     const m = startMock(c, newState()).active!;
     expect(JSON.stringify(m)).not.toMatch(/svg|picture/);
+  });
+});
+
+describe('line-ups in Explore', () => {
+  const real = contrastSets(buildContent(readdirSync('content').filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(`content/${f}`, 'utf8')) as TopicFile)), 1);
+  it('has a heading for every real set, once', () => {
+    const placed = Object.values(SET_GROUPS).flat();
+    expect(real.map(s => s.id).filter(id => !placed.includes(id))).toEqual([]);
+    expect(new Set(placed).size).toBe(placed.length);
+    expect(groupSets(real).flatMap(g => g.sets).length).toBe(real.length);
+  });
+  it('keeps an unknown set, under the last heading', () => {
+    const groups = groupSets([{ id: 'brand-new' }, { id: 'wars' }]);
+    expect(groups.map(g => g.sets.map(s => s.id))).toEqual([['wars'], ['brand-new']]);
   });
 });

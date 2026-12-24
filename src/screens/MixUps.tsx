@@ -4,10 +4,10 @@ import { pictureRounds, type PictureQ } from '../lib/pictures';
 import { GAP, matchUp, setName, whichOne, type Named, type Pair, type WhichOne } from '../lib/mixups';
 import { shuffle } from '../lib/random';
 import type { Fact } from '../lib/types';
-import { Icon, Title, plural, useKeys } from '../ui/bits';
+import { Icon, Title, useKeys } from '../ui/bits';
 import { Frame } from '../ui/Frame';
 import { Lineup } from '../ui/Lineup';
-import { Thumb } from '../ui/Picture';
+import { LineupList } from '../ui/LineupList';
 import { PictureQuestion, Told } from '../ui/PictureQuestion';
 import { Session } from '../ui/Session';
 import { NotFound } from './NotFound';
@@ -18,18 +18,19 @@ export function MixUps() {
     <>
       <a class="backlink" href="#/practise"><Icon name="back" size={20} /> Practise</a>
       <Title sub="Similar things blur together. Open a line-up to see them side by side, then practise telling them apart.">Mix-ups</Title>
-      <ul class="rows cols">{sets.map(x => <li key={x.id}><a href={`#/mix-ups/${x.id}`}><span class="stack">{x.facts.slice(0, 3).map(f => <Thumb key={f.id} fact={f} />)}</span><span class="grow"><b>{setName(x.id)}</b><small>{plural(x.facts.length, 'fact')}</small></span><Icon name="next" /></a></li>)}</ul>
+      <LineupList base="mix-ups" />
     </>
   );
 }
 
 type Round = { kind: 'picture'; p: PictureQ } | { kind: 'match'; pairs: Pair[] } | { kind: 'which'; w: WhichOne };
-export function MixUpSet({ id }: { id: string }) {
+/** From Explore, where the line-up has just been looked at, it starts with the drill and leads back there. */
+export function MixUpSet({ id, drill = false }: { id: string; drill?: boolean }) {
   const set = sets.find(x => x.id === id);
-  const [stage, setStage] = useState<'compare' | 'drill' | 'quiz'>('compare');
+  const [stage, setStage] = useState<'compare' | 'drill' | 'quiz'>(drill ? 'drill' : 'compare');
   const [run, setRun] = useState(0);
   if (!set) return <Frame page="mix-ups"><NotFound /></Frame>;
-  const name = setName(id), exit = '#/mix-ups';
+  const name = setName(id), exit = drill ? `#/explore/line-ups/${id}` : '#/mix-ups';
   if (stage === 'quiz') return <PracticeQuiz ids={() => shuffle(set.facts).slice(0, 10).map(f => f.id)} title={name} exit={exit} again={set.facts.length > 10} />;
   if (stage === 'drill') return <Drill key={run} facts={set.facts} name={name} exit={exit} onAgain={() => setRun(n => n + 1)} onQuiz={() => setStage('quiz')} />;
   return (
