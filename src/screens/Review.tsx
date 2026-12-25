@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks';
-import { content, setOf } from '../app-content';
+import { content, groupOf } from '../app-content';
 import { LEVELS, dueFacts, interleave, makeItem, nextDue, practiceFacts, type Item } from '../lib/learning';
 import { withPictures } from '../lib/pictures';
 import { missedFacts } from '../lib/mock';
@@ -29,11 +29,11 @@ function Done({ outcome, exit, more }: { outcome: Outcome[]; exit: string; more:
 export function Review() {
   const s = useStore();
   const draw = () => items(interleave(dueFacts(content, store.state).slice(0, store.state.settings.session), f => topicOf(f.id).id).map(f => f.id));
-  const [run, setRun] = useState(() => ({ n: 0, items: withPictures(draw(), id => setOf(id)?.facts) }));
+  const [run, setRun] = useState(() => ({ n: 0, items: withPictures(draw(), groupOf) }));
   const [outcome, setOutcome] = useState<Outcome[] | null>(null);
   if (outcome) {
     const left = dueFacts(content, s).length;
-    return <Done outcome={outcome} exit="#/today" more={left ? { label: `Review ${Math.min(left, s.settings.session)} more`, act: () => { setRun({ n: run.n + 1, items: withPictures(draw(), id => setOf(id)?.facts) }); setOutcome(null); } } : null} />;
+    return <Done outcome={outcome} exit="#/today" more={left ? { label: `Review ${Math.min(left, s.settings.session)} more`, act: () => { setRun({ n: run.n + 1, items: withPictures(draw(), groupOf) }); setOutcome(null); } } : null} />;
   }
   if (!run.items.length) {
     const later = nextDue(content, s);

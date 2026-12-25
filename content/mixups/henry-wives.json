@@ -1,0 +1,88 @@
+{
+  "set": "henry-wives",
+  "groups": [
+    {
+      "ask": "Which of Henry VIII’s wives?",
+      "items": [
+        {
+          "fact": "tudors-stuarts.catherine-aragon",
+          "label": "Catherine of Aragon",
+          "clues": [
+            "She was a Spanish princess.",
+            "Only one of her children with the king survived: the future Mary I."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.anne-boleyn",
+          "label": "Anne Boleyn",
+          "clues": [
+            "She was accused of taking lovers.",
+            "She was executed at the Tower of London.",
+            "She was the mother of Elizabeth I."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.jane-seymour",
+          "label": "Jane Seymour",
+          "clues": [
+            "She gave the king the son he wanted.",
+            "She died shortly after the birth of the king’s son."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.anne-of-cleves",
+          "label": "Anne of Cleves",
+          "clues": [
+            "She was a German princess.",
+            "The king divorced her soon after the wedding."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.last-two-wives",
+          "label": "Catherine Parr",
+          "clues": [
+            "She was the last of the six wives.",
+            "She was still married to the king when he died."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which of Henry VIII’s wives?",
+      "items": [
+        {
+          "fact": "tudors-stuarts.last-two-wives",
+          "label": "Catherine Howard",
+          "clues": [
+            "She was executed.",
+            "Her cousin had been an earlier wife of the king."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.catherine-aragon",
+          "label": "Catherine of Aragon",
+          "clues": [
+            "She was the first of the six wives.",
+            "She was the mother of Mary I."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.jane-seymour",
+          "label": "Jane Seymour",
+          "clues": [
+            "She was the mother of Edward VI.",
+            "She died soon after her son was born."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.anne-of-cleves",
+          "label": "Anne of Cleves",
+          "clues": [
+            "The king married her as a political move, then quickly divorced her.",
+            "She came from Germany."
+          ]
+        }
+      ]
+    }
+  ]
+}

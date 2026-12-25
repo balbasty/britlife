@@ -116,3 +116,23 @@ stem and with spare wrong answers. They do not count towards the questions each 
 
 **Tips** (`hook`) are optional. Keep one only when it is really good: a sound-alike, a pattern in the numbers, or an image that ties the
 name to the answer. Leave it out when the fact is basic, or when the tip restates the fact, sets a scene or is a stretch. No tip is better than a weak one.
+
+## Mix-up rounds
+
+`content/mixups/<set>.json` holds the hand-written material for "Tell them apart", one file for each `contrast` set. Nothing is made by blanking out words.
+
+```ts
+interface MixUps { set: string; groups: { ask: string; items: { fact: string; label: string; clues: string[] }[] }[] }
+```
+
+- A **group** holds things of one kind that could all answer the same question, and `ask` is that question: "Which king or queen?", "Which battle?".
+  Answers are drawn only from one group, so every group has at least 3 items (4 or more is better) of the same kind; 2 only where there are no more, such as the two Houses of Parliament. Split a set into groups where its
+  facts are of different kinds, and leave out facts that fit no group.
+- A **label** is the short name of the thing itself, not the fact's title: "Elizabeth I", not "Elizabeth's balance". Labels in a group are parallel in
+  form and unique. Two facts about the same person or thing never sit in one group.
+- Each item has 2 or 3 **clues**: one whole sentence each, up to about 90 characters, with no blank. Every clue
+  - is true of this item and plainly false of every other in its group, going by the facts;
+  - contains no word of any label in the group, nor a give-away form of one ("Scottish" where a label is "Scotland");
+  - reads naturally with every label in the group: neutral openings ("This king", "It"), and no number, gender, or tense that only one could fit,
+    unless that is the very thing to learn;
+  - gives the thing worth remembering: what sets it apart from its look-alikes. No trivia and no hint about spelling.

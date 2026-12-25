@@ -1,0 +1,122 @@
+{
+  "set": "inventors",
+  "groups": [
+    {
+      "ask": "Which pioneer of the Industrial Revolution?",
+      "items": [
+        {
+          "fact": "global-power.james-watt",
+          "label": "James Watt",
+          "clues": [
+            "He was a Scot who worked on steam power.",
+            "His improvements to steam power helped industry to grow."
+          ]
+        },
+        {
+          "fact": "global-power.arkwright",
+          "label": "Richard Arkwright",
+          "clues": [
+            "He was once a barber.",
+            "He developed horse-driven spinning mills.",
+            "He improved the carding machine."
+          ]
+        },
+        {
+          "fact": "global-power.stephensons",
+          "label": "George Stephenson",
+          "clues": [
+            "He pioneered the railway engine.",
+            "He worked with his son on a new kind of transport."
+          ]
+        },
+        {
+          "fact": "global-power.brunel",
+          "label": "Isambard Kingdom Brunel",
+          "clues": [
+            "He built the Great Western Railway from Paddington.",
+            "He built tunnels, bridges and ships.",
+            "He came from Portsmouth."
+          ]
+        },
+        {
+          "fact": "global-power.bessemer",
+          "label": "Henry Bessemer",
+          "clues": [
+            "His process allowed steel to be mass-produced.",
+            "His new way of making metal helped shipbuilding and the railways to develop."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which modern inventor?",
+      "items": [
+        {
+          "fact": "since-1945.baird",
+          "label": "John Logie Baird",
+          "clues": [
+            "He developed television.",
+            "His first broadcast, in 1932, linked London and Glasgow."
+          ]
+        },
+        {
+          "fact": "since-1945.radar-lovell",
+          "label": "Robert Watson-Watt",
+          "clues": [
+            "He developed radar.",
+            "His system for detecting aircraft was first tested in 1935."
+          ]
+        },
+        {
+          "fact": "since-1945.turing",
+          "label": "Alan Turing",
+          "clues": [
+            "He was a mathematician who thought up a theoretical machine.",
+            "His ideas of the 1930s influenced computer science."
+          ]
+        },
+        {
+          "fact": "since-1945.berners-lee",
+          "label": "Tim Berners-Lee",
+          "clues": [
+            "He invented the World Wide Web.",
+            "His invention first transferred information on 25 December 1990."
+          ]
+        },
+        {
+          "fact": "since-1945.whittle",
+          "label": "Frank Whittle",
+          "clues": [
+            "He developed the jet engine.",
+            "He was an engineer officer in the Royal Air Force."
+          ]
+        },
+        {
+          "fact": "since-1945.hovercraft-harrier",
+          "label": "Christopher Cockerell",
+          "clues": [
+            "He invented the hovercraft.",
+            "His invention of the 1950s can cross both land and water."
+          ]
+        },
+        {
+          "fact": "since-1945.cash-machine",
+          "label": "James Goodfellow",
+          "clues": [
+            "He invented the cash-dispensing ATM.",
+            "Barclays was the first to use his invention.",
+            "His invention was first used in 1967, at Enfield in north London."
+          ]
+        },
+        {
+          "fact": "since-1945.mri",
+          "label": "Peter Mansfield",
+          "clues": [
+            "He was the co-inventor of the MRI scanner.",
+            "His invention gives exact images of internal organs without surgery."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -11,10 +11,10 @@
     "test": "vitest run",
     "test:e2e": "node e2e/run.mjs",
     "test:e2e:sync": "node e2e/sync.mjs",
-    "validate": "node scripts/validate-content.mjs"
+    "validate": "node scripts/validate-content.mjs && node scripts/validate-mixups.mjs"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.18"
   },
   "dependencies": {
     "@fontsource-variable/cabin": "^5.3.1",

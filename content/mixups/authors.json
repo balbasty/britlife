@@ -1,0 +1,132 @@
+{
+  "set": "authors",
+  "groups": [
+    {
+      "ask": "Which writer?",
+      "items": [
+        {
+          "fact": "tudors-stuarts.shakespeare",
+          "label": "William Shakespeare",
+          "clues": [
+            "This writer was born in Stratford-upon-Avon.",
+            "Hamlet and Macbeth are by this writer.",
+            "This writer is known for plays and sonnets."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.pepys",
+          "label": "Samuel Pepys",
+          "clues": [
+            "This writer kept a diary that is still read today.",
+            "This writer left a day-by-day account of the plague and the fire."
+          ]
+        },
+        {
+          "fact": "arts.austen",
+          "label": "Jane Austen",
+          "clues": [
+            "Pride and Prejudice is by this writer.",
+            "Sense and Sensibility is by this writer.",
+            "This writer’s novels are about marriage and family."
+          ]
+        },
+        {
+          "fact": "arts.dickens",
+          "label": "Charles Dickens",
+          "clues": [
+            "Oliver Twist and Great Expectations are by this writer.",
+            "This writer created Scrooge and Mr Micawber."
+          ]
+        },
+        {
+          "fact": "arts.stevenson",
+          "label": "Robert Louis Stevenson",
+          "clues": [
+            "Treasure Island and Kidnapped are by this writer.",
+            "Dr Jekyll and Mr Hyde is by this writer."
+          ]
+        },
+        {
+          "fact": "arts.hardy",
+          "label": "Thomas Hardy",
+          "clues": [
+            "Far from the Madding Crowd is by this writer.",
+            "Jude the Obscure is by this writer.",
+            "Rural life is the setting for this writer’s novels."
+          ]
+        },
+        {
+          "fact": "arts.conan-doyle",
+          "label": "Arthur Conan Doyle",
+          "clues": [
+            "This writer created Sherlock Holmes.",
+            "This writer was also a doctor."
+          ]
+        },
+        {
+          "fact": "global-power.kipling",
+          "label": "Rudyard Kipling",
+          "clues": [
+            "The Jungle Book and the Just So Stories are by this writer.",
+            "This writer was born in India.",
+            "This writer won the Nobel Prize in Literature in 1907."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which modern author?",
+      "items": [
+        {
+          "fact": "arts.waugh",
+          "label": "Evelyn Waugh",
+          "clues": [
+            "Brideshead Revisited is by this author.",
+            "This author’s satirical novels include Scoop and Decline and Fall."
+          ]
+        },
+        {
+          "fact": "arts.greene",
+          "label": "Graham Greene",
+          "clues": [
+            "Brighton Rock and Our Man in Havana are by this author.",
+            "Religious beliefs influenced novels like The Heart of the Matter, by this author."
+          ]
+        },
+        {
+          "fact": "arts.amis",
+          "label": "Kingsley Amis",
+          "clues": [
+            "Lucky Jim is by this author.",
+            "This author was a poet too, and wrote more than 20 novels."
+          ]
+        },
+        {
+          "fact": "arts.rowling",
+          "label": "J. K. Rowling",
+          "clues": [
+            "The Harry Potter books are by this author.",
+            "This author became famous for children’s books and now also writes for adults."
+          ]
+        },
+        {
+          "fact": "arts.tolkien",
+          "label": "J. R. R. Tolkien",
+          "clues": [
+            "The Lord of the Rings is by this author.",
+            "A book by this author was voted the country’s best-loved novel in 2003."
+          ]
+        },
+        {
+          "fact": "since-1945.roald-dahl",
+          "label": "Roald Dahl",
+          "clues": [
+            "Charlie and the Chocolate Factory is by this author.",
+            "George’s Marvellous Medicine is by this author.",
+            "This author was born in Wales to Norwegian parents."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "set": "wars",
+  "groups": [
+    {
+      "ask": "Which war?",
+      "items": [
+        {
+          "fact": "middle-ages.crusades",
+          "label": "The Crusades",
+          "clues": [
+            "European Christians fought to control the Holy Land.",
+            "It was about religion, and many knights joined."
+          ]
+        },
+        {
+          "fact": "middle-ages.hundred-years-war",
+          "label": "The Hundred Years War",
+          "clues": [
+            "A line of English kings fought against France.",
+            "It was over when the English left France in the 1450s."
+          ]
+        },
+        {
+          "fact": "middle-ages.wars-of-roses",
+          "label": "The Wars of the Roses",
+          "clues": [
+            "Lancaster and York fought for the English throne.",
+            "Two sides in England fought over who should be king, from 1455."
+          ]
+        },
+        {
+          "fact": "global-power.american-independence",
+          "label": "The American War of Independence",
+          "clues": [
+            "Thirteen colonies broke away from Britain.",
+            "It followed a demand for no taxation without representation."
+          ]
+        },
+        {
+          "fact": "global-power.crimean-war",
+          "label": "The Crimean War",
+          "clues": [
+            "Britain, Turkey and France fought against Russia.",
+            "The Victoria Cross was introduced during it.",
+            "No earlier conflict had been covered so widely by the media."
+          ]
+        },
+        {
+          "fact": "global-power.boer-war",
+          "label": "The Boer War",
+          "clues": [
+            "Britain fought settlers from the Netherlands in South Africa.",
+            "It ended in 1902, and made people question the future of the Empire."
+          ]
+        },
+        {
+          "fact": "world-wars.ww1-sides",
+          "label": "The First World War",
+          "clues": [
+            "Britain and its allies fought the Central Powers.",
+            "Britain, France and Russia fought the Ottoman and Austro-Hungarian Empires."
+          ]
+        },
+        {
+          "fact": "world-wars.ww2-starts",
+          "label": "The Second World War",
+          "clues": [
+            "Britain joined it after the invasion of Poland.",
+            "It began in 1939, after Hitler had come to power in Germany."
+          ]
+        },
+        {
+          "fact": "since-1945.falklands",
+          "label": "The Falklands War",
+          "clues": [
+            "Argentina invaded a British overseas territory.",
+            "Britain sent a naval taskforce to the South Atlantic."
+          ]
+        },
+        {
+          "fact": "since-1945.afghanistan-iraq",
+          "label": "The Iraq War",
+          "clues": [
+            "British combat troops were out by 2009.",
+            "British forces served in it as part of the fight against international terrorism."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,16 +1,17 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import files from './fixture';
+import files, { mixups } from './fixture';
 import { buildContent } from '../src/lib/content';
+import { buildMixUps } from '../src/lib/drill';
 import { makeItem } from '../src/lib/learning';
 import { SET_GROUPS, confusedWith, contrastSets, cueDiff, groupSets, lineUp } from '../src/lib/mixups';
 import { startMock } from '../src/lib/mock';
-import { isPicture, pictureQuestion, pictureRounds, withPictures } from '../src/lib/pictures';
+import { firstSentence, isPicture, pictureQuestion, withPictures } from '../src/lib/pictures';
 import { fit, labels, linkPlaces, oneAnswer, placesOf, spots, spread, type Box } from '../src/lib/places';
 import { newState } from '../src/lib/state';
 import type { Fact, TopicFile } from '../src/lib/types';
 
-const c = buildContent(files), sets = contrastSets(c), set = sets.find(s => s.id === 'three-a')!.facts;
+const c = buildContent(files), groups = [...buildMixUps(mixups, c).values()].flat(), group = groups.find(g => g.items.length === 5)!;
 const fact = (id: string, more: Partial<Fact> = {}): Fact => ({ id, title: id, text: id, hook: 'h', emoji: 'x', importance: 1, ...more });
 const at = (name: string, lat = 52, lon = -1, match?: string) => ({ name, lat, lon, ...(match ? { match } : {}) });
 const show = (f: { text: string; places: ReturnType<typeof at>[] }) => linkPlaces(f.text, f.places).map(p => (p.place === undefined ? p.runs.map(r => r.text).join('') : `[${p.place}:${p.runs.map(r => (r.bold ? `<${r.text}>` : r.text)).join('')}]`)).join('');
@@ -81,23 +82,27 @@ describe('line-ups', () => {
 });
 
 describe('picture rounds', () => {
-  it('uses only pictures that can stand alone', () => {
-    const q = pictureQuestion(set, set[0]!, 'picture')!;
-    expect(q.options).toHaveLength(4); expect(q.options.every(o => o.image?.quiz)).toBe(true); expect(q.options).toContain(q.fact);
-    expect(pictureQuestion(set, { ...set[0]!, image: { ...set[0]!.image!, quiz: false } }, 'name')).toBeNull();
-    expect(pictureQuestion(set.slice(0, 2), set[0]!, 'name')).toBeNull();
-    expect(pictureQuestion(set.slice(0, 3), set[0]!, 'picture')).toBeNull();
-    const rounds = pictureRounds(set, 4);
-    expect(rounds.map(r => r.ask)).toEqual(['name', 'picture', 'name', 'picture']); expect(new Set(rounds.map(r => r.fact.id)).size).toBe(4);
+  it('uses only pictures that can stand alone, and labels of one group', () => {
+    const [one, ...rest] = group.items, q = pictureQuestion(group, one!, 'picture')!;
+    const swap = (extra: object) => { const item = { ...one!, fact: { ...one!.fact, image: { ...one!.fact.image!, ...extra } } }; return pictureQuestion({ ...group, items: [item, ...rest] }, item, 'name'); };
+    expect(q.options).toHaveLength(4); expect(q.options.every(o => group.items.includes(o) && o.fact.image?.quiz)).toBe(true); expect(q.options).toContain(q.item);
+    expect(swap({})).not.toBeNull(); expect(swap({ quiz: false })).toBeNull(); expect(swap({ alt: 'Two birches in a field' })).toBeNull();
+    expect(pictureQuestion({ ...group, items: [one!] }, one!, 'name')).toBeNull();
+    expect(pictureQuestion({ ...group, items: group.items.slice(0, 3) }, one!, 'picture')).toBeNull();
+  });
+  it('explains in one sentence', () => {
+    expect(firstSentence('**Elizabeth I** was a Protestant queen of England. She found a balance.')).toBe('**Elizabeth I** was a Protestant queen of England.');
+    expect(firstSentence('**King Alfred the Great defeated the Vikings.** Under him it grew.')).toBe('**King Alfred the Great defeated the Vikings.**');
+    for (const whole of ['Short. Then more follows here.', '**Two sentences are in bold here. Both of them.** End.', 'The author of these books was J. K. Rowling']) expect(firstSentence(whole)).toBe(whole);
   });
   it('appears sparingly in a review, well after the test question on the same fact', () => {
     const s = newState(), items = [...c.facts.keys()].slice(0, 20).map(id => makeItem(c, s, id));
     for (let n = 0; n < 30; n++) {
-      const steps = withPictures(items, id => sets.find(x => x.facts.some(f => f.id === id))?.facts), pics = steps.filter(isPicture);
+      const steps = withPictures(items, id => groups.find(g => g.items.some(i => i.fact.id === id))), pics = steps.filter(isPicture);
       expect(pics.length).toBe(3); expect(steps.filter(x => !isPicture(x))).toEqual(items);
-      for (const p of pics) expect(steps.indexOf(p) - steps.findIndex(x => !isPicture(x) && x.factId === p.picture.fact.id)).toBeGreaterThan(3);
+      for (const p of pics) expect(steps.indexOf(p) - steps.findIndex(x => !isPicture(x) && x.factId === p.picture.item.fact.id)).toBeGreaterThan(3);
     }
-    expect(withPictures(items.slice(0, 5), () => set)).toHaveLength(5);
+    expect(withPictures(items.slice(0, 5), () => group)).toHaveLength(5);
   });
   it('never reaches a practice test', () => {
     const m = startMock(c, newState()).active!;

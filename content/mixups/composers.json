@@ -1,0 +1,84 @@
+{
+  "set": "composers",
+  "groups": [
+    {
+      "ask": "Whose music is it?",
+      "items": [
+        {
+          "fact": "arts.purcell",
+          "label": "Purcell",
+          "clues": [
+            "It was written by the organist of Westminster Abbey.",
+            "It is from the 1600s, in a style distinct from the rest of Europe."
+          ]
+        },
+        {
+          "fact": "arts.handel",
+          "label": "Handel",
+          "clues": [
+            "It includes Messiah, often sung at Easter.",
+            "It includes pieces for George I and George II, one of them for a fireworks display.",
+            "It was written by someone born in Germany who became a citizen here in 1727."
+          ]
+        },
+        {
+          "fact": "arts.holst",
+          "label": "Holst",
+          "clues": [
+            "It includes The Planets.",
+            "One of its tunes became the hymn I vow to thee my country."
+          ]
+        },
+        {
+          "fact": "arts.elgar",
+          "label": "Elgar",
+          "clues": [
+            "It includes Land of Hope and Glory, a favourite at the Last Night of the Proms.",
+            "It includes the Pomp and Circumstance Marches."
+          ]
+        },
+        {
+          "fact": "arts.vaughan-williams",
+          "label": "Vaughan Williams",
+          "clues": [
+            "It was strongly influenced by traditional English folk tunes.",
+            "It is for orchestras and choirs, with old folk songs as its main influence."
+          ]
+        },
+        {
+          "fact": "arts.walton",
+          "label": "Walton",
+          "clues": [
+            "It includes marches for the coronations of George VI and Elizabeth II.",
+            "It includes Façade and Belshazzar's Feast."
+          ]
+        },
+        {
+          "fact": "arts.britten",
+          "label": "Britten",
+          "clues": [
+            "It includes the operas Peter Grimes and Billy Budd.",
+            "It includes A Young Person's Guide to the Orchestra.",
+            "It was written by the founder of the Aldeburgh festival in Suffolk."
+          ]
+        },
+        {
+          "fact": "arts.gilbert-sullivan",
+          "label": "Gilbert and Sullivan",
+          "clues": [
+            "It includes The Mikado and HMS Pinafore.",
+            "It is from 19th-century comic operas such as The Pirates of Penzance."
+          ]
+        },
+        {
+          "fact": "arts.lloyd-webber",
+          "label": "Lloyd Webber",
+          "clues": [
+            "It includes the shows Cats and The Phantom of the Opera.",
+            "It includes Evita and Jesus Christ Superstar, made with Tim Rice."
+          ]
+        }
+      ]
+    }
+  ]
+}

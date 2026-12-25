@@ -1,0 +1,46 @@
+{
+ "set": "national-flowers",
+ "groups": [
+  {
+   "ask": "Which flower?",
+   "items": [
+    {
+     "fact": "leisure-places.daffodil",
+     "label": "Daffodil",
+     "clues": [
+      "It is the flower of Wales.",
+      "It belongs to the country whose patron saint is St David.",
+      "It stands for the country whose capital is Cardiff."
+     ]
+    },
+    {
+     "fact": "leisure-places.shamrock",
+     "label": "Shamrock",
+     "clues": [
+      "It is the flower of Northern Ireland.",
+      "It belongs to the country whose patron saint is St Patrick.",
+      "It stands for the country whose capital is Belfast."
+     ]
+    },
+    {
+     "fact": "leisure-places.rose",
+     "label": "Rose",
+     "clues": [
+      "It is the flower of England.",
+      "It belongs to the country whose patron saint is St George.",
+      "It stands for the country whose capital is London."
+     ]
+    },
+    {
+     "fact": "leisure-places.thistle",
+     "label": "Thistle",
+     "clues": [
+      "It is the flower of Scotland.",
+      "It belongs to the country whose patron saint is St Andrew.",
+      "It stands for the country whose capital is Edinburgh."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+  "set": "reformers",
+  "groups": [
+    {
+      "ask": "Which reformer?",
+      "items": [
+        {
+          "fact": "global-power.abolition-1807",
+          "label": "William Wilberforce",
+          "clues": [
+            "This reformer was an MP who campaigned against slavery.",
+            "This reformer’s campaign helped to end the slave trade in British ships."
+          ]
+        },
+        {
+          "fact": "global-power.nightingale",
+          "label": "Florence Nightingale",
+          "clues": [
+            "This reformer is seen as the founder of modern nursing.",
+            "This reformer cared for soldiers in Turkey during the Crimean War.",
+            "This reformer set up a training school at St Thomas’ Hospital in 1860."
+          ]
+        },
+        {
+          "fact": "global-power.pankhurst",
+          "label": "Emmeline Pankhurst",
+          "clues": [
+            "This reformer led the suffragettes.",
+            "This reformer helped to found the Women’s Social and Political Union.",
+            "This reformer was born in Manchester and campaigned for the vote."
+          ]
+        },
+        {
+          "fact": "since-1945.beveridge",
+          "label": "William Beveridge",
+          "clues": [
+            "This reformer said government should fight five “Giant Evils”.",
+            "This reformer’s report of 1942 was the basis of the welfare state."
+          ]
+        },
+        {
+          "fact": "since-1945.nhs",
+          "label": "Aneurin Bevan",
+          "clues": [
+            "This reformer led the creation of the National Health Service.",
+            "This reformer was Minister for Health in 1948."
+          ]
+        },
+        {
+          "fact": "since-1945.butler-act",
+          "label": "R A Butler",
+          "clues": [
+            "This reformer oversaw the Education Act of 1944.",
+            "This reformer brought in free secondary schools in England and Wales."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "In which year?",
+      "items": [
+        {
+          "fact": "global-power.abolition-1807",
+          "label": "1807",
+          "clues": [
+            "It became illegal to trade slaves in British ships.",
+            "The law that Wilberforce campaigned for ended the slave trade."
+          ]
+        },
+        {
+          "fact": "global-power.emancipation-1833",
+          "label": "1833",
+          "clues": [
+            "Slavery was abolished throughout the British Empire.",
+            "The Emancipation Act became law."
+          ]
+        },
+        {
+          "fact": "global-power.corn-laws",
+          "label": "1846",
+          "clues": [
+            "The Corn Laws were repealed.",
+            "Cheap foreign grain was let in as Britain moved to free trade."
+          ]
+        },
+        {
+          "fact": "global-power.ten-hour-day",
+          "label": "1847",
+          "clues": [
+            "The working day for women and children was limited to ten hours.",
+            "Women and children could no longer be made to work more than ten hours a day."
+          ]
+        },
+        {
+          "fact": "global-power.married-womens-property",
+          "label": "1870",
+          "clues": [
+            "Wives gained the right to keep their own earnings.",
+            "A wife’s pay stopped going automatically to her husband."
+          ]
+        },
+        {
+          "fact": "since-1945.butler-act",
+          "label": "1944",
+          "clues": [
+            "Secondary education became free in England and Wales.",
+            "A new law clearly separated primary and secondary schools."
+          ]
+        },
+        {
+          "fact": "since-1945.nhs",
+          "label": "1948",
+          "clues": [
+            "The National Health Service began.",
+            "Health care became free at the point of use."
+          ]
+        }
+      ]
+    }
+  ]
+}

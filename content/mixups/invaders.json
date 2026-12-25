@@ -1,0 +1,50 @@
+{
+  "set": "invaders",
+  "groups": [
+    {
+      "ask": "Whose invasion was it?",
+      "items": [
+        {
+          "fact": "early-britain.caesar",
+          "label": "Julius Caesar",
+          "clues": [
+            "This invasion, in 55 BC, was unsuccessful.",
+            "This invasion was the first Roman attempt, and it failed."
+          ]
+        },
+        {
+          "fact": "early-britain.claudius",
+          "label": "Claudius",
+          "clues": [
+            "This invasion, in AD 43, led to the occupation of almost all of Britain.",
+            "This invasion was the Roman one that succeeded."
+          ]
+        },
+        {
+          "fact": "early-britain.anglo-saxons",
+          "label": "The Anglo-Saxons",
+          "clues": [
+            "This invasion led to new kingdoms being established by about AD 600.",
+            "This invasion was by tribes from northern Europe, including the Jutes."
+          ]
+        },
+        {
+          "fact": "early-britain.vikings",
+          "label": "The Vikings",
+          "clues": [
+            "This invasion came from Denmark and Norway.",
+            "This invasion began with raids on coastal towns, for goods and slaves."
+          ]
+        },
+        {
+          "fact": "early-britain.norman-impact",
+          "label": "The Normans",
+          "clues": [
+            "This invasion was the last successful one of England by a foreign power.",
+            "This invasion brought rulers who spoke a kind of French, which shaped English."
+          ]
+        }
+      ]
+    }
+  ]
+}

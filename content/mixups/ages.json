@@ -1,0 +1,145 @@
+{
+  "set": "ages",
+  "groups": [
+    {
+      "ask": "From what age?",
+      "items": [
+        {
+          "fact": "leisure-places.pub-14",
+          "label": "14",
+          "clues": [
+            "You may be let into the bar of a pub from this age, but not to drink alcohol.",
+            "The licensee of a pub can let children into the bar from this age."
+          ]
+        },
+        {
+          "fact": "leisure-places.meal-16",
+          "label": "16",
+          "clues": [
+            "You can have beer or wine with a restaurant meal from this age, if an adult is with you.",
+            "With an adult at the table, you can drink wine with a hotel dinner from this age."
+          ]
+        },
+        {
+          "fact": "law.driving-age",
+          "label": "17",
+          "clues": [
+            "You can drive a car from this age.",
+            "You can ride a motorcycle, and not just a moped, from this age."
+          ]
+        },
+        {
+          "fact": "leisure-places.alcohol-18",
+          "label": "18",
+          "clues": [
+            "You can buy alcohol in a shop from this age.",
+            "You can buy your own beer in a pub from this age."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which birthday?",
+      "items": [
+        {
+          "fact": "law.ni-number",
+          "label": "16th",
+          "clues": [
+            "Your National Insurance number is sent to you just before it.",
+            "Young people are sent a unique personal number just before it."
+          ]
+        },
+        {
+          "fact": "democracy.standing-mp",
+          "label": "18th",
+          "clues": [
+            "Most citizens can stand for Parliament once they reach it.",
+            "Most citizens can stand for public office once they reach it."
+          ]
+        },
+        {
+          "fact": "law.licence-70",
+          "label": "70th",
+          "clues": [
+            "A driving licence is valid until then, and after that for three years at a time.",
+            "You have to renew your driving licence every three years after it."
+          ]
+        },
+        {
+          "fact": "leisure-places.tv-concessions",
+          "label": "75th",
+          "clues": [
+            "You can apply for a free TV licence after it.",
+            "The handbook says you can apply to watch television without paying after it."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which age range?",
+      "items": [
+        {
+          "fact": "law.youth-court",
+          "label": "10 to 17",
+          "clues": [
+            "This is the full age range for cases in a Youth Court.",
+            "This is the age range for court cases that the public is not allowed to watch."
+          ]
+        },
+        {
+          "fact": "community.ncs",
+          "label": "16 and 17",
+          "clues": [
+            "This is the age range the National Citizen Service was for.",
+            "This is the age range for a programme of skills and a community project."
+          ]
+        },
+        {
+          "fact": "community.jury-age",
+          "label": "18 to 70",
+          "clues": [
+            "This is the age range for jury service.",
+            "This is the age range for being called to help decide a court case."
+          ]
+        },
+        {
+          "fact": "community.governor-age",
+          "label": "18 and over",
+          "clues": [
+            "This is the age range for school governors.",
+            "This is the age range for becoming the governor of a school."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which period?",
+      "items": [
+        {
+          "fact": "early-britain.hunter-gatherers",
+          "label": "The Stone Age",
+          "clues": [
+            "The first people in Britain lived in this period.",
+            "People in this period were hunter-gatherers, following herds of deer and horses."
+          ]
+        },
+        {
+          "fact": "early-britain.bronze-age",
+          "label": "The Bronze Age",
+          "clues": [
+            "This period began about 4,000 years ago.",
+            "People in this period built roundhouses, and round barrows for their dead."
+          ]
+        },
+        {
+          "fact": "middle-ages.middle-ages-dates",
+          "label": "The Middle Ages",
+          "clues": [
+            "This period began with the Norman Conquest.",
+            "This period was a time of almost constant war, and ended in about 1485."
+          ]
+        }
+      ]
+    }
+  ]
+}

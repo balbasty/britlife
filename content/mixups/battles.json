@@ -1,0 +1,149 @@
+{
+  "set": "battles",
+  "groups": [
+    {
+      "ask": "Which medieval battle?",
+      "items": [
+        {
+          "fact": "early-britain.hastings",
+          "label": "Hastings",
+          "clues": [
+            "It was won by a duke in 1066.",
+            "It ended in the death of a Saxon king."
+          ]
+        },
+        {
+          "fact": "middle-ages.bannockburn",
+          "label": "Bannockburn",
+          "clues": [
+            "It was Robert the Bruce's victory over the English in 1314.",
+            "It kept Scotland unconquered."
+          ]
+        },
+        {
+          "fact": "middle-ages.agincourt",
+          "label": "Agincourt",
+          "clues": [
+            "It was Henry V's victory in 1415.",
+            "It was won against the French by a heavily outnumbered English army."
+          ]
+        },
+        {
+          "fact": "middle-ages.bosworth",
+          "label": "Bosworth Field",
+          "clues": [
+            "It ended the Wars of the Roses in 1485.",
+            "It ended in the death of Richard III.",
+            "It made Henry Tudor king."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which battle?",
+      "items": [
+        {
+          "fact": "tudors-stuarts.armada",
+          "label": "The Armada",
+          "clues": [
+            "It stopped a fleet sent to restore Catholicism in England.",
+            "It was the defeat of a fleet of invaders in 1588."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.marston-naseby",
+          "label": "Naseby",
+          "clues": [
+            "It was a defeat for Charles I in the Civil War.",
+            "It helped Parliament to win the Civil War by 1646."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.dunbar-worcester",
+          "label": "Worcester",
+          "clues": [
+            "It was Cromwell's victory over the Scots who backed Charles II.",
+            "It was followed by the escape of Charles II, who once hid in an oak tree."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.boyne",
+          "label": "The Boyne",
+          "clues": [
+            "It was William's victory over James II.",
+            "It was fought in Ireland in 1690."
+          ]
+        },
+        {
+          "fact": "global-power.culloden",
+          "label": "Culloden",
+          "clues": [
+            "It was the defeat of Bonnie Prince Charlie.",
+            "It was won by George II's army against Highland clansmen."
+          ]
+        },
+        {
+          "fact": "global-power.trafalgar",
+          "label": "Trafalgar",
+          "clues": [
+            "It was won by Nelson, who was killed in it.",
+            "It was the defeat of the French and Spanish fleets in 1805."
+          ]
+        },
+        {
+          "fact": "global-power.waterloo",
+          "label": "Waterloo",
+          "clues": [
+            "It was won by the Duke of Wellington.",
+            "It was a defeat for Napoleon, and it ended the French Wars."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which wartime event?",
+      "items": [
+        {
+          "fact": "world-wars.somme",
+          "label": "The Somme",
+          "clues": [
+            "It began with about 60,000 casualties in the opening attack alone.",
+            "It began in July 1916, in the First World War."
+          ]
+        },
+        {
+          "fact": "world-wars.dunkirk",
+          "label": "Dunkirk",
+          "clues": [
+            "Civilian volunteers in small boats helped the Navy in it.",
+            "More than 300,000 men were rescued from the beaches in it."
+          ]
+        },
+        {
+          "fact": "world-wars.battle-of-britain",
+          "label": "The Battle of Britain",
+          "clues": [
+            "It was won in the air, in the summer of 1940.",
+            "The Spitfire and the Hurricane were the key planes in it."
+          ]
+        },
+        {
+          "fact": "world-wars.pearl-harbor",
+          "label": "Pearl Harbor",
+          "clues": [
+            "It brought the United States into the Second World War.",
+            "It was an attack by Japan on a naval base."
+          ]
+        },
+        {
+          "fact": "world-wars.d-day",
+          "label": "D-Day",
+          "clues": [
+            "Allied forces landed in Normandy in it.",
+            "It took place in June 1944, and was followed by a push through France into Germany."
+          ]
+        }
+      ]
+    }
+  ]
+}

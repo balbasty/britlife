@@ -1,0 +1,224 @@
+{
+ "set": "festivals",
+ "groups": [
+  {
+   "ask": "Which religious festival?",
+   "items": [
+    {
+     "fact": "customs.diwali",
+     "label": "Diwali",
+     "clues": [
+      "It lasts five days and is celebrated by both Hindus and Sikhs.",
+      "Its theme is good defeating evil.",
+      "Leicester is famous for its celebration of it."
+     ]
+    },
+    {
+     "fact": "customs.hanukkah",
+     "label": "Hanukkah",
+     "clues": [
+      "It lasts eight days, in November or December.",
+      "It remembers a struggle for religious freedom.",
+      "One more candle is lit each day on a stand called a menorah."
+     ]
+    },
+    {
+     "fact": "customs.vaisakhi",
+     "label": "Vaisakhi",
+     "clues": [
+      "It is celebrated on 14 April.",
+      "It marks the start of the community called the Khalsa."
+     ]
+    },
+    {
+     "fact": "customs.eid-fitr",
+     "label": "Eid al-Fitr",
+     "clues": [
+      "It celebrates the end of Ramadan.",
+      "People give thanks for the strength to finish a month of fasting."
+     ]
+    },
+    {
+     "fact": "customs.eid-adha",
+     "label": "Eid ul-Adha",
+     "clues": [
+      "It remembers Ibrahim, who was ready to sacrifice his son.",
+      "It is about a prophet who was ready to obey a very hard order from God."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "Which day in the Christian year?",
+   "items": [
+    {
+     "fact": "customs.christmas",
+     "label": "Christmas Day",
+     "clues": [
+      "It marks the birth of Jesus.",
+      "It has a fixed date, and many people go to church the night before."
+     ]
+    },
+    {
+     "fact": "customs.shrove-tuesday",
+     "label": "Shrove Tuesday",
+     "clues": [
+      "It is the last day before Lent starts.",
+      "It was the time to use up eggs, fat and milk before fasting."
+     ]
+    },
+    {
+     "fact": "customs.lent",
+     "label": "Ash Wednesday",
+     "clues": [
+      "It is the first day of Lent.",
+      "Some people have a cross marked on their forehead in church."
+     ]
+    },
+    {
+     "fact": "customs.easter",
+     "label": "Easter Sunday",
+     "clues": [
+      "It celebrates Jesus rising from the dead.",
+      "It comes when the 40 days of Lent are over, in March or April."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "Which winter celebration?",
+   "items": [
+    {
+     "fact": "customs.christmas",
+     "label": "Christmas Day",
+     "clues": [
+      "It is on 25 December.",
+      "Christians celebrate the birth of Jesus on it."
+     ]
+    },
+    {
+     "fact": "customs.boxing-day",
+     "label": "Boxing Day",
+     "clues": [
+      "It is on 26 December.",
+      "It is the second public holiday in the last week of December."
+     ]
+    },
+    {
+     "fact": "customs.hogmanay",
+     "label": "Hogmanay",
+     "clues": [
+      "It is on 31 December.",
+      "Some people in Scotland treat it as the biggest holiday of the winter."
+     ]
+    },
+    {
+     "fact": "customs.new-year",
+     "label": "New Year's Day",
+     "clues": [
+      "It is on 1 January.",
+      "It is a public holiday, but its parties usually happen the night before."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "Which special day?",
+   "items": [
+    {
+     "fact": "customs.valentines",
+     "label": "Valentine's Day",
+     "clues": [
+      "It is on 14 February.",
+      "Some people send a card without saying who it is from."
+     ]
+    },
+    {
+     "fact": "customs.april-fools",
+     "label": "April Fool's Day",
+     "clues": [
+      "People play jokes on each other until midday.",
+      "Newspapers and TV often carry a false story."
+     ]
+    },
+    {
+     "fact": "customs.mothers-day",
+     "label": "Mother's Day",
+     "clues": [
+      "It is three weeks before Easter.",
+      "Its date changes every year because it depends on when Easter is."
+     ]
+    },
+    {
+     "fact": "customs.fathers-day",
+     "label": "Father's Day",
+     "clues": [
+      "It is on the third Sunday in June.",
+      "It is always on a Sunday, but its date does not depend on Easter."
+     ]
+    },
+    {
+     "fact": "customs.halloween",
+     "label": "Halloween",
+     "clues": [
+      "It is on 31 October.",
+      "It has its roots in a pagan festival for the beginning of winter."
+     ]
+    },
+    {
+     "fact": "customs.bonfire-night",
+     "label": "Bonfire Night",
+     "clues": [
+      "It is on 5 November.",
+      "It marks a failed plot of 1605 against a Protestant king."
+     ]
+    },
+    {
+     "fact": "customs.remembrance-day",
+     "label": "Remembrance Day",
+     "clues": [
+      "It is on 11 November.",
+      "It is held on the date when the First World War ended."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "Which arts event?",
+   "items": [
+    {
+     "fact": "arts.proms",
+     "label": "The Proms",
+     "clues": [
+      "The BBC has run it since 1927.",
+      "It is eight weeks of orchestral concerts."
+     ]
+    },
+    {
+     "fact": "arts.eisteddfod",
+     "label": "National Eisteddfod",
+     "clues": [
+      "Most of it is in Welsh.",
+      "It includes important poetry competitions."
+     ]
+    },
+    {
+     "fact": "arts.fringe",
+     "label": "Edinburgh Fringe",
+     "clues": [
+      "It is mainly theatre and comedy.",
+      "Many of its performances are experimental."
+     ]
+    },
+    {
+     "fact": "arts.chelsea",
+     "label": "Chelsea Flower Show",
+     "clues": [
+      "It presents garden design from around the world.",
+      "People go to it to see the work of garden designers."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+  "set": "sports-people",
+  "groups": [
+    {
+      "ask": "Which sailor?",
+      "items": [
+        {
+          "fact": "sport.chichester",
+          "label": "Francis Chichester",
+          "clues": [
+            "This sailor went round the world alone in 1966/67.",
+            "This sailor’s solo voyage came two years before the first non-stop one."
+          ]
+        },
+        {
+          "fact": "sport.knox-johnston",
+          "label": "Robin Knox-Johnston",
+          "clues": [
+            "This sailor was the first to go solo round the world without stopping.",
+            "This sailor completed a record solo voyage in 1969."
+          ]
+        },
+        {
+          "fact": "sport.macarthur",
+          "label": "Ellen MacArthur",
+          "clues": [
+            "This sailor set the record for the fastest solo voyage round the world.",
+            "This sailor began a record solo voyage in 2004."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which athlete?",
+      "items": [
+        {
+          "fact": "sport.hoy",
+          "label": "Chris Hoy",
+          "clues": [
+            "This athlete won six Olympic golds and one silver for cycling.",
+            "This athlete won 11 world championship titles."
+          ]
+        },
+        {
+          "fact": "sport.wiggins",
+          "label": "Bradley Wiggins",
+          "clues": [
+            "This athlete gave Britain its first Tour de France win.",
+            "This athlete won cycling’s most famous road race in 2012."
+          ]
+        },
+        {
+          "fact": "sport.bannister",
+          "label": "Roger Bannister",
+          "clues": [
+            "This athlete was the first to run a mile in under four minutes.",
+            "This athlete broke a famous barrier for runners in 1954."
+          ]
+        },
+        {
+          "fact": "sport.redgrave",
+          "label": "Steve Redgrave",
+          "clues": [
+            "This athlete won gold at five Olympic Games in a row.",
+            "This athlete won Olympic golds for rowing."
+          ]
+        },
+        {
+          "fact": "sport.holmes",
+          "label": "Kelly Holmes",
+          "clues": [
+            "This athlete won Olympic gold in the 800 m and the 1500 m.",
+            "This athlete won two running golds at the 2004 Olympics."
+          ]
+        },
+        {
+          "fact": "sport.farah",
+          "label": "Mo Farah",
+          "clues": [
+            "This athlete won Olympic gold in the 5,000 m and the 10,000 m.",
+            "This athlete was born in Somalia."
+          ]
+        },
+        {
+          "fact": "sport.ennis",
+          "label": "Jessica Ennis",
+          "clues": [
+            "This athlete won gold in the heptathlon.",
+            "This athlete won Olympic gold in 2012 in an event made up of seven contests."
+          ]
+        },
+        {
+          "fact": "since-1945.mary-peters",
+          "label": "Mary Peters",
+          "clues": [
+            "This athlete won Olympic gold in the pentathlon.",
+            "This athlete was born in Manchester and moved to Northern Ireland as a child.",
+            "This athlete won Olympic gold in 1972."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which Paralympian?",
+      "items": [
+        {
+          "fact": "sport.grey-thompson",
+          "label": "Tanni Grey-Thompson",
+          "clues": [
+            "This athlete won 16 Paralympic medals, including 11 golds.",
+            "This athlete won medals over five Paralympic Games."
+          ]
+        },
+        {
+          "fact": "sport.weir",
+          "label": "David Weir",
+          "clues": [
+            "This athlete won six Paralympic golds.",
+            "This athlete’s golds for wheelchair racing came at just two Games."
+          ]
+        },
+        {
+          "fact": "sport.simmonds",
+          "label": "Ellie Simmonds",
+          "clues": [
+            "This athlete won Paralympic golds for swimming.",
+            "This athlete was the youngest member of the British team at the 2008 Games."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which sports star?",
+      "items": [
+        {
+          "fact": "sport.world-cup-1966",
+          "label": "Bobby Moore",
+          "clues": [
+            "This sports star was captain of a team that won the World Cup.",
+            "This sports star led England to victory in 1966."
+          ]
+        },
+        {
+          "fact": "sport.stewart",
+          "label": "Jackie Stewart",
+          "clues": [
+            "This sports star won the Formula 1 world championship three times.",
+            "This sports star was a racing driver."
+          ]
+        },
+        {
+          "fact": "sport.botham",
+          "label": "Ian Botham",
+          "clues": [
+            "This sports star captained the England cricket team.",
+            "This sports star held many English Test records for batting and bowling."
+          ]
+        },
+        {
+          "fact": "sport.murray",
+          "label": "Andy Murray",
+          "clues": [
+            "This sports star won the US Open in 2012.",
+            "This sports star was the first British man since 1936 to win a Grand Slam singles title.",
+            "This sports star won Olympic gold and silver in 2012."
+          ]
+        }
+      ]
+    }
+  ]
+}

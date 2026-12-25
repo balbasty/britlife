@@ -1,0 +1,90 @@
+{
+  "set": "artists",
+  "groups": [
+    {
+      "ask": "Whose art is it?",
+      "items": [
+        {
+          "fact": "arts.art-foreign",
+          "label": "Holbein and Van Dyck",
+          "clues": [
+            "It is portraits of the powerful, by painters who came from abroad.",
+            "It is the earliest of these: portraits of the powerful, made after the Reformation."
+          ]
+        },
+        {
+          "fact": "arts.gainsborough",
+          "label": "Gainsborough",
+          "clues": [
+            "It is mostly portraits, often set in country or garden scenery.",
+            "It often shows sitters outdoors, in a garden or the countryside."
+          ]
+        },
+        {
+          "fact": "arts.allan",
+          "label": "Allan",
+          "clues": [
+            "It includes The Origin of Painting.",
+            "It is mostly portraits, and it comes from 18th-century Scotland."
+          ]
+        },
+        {
+          "fact": "arts.turner",
+          "label": "Turner",
+          "clues": [
+            "It is said to have raised the status of landscape painting.",
+            "It is landscapes, in a style that was modern for its time."
+          ]
+        },
+        {
+          "fact": "arts.constable",
+          "label": "Constable",
+          "clues": [
+            "It is best known for scenes of Dedham Vale.",
+            "It shows the countryside on the border of Suffolk and Essex."
+          ]
+        },
+        {
+          "fact": "arts.pre-raphaelites",
+          "label": "The Pre-Raphaelites",
+          "clues": [
+            "It shows religious or literary scenes, in detail and in bright colours.",
+            "It is from the later 19th century, and is known for fine detail and bright colours."
+          ]
+        },
+        {
+          "fact": "arts.lavery",
+          "label": "Lavery",
+          "clues": [
+            "It includes paintings of the Royal Family, by an artist from Northern Ireland.",
+            "It is mostly portraits, and it comes from Northern Ireland."
+          ]
+        },
+        {
+          "fact": "arts.moore",
+          "label": "Moore",
+          "clues": [
+            "It is mostly large abstract works in bronze.",
+            "It is best known as sculpture, not painting."
+          ]
+        },
+        {
+          "fact": "arts.petts",
+          "label": "Petts",
+          "clues": [
+            "It is best known for engravings and stained glass.",
+            "It comes from Wales, and much of it is in glass."
+          ]
+        },
+        {
+          "fact": "arts.freud-hockney",
+          "label": "Hockney",
+          "clues": [
+            "It was an important part of the pop art movement.",
+            "It helped to shape the pop art of the 1960s."
+          ]
+        }
+      ]
+    }
+  ]
+}

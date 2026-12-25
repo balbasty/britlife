@@ -1,0 +1,192 @@
+{
+ "set": "parliaments",
+ "groups": [
+  {
+   "ask": "Which parliament or assembly?",
+   "items": [
+    {
+     "fact": "democracy.scottish-parliament",
+     "label": "Scottish Parliament",
+     "clues": [
+      "It has 129 members.",
+      "It was formed in 1999 and meets in Edinburgh."
+     ]
+    },
+    {
+     "fact": "democracy.welsh-senedd",
+     "label": "Welsh Parliament",
+     "clues": [
+      "It was set up in 1999 and meets in Cardiff.",
+      "It is now also known as the Senedd."
+     ]
+    },
+    {
+     "fact": "democracy.ni-assembly",
+     "label": "Northern Ireland Assembly",
+     "clues": [
+      "It was set up after the Good Friday Agreement of 1998.",
+      "The main parties have an agreement to share power in it."
+     ]
+    },
+    {
+     "fact": "democracy.ni-parliament",
+     "label": "Northern Ireland Parliament",
+     "clues": [
+      "It was set up in 1922 and abolished in 1972.",
+      "It came to an end soon after the Troubles broke out."
+     ]
+    },
+    {
+     "fact": "uk-countries.westminster-devolved",
+     "label": "Westminster Parliament",
+     "clues": [
+      "It has handed some of its powers down to three of the four countries.",
+      "It governs the whole of the UK."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "Which House of the UK Parliament?",
+   "items": [
+    {
+     "fact": "democracy.commons",
+     "label": "House of Commons",
+     "clues": [
+      "Its members are elected by the people.",
+      "The Prime Minister and almost all of the cabinet belong to it.",
+      "No monarch has entered it since Charles I came to arrest five men."
+     ]
+    },
+    {
+     "fact": "democracy.lords",
+     "label": "House of Lords",
+     "clues": [
+      "Its members do not represent a constituency.",
+      "Its members are called peers.",
+      "In the Middle Ages, bishops and great landowners sat in it."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "What are these members called?",
+   "items": [
+    {
+     "fact": "democracy.commons",
+     "label": "MPs",
+     "clues": [
+      "Each is elected to a seat at Westminster.",
+      "The Prime Minister and almost all of the cabinet are among them."
+     ]
+    },
+    {
+     "fact": "democracy.lords",
+     "label": "Peers",
+     "clues": [
+      "Nobody elects them.",
+      "They do not represent a constituency."
+     ]
+    },
+    {
+     "fact": "democracy.scottish-parliament",
+     "label": "MSPs",
+     "clues": [
+      "There are 129 of them.",
+      "Their parliament is in Edinburgh."
+     ]
+    },
+    {
+     "fact": "democracy.ni-mlas",
+     "label": "MLAs",
+     "clues": [
+      "There are 90 of them.",
+      "They meet in the building known as Stormont."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "Which law?",
+   "items": [
+    {
+     "fact": "global-power.bill-of-rights",
+     "label": "Bill of Rights",
+     "clues": [
+      "It limited the power of the king.",
+      "It said that the monarch must be a Protestant."
+     ]
+    },
+    {
+     "fact": "global-power.act-of-union-1707",
+     "label": "Act of Union of 1707",
+     "clues": [
+      "It created the Kingdom of Great Britain.",
+      "It joined Scotland and England in one kingdom."
+     ]
+    },
+    {
+     "fact": "global-power.union-1801",
+     "label": "Act of Union of 1800",
+     "clues": [
+      "It joined Ireland to Great Britain.",
+      "The new state it created was the first to be called the United Kingdom."
+     ]
+    },
+    {
+     "fact": "tudors-stuarts.wales-united",
+     "label": "Act for the Government of Wales",
+     "clues": [
+      "It was passed in the reign of Henry VIII.",
+      "It joined to England the country with a red dragon on its flag."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "Which year?",
+   "items": [
+    {
+     "fact": "democracy.ni-parliament",
+     "label": "1922",
+     "clues": [
+      "Northern Ireland was established, with a parliament of its own.",
+      "Northern Ireland got its first parliament."
+     ]
+    },
+    {
+     "fact": "since-1945.direct-rule",
+     "label": "1972",
+     "clues": [
+      "The UK government took over direct rule of Northern Ireland.",
+      "The Northern Ireland Parliament was suspended because of the violence."
+     ]
+    },
+    {
+     "fact": "since-1945.blair-devolution",
+     "label": "1997",
+     "clues": [
+      "Tony Blair led Labour to power.",
+      "A Labour government came in that would give Scotland and Wales more say."
+     ]
+    },
+    {
+     "fact": "democracy.ni-assembly",
+     "label": "1998",
+     "clues": [
+      "The Good Friday Agreement was made.",
+      "An agreement in Belfast led to a power-sharing assembly."
+     ]
+    },
+    {
+     "fact": "democracy.scottish-parliament",
+     "label": "1999",
+     "clues": [
+      "The Scottish Parliament was formed in Edinburgh.",
+      "Scotland and Wales each got a parliament or assembly of their own."
+     ]
+    }
+   ]
+  }
+ ]
+}

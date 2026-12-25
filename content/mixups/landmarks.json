@@ -1,0 +1,276 @@
+{
+  "set": "landmarks",
+  "groups": [
+    {
+      "ask": "Which ancient site?",
+      "items": [
+        {
+          "fact": "early-britain.stonehenge",
+          "label": "Stonehenge",
+          "clues": [
+            "It is a prehistoric monument in Wiltshire.",
+            "People probably gathered there for ceremonies marking the seasons."
+          ]
+        },
+        {
+          "fact": "early-britain.skara-brae",
+          "label": "Skara Brae",
+          "clues": [
+            "It is a prehistoric village on Orkney.",
+            "It is the best preserved prehistoric village in northern Europe."
+          ]
+        },
+        {
+          "fact": "early-britain.hill-forts",
+          "label": "Maiden Castle",
+          "clues": [
+            "It is an Iron Age hill fort.",
+            "It is in Dorset, and was defended by Iron Age people."
+          ]
+        },
+        {
+          "fact": "early-britain.hadrians-wall",
+          "label": "Hadrian's Wall",
+          "clues": [
+            "It was built by the Romans to keep the Picts out.",
+            "Its forts include Housesteads and Vindolanda."
+          ]
+        },
+        {
+          "fact": "early-britain.sutton-hoo",
+          "label": "Sutton Hoo",
+          "clues": [
+            "An Anglo-Saxon king was buried there with treasure and armour.",
+            "A ship was found there, under a mound in Suffolk."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which landmark?",
+      "items": [
+        {
+          "fact": "leisure-places.big-ben",
+          "label": "Big Ben",
+          "clues": [
+            "It is really the nickname of a bell.",
+            "It is inside the clock at the Houses of Parliament."
+          ]
+        },
+        {
+          "fact": "leisure-places.london-eye",
+          "label": "The London Eye",
+          "clues": [
+            "It is a Ferris wheel by the Thames.",
+            "It was built beside a river to mark the new millennium."
+          ]
+        },
+        {
+          "fact": "leisure-places.tower-of-london",
+          "label": "The Tower of London",
+          "clues": [
+            "It is where the Crown Jewels are displayed.",
+            "Its guides are called Yeoman Warders, or Beefeaters.",
+            "It was begun by William the Conqueror."
+          ]
+        },
+        {
+          "fact": "leisure-places.eden-project",
+          "label": "The Eden Project",
+          "clues": [
+            "It has huge greenhouses called biomes.",
+            "It is in Cornwall, and has plants from all over the world."
+          ]
+        },
+        {
+          "fact": "customs.cenotaph",
+          "label": "The Cenotaph",
+          "clues": [
+            "It is where people lay wreaths on Remembrance Day.",
+            "It is a memorial in Whitehall, unveiled in 1920."
+          ]
+        },
+        {
+          "fact": "leisure-places.edinburgh-castle",
+          "label": "Edinburgh Castle",
+          "clues": [
+            "It stands high above the capital of Scotland.",
+            "It is a Scottish fortress with a story that starts in the early Middle Ages."
+          ]
+        },
+        {
+          "fact": "leisure-places.giants-causeway",
+          "label": "The Giant's Causeway",
+          "clues": [
+            "It is made of columns of cooled volcanic lava.",
+            "It is on the north-east coast of Northern Ireland."
+          ]
+        },
+        {
+          "fact": "leisure-places.ealing",
+          "label": "Ealing Studios",
+          "clues": [
+            "No rival anywhere in the world has been working for longer.",
+            "It has been in the film business without a break for longer than any rival."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which historic building?",
+      "items": [
+        {
+          "fact": "arts.medieval-buildings",
+          "label": "The White Tower",
+          "clues": [
+            "It was built by the Normans in London.",
+            "It is the keep of a London fortress."
+          ]
+        },
+        {
+          "fact": "arts.poets-corner",
+          "label": "Westminster Abbey",
+          "clues": [
+            "Poets' Corner is inside it.",
+            "Some poets are buried or remembered there."
+          ]
+        },
+        {
+          "fact": "arts.gothic-revival",
+          "label": "St Pancras Station",
+          "clues": [
+            "It is from the 19th century, but in the Gothic style of the Middle Ages.",
+            "It is the most recent of these, though its style copies the Middle Ages."
+          ]
+        },
+        {
+          "fact": "middle-ages.cathedrals",
+          "label": "York Minster",
+          "clues": [
+            "It is famous for its stained glass.",
+            "It is a great medieval cathedral in the north of England."
+          ]
+        },
+        {
+          "fact": "middle-ages.welsh-castles",
+          "label": "Conwy Castle",
+          "clues": [
+            "It was built in Wales by the English.",
+            "It was built to help the English keep their power over Wales."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which national park?",
+      "items": [
+        {
+          "fact": "leisure-places.lake-district",
+          "label": "The Lake District",
+          "clues": [
+            "It is the largest in England.",
+            "It has the view that TV viewers voted Britain's favourite, at Wastwater."
+          ]
+        },
+        {
+          "fact": "leisure-places.snowdonia",
+          "label": "Snowdonia",
+          "clues": [
+            "It is in North Wales.",
+            "It has the highest mountain in Wales."
+          ]
+        },
+        {
+          "fact": "leisure-places.loch-lomond",
+          "label": "Loch Lomond and the Trossachs",
+          "clues": [
+            "It is in the west of Scotland.",
+            "It has the largest stretch of fresh water in mainland Britain."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which part of the UK?",
+      "items": [
+        {
+          "fact": "leisure-places.gardens-england",
+          "label": "England",
+          "clues": [
+            "The gardens at Kew are here.",
+            "The gardens at Sissinghurst and Hidcote are here."
+          ]
+        },
+        {
+          "fact": "leisure-places.gardens-scotland",
+          "label": "Scotland",
+          "clues": [
+            "Crathes Castle and its garden are here.",
+            "Inveraray Castle and its garden are here."
+          ]
+        },
+        {
+          "fact": "middle-ages.welsh-castles",
+          "label": "Wales",
+          "clues": [
+            "The huge medieval castle at Conwy is here.",
+            "The huge medieval castle at Caernarvon is here."
+          ]
+        },
+        {
+          "fact": "leisure-places.gardens-wales-ni",
+          "label": "Northern Ireland",
+          "clues": [
+            "The garden at Mount Stewart is here.",
+            "Mount Stewart, famous for its garden, is in this part."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which sports venue?",
+      "items": [
+        {
+          "fact": "sport.horse-racing",
+          "label": "Ascot",
+          "clues": [
+            "Members of the Royal Family go to a five-day meeting there.",
+            "Horses race there, in Berkshire."
+          ]
+        },
+        {
+          "fact": "sport.grand-national",
+          "label": "Aintree",
+          "clues": [
+            "The Grand National is run there.",
+            "Horses race there, near Liverpool."
+          ]
+        },
+        {
+          "fact": "sport.wimbledon",
+          "label": "Wimbledon",
+          "clues": [
+            "The world's oldest tennis tournament is played there.",
+            "The only Grand Slam on grass is played there."
+          ]
+        },
+        {
+          "fact": "sport.cowes",
+          "label": "Cowes",
+          "clues": [
+            "The UK's most famous sailing event is held there.",
+            "It is on the Isle of Wight."
+          ]
+        },
+        {
+          "fact": "sport.stadiums",
+          "label": "The Millennium Stadium",
+          "clues": [
+            "It is in Cardiff.",
+            "It is a major venue in the capital of Wales."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -56,7 +56,7 @@ export function Quiz({ title, items, source, confidence, exit, onDone }: { title
   const next = useRef<HTMLButtonElement>(null);
   const feedback = useRef<HTMLDivElement>(null);
   const head = queue[0]!, picture = isPicture(head) ? head.picture : null;
-  const item = isPicture(head) ? NOTHING : head, { q } = item, fact = content.facts.get(item.factId) ?? picture!.fact;
+  const item = isPicture(head) ? NOTHING : head, { q } = item, fact = content.facts.get(item.factId) ?? picture!.item.fact;
   const correct = !!picture || isRight(q, chosen), ready = !picture && chosen.length === q.answer.length;
   const retry = results.current.has(item.factId) && !revealed;
 

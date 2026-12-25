@@ -5,13 +5,12 @@ import { buildContent } from '../src/lib/content';
 import { applyAnswer, completeLesson, dueFacts, gradeFor, interleave, isRight, lessonDone, makeItem, mastery, nextLesson, pickQuestion, practiceFacts, recall, schedule, weakest } from '../src/lib/learning';
 import { composeMock, finishMock, missedFacts, passMark, quotas, startMock } from '../src/lib/mock';
 import { atLeast, readiness, readinessLabel } from '../src/lib/readiness';
-import { contrastSets, matchUp, maskedClue, whichOne } from '../src/lib/mixups';
 import { cluster, mapRound, spots } from '../src/lib/places';
 import { evenPosition, eraOf, orderingRound, truePosition, yearText, datedFacts } from '../src/lib/timeline';
 import { onMap, project } from '../src/lib/grid';
 import { seeded, shuffle } from '../src/lib/random';
 import { dayKey, newState, type State } from '../src/lib/state';
-import type { Fact, TopicFile } from '../src/lib/types';
+import type { TopicFile } from '../src/lib/types';
 
 const c = buildContent(files), DAY = 86400e3, NOW = new Date(2026, 5, 15, 12).getTime();
 const q = (id: string) => c.questions.get(id)!;
@@ -183,29 +182,6 @@ describe('readiness', () => {
     expect(readinessLabel(0)).toBe('under 5%');
     expect(readinessLabel(0.62)).toBe('about 60%');
   });
-});
-
-describe('mix-ups', () => {
-  const fact = (id: string, title: string, text: string): Fact => ({ id: `t.${id}`, title, text, hook: 'h', emoji: 'x', importance: 1, contrast: 't' });
-  const set = [
-    fact('a', 'Battle of Hastings', 'In 1066 William of Normandy defeated Harold at the **Battle of Hastings** in Sussex.'), fact('b', 'Battle of Bannockburn', 'Robert the Bruce beat the English at **Bannockburn** near Stirling in 1314.'),
-    fact('c', 'Battle of Agincourt', 'Henry V and his archers beat a larger French army in 1415 at **Agincourt**.'), fact('d', 'Trafalgar', 'Nelson defeated the French and Spanish fleets in 1805, unlike at Hastings.'),
-  ];
-  it('hides the title and never offers an option the clue names', () => {
-    expect(maskedClue(set[0]!)).not.toMatch(/hastings|battle/i);
-    for (let i = 0; i < 20; i++) {
-      const w = whichOne(set, set[3]!, seeded(i));
-      expect(w!.options.map(o => o.label)).not.toContain('Battle of Hastings');
-      expect(w!.options.filter(o => o.fact === set[3])).toHaveLength(1);
-    }
-    expect(matchUp(set, seeded(1))!.length).toBeGreaterThanOrEqual(3);
-  });
-  it('splits "name: detail" titles and drops rivals with the same answer', () => {
-    const ages = [fact('a', 'Alcohol: 18', 'x'), fact('b', 'Gambling: 18', 'x'), fact('c', 'Driving: 17', 'x'), fact('d', 'Wine with a meal: 16', 'x')];
-    expect(whichOne(ages, ages[0]!)!.options.map(o => o.label).sort()).toEqual(['16', '17', '18']);
-    expect(new Set(matchUp(ages)!.map(p => p.label)).size).toBe(3);
-  });
-  it('finds the sets', () => expect(contrastSets(c).map(x => x.id)).toContain('three-a'));
 });
 
 describe('maps and time', () => {

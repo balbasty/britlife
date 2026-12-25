@@ -1,0 +1,77 @@
+{
+  "set": "prime-ministers",
+  "groups": [
+    {
+      "ask": "Which Prime Minister?",
+      "items": [
+        {
+          "fact": "global-power.walpole",
+          "label": "Robert Walpole",
+          "clues": [
+            "This Prime Minister was the first to hold the office.",
+            "This Prime Minister was in office from 1721 to 1742."
+          ]
+        },
+        {
+          "fact": "world-wars.churchill",
+          "label": "Winston Churchill",
+          "clues": [
+            "This Prime Minister took office in May 1940 and led Britain through the war.",
+            "This Prime Minister lost the 1945 election but returned in 1951.",
+            "This Prime Minister was voted the greatest Briton of all time in 2002."
+          ]
+        },
+        {
+          "fact": "since-1945.attlee",
+          "label": "Clement Attlee",
+          "clues": [
+            "This Prime Minister led Labour to victory in 1945.",
+            "This Prime Minister’s government built the welfare state.",
+            "This Prime Minister had been deputy to the country’s wartime leader."
+          ]
+        },
+        {
+          "fact": "since-1945.macmillan-nato",
+          "label": "Harold Macmillan",
+          "clues": [
+            "This Prime Minister gave the “wind of change” speech.",
+            "This Prime Minister made a famous speech about decolonisation."
+          ]
+        },
+        {
+          "fact": "since-1945.thatcher",
+          "label": "Margaret Thatcher",
+          "clues": [
+            "This Prime Minister was the longest-serving of the 20th century.",
+            "This Prime Minister was a grocer’s child from Grantham.",
+            "This Prime Minister was in office from 1979 to 1990."
+          ]
+        },
+        {
+          "fact": "since-1945.major-conflicts",
+          "label": "John Major",
+          "clues": [
+            "This Prime Minister helped to set up the peace process in Northern Ireland.",
+            "This Prime Minister took over in 1990 from the longest-serving of the 20th century."
+          ]
+        },
+        {
+          "fact": "since-1945.coalition-2010",
+          "label": "David Cameron",
+          "clues": [
+            "This Prime Minister formed a coalition with the Liberal Democrats.",
+            "This Prime Minister took office in 2010, after an election that no party won outright."
+          ]
+        },
+        {
+          "fact": "since-1945.recent-pms",
+          "label": "Keir Starmer",
+          "clues": [
+            "This Prime Minister led Labour to victory in 2024.",
+            "This Prime Minister’s win ended 14 years of Conservative Prime Ministers."
+          ]
+        }
+      ]
+    }
+  ]
+}

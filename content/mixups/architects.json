@@ -1,0 +1,58 @@
+{
+  "set": "architects",
+  "groups": [
+    {
+      "ask": "Whose work is it?",
+      "items": [
+        {
+          "fact": "arts.inigo-jones",
+          "label": "Inigo Jones",
+          "clues": [
+            "It includes the Banqueting House in Whitehall.",
+            "It includes the Queen's House at Greenwich, based on classical ideas."
+          ]
+        },
+        {
+          "fact": "arts.wren",
+          "label": "Christopher Wren",
+          "clues": [
+            "It includes St Paul's Cathedral.",
+            "It includes the cathedral that replaced one lost in the Great Fire of London."
+          ]
+        },
+        {
+          "fact": "arts.adam",
+          "label": "Robert Adam",
+          "clues": [
+            "It includes Dumfries House, inside as well as out.",
+            "It is from the 18th century, and its influence can be seen in Bath."
+          ]
+        },
+        {
+          "fact": "arts.lutyens",
+          "label": "Edwin Lutyens",
+          "clues": [
+            "It includes New Delhi, the seat of government in India.",
+            "It includes the Cenotaph and many other war memorials."
+          ]
+        },
+        {
+          "fact": "arts.capability-brown",
+          "label": "Capability Brown",
+          "clues": [
+            "It is parkland made to look natural, with grass, trees and lakes.",
+            "It is the grounds of country houses, not the houses themselves."
+          ]
+        },
+        {
+          "fact": "arts.modern-architects",
+          "label": "Foster, Rogers and Hadid",
+          "clues": [
+            "It is modern, with buildings all around the world.",
+            "It is the most recent of these, and can be seen in many countries."
+          ]
+        }
+      ]
+    }
+  ]
+}

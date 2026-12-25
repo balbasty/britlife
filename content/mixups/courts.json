@@ -1,0 +1,110 @@
+{
+ "set": "courts",
+ "groups": [
+  {
+   "ask": "Which court in England, Wales and Northern Ireland?",
+   "items": [
+    {
+     "fact": "law.magistrates",
+     "label": "Magistrates' Court",
+     "clues": [
+      "It deals with minor criminal cases.",
+      "In Scotland, its work is done by a Justice of the Peace."
+     ]
+    },
+    {
+     "fact": "law.serious-crime",
+     "label": "Crown Court",
+     "clues": [
+      "It deals with serious offences.",
+      "A person accused of murder is tried there."
+     ]
+    },
+    {
+     "fact": "law.county-court",
+     "label": "County Court",
+     "clues": [
+      "It settles most civil disputes, such as a breach of contract.",
+      "Most claims to get money back or for personal injury go to it."
+     ]
+    },
+    {
+     "fact": "law.high-court-session",
+     "label": "High Court",
+     "clues": [
+      "It takes the more serious civil cases.",
+      "It hears civil disputes that are too big for the usual local judge."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "Which court in Scotland?",
+   "items": [
+    {
+     "fact": "law.magistrates",
+     "label": "Justice of the Peace Court",
+     "clues": [
+      "It deals with minor criminal cases.",
+      "It does the work that magistrates do in England."
+     ]
+    },
+    {
+     "fact": "law.county-court",
+     "label": "Sheriff Court",
+     "clues": [
+      "It settles most civil disputes, and tries many serious offences too.",
+      "It handles money disputes and also serious offences, but not murder."
+     ]
+    },
+    {
+     "fact": "law.serious-crime",
+     "label": "High Court",
+     "clues": [
+      "It tries murder cases.",
+      "It deals with the most serious crimes of all."
+     ]
+    },
+    {
+     "fact": "law.high-court-session",
+     "label": "Court of Session",
+     "clues": [
+      "It takes the more serious civil cases.",
+      "It sits in Edinburgh and hears the biggest civil disputes."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "Who are they?",
+   "items": [
+    {
+     "fact": "law.who-are-magistrates",
+     "label": "Magistrates",
+     "clues": [
+      "They are local people who hear minor criminal cases.",
+      "In Scotland, people in this role are called Justices of the Peace.",
+      "In Northern Ireland, someone paid and legally qualified does their work."
+     ]
+    },
+    {
+     "fact": "law.jury-size",
+     "label": "Jurors",
+     "clues": [
+      "They are picked at random from the electoral register.",
+      "There are 12 of them at a trial in England, but 15 in Scotland."
+     ]
+    },
+    {
+     "fact": "law.judiciary",
+     "label": "Judges",
+     "clues": [
+      "They interpret the law, and the government cannot interfere.",
+      "They can order a public body to change its ways.",
+      "They decide the penalty, after others have decided the verdict."
+     ]
+    }
+   ]
+  }
+ ]
+}

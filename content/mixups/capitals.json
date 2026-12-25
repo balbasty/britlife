@@ -1,0 +1,42 @@
+{
+  "set": "capitals",
+  "groups": [
+    {
+      "ask": "Which capital?",
+      "items": [
+        {
+          "fact": "uk-countries.london",
+          "label": "London",
+          "clues": [
+            "It is the capital of England.",
+            "It is the capital of the whole UK."
+          ]
+        },
+        {
+          "fact": "uk-countries.edinburgh",
+          "label": "Edinburgh",
+          "clues": [
+            "It is the capital of Scotland.",
+            "It is where the Scottish Parliament meets."
+          ]
+        },
+        {
+          "fact": "uk-countries.cardiff",
+          "label": "Cardiff",
+          "clues": [
+            "It is the capital of Wales.",
+            "It is where the Senedd, the Welsh Parliament, meets."
+          ]
+        },
+        {
+          "fact": "uk-countries.belfast",
+          "label": "Belfast",
+          "clues": [
+            "It is the capital of Northern Ireland.",
+            "It is where the Northern Ireland Assembly meets, at Stormont."
+          ]
+        }
+      ]
+    }
+  ]
+}

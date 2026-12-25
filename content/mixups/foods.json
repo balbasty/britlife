@@ -1,0 +1,42 @@
+{
+ "set": "foods",
+ "groups": [
+  {
+   "ask": "Which traditional food?",
+   "items": [
+    {
+     "fact": "leisure-places.food-england",
+     "label": "Roast beef",
+     "clues": [
+      "It is a traditional dish of England.",
+      "It is served with potatoes, vegetables and Yorkshire puddings."
+     ]
+    },
+    {
+     "fact": "leisure-places.food-wales",
+     "label": "Welsh cakes",
+     "clues": [
+      "This snack can be served hot or cold.",
+      "Dried fruit and spices go into this food."
+     ]
+    },
+    {
+     "fact": "leisure-places.food-scotland",
+     "label": "Haggis",
+     "clues": [
+      "It is a traditional food of Scotland.",
+      "Oatmeal, onions, suet and offal go into it."
+     ]
+    },
+    {
+     "fact": "leisure-places.food-ni",
+     "label": "Ulster fry",
+     "clues": [
+      "It is a traditional meal from Northern Ireland.",
+      "It comes with two kinds of bread, potato and soda."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+  "set": "poets",
+  "groups": [
+    {
+      "ask": "Which poet?",
+      "items": [
+        {
+          "fact": "middle-ages.chaucer",
+          "label": "Geoffrey Chaucer",
+          "clues": [
+            "The Canterbury Tales are by this poet.",
+            "This poet wrote about pilgrims telling stories on a journey.",
+            "This poet’s work was printed on the first press used in England."
+          ]
+        },
+        {
+          "fact": "middle-ages.john-barbour",
+          "label": "John Barbour",
+          "clues": [
+            "The Bruce is by this poet.",
+            "This poet wrote about the Battle of Bannockburn.",
+            "This poet wrote in the Scots language."
+          ]
+        },
+        {
+          "fact": "arts.milton",
+          "label": "John Milton",
+          "clues": [
+            "Paradise Lost is by this poet.",
+            "This poet wrote a very long poem inspired by religious views."
+          ]
+        },
+        {
+          "fact": "arts.blake-byron",
+          "label": "William Blake",
+          "clues": [
+            "The Tyger is by this poet.",
+            "This poet’s best-remembered lines are about a wild animal."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which poet?",
+      "items": [
+        {
+          "fact": "global-power.robert-burns",
+          "label": "Robert Burns",
+          "clues": [
+            "This poet is known as The Bard.",
+            "This poet is known for Auld Lang Syne.",
+            "People sing a song by this poet at New Year."
+          ]
+        },
+        {
+          "fact": "arts.scott",
+          "label": "Walter Scott",
+          "clues": [
+            "This poet was inspired by old songs and tales of the borders.",
+            "This poet also wrote many novels."
+          ]
+        },
+        {
+          "fact": "arts.wordsworth",
+          "label": "William Wordsworth",
+          "clues": [
+            "The Daffodils is by this poet.",
+            "This poet was inspired by nature."
+          ]
+        },
+        {
+          "fact": "arts.blake-byron",
+          "label": "Lord Byron",
+          "clues": [
+            "She Walks in Beauty is by this poet.",
+            "This poet wrote a famous poem in praise of a woman’s looks."
+          ]
+        },
+        {
+          "fact": "arts.war-poets",
+          "label": "Wilfred Owen",
+          "clues": [
+            "Anthem for Doomed Youth is by this poet.",
+            "This poet wrote about experiences in the First World War."
+          ]
+        },
+        {
+          "fact": "since-1945.dylan-thomas",
+          "label": "Dylan Thomas",
+          "clues": [
+            "Do Not Go Gentle into That Good Night is by this poet.",
+            "Under Milk Wood, a play for radio, is by this poet.",
+            "This poet was born in Swansea."
+          ]
+        }
+      ]
+    }
+  ]
+}

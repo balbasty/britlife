@@ -1,0 +1,148 @@
+{
+ "set": "population",
+ "groups": [
+  {
+   "ask": "What share of people in the UK?",
+   "items": [
+    {
+     "fact": "uk-today.pop-shares",
+     "label": "About 84%",
+     "clues": [
+      "This share of the UK population lives in England.",
+      "Of the UK population, this share lives outside Scotland, Wales and Northern Ireland."
+     ]
+    },
+    {
+     "fact": "uk-today.christian-share",
+     "label": "About 70%",
+     "clues": [
+      "This share of people said in 2009 that they were Christian.",
+      "In a 2009 survey, the largest religion in the UK had this share."
+     ]
+    },
+    {
+     "fact": "uk-today.no-religion",
+     "label": "About 21%",
+     "clues": [
+      "This share of people said in 2009 that they had no religion.",
+      "In a 2009 survey, this share did not belong to any faith."
+     ]
+    },
+    {
+     "fact": "uk-today.ethnic-diversity",
+     "label": "About 10%",
+     "clues": [
+      "This share of people have a parent or grandparent born abroad.",
+      "Post-war immigration means that this share have family roots abroad."
+     ]
+    },
+    {
+     "fact": "uk-today.minority-faiths",
+     "label": "About 4%",
+     "clues": [
+      "This share of people said in 2009 that they were Muslim.",
+      "In a 2009 survey, the second largest religion in the UK had this share."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "How many people?",
+   "items": [
+    {
+     "fact": "global-power.british-empire",
+     "label": "400 million",
+     "clues": [
+      "About this number lived in the British Empire under Victoria.",
+      "The largest empire ever had about this many people at its height."
+     ]
+    },
+    {
+     "fact": "uk-today.pop-2010",
+     "label": "62 million",
+     "clues": [
+      "The UK population was just over this in 2010.",
+      "Early this century, the UK population reached this number."
+     ]
+    },
+    {
+     "fact": "uk-today.pop-growth",
+     "label": "40 million",
+     "clues": [
+      "The UK population was about this in 1901.",
+      "The UK had this population as the reign of Victoria ended."
+     ]
+    },
+    {
+     "fact": "global-power.victorian-migration",
+     "label": "13 million",
+     "clues": [
+      "As many as this left Britain between 1853 and 1913.",
+      "In the 60 years to 1913, up to this number of British citizens moved abroad."
+     ]
+    },
+    {
+     "fact": "global-power.irish-famine",
+     "label": "1 million",
+     "clues": [
+      "About this number died when the potato crop failed in Ireland.",
+      "Famine killed about this number in the middle of the 19th century."
+     ]
+    },
+    {
+     "fact": "since-1945.uganda",
+     "label": "28,000",
+     "clues": [
+      "Britain took in this number of refugees from Uganda.",
+      "This number of people of Indian origin came from Uganda in the early 1970s."
+     ]
+    }
+   ]
+  },
+  {
+   "ask": "Which group of people?",
+   "items": [
+    {
+     "fact": "global-power.jews-1656",
+     "label": "Jews",
+     "clues": [
+      "In 1656 some settled in London, the first in Britain since the Middle Ages.",
+      "They came back to Britain in the 1650s after a gap of centuries."
+     ]
+    },
+    {
+     "fact": "global-power.huguenots",
+     "label": "Huguenots",
+     "clues": [
+      "They were Protestant refugees from France.",
+      "They came between 1680 and 1720, and many were weavers or bankers."
+     ]
+    },
+    {
+     "fact": "global-power.irish-famine",
+     "label": "Irish people",
+     "clues": [
+      "A million and a half left their country when the potato crop failed.",
+      "Famine in the middle of the 19th century drove many of them abroad."
+     ]
+    },
+    {
+     "fact": "since-1945.postwar-migration",
+     "label": "West Indians",
+     "clues": [
+      "In 1948 they were invited to come and work in Britain.",
+      "They were asked to cross the Atlantic to help rebuild Britain after a war."
+     ]
+    },
+    {
+     "fact": "since-1945.uganda",
+     "label": "Ugandan Asians",
+     "clues": [
+      "Britain took in 28,000 of them as refugees.",
+      "They were forced out of their country in the early 1970s."
+     ]
+    }
+   ]
+  }
+ ]
+}

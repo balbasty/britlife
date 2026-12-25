@@ -186,7 +186,8 @@ for (const [size, width, height] of SIZES) {
   // Ordering and map rounds, by touch or keyboard.
   await open('timeline-quiz'); await fits('timeline quiz'); await snap('timeline-quiz'); await page.locator('.gapslot button').first().focus(); await page.keyboard.press('Enter'); await fits('timeline quiz answer'); await snap('timeline-quiz-answer'); await press('Continue');
   await open('map-quiz'); await fits('map quiz'); await snap('map-quiz'); await page.locator('.pin').first().click(); await fits('map quiz answer'); await snap('map-quiz-answer', ['light', 'dark']); await press('Continue');
-  await open('mix-ups'); await fits('mix-ups'); await snap('mix-ups'); await page.locator('.linecards a').first().click(); await page.locator('.session .members').waitFor(); await fits('compare'); await snap('compare'); await press('Tell them apart'); await fits('drill'); await snap('drill');
+  await open('mix-ups'); await fits('mix-ups'); await snap('mix-ups'); await page.locator(`.linecards a[href$="/${real ? 'monarchs' : 'four'}"]`).click(); await page.locator('.session .members').waitFor(); await fits('compare'); await snap('compare'); await press('Tell them apart'); await fits('drill'); await snap('drill');
+  if (!real) for (const r of ['mix-ups/one', 'mix-ups/one/drill', 'explore/line-ups/one']) { await open(r); await page.locator('.members').waitFor(); assert.equal(await page.getByText('Tell them apart').count(), 0, 'no practice without material'); if (r.startsWith('mix')) assert.equal(await page.locator('.session-actions .main').textContent(), 'Test questions'); }
 
   // Several places in one fact: names and pins point at each other, by mouse, touch and keyboard.
   if (!real) {
@@ -213,22 +214,41 @@ for (const [size, width, height] of SIZES) {
   // Picture rounds: nothing is recorded, and the answer is not given away beforehand.
   if (await page.evaluate(async () => (await (await fetch('./sw.js')).text()).includes('.svg":'))) {
     await open('mix-ups'); await open(real ? 'mix-ups/monarchs' : 'mix-ups/four'); await page.locator('.members').waitFor(); await fits('line-up'); await snap('line-up', ['light', 'dark']);
-    const was = JSON.stringify(await state()); await press('Tell them apart'); const kinds = new Set();
-    for (let i = 0; i < 12 && await page.locator('.session-actions .main').textContent() === 'Continue'; i++) {
-      if (await page.locator('.match').count()) { const n = await page.locator('.clue-card').count(); for (let a = 0; a < n; a++) { await page.locator('.name').nth(a).click(); for (let b = 0; b < n; b++) await page.locator('.clue-card').nth(b).click({ force: true }); } }
-      else {
-        if (await page.locator('.picture-q').count()) {
-          const gallery = await page.locator('.gallery').count(), title = await page.locator('.picture-q h2').textContent(); kinds.add(gallery ? 'picture' : 'name');
-          assert.equal(await page.locator('.option img').count(), gallery ? 4 : 0); assert.ok(await page.locator('.picture-q img').evaluateAll(is => is.every(x => x.alt && !x.title))); assert.equal(await page.locator('.tell, .hook').count(), 0);
-          if (gallery) for (const alt of await page.locator('.option img').evaluateAll(is => is.map(x => x.alt))) assert.ok(!title.includes(alt));
-          await page.waitForTimeout(80); await fits('picture question'); await snap(`picture-${gallery ? 'which' : 'name'}`, ['light', 'dark']);
+    const was = JSON.stringify(await state()), kinds = new Set(), main = page.locator('.session-actions .main'), mixups = real ? JSON.parse(readFileSync(new URL('../content/mixups/monarchs.json', import.meta.url), 'utf8')) : null;
+    const groups = mixups?.groups ?? [{ ask: 'Which tree?', items: ['Alder', 'Birch', 'Cedar', 'The Damson', 'Elm'].map((label, i) => ({ label, fact: `four.fact-${i}`, clues: [] })) }];
+    // Two runs: in the first the wrong answer is sought out, in the second it is the first one offered.
+    for (const run of [1, 2]) {
+      if (run === 1) await press('Tell them apart'); else await press('Once more');
+      const clues = [], start = Number((await page.locator('.count').textContent()).split('/')[1]); let missed = 0, back = false; assert.ok(start >= 8 && start <= 10, `${start} rounds`);
+      for (let i = 0; i < 30 && await main.textContent() === 'Continue'; i++) {
+        if (await page.locator('.match').count()) {
+          const n = await page.locator('.clue-card').count(); assert.ok(n === 4 || n === 5); clues.push(...await page.locator('.clue-card').allTextContents()); await fits('match'); await snap('mix-match', ['light', 'dark']);
+          for (let a = 0; a < n; a++) { await page.locator('.name').nth(a).click(); for (let b = 0; b < n; b++) await page.locator('.clue-card').nth(b).click({ force: true }); } await fits('match done'); await snap('mix-match-done'); kinds.add('match');
+        } else {
+          const pic = await page.locator('.picture-q').count(), gallery = await page.locator('.gallery').count(), kind = gallery ? 'picture' : pic ? 'name' : 'which', title = await page.locator('.question h2').textContent(), options = page.locator('.option');
+          assert.ok(await page.locator('.question h2').evaluate(h => h === document.activeElement), 'the question has the focus'); assert.equal(await page.locator('.tell, .hook, .feedback').count(), 0);
+          if (pic) {
+            assert.equal(await page.locator('.option img').count(), gallery ? 4 : 0); assert.ok(await page.locator('.picture-q img').evaluateAll(is => is.every(x => x.alt && !x.title)));
+            if (gallery) for (const alt of await page.locator('.option img').evaluateAll(is => is.map(x => x.alt))) assert.ok(!title.includes(alt));
+          } else { const clue = await page.locator('.clue').textContent(); assert.ok(!clues.includes(clue), `asked twice: ${clue}`); clues.push(clue); assert.equal(await page.locator('.gap').count(), 0); }
+          if (!kinds.has(`${kind}${run}`)) { await page.waitForTimeout(80); await fits(`${kind} question`); await snap(`mix-${kind}`, ['light', 'dark']); }
+          const right = async () => (await page.locator('.option.right .label').textContent()).trim(); let at = 0;
+          if (run === 1 && real && kind === 'which') { const clue = clues.at(-1), wrong = await options.locator('.label').evaluateAll((ls, own) => ls.findIndex(l => l.textContent !== own), groups.flatMap(g => g.items).find(x => x.clues.includes(clue)).label); at = wrong; }
+          if (size === 'laptop') await page.keyboard.press(String(at + 1)); else await options.nth(at).click();
+          await page.locator('.feedback').waitFor(); const labels = (await options.locator('.label').allTextContents()).map(l => l.trim());
+          assert.ok(groups.some(g => labels.every(l => g.items.some(x => x.label === l)) && (gallery || title === g.ask)), `answers of one group: ${labels.join(', ')}`);
+          const wrongly = await page.locator('.mixed').count(); assert.equal((await page.locator('.verdict-line').textContent()).trim(), wrongly ? `It’s ${(await right()).replace(/^The /, 'the ')}` : 'That’s right'); assert.equal(await page.locator('.feedback .visuals').count(), 0);
+          if (wrongly) { missed++; assert.ok((await page.locator('.mixed p').textContent()).startsWith(`You chose ${labels[at].replace(/^The /, 'the ')}. `)); }
+          if (!kinds.has(`${kind}${wrongly ? 'wrong' : 'right'}`)) { kinds.add(`${kind}${wrongly ? 'wrong' : 'right'}`); await fits(`${kind} answer`); await page.waitForTimeout(400); await snap(`mix-${kind}-${wrongly ? 'wrong' : 'right'}`, ['light', 'dark']); }
+          if (Number((await page.locator('.count').textContent()).split('/')[1]) > start) back = true;
+          if (wrongly && await page.locator('.mixed button').count() && !kinds.has('compared')) { await page.locator('.mixed button').click(); assert.equal(await page.locator('dialog .close > li').count(), 2); await fits('compare after a mix-up'); await snap('mixed-up'); await page.keyboard.press('Escape'); await page.locator('dialog').waitFor({ state: 'detached' }); kinds.add('compared'); }
+          kinds.add(kind).add(`${kind}${run}`);
         }
-        const pic = await page.locator('.picture-q').count(); if (size === 'laptop') { await page.waitForTimeout(100); await page.keyboard.press('1'); } else await page.locator('.option').first().click(); await page.locator('.feedback').waitFor(); if (pic) { await fits('picture answer'); await snap('picture-answer', ['light', 'dark']); }
-        if (await page.locator('.mixed button').count() && !kinds.has('compared')) { await page.locator('.mixed button').click(); assert.equal(await page.locator('dialog .close > li').count(), 2); await fits('compare after a mix-up'); await snap('mixed-up'); await page.keyboard.press('Escape'); await page.locator('dialog').waitFor({ state: 'detached' }); kinds.add('compared'); }
+        await main.click();
       }
-      await page.locator('.session-actions .main').click();
+      await page.getByRole('heading', { name: 'Nicely sorted' }).waitFor(); if (missed > 2) assert.ok(back, 'a miss comes back');
     }
-    assert.ok(kinds.has('name') && kinds.has('picture'), 'both kinds of picture round'); assert.equal(JSON.stringify(await state()), was, 'picture rounds are not recorded');
+    for (const kind of ['match', 'which', 'name', 'picture']) assert.ok(kinds.has(kind), `a ${kind} round`); assert.equal(JSON.stringify(await state()), was, 'these rounds are not recorded');
     // In a longer review they turn up now and then, outside the count.
     await page.evaluate(([k, real]) => { const s = JSON.parse(localStorage.getItem(k)), m = Object.values(s.facts).find(f => f.m).m, ids = real ? [] : ['three-a', 'three-b', 'four'].flatMap(t => Array.from({ length: 5 }, (_, i) => `${t}.fact-${i}`)); for (const id of ids) s.facts[id] = { learned: 1, m: { ...m, due: Date.now() - 1e6, last: Date.now() - 5e8 } }; localStorage.setItem(k, JSON.stringify(s)); }, [KEY, real]);
     if (!real) {

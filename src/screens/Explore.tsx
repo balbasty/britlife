@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { content, dated, sets } from '../app-content';
+import { content, dated, mixGroups, sets } from '../app-content';
 import { CHAPTERS } from '../lib/content';
 import { cluster, placesOf, spots, type Spot } from '../lib/places';
 import { project } from '../lib/grid';
@@ -113,7 +113,7 @@ function LineupsTab({ id }: { id: string }) {
   return (
     <div class="lineup-page">
       <a class="backlink" href={`#/${LINEUPS}`}><Icon name="back" size={20} /> All line-ups</a>
-      <div class="lineup-head"><h2>{setName(id)} <small>{plural(set.facts.length, 'fact')}</small></h2><a class="btn main" href={`#/mix-ups/${id}/drill`}>Tell them apart</a></div>
+      <div class="lineup-head"><h2>{setName(id)} <small>{plural(set.facts.length, 'fact')}</small></h2>{mixGroups.has(id) && <a class="btn main" href={`#/mix-ups/${id}/drill`}>Tell them apart</a>}</div>
       <Lineup key={id} set={set} />
       <nav class="turn" aria-label="More line-ups">
         {before && <a href={`#/${LINEUPS}/${before.id}`}><Icon name="back" /><span><small>Previous</small><b>{setName(before.id)}</b></span></a>}

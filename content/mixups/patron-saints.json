@@ -1,0 +1,46 @@
+{
+ "set": "patron-saints",
+ "groups": [
+  {
+   "ask": "Which patron saint?",
+   "items": [
+    {
+     "fact": "uk-today.saint-david",
+     "label": "St David",
+     "clues": [
+      "He is the patron saint of Wales.",
+      "His day is 1 March.",
+      "He is the only one of the four with no cross on the Union Flag."
+     ]
+    },
+    {
+     "fact": "uk-today.saint-patrick",
+     "label": "St Patrick",
+     "clues": [
+      "He is the patron saint of Northern Ireland.",
+      "His day is 17 March.",
+      "His red diagonal cross was added to the Union Flag in 1801."
+     ]
+    },
+    {
+     "fact": "uk-today.saint-george",
+     "label": "St George",
+     "clues": [
+      "He is the patron saint of England.",
+      "His day is 23 April.",
+      "His cross is the red one on white, upright and not diagonal."
+     ]
+    },
+    {
+     "fact": "uk-today.saint-andrew",
+     "label": "St Andrew",
+     "clues": [
+      "He is the patron saint of Scotland.",
+      "His day is 30 November.",
+      "His cross is the white diagonal one on blue."
+     ]
+    }
+   ]
+  }
+ ]
+}

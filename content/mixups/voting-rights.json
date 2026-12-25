@@ -1,0 +1,51 @@
+{
+ "set": "voting-rights",
+ "groups": [
+  {
+   "ask": "In which year?",
+   "items": [
+    {
+     "fact": "global-power.reform-act-1832",
+     "label": "1832",
+     "clues": [
+      "Pocket boroughs and rotten boroughs were abolished.",
+      "A new law moved power from the countryside to the towns."
+     ]
+    },
+    {
+     "fact": "global-power.chartists-1867",
+     "label": "1867",
+     "clues": [
+      "A Reform Act came after petitions by the Chartists, but most men still had no vote.",
+      "A second Reform Act reduced the property that a voter needed."
+     ]
+    },
+    {
+     "fact": "democracy.vote-1918",
+     "label": "1918",
+     "clues": [
+      "Women over 30 gained the vote.",
+      "Women could stand for Parliament for the first time.",
+      "Women's work in a world war helped them to win their first votes."
+     ]
+    },
+    {
+     "fact": "democracy.vote-1928",
+     "label": "1928",
+     "clues": [
+      "Women over 21 gained the vote.",
+      "Women at last got the vote at the same age as men."
+     ]
+    },
+    {
+     "fact": "democracy.vote-1969",
+     "label": "1969",
+     "clues": [
+      "The voting age became 18.",
+      "The voting age was lowered for men and women together."
+     ]
+    }
+   ]
+  }
+ ]
+}

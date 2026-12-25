@@ -1,0 +1,188 @@
+{
+  "set": "monarchs",
+  "groups": [
+    {
+      "ask": "Which early king?",
+      "items": [
+        {
+          "fact": "early-britain.alfred",
+          "label": "Alfred the Great",
+          "clues": [
+            "He defeated the Vikings.",
+            "Under him, the Anglo-Saxon kingdoms of England joined together."
+          ]
+        },
+        {
+          "fact": "early-britain.cnut",
+          "label": "Cnut",
+          "clues": [
+            "He was the first Danish king of England.",
+            "He began a short line of foreign kings in England."
+          ]
+        },
+        {
+          "fact": "early-britain.kenneth-macalpin",
+          "label": "Kenneth MacAlpin",
+          "clues": [
+            "He brought the people of the north together under a single king.",
+            "Fear of Viking attacks led the peoples of the north to unite under him."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which Tudor king or queen?",
+      "items": [
+        {
+          "fact": "tudors-stuarts.henry-vii",
+          "label": "Henry VII",
+          "clues": [
+            "This monarch was the first of the Tudors.",
+            "This monarch reduced the power of the nobles.",
+            "This monarch built up the crown’s financial reserves."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.henry-viii",
+          "label": "Henry VIII",
+          "clues": [
+            "This monarch broke away from the Church of Rome.",
+            "This monarch married six times.",
+            "This monarch reigned from 1509 to 1547."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.edward-vi",
+          "label": "Edward VI",
+          "clues": [
+            "This monarch died at the age of 15.",
+            "The Book of Common Prayer dates from this reign."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.mary-i",
+          "label": "Mary I",
+          "clues": [
+            "This monarch became known as “Bloody”.",
+            "This devout Catholic persecuted Protestants."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.elizabeth-religion",
+          "label": "Elizabeth I",
+          "clues": [
+            "This monarch re-established the Church of England.",
+            "This monarch kept a balance between Catholics and more extreme Protestants.",
+            "The next on the throne was a cousin who was already King of Scotland."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which king?",
+      "items": [
+        {
+          "fact": "tudors-stuarts.james-i",
+          "label": "James I",
+          "clues": [
+            "He was already King of Scotland when he inherited the English throne.",
+            "He was the first to be king of both England and Scotland."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.charles-i-execution",
+          "label": "Charles I",
+          "clues": [
+            "He ruled without Parliament for 11 years.",
+            "After his execution, England became a republic.",
+            "A Scottish army rose up against his Prayer Book."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.restoration",
+          "label": "Charles II",
+          "clues": [
+            "Parliament invited him back from exile in 1660.",
+            "His return to the throne is known as the Restoration.",
+            "The Royal Society was formed during his reign."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.james-ii",
+          "label": "James II",
+          "clues": [
+            "He was a Roman Catholic who came to the throne after his brother.",
+            "The birth of his son raised fears that England would become Catholic again."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.glorious-revolution",
+          "label": "William III",
+          "clues": [
+            "Protestants asked him to take the throne in 1688.",
+            "He was already ruler of the Netherlands when he was offered the throne.",
+            "He ruled jointly with Mary."
+          ]
+        },
+        {
+          "fact": "global-power.george-i",
+          "label": "George I",
+          "clues": [
+            "He was German and spoke little English.",
+            "Parliament chose him in 1714 as the nearest Protestant relative.",
+            "He relied on his ministers because his English was poor."
+          ]
+        }
+      ]
+    },
+    {
+      "ask": "Which queen?",
+      "items": [
+        {
+          "fact": "tudors-stuarts.mary-i",
+          "label": "Mary I",
+          "clues": [
+            "She persecuted Protestants in England.",
+            "She became known as “Bloody”."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.elizabeth-religion",
+          "label": "Elizabeth I",
+          "clues": [
+            "She held her own cousin prisoner for 20 years, then had her executed.",
+            "She re-established the Church of England.",
+            "She died in 1603 without children, and a cousin inherited the throne."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.mary-queen-of-scots",
+          "label": "Mary, Queen of Scots",
+          "clues": [
+            "She came to the throne when she was a week old.",
+            "She spent 20 years as a prisoner in England.",
+            "She was executed on the orders of her cousin."
+          ]
+        },
+        {
+          "fact": "global-power.victoria",
+          "label": "Victoria",
+          "clues": [
+            "She came to the throne at the age of 18.",
+            "She reigned for almost 64 years.",
+            "Her reign ended in 1901."
+          ]
+        },
+        {
+          "fact": "democracy.elizabeth-ii",
+          "label": "Elizabeth II",
+          "clues": [
+            "She came to the throne in 1952.",
+            "She celebrated her Diamond Jubilee in 2012.",
+            "She reigned for 70 years."
+          ]
+        }
+      ]
+    }
+  ]
+}

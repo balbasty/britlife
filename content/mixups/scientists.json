@@ -1,0 +1,68 @@
+{
+  "set": "scientists",
+  "groups": [
+    {
+      "ask": "Which scientist?",
+      "items": [
+        {
+          "fact": "world-wars.fleming",
+          "label": "Alexander Fleming",
+          "clues": [
+            "He discovered penicillin.",
+            "He made his great discovery in 1928 while researching flu."
+          ]
+        },
+        {
+          "fact": "world-wars.rutherford",
+          "label": "Ernest Rutherford",
+          "clues": [
+            "He led the scientists who first split the atom.",
+            "He led his famous team in Manchester and then in Cambridge."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.royal-society-newton",
+          "label": "Isaac Newton",
+          "clues": [
+            "He is famous for his work on gravity.",
+            "He showed that white light is made of colours.",
+            "He was an early member of the Royal Society."
+          ]
+        },
+        {
+          "fact": "since-1945.insulin",
+          "label": "John Macleod",
+          "clues": [
+            "He was a co-discoverer of insulin.",
+            "He helped to find a treatment for diabetes."
+          ]
+        },
+        {
+          "fact": "since-1945.dna",
+          "label": "Francis Crick",
+          "clues": [
+            "He helped to discover the structure of DNA.",
+            "He won the Nobel Prize for a discovery made in 1953."
+          ]
+        },
+        {
+          "fact": "since-1945.ivf",
+          "label": "Robert Edwards",
+          "clues": [
+            "He was a pioneer of IVF.",
+            "His work led to the first test-tube baby.",
+            "He helped to develop a treatment for infertility."
+          ]
+        },
+        {
+          "fact": "since-1945.dolly",
+          "label": "Ian Wilmut",
+          "clues": [
+            "He led the team that cloned a sheep.",
+            "His team was the first to clone a mammal, in 1996."
+          ]
+        }
+      ]
+    }
+  ]
+}

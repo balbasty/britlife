@@ -1,0 +1,50 @@
+{
+ "set": "world-bodies",
+ "groups": [
+  {
+   "ask": "Which international body?",
+   "items": [
+    {
+     "fact": "world-role.commonwealth-what",
+     "label": "The Commonwealth",
+     "clues": [
+      "Most of its members were once in the British Empire.",
+      "It grew out of the Empire, though a few members were never part of that."
+     ]
+    },
+    {
+     "fact": "world-role.eec-rome",
+     "label": "The European Union",
+     "clues": [
+      "It was set up by the Treaty of Rome.",
+      "It began as an economic partnership, in a treaty signed in 1957."
+     ]
+    },
+    {
+     "fact": "world-role.council-europe",
+     "label": "The Council of Europe",
+     "clues": [
+      "Its main task is to protect and promote human rights.",
+      "Human rights are its business, not trade or defence."
+     ]
+    },
+    {
+     "fact": "world-role.un",
+     "label": "The United Nations",
+     "clues": [
+      "It has more than 190 members.",
+      "It was founded after the Second World War to keep international peace."
+     ]
+    },
+    {
+     "fact": "world-role.nato",
+     "label": "NATO",
+     "clues": [
+      "Its members have promised to help each other if attacked.",
+      "It is a defence group with members on both sides of the Atlantic."
+     ]
+    }
+   ]
+  }
+ ]
+}

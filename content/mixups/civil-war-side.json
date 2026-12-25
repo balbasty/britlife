@@ -1,0 +1,26 @@
+{
+  "set": "civil-war-side",
+  "groups": [
+    {
+      "ask": "Which side in the Civil War?",
+      "items": [
+        {
+          "fact": "tudors-stuarts.civil-war-sides",
+          "label": "Cavaliers",
+          "clues": [
+            "This side supported the king.",
+            "This side was defeated at Marston Moor and Naseby."
+          ]
+        },
+        {
+          "fact": "tudors-stuarts.lord-protector",
+          "label": "Roundheads",
+          "clues": [
+            "This side supported Parliament.",
+            "Oliver Cromwell, the future Lord Protector, was on this side."
+          ]
+        }
+      ]
+    }
+  ]
+}

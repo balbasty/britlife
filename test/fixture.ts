@@ -1,4 +1,4 @@
-import type { Fact, Question, TopicFile } from '../src/lib/types';
+import type { Fact, MixFile, Question, TopicFile } from '../src/lib/types';
 /** Made-up topics, large enough to compose a full test. Used by unit tests and by `vite --mode fixture`. */
 export const PICTURED = 7;
 const PLACES = [['Exampleton', 51.5, -0.12], ['Testbury', 53.4, -2.98], ['Mockford', 55.95, -3.2], ['Sampleby', 54.6, -5.93], ['Overseas Isle', -51.7, -57.85]] as const;
@@ -37,3 +37,8 @@ function topic(id: string, chapter: 1 | 2 | 3 | 4 | 5, order: number, n: number)
   return { topic: { id, chapter, order, title: `Topic ${id}`, emoji: '🧭', summary: 'A made-up topic.', story: 'Once upon a time there was a **test** with a story.', lessons }, facts, questions };
 }
 export default [topic('one', 1, 1, 4), topic('two', 2, 1, 4), topic('three-a', 3, 1, 12), topic('three-b', 3, 2, 12), topic('four', 4, 1, 12), topic('five', 5, 1, 12)] as unknown[];
+
+/** Rounds for "Tell them apart": one big group, a small one with few clues, and two groups in which one fact has two names. Sets one and five have none. */
+const TREES = ['Alder', 'Birch', 'Cedar', 'The Damson', 'Elm'];
+const group = (id: string, ask: string, facts: number[], clues = 3) => ({ ask, items: facts.map((i, n) => ({ fact: `${id}.fact-${i}`, label: TREES[n]!, clues: [`It is number ${i} in the row.`, `Exactly ${i} geese live next to it, and they have done so for as long as anybody knows.`, `It was planted ${i} years after the pond was dug.`].slice(0, clues) })) });
+export const mixups: MixFile[] = [{ set: 'two', groups: [group('two', 'Which tree?', [0, 1, 2, 3], 2)] }, { set: 'three-a', groups: [group('three-a', 'Which tree came first?', [0, 1, 2]), group('three-a', 'Which tree came later?', [2, 3, 4])] }, { set: 'three-b', groups: [group('three-b', 'Which tree?', [1, 2, 3])] }, { set: 'four', groups: [group('four', 'Which tree?', [0, 1, 2, 3, 4])] }];

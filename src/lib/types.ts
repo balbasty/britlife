@@ -17,4 +17,9 @@ export interface Question {
   id: string; facts: string[]; type: 'single' | 'multi' | 'tf' | 'statement'; stem: string; options: string[]; answer: number[]; explain: string;
   level?: Level; test?: true;
 }
+/** Hand-written material for "Tell them apart", one file for each set of look-alikes: see docs/CONTENT.md. */
+export interface MixFile { set: string; groups: { ask: string; items: { fact: string; label: string; clues: string[] }[] }[] }
+/** One of several answers to the same question. `label` is its short name, not the fact's title. */
+export interface MixItem { fact: Fact; label: string; clues: string[] }
+export interface MixGroup { ask: string; items: MixItem[] }
 export interface TopicFile { topic: Topic; facts: Fact[]; questions: Question[] }
