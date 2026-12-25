@@ -213,3 +213,5 @@ describe('maps and time', () => {
     for (let i = 0; i < 20; i++) { const r = orderingRound(pool, 6, a => shuffle(a, seeded(i))); expect(r).toHaveLength(6); expect(r.some(f => f.id === 'x.vague')).toBe(false); }
   });
 });
+
+it('schedules a fact last seen on a device whose clock runs ahead', () => { const now = Date.UTC(2026, 0, 5), m = schedule({ due: now, last: now + 3 * 864e5, s: 3, d: 5, reps: 1, lapses: 0, st: 2 }, Rating.Good, now); expect(m.last).toBe(now + 3 * 864e5); expect(m.reps).toBe(2); });

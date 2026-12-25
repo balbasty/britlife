@@ -26,6 +26,7 @@ const STEPS: Record<Device, { lead?: string; steps: Step[]; after?: string }> = 
 };
 const IOS: Device[] = ['iphone', 'ipad', 'ios-other', 'inside'];
 
+const REMOVAL = 'If you ever remove the app from your Home Screen, the progress kept in it is deleted. Sync or save a copy first, and check that it says “Last synced just now”.';
 /** In Safari on a Mac, and on any iPhone or iPad, the installed app cannot see what the browser has stored, so progress has to be carried across. */
 function TakeAlong() {
   const sync = useSync(), [said, setSaid] = useState<{ bad?: boolean; text: string } | null>(null);
@@ -33,6 +34,7 @@ function TakeAlong() {
   return (
     <div class="takealong"><h3>First, take your progress with you</h3>
       <p>The installed app keeps its own progress, apart from this browser’s. It starts empty.</p>
+      {here().ios && <p>{REMOVAL}</p>}
       {sync.connected ? <><p>You have Google sync, so sync here now. Then sign in with Google in the new app.</p><p class="btnrow"><button type="button" class="btn" disabled={sync.busy} onClick={syncNow}>{sync.busy ? 'Syncing…' : 'Sync now'}</button></p>
         {sync.problem ? <p class="msg bad" role="alert"><Icon name="info" size={20} /> <span>{sync.problem.text}</span></p> : sync.ask && <p><a href="#/settings">There is one more step in Settings.</a></p>}</>
         : <><p>Save it to a file here, then load the file in the new app’s Settings.</p><p class="btnrow"><button type="button" class="btn" onClick={save}>Save a copy</button></p></>}
@@ -63,7 +65,7 @@ function useAdd() {
 
 export function InstallSection() {
   const { label, act, panel } = useAdd();
-  if (installed()) return null;
+  if (installed()) return here().ios ? <section class="install"><h2>On your Home Screen</h2><p>{REMOVAL}</p></section> : null;
   return <section class="install"><h2>Add to your home screen</h2><p>It then opens like any other app, in a window of its own.</p><p class="btnrow"><button type="button" class="btn" onClick={act}>{label}</button></p>{panel}</section>;
 }
 

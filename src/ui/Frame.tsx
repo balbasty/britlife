@@ -2,7 +2,8 @@ import { Fragment, type ComponentChildren } from 'preact';
 import { useLayoutEffect, useState } from 'preact/hooks';
 import { RESCUE_KEY, store } from '../lib/store';
 import { useUpdates } from '../lib/update';
-import { AccountButton, AccountPanel, SignInNotice } from './Account';
+import { AccountButton, AccountPanel } from './Account';
+import { SyncNotice } from './SyncHelp';
 import { Icon, type IconName } from './bits';
 
 export const NAV: { path: string; name: string; icon: IconName; also?: string[]; extra?: boolean }[] = [
@@ -21,7 +22,7 @@ export function Frame({ page, children }: { page: string; children: ComponentChi
         <ul>{NAV.map(n => <Fragment key={n.path}>{n.path === 'settings' && <li class="extra account"><AccountButton onOpen={open} /></li>}<li class={`${n.extra ? 'extra' : ''} nav-${n.path}`}><a href={`#/${n.path}`} aria-current={page === n.path || n.also?.includes(page) ? 'page' : undefined}><Icon name={n.icon} /><span>{n.name}</span></a></li></Fragment>)}</ul>
       </nav>
       <div class="gear"><AccountButton small onOpen={open} /><a class="iconbtn" href="#/settings" aria-label="Settings" aria-current={page === 'settings' ? 'page' : undefined}><Icon name="settings" /></a></div>
-      <main id="main"><SaveNotice /><UpdateNotice page={page} /><SignInNotice page={page} /><div class="page">{children}</div></main>
+      <main id="main"><SaveNotice /><UpdateNotice page={page} /><SyncNotice page={page} /><div class="page">{children}</div></main>
       {panel && <AccountPanel onClose={() => setPanel(false)} />}
     </div>
   );
@@ -31,7 +32,8 @@ function SaveNotice() {
   const text = store.status === 'newer' ? 'A newer version of the app saved your progress. Reload the page to catch up; nothing you do here is being saved.'
     : store.status === 'full' ? 'This browser has run out of storage, so new progress is not being saved. Save a copy from Settings before you close the page.'
     : store.status === 'unavailable' ? 'This browser is not letting the app save, perhaps because of private browsing. Progress lasts until you close the page.'
-    : store.rescued ? 'Your saved progress could not be read, so you are starting fresh. The unreadable data has been kept in this browser under ' + RESCUE_KEY + '. If you have a copy, load it from Settings.' : null;
+    : store.rescued ? 'Your saved progress could not be read, so you are starting fresh. The unreadable data has been kept in this browser under ' + RESCUE_KEY + '. If you have a copy, load it from Settings.'
+    : store.refused ? 'The last change could not be saved, so it was left out. The rest of your progress is safe.' : null;
   return text && <p class="strip-note" role="alert"><Icon name="info" size={20} /> <span class="grow">{text}{store.status === 'newer' && <> <button type="button" class="btn small" onClick={() => location.reload()}>Reload</button></>}</span></p>;
 }
 /** Decided as a page opens, so that nothing moves under a finger. Most of the time the app updates unseen and this never shows. */

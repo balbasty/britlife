@@ -5,10 +5,12 @@ export type Trouble = 'signed-out' | 'offline' | 'busy' | 'full' | 'off' | 'gone
 /** Carries a kind only: never a token, an address or a reply from the server. */
 export class DriveError extends Error { constructor(readonly kind: Trouble) { super(`Drive: ${kind}`); } }
 
-const API = 'https://www.googleapis.com', NAME = 'progress.json';
+const API = 'https://www.googleapis.com', NAME = 'progress.json', ASIDE = 'progress-set-aside.json';
 const REVOKE = 'https://oauth2.googleapis.com/revoke';
 const ID = /^[\w-]{5,200}$/;
-export interface RemoteFile { id: string; sum: string; created: string; size: number }
+export interface RemoteFile { id: string; sum: string; created: string; size: number; changed?: string }
+/** An earlier version of a file. Drive keeps them for about 30 days. */
+export interface Revision { id: string; sum: string; at: number; size: number }
 
 async function readCapped(r: Response, max: number): Promise<string> {
   const reader = r.body?.getReader();
@@ -70,17 +72,38 @@ export class Drive {
       return readAccount(displayName, emailAddress);
     } catch { this.signal.throwIfAborted(); return null; }
   }
-  /** Oldest first, so that every device agrees which copy to keep. */
-  async list(): Promise<RemoteFile[]> {
-    const q = new URLSearchParams({ spaces: 'appDataFolder', q: `name = '${NAME}' and trashed = false`, fields: 'nextPageToken,files(id,md5Checksum,createdTime,size)', pageSize: '100' });
+  /** Oldest first, so that every device agrees which copy to keep. `aside` adds the ones that were replaced because they could not be opened. */
+  async list(aside = false): Promise<RemoteFile[]> {
+    const q = new URLSearchParams({ spaces: 'appDataFolder', q: aside ? `(name = '${NAME}' or name = '${ASIDE}') and trashed = false` : `name = '${NAME}' and trashed = false`, fields: 'nextPageToken,files(id,md5Checksum,createdTime,modifiedTime,size)', pageSize: '100' });
     const x = await this.json(await this.call(`/drive/v3/files?${q}`));
     if (!Array.isArray(x.files) || x.nextPageToken) throw new DriveError('other');
     return (x.files as Record<string, unknown>[]).map(f => {
       if (typeof f.id !== 'string' || !ID.test(f.id) || typeof f.md5Checksum !== 'string' || typeof f.createdTime !== 'string') throw new DriveError('other');
-      return { id: f.id, sum: f.md5Checksum, created: f.createdTime, size: Number(f.size) || 0 };
+      return { id: f.id, sum: f.md5Checksum, created: f.createdTime, size: Number(f.size) || 0, ...(typeof f.modifiedTime === 'string' ? { changed: f.modifiedTime } : {}) };
     }).sort((a, b) => (a.created + a.id < b.created + b.id ? -1 : 1));
   }
   async read(id: string): Promise<string> { return readCapped(await this.call(`/drive/v3/files/${id}?alt=media`), MAX_FILE); }
+  /** Every version Drive still has. Entries that make no sense are left out: this is for finding things again, not for deciding. */
+  async revisions(id: string): Promise<Revision[]> {
+    const out: Revision[] = [];
+    let page = '';
+    for (let n = 0; n < 20; n++) {
+      const q = new URLSearchParams({ fields: 'nextPageToken,revisions(id,modifiedTime,size,md5Checksum)', pageSize: '200', ...(page ? { pageToken: page } : {}) });
+      const x = await this.json(await this.call(`/drive/v3/files/${id}/revisions?${q}`));
+      for (const r of Array.isArray(x.revisions) ? (x.revisions as Record<string, unknown>[]) : []) {
+        const at = typeof r?.modifiedTime === 'string' ? Date.parse(r.modifiedTime) : NaN;
+        if (typeof r?.id === 'string' && r.id.length <= 300 && !Number.isNaN(at)) out.push({ id: r.id, at, sum: typeof r.md5Checksum === 'string' ? r.md5Checksum : '', size: Number(r.size) || 0 });
+      }
+      if (typeof x.nextPageToken !== 'string' || !x.nextPageToken) break;
+      page = x.nextPageToken;
+    }
+    return out;
+  }
+  async readRevision(id: string, revision: string): Promise<string> { return readCapped(await this.call(`/drive/v3/files/${id}/revisions/${encodeURIComponent(revision)}?alt=media`), MAX_FILE); }
+  /** Takes a copy out of sync's way by another name, so that nothing in it is lost. */
+  async setAside(id: string): Promise<void> {
+    try { await this.call(`/drive/v3/files/${id}?fields=id`, { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: ASIDE }) }); } catch (e) { if (!(e instanceof DriveError && e.kind === 'gone')) throw e; }
+  }
   async update(id: string, text: string): Promise<void> {
     await this.call(`/upload/drive/v3/files/${id}?uploadType=media&fields=id`, { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: text });
   }

@@ -1,6 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { ITERATIONS, PassphraseError, exportState, openFile } from '../src/lib/backup';
-import { MAX_FILE, NewerVersionError, StateError, daysUntil, mergeStates, newState, parseState, type State } from '../src/lib/state';
+import { MAX_FILE, NewerVersionError, StateError, daysUntil, erase, mergeStates, newState, parseState, type State } from '../src/lib/state';
 import { KEY, RESCUE_KEY, Store } from '../src/lib/store';
 
 const mem = (last: number) => ({ due: last + 1000, last, s: 3, d: 5, reps: 1, lapses: 0, st: 2 });
@@ -75,7 +75,7 @@ describe('progress files', () => {
   }, 30000);
 });
 
-class Disk { data = new Map<string, string>(); fail: string | null = null; getItem(k: string) { return this.data.get(k) ?? null; } setItem(k: string, v: string) { if (this.fail) throw new DOMException('no', this.fail); this.data.set(k, v); } }
+class Disk { data = new Map<string, string>(); fail: string | null = null; getItem(k: string) { return this.data.get(k) ?? null; } setItem(k: string, v: string) { if (this.fail) throw new DOMException('no', this.fail); this.data.set(k, v); } removeItem(k: string) { this.data.delete(k); } }
 const open = (d: Disk) => new Store(() => d as unknown as Storage);
 const goal = (n: number) => (s: State) => ({ ...s, settings: { ...s.settings, goal: n } });
 
@@ -101,4 +101,38 @@ describe('store', () => {
     const d = new Disk(); d.data.set(KEY, '{broken'); const s = open(d); expect(s.rescued).toBe(true); expect(d.data.get(RESCUE_KEY)).toBe('{broken');
     const newer = JSON.stringify({ ...copy(), v: 99 }), e = new Disk(); e.data.set(KEY, newer); const t = open(e); t.update(goal(40)); expect(t.status).toBe('newer'); expect(e.data.get(KEY)).toBe(newer);
   });
+  it('never loses progress it could not read at first', () => {
+    const d = new Disk(); d.data.set(KEY, JSON.stringify(copy())); let down = true;
+    const s = new Store(() => { if (down) throw new DOMException('no', 'UnknownError'); return d as unknown as Storage; }); expect(s.status).toBe('unavailable');
+    s.update(x => ({ ...x, facts: { 'b.y': { learned: 1 } } })); down = false; s.update(goal(40));
+    expect(s.status).toBe('ok'); expect(Object.keys(open(d).state.facts).sort()).toEqual(['a.x', 'b.y']); expect(open(d).state.active).toEqual(sample().active);
+  });
+  it('joins what another tab saved while this one could not save', () => {
+    const d = new Disk(), a = open(d), b = open(d); d.fail = 'QuotaExceededError'; a.update(s => ({ ...s, facts: { 'a.x': { learned: 1 } } })); d.fail = null;
+    b.update(s => ({ ...s, facts: { ...s.facts, 'b.y': { learned: 1 } } })); a.update(x => x); expect(Object.keys(open(d).state.facts).sort()).toEqual(['a.x', 'b.y']);
+  });
+  it('does not save what it could not read back', () => {
+    const d = new Disk(), s = open(d); s.update(goal(40)); s.update(goal(NaN)); expect(s.refused).toBe(true); expect(s.state.settings.goal).toBe(40); expect(open(d).state.settings.goal).toBe(40); s.update(goal(10)); expect(s.refused).toBe(false);
+  });
+  it('never puts one rescue over another', () => { const d = new Disk(); for (const t of ['{one', '{two', '{two']) { d.data.set(KEY, t); open(d); } expect(d.data.get(RESCUE_KEY)).toBe('{one'); expect(d.data.get(`${RESCUE_KEY}-2`)).toBe('{two'); expect(d.data.size).toBe(3); });
+});
+
+const having = (...ids: string[]) => (s: State): State => ({ ...s, facts: Object.fromEntries(ids.map(id => [id, { learned: 1 }])) });
+const names = (s: Store) => s.copies().map(k => Object.keys(k.state.facts).join());
+describe('copies set aside', () => {
+  it('are made before anything is dropped, and not for ordinary changes', () => {
+    const d = new Disk(), s = open(d); s.update(having('a.x')); s.update(having('a.x', 'a.y')); expect(s.copies()).toEqual([]);
+    expect(s.update(erase, 'erase')).toBe(true); expect(names(s)).toEqual(['a.x,a.y']); expect(s.copies()[0]!.why).toBe('erase'); s.update(erase, 'erase'); expect(s.copies()).toHaveLength(1);
+    s.dropCopies(); expect(s.copies()).toEqual([]); expect([...d.data.keys()]).toEqual([KEY]);
+  });
+  it('keep the last three different ones, letting go first of what another also holds', () => {
+    const t = vi.spyOn(Date, 'now'); let n = 1e12; t.mockImplementation(() => ++n);
+    const s = open(new Disk()); for (const ids of [['a.big', 'a.x', 'a.y'], ['a.x'], ['b.x'], ['c.x'], ['c.x']]) { s.update(having(...ids)); s.update(erase, 'erase'); } t.mockRestore();
+    expect(names(s)).toEqual(['c.x', 'b.x', 'a.big,a.x,a.y']);
+  });
+  it('give way when there is no room for the progress itself', () => {
+    const d = new Disk(), put = d.setItem.bind(d); d.setItem = (k, v) => { if ([...d.data].reduce((n, [x, y]) => n + (x === k ? 0 : y.length), v.length) > 1300) throw new DOMException('no', 'QuotaExceededError'); put(k, v); };
+    const s = open(d); s.update(having('a.x')); s.update(erase, 'erase'); s.update(having(...Array.from({ length: 28 }, (_, i) => `b.fact-${i}`))); expect(s.status).toBe('ok'); expect(Object.keys(open(d).state.facts)).toHaveLength(28); expect(s.copies()).toEqual([]);
+  });
+  it('include an earlier rescue once it can be read', () => { const d = new Disk(); d.data.set(RESCUE_KEY, JSON.stringify(copy())); expect(open(d).copies()).toMatchObject([{ why: 'rescue', at: 1000 }]); });
 });

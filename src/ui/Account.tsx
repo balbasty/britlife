@@ -1,6 +1,6 @@
 import { PERMISSIONS, available, disconnect, signIn, syncNow, useSync } from '../lib/sync';
 import { synced } from '../screens/Sync';
-import { Dialog, Icon } from './bits';
+import { Dialog } from './bits';
 
 /** Google's mark in its own colours, on white, as its guidelines for sign-in buttons ask. Drawn here, so nothing is fetched. */
 export const GoogleMark = () => (
@@ -50,11 +50,4 @@ export function AccountPanel({ onClose }: { onClose: () => void }) {
       <p class="btnrow"><button type="button" class="btn small" onClick={onClose}>Close</button></p>
     </Dialog>
   );
-}
-
-/** After a tap on Sign in from any page, says there what stands in the way. Settings shows it in full already. */
-export function SignInNotice({ page }: { page: string }) {
-  const s = useSync();
-  if (!s.asked || s.busy || page === 'settings' || !(s.ask || s.problem)) return null;
-  return <p class="strip-note" role="status"><Icon name="info" size={20} /> <span>{s.ask ? 'One more step before this device can sync. ' : `${s.problem!.text} `}{(s.ask || s.connected) && <a href="#/settings">Open Settings</a>}</span></p>;
 }

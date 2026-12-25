@@ -281,3 +281,6 @@ dialog { margin: auto; background: var(--paper); color: var(--ink); border: 0; b
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
 [data-motion='reduced'] *, [data-motion='reduced'] *::before { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 @media (forced-colors: active) { .bar span, .session-bar span, .passline span { background: Highlight; } .qgrid .answered, [aria-pressed='true'] { border: 3px solid Highlight; } }
+.stacked > * + * { margin-top: .6rem; } .unfinished { border-left-width: 8px; padding: 1rem; } .strip-note .btn.main { background: var(--main); }
+.versions li { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .7rem 0; border-top: 1.5px solid var(--line); } .versions b, .versions span, .versions small { display: block; } .versions small { color: var(--soft); } .versions b .tag { display: inline-block; margin-left: .5rem; padding: .05rem .45rem; background: var(--sun); color: #14211f; border-radius: 3px; font-size: .8rem; } .versions .btn { flex: none; } .earlier .msg:empty { display: none; }
+.report ul { margin: .4rem 0 .8rem; font-size: .95rem; } .report li { padding: .4rem 0; border-top: 1.5px solid var(--line); overflow-wrap: anywhere; } .report .btnrow { align-items: center; }

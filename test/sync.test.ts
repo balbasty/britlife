@@ -1,10 +1,11 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { exportState, newLock, openFile } from '../src/lib/backup';
-import { NewerVersionError, StateError, changeSettings, combineWith, erase, joinMocks, mergeStates, newState, parseState, replaceWith, sameShared, toShared, type State } from '../src/lib/state';
+import { NewerVersionError, StateError, acceptErase, changeSettings, combineWith, erase, joinMocks, mergeStates, newState, parseState, replaceWith, sameShared, toShared, type State } from '../src/lib/state';
 import { readAccount, sameAccount } from '../src/lib/sync/account';
 import { PENDING_KEY, SCOPE, TokenBox, beginSignIn, takeReply, validClientId } from '../src/lib/sync/auth';
 import { Drive, DriveError, type RemoteFile } from '../src/lib/sync/drive';
-import { FutureCopy, NeedsChoice, NeedsPassphrase, OtherCopy, holdsCopy, syncOnce, type Local, type Plan } from '../src/lib/sync/engine';
+import { distinct, findEarlier, fullest, openShut } from '../src/lib/sync/earlier';
+import { EraseAhead, FutureCopy, NeedsChoice, NeedsPassphrase, OtherCopy, holdsCopy, syncOnce, type Local, type Plan } from '../src/lib/sync/engine';
 import { GOOGLE_CLIENT_ID } from './config';
 import { GOOGLE_CLIENT_ID as SHIPPED } from '../src/config';
 
@@ -99,21 +100,23 @@ describe('sign-in', () => {
     const box = new Box(), s = start(box).searchParams.get('state')!, { r, seen } = back(box, good(s));
     expect(r).toEqual({ kind: 'token', token: 'ya29.tokentokentoken', expiresAt: 2000 + 3599e3, then: 'sync' });
     expect(seen).toEqual(['/app/', '/app/#/settings']); expect(box.data.size).toBe(0);
-    const replay = back(box, good(s)); expect(replay.r).toBeNull(); expect(replay.seen).toEqual(['/app/']);
+    const replay = back(box, good(s)); expect(replay.r).toEqual({ kind: 'stray' }); expect(replay.seen).toEqual(['/app/']);
   });
   it('cleans up and ignores a reply nobody asked for', () => {
-    for (const h of [good('0'.repeat(64)), '#error=access_denied', '#access_token=x']) { const { r, seen } = back(new Box(), h); expect(r).toBeNull(); expect(seen).toEqual(['/app/']); }
-    const q = back(new Box(), '#/today', { search: '?code=abc&state=1' }); expect(q.r).toBeNull(); expect(q.seen).toEqual(['/app/']);
+    for (const h of [good('0'.repeat(64)), '#error=access_denied', '#access_token=x']) { const { r, seen } = back(new Box(), h); expect(r).toEqual({ kind: 'stray' }); // nothing of the reply is passed on
+      expect(seen).toEqual(['/app/']); }
+    const q = back(new Box(), '#/today', { search: '?code=abc&state=1' }); expect(q.r).toEqual({ kind: 'stray' }); expect(q.seen).toEqual(['/app/']);
   });
   it('leaves ordinary addresses alone', () => { const box = new Box(); start(box); for (const h of ['', '#/today', '#/quiz/state=1&error=2', '#top']) expect(back(box, h)).toEqual({ r: null, seen: [] }); expect(box.data.size).toBe(1); });
   it.each<[string, (h: string) => string, string, number?]>([
     ['forged state', h => h.replace(/state=\w+/, `state=${'a'.repeat(64)}`), 'mismatch'], ['missing state', h => h.replace(/state=\w+&/, ''), 'mismatch'], ['doubled state', h => `${h}&state=${'a'.repeat(64)}`, 'mismatch'],
     ['missing scope', h => h.replace(/&scope=.*/, ''), 'scope'], ['other scope', h => h.replace('drive.appdata', 'drive'), 'scope'], ['refusal', h => h.replace(/access_token=[^&]+/, 'error=access_denied'), 'denied'],
-    ['odd token', h => h.replace('ya29.', '<b>'), 'other'], ['no expiry', h => h.replace('3599', 'soon'), 'other'], ['late reply', h => h, 'none', 1000 + 11 * 60e3],
+    ['odd token', h => h.replace('ya29.', '<b>'), 'other'], ['no expiry', h => h.replace('3599', 'soon'), 'other'], ['late reply', h => h, 'mismatch', 1000 + 11 * 60e3],
   ])('rejects %s', (_, spoil, reason, now) => {
     const box = new Box(), s = start(box).searchParams.get('state')!, { r, seen } = back(box, spoil(good(s)), { now });
-    expect(r).toEqual(reason === 'none' ? null : { kind: 'failed', reason }); expect(seen[0]).toBe('/app/'); expect(seen.join()).not.toContain('ya29'); expect(box.data.size).toBe(0);
+    expect(r).toEqual({ kind: 'failed', reason }); expect(seen[0]).toBe('/app/'); expect(seen.join()).not.toContain('ya29'); expect(box.data.size).toBe(0);
   });
+  it('remembers that the person only wanted to look', () => { const box = new Box(), u = new URL(beginSignIn({ clientId: GOOGLE_CLIENT_ID, redirectUri: 'https://x.example/app/', box, route: '#/settings', then: 'restore', now: 1000 })); expect(back(box, good(u.searchParams.get('state')!)).r).toMatchObject({ kind: 'token', then: 'restore' }); });
   it('never returns to an address from outside', () => { for (const route of ['https://evil.test', '#//evil.test/<b>', 'javascript:1', '']) { const box = new Box(); start(box, route); expect(JSON.parse(box.data.get(PENDING_KEY)!).route).toBe('#/today'); } });
   it('drops the token a minute early and keeps it out of any printout', () => {
     vi.useFakeTimers(); const gone = vi.fn(), t = new TokenBox(gone);
@@ -135,6 +138,11 @@ class Cloud {
 }
 const device = (s: State) => { const d = { s, copies: [] as string[], local: null as unknown as Local }; d.local = { get: () => d.s, merge: f => { d.s = f(d.s); } }; return d; };
 const run = async (c: Cloud, d: { local: Local; copies: string[] }, plan: Partial<Plan> = {}) => { const done = await syncOnce(c as unknown as Drive, d.local, { locks: [], expectLock: false, copies: d.copies, ...plan }); d.copies = done.copies; return done; };
+/** Following an erase from elsewhere is asked about first, with nothing changed here or in Drive, and happens once agreed to. */
+const agree = async (c: Cloud, d: ReturnType<typeof device>) => {
+  const was = d.s, cloud = [...c.files.values()], e = await run(c, d).catch(x => x); expect(e).toBeInstanceOf(EraseAhead); expect(e.here).toBe(true); expect(d.s).toBe(was); expect([...c.files.values()]).toEqual(cloud);
+  d.s = acceptErase(d.s, e.mark); await run(c, d); return e as EraseAhead;
+};
 const withFact = (id: string): State => ({ ...newState(1), facts: { [id]: { learned: 5 } } });
 const stored = (c: Cloud) => { const o = openFile([...c.files.values()][0]!); if (o.locked) throw new Error('locked'); return o.state; };
 
@@ -167,7 +175,7 @@ describe('syncing', () => {
     await expect(run(c, d)).rejects.toThrow(type as typeof StateError); expect([...c.files.values()][1]).toBe(text); expect(c.calls).not.toContain('write'); expect(c.calls).not.toContain('remove'); expect(d.s).toBe(was);
   });
   it('spreads an erase', async () => {
-    const c = new Cloud(), a = device(busy()), b = device(busy()); await run(c, a); await run(c, b); a.s = erase(a.s); await run(c, a); await run(c, b);
+    const c = new Cloud(), a = device(busy()), b = device(busy()); await run(c, a); await run(c, b); a.s = erase(a.s); await run(c, a); await agree(c, b);
     expect(b.s.facts).toEqual({}); expect(stored(c).mocks).toEqual([]);
   });
   it('locks, asks, changes and unlocks', async () => {
@@ -192,7 +200,7 @@ describe('separate histories', () => {
       old.s = { ...old.s, facts: { ...old.s.facts, 'c.z': { learned: 6 } } }; // studied since, not yet synced
       await run(c, fresh); expect(facts(fresh)).toEqual(['a.x', 'b.y']); expect(stored(c).resetAt).toBe(copyMark);
       await run(c, old); await run(c, fresh); expect(facts(old)).toEqual(['a.x', 'b.y', 'c.z']); expect(facts(fresh)).toEqual(facts(old));
-      fresh.s = erase(fresh.s); await run(c, fresh); await run(c, old); expect(facts(old)).toEqual([]); // from here on an erase counts
+      fresh.s = erase(fresh.s); await run(c, fresh); await agree(c, old); expect(facts(old)).toEqual([]); // from here on an erase counts
     }
   });
   it('holds for another account, and for a copy deleted and made again', async () => {
@@ -241,7 +249,7 @@ describe('dates that lie ahead', () => {
       const text = [...c.files.values()][0]; await expect(run(c, b)).rejects.toBeInstanceOf(FutureCopy); expect(b.s).toBe(was); expect([...c.files.values()]).toEqual([text]);
       await run(c, b, { repair: true }); expect(facts(b)).toEqual(['a.x', 'b.y']); expect(c.files.size).toBe(1);
       await run(c, a); expect(facts(a)).toEqual(['a.x', 'b.y']); expect(a.s[mark]).toBeLessThan(Date.now() + DAY); await run(c, b); // the clock is right again
-      b.s = erase(b.s); await run(c, b); await run(c, a); expect(facts(a)).toEqual([]);
+      b.s = erase(b.s); await run(c, b); await agree(c, a); expect(facts(a)).toEqual([]);
     }
   });
   it('an erase works again after a clock that ran ahead', async () => {
@@ -292,4 +300,61 @@ describe('Drive calls', () => {
     net.mockReset().mockRejectedValue(new TypeError('x')); expect(await make().about()).toBeNull(); expect(refused).not.toHaveBeenCalled();
   });
   it('refuses odd listings', async () => { for (const x of [{}, { files: [{ id: '../../x', md5Checksum: 'a', createdTime: 'b' }] }, { files: [], nextPageToken: 'x' }, 'nope']) { net.mockResolvedValue(reply(200, x)); await expect(make().list()).rejects.toMatchObject({ kind: 'other' }); } });
+});
+
+const mem = (last: number) => ({ due: last + 1000, last, s: 3, d: 5, reps: 1, lapses: 0, st: 2 });
+const studied = (id: string, last: number): State => ({ ...newState(1), facts: { [id]: { learned: last, m: mem(last) } }, days: { '2026-01-01': { n: 3, right: 1, learned: 1 } } });
+describe('bringing progress back', () => {
+  const restore = (d: ReturnType<typeof device>, v: State) => { d.s = combineWith(d.s, v); return { rejoin: { at: Date.now(), mark: d.s.resetAt } }; };
+  it.each([['the same mark', 100, 100, true], ['an older mark here', 0, 100, true], ['a newer mark here', 200, 100, true], ['a copy new to this device', 0, 100, false], ['a new copy, newer mark here', 200, 100, false]] as const)('survives the next sync and spreads: %s', async (_, here, there, known) => {
+    const c = new Cloud(), old = device({ ...withFact('a.x'), resetAt: there }); await run(c, old); // the copy as it is now
+    const d = device({ ...newState(1), resetAt: here }); if (known) d.copies = old.copies;
+    const plan = restore(d, { ...studied('v.v', 5), resetAt: 0 }); expect(d.s.resetAt).toBe(here);
+    await run(c, d, plan); expect(facts(d)).toEqual(['a.x', 'v.v']); expect(facts({ s: stored(c) })).toEqual(['a.x', 'v.v']);
+    await run(c, d); await run(c, old); expect(facts(old)).toEqual(['a.x', 'v.v']); const third = device(newState(1)); await run(c, third); expect(facts(third)).toEqual(['a.x', 'v.v']); await run(c, d); expect(facts(d)).toEqual(['a.x', 'v.v']);
+  });
+  it('gives way to an erase made after it, but only once agreed to', async () => {
+    const c = new Cloud(), a = device(withFact('a.x')); await run(c, a); const d = device(newState(1)); await run(c, d);
+    const plan = { rejoin: { at: 50, mark: 0 } }; d.s = combineWith(d.s, studied('v.v', 5)); a.s = erase(a.s); await run(c, a);
+    await expect(run(c, d, plan)).rejects.toBeInstanceOf(EraseAhead); expect(facts(d)).toEqual(['a.x', 'v.v']);
+  });
+  it('keeping progress when asked puts it back everywhere', async () => {
+    const c = new Cloud(), a = device(busy()), b = device(busy()); await run(c, a); await run(c, b); a.s = erase(a.s); await run(c, a);
+    const e = await run(c, b).catch(x => x); expect(e.gone).toEqual({ facts: 1, answers: 0, mocks: 1 });
+    await run(c, b, { rejoin: { at: e.mark, mark: b.s.resetAt } }); expect(facts(b)).toEqual(['a.x']); await run(c, a); expect(facts(a)).toEqual(['a.x']); expect(a.s.mocks).toHaveLength(1); await run(c, b); expect(facts(b)).toEqual(['a.x']);
+  });
+  it('an old erase here does not quietly clear what others have studied since', async () => {
+    const c = new Cloud(), a = device(withFact('a.x')), b = device(newState(1)); await run(c, a); await run(c, b); b.s = { ...erase(b.s), resetAt: 1000 }; a.s = { ...a.s, ...studied('n.n', 5000) }; await run(c, a);
+    const text = [...c.files.values()], e = await run(c, b).catch(x => x); expect(e).toBeInstanceOf(EraseAhead); expect(e.here).toBe(false); expect([...c.files.values()]).toEqual(text);
+    await run(c, b, { rejoin: { at: Date.now(), mark: 1000 } }); expect(facts(b)).toContain('n.n'); await run(c, a); expect(facts(a)).toContain('n.n');
+  });
+  it('hands over what a sync takes out of Drive', async () => {
+    const c = new Cloud(), a = device(studied('a.x', 5)); await run(c, a); a.s = erase(a.s); const kept: State[] = []; a.local.keep = s => { kept.push(s); }; await run(c, a); expect(kept).toHaveLength(1); expect(Object.keys(kept[0]!.facts)).toEqual(['a.x']);
+  });
+});
+
+describe('finding earlier progress', () => {
+  const drive = (files: Record<string, [string, number][]>, o: { reads?: string[] } = {}) => ({
+    list: async () => Object.entries(files).map(([id, v]) => ({ id, sum: v.at(-1)![0], created: '2026-01-01T00:00:00Z', size: 10 })),
+    revisions: async (id: string) => files[id]!.map(([t, at], i) => ({ id: `r${i}`, sum: t, at, size: t.length })),
+    readRevision: async (id: string, r: string) => { o.reads?.push(`${id}/${r}`); return files[id]![Number(r.slice(1))]![0]; }, read: async (id: string) => files[id]!.at(-1)![0],
+  }) as unknown as Drive;
+  it('reads every version once, drops duplicates and empty ones, and counts what it cannot read', async () => {
+    const full = { ...studied('a.x', 5), facts: { 'a.x': { m: mem(5) }, 'b.y': { m: mem(6) } } }, one = await exportState(studied('a.x', 5)), reads: string[] = [];
+    const found = await findEarlier(drive({ f1: [[await exportState(full), 10], [one, 20], ['junk', 30], [await exportState({ ...studied('a.x', 5), resetAt: 9 }), 40], [one, 45], [await exportState(newState(1)), 50]] }, { reads }), []);
+    expect(found.versions.map(v => v.at)).toEqual([45, 10]); expect(found.skipped).toBe(1); expect(fullest(found.versions)!.at).toBe(10); expect(reads).toHaveLength(5); expect(found.left).toBe(0);
+    expect(found.seen.map(v => [v.at, v.is, v.current, v.holds?.facts, v.erased])).toEqual([[50, 'open', true, 0, undefined], [45, 'open', false, 1, undefined], [40, 'open', false, 1, 9], [30, 'unreadable', false, undefined, undefined], [10, 'open', false, 2, undefined]]);
+    expect((await findEarlier(drive({ f1: [[one, 1], ['x', 2], ['y', 3]] }), [], () => {}, 2)).left).toBe(1); expect(distinct([])).toEqual([]);
+  });
+  it('opens locked ones with a known key or a passphrase, and says which stay shut', async () => {
+    const k1 = await newLock('four quiet otters'), k2 = await newLock('five loud badgers'), d = drive({ f1: [[await exportState(studied('a.x', 5), k1), 1]], f2: [[await exportState(studied('b.y', 5), k2), 2]] });
+    const found = await findEarlier(d, [k2]); expect(found.versions.map(v => v.at)).toEqual([2]); expect(found.locked).toHaveLength(1);
+    expect(await openShut(found, 'wrong')).toBeNull(); const all = await openShut(found, 'four quiet otters'); expect(all!.versions.map(v => v.at)).toEqual([2, 1]); expect(all!.locked).toEqual([]); expect(found.seen.map(v => v.is)).toEqual(['open', 'locked']); expect(all!.seen.map(v => v.is)).toEqual(['open', 'open']);
+    expect((await findEarlier(drive({ f1: [[(await exportState(newState(1))).replace('"v":3', '"v":9'), 1]] }), [])).seen[0]!.is).toBe('newer');
+  }, 30000);
+  it('asks Drive page by page', async () => {
+    const net = vi.fn().mockResolvedValueOnce(new Response(JSON.stringify({ nextPageToken: 'p2', revisions: [{ id: 'a=', modifiedTime: '2026-01-01T00:00:00Z', size: '5', md5Checksum: 'x' }, { id: 5 }] }))).mockResolvedValueOnce(new Response(JSON.stringify({ revisions: [{ id: 'b', modifiedTime: '2026-01-02T00:00:00Z' }] }))).mockResolvedValueOnce(new Response('text'));
+    vi.stubGlobal('fetch', net); const d = new Drive(() => 'ya29.secret', () => {}, new AbortController().signal);
+    expect((await d.revisions('file1')).map(r => r.id)).toEqual(['a=', 'b']); expect(net.mock.calls[1]![0]).toContain('pageToken=p2'); expect(await d.readRevision('file1', 'a=')).toBe('text'); expect(net.mock.calls[2]![0]).toBe('https://www.googleapis.com/drive/v3/files/file1/revisions/a%3D?alt=media'); vi.unstubAllGlobals();
+  });
 });

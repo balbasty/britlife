@@ -2,12 +2,13 @@ import { useEffect, useState } from 'preact/hooks';
 import { GOOGLE_CLIENT_ID } from '#config';
 import { claimReply } from '../../boot';
 import { PassphraseError, newLock, type Lock, type Locked } from '../backup';
-import { NewerVersionError, StateError } from '../state';
+import { NewerVersionError, StateError, acceptErase, isBlank, lost, renewErase, summarise, type Amount } from '../state';
 import { store } from '../store';
 import { readAccount, sameAccount, type Account } from './account';
 import { TokenBox, beginSignIn, validClientId, type Reply, type Then } from './auth';
 import { Drive, DriveError, revoke, type Trouble } from './drive';
-import { FutureCopy, NeedsChoice, NeedsPassphrase, OtherCopy, deleteCopies, holdsCopy, syncOnce } from './engine';
+import { findEarlier, openShut, type Search } from './earlier';
+import { EraseAhead, FutureCopy, NeedsChoice, NeedsPassphrase, OtherCopy, deleteCopies, holdsCopy, readAll, setCopiesAside, syncOnce, type Plan } from './engine';
 import { forgetKey, loadKey, saveKey } from './keys';
 
 /** Optional sync through the app's hidden folder in the person's own Google Drive. */
@@ -22,11 +23,16 @@ interface Config {
   copies: string[]; // which Drive copies this device has already synced with
   account: Account | null; // for show, and to notice a different one. Stays on this device
 }
-export type Ask = { kind: 'passphrase'; another: boolean } | { kind: 'choose'; found: 'none' | 'open'; hasKey: boolean } | { kind: 'account'; was: string | null; now: string | null };
+export type Ask = { kind: 'passphrase'; another: boolean } | { kind: 'choose'; found: 'none' | 'open'; hasKey: boolean } | { kind: 'account'; was: string | null; now: string | null } | { kind: 'erase'; here: boolean; mark: number; gone: Amount };
+/** Looking for earlier progress. Kept apart from syncing, which it neither starts nor changes. */
+export interface Find { busy: boolean; done: number; total: number; search: Search | null; problem: string | null; account: string | null; returned: boolean }
 export interface Status {
   connected: boolean; lastAt: number | null; locked: boolean; busy: boolean; signedIn: boolean;
   ask: Ask | null; // a decision only the person can make
-  problem: { text: string; startAgain?: boolean; repair?: boolean } | null;
+  problem: { text: string; startAgain?: boolean; repair?: boolean; newer?: boolean } | null;
+  came: { facts: number; mocks: number; answers: number; email: string | null } | null; // what a device without progress got from its first sync
+  stray: boolean; // Google answered a sign-in that this window did not start
+  find: Find | null;
   note: string | null;
   account: Account | null; // whose sign-in it is, or was last
   asked: boolean; // the last attempt came from a tap, so its outcome is worth showing on any page
@@ -41,7 +47,7 @@ function readConfig(): Config | null {
 }
 let who: Account | null = null, looked = false, accepted = false; // about the current sign-in: who, whether that was asked, and whether the person agreed to combine
 let config = available ? readConfig() : null;
-let status: Status = { connected: !!config, lastAt: config?.lastAt ?? null, locked: !!config?.locked, busy: false, signedIn: false, ask: null, problem: null, note: null, account: config?.account ?? null, asked: false };
+let status: Status = { connected: !!config, lastAt: config?.lastAt ?? null, locked: !!config?.locked, busy: false, signedIn: false, ask: null, problem: null, note: null, came: null, stray: false, find: null, account: config?.account ?? null, asked: false };
 const listeners = new Set<() => void>();
 function set(change: Partial<Status>) { status = { ...status, ...change }; status.account = (status.signedIn && who) || config?.account || null; for (const fn of [...listeners]) fn(); }
 function setConfig(c: Config | null) {
@@ -73,10 +79,11 @@ const TROUBLE: Record<Trouble, string> = {
 function explain(e: unknown) {
   if (e instanceof NeedsPassphrase) { waiting = e.file; return set({ ask: { kind: 'passphrase', another: e.another } }); }
   if (e instanceof OtherCopy) return set({ ask: { kind: 'account', was: config?.account?.email ?? null, now: who?.email ?? null } });
+  if (e instanceof EraseAhead) return set({ ask: { kind: 'erase', here: e.here, mark: e.mark, gone: e.gone } });
   if (e instanceof NeedsChoice) return set({ ask: { kind: 'choose', found: e.found, hasKey: keys.length > 0 } });
   if (e instanceof FutureCopy) return set({ problem: { text: 'The copy in Drive carries a date in the future, so nothing was changed. First check the date and time on this device, then sync again. If they are right, another device’s clock was ahead: Repair keeps the progress from both sides.', repair: true } });
   if (e instanceof DriveError) return set({ problem: { text: TROUBLE[e.kind], startAgain: e.kind === 'large' } });
-  if (e instanceof NewerVersionError) return set({ problem: { text: 'The copy in Drive was saved by a newer version of the app, so it was left alone. Reload the page to update, then sync again.' } });
+  if (e instanceof NewerVersionError) return set({ problem: { text: 'Your progress in Drive was saved by a newer version of the app than this one, so it is safe there but not loaded here yet.', newer: true } });
   if (e instanceof PassphraseError) return set({ problem: { text: 'The copy in Drive no longer opens with this device’s key. It may be damaged, so it was left alone.', startAgain: true } });
   if (e instanceof StateError) return set({ problem: { text: 'The copy in Drive could not be read, so it was left alone. Your progress is safe on this device.', startAgain: true } });
   if (stop.signal.aborted) return;
@@ -88,7 +95,7 @@ const drive = () => new Drive(() => token.get(), lapse, stop.signal);
 function job(work: (d: Drive) => Promise<void>): Promise<void> {
   if (running) return running;
   clearTimeout(timer);
-  set({ busy: true, problem: null, ask: null, note: null });
+  set({ busy: true, problem: null, ask: null, note: null, came: null, stray: false });
   const mine = stop.signal;
   running = work(drive()).catch(e => { if (!mine.aborted) explain(e); }).finally(() => { running = null; set({ busy: false }); });
   return running;
@@ -105,7 +112,24 @@ async function rightAccount(d: Drive): Promise<boolean | null> {
 function lastCopies(): string[] { try { return labels(JSON.parse(localStorage.getItem(LAST_KEY) ?? '[]')); } catch { return []; } }
 function keepLabels(x: string[]) { try { if (x.length) localStorage.setItem(LAST_KEY, JSON.stringify(x)); else localStorage.removeItem(LAST_KEY); } catch { /* then a change of account goes unnoticed after signing out */ } }
 
-function syncJob(o: { switchTo?: Lock | null; repair?: boolean } = {}) {
+/**
+ * Notes that the person has just brought progress back, or chosen to keep it. Until the next sync has succeeded, erases made
+ * before then do not apply here. Kept on disk because signing in reloads the page.
+ */
+const REJOIN_KEY = 'life-in-the-uk:brought-back';
+let rejoin: Plan['rejoin'] = null;
+export function broughtBack(at = Date.now()) {
+  rejoin = { at, mark: store.state.resetAt };
+  try { localStorage.setItem(REJOIN_KEY, JSON.stringify(rejoin)); } catch { /* until the page closes. After that, a sync asks */ }
+}
+function readRejoin(): Plan['rejoin'] {
+  try { const x = JSON.parse(localStorage.getItem(REJOIN_KEY) ?? 'null') as { at?: unknown; mark?: unknown } | null; if (x && typeof x.at === 'number' && typeof x.mark === 'number') return { at: x.at, mark: x.mark }; } catch { /* as if there were none */ }
+  return rejoin;
+}
+
+type How = { switchTo?: Lock | null; repair?: boolean };
+let paused: How = {}; // what the sync that ran into an erase was asked to do
+function syncJob(o: How = {}) {
   return job(async d => {
     const signal = stop.signal;
     if (store.status === 'newer') throw new NewerVersionError('newer');
@@ -115,19 +139,25 @@ function syncJob(o: { switchTo?: Lock | null; repair?: boolean } = {}) {
     const right = await rightAccount(d);
     signal.throwIfAborted();
     if (right === false && !accepted) throw new OtherCopy();
+    store.external(); // another tab may have moved on
+    const bare = isBlank(store.state), first = !config?.lastAt;
+    paused = o;
     const done = await syncOnce(d, {
       get: () => store.state,
-      merge: change => { signal.throwIfAborted(); store.update(change); },
-    }, { locks: keys, expectLock: !!config?.locked, copies: config?.copies ?? [], expect: right || accepted ? [] : [...(config?.copies ?? []), ...lastCopies()], ...o });
+      merge: change => { signal.throwIfAborted(); store.update(change, 'sync'); },
+      keep: s => { store.keep(s, 'drive'); },
+    }, { rejoin: readRejoin(), locks: keys, expectLock: !!config?.locked, copies: config?.copies ?? [], expect: right || accepted ? [] : [...(config?.copies ?? []), ...lastCopies()], ...o });
     signal.throwIfAborted();
     keys = done.lock ? [done.lock] : [];
     setConfig({ lastAt: Date.now(), locked: !!done.lock, copies: done.copies, account: who ?? (accepted ? null : config?.account ?? null) });
     keepLabels([]);
-    let note: string | null = done.first ? 'There was no copy in this Google account yet, so this device has made the first one.' : null;
+    rejoin = null; paused = {};
+    try { localStorage.removeItem(REJOIN_KEY); } catch { /* it no longer matches anything */ }
+    let note: string | null = done.first && !(bare && first) ? 'There was no copy in this Google account yet, so this device has made the first one.' : null;
     if (!done.lock || !remember) await forgetKey();
     else if (!(await saveKey(done.lock))) note = 'This browser would not remember the key, so it will ask for the passphrase again next time.';
     signal.throwIfAborted();
-    set({ note });
+    set({ note, came: bare && (first || !isBlank(store.state)) ? { ...summarise(store.state), email: status.account?.email ?? null } : null });
   });
 }
 /** Newest first. More than one is held only while a change of passphrase is being finished. */
@@ -135,7 +165,10 @@ function addKey(l: Lock, last = false) {
   if (!keys.some(k => k.salt.join() === l.salt.join() && k.iterations === l.iterations)) keys = last ? [...keys, l] : [l, ...keys];
 }
 
+const UNSAVED = 'This browser is not saving your progress, and signing in leaves this page, which would lose it. Save a copy to a file below first.';
 function leaveForGoogle(then: Then, choose = false) {
+  if (store.status === 'full' || store.status === 'unavailable') store.update(x => x); // it may work by now
+  if ((store.status === 'full' || store.status === 'unavailable') && !isBlank(store.state)) return set({ problem: { text: UNSAVED } });
   try {
     const url = beginSignIn({ clientId: GOOGLE_CLIENT_ID, redirectUri: location.origin + location.pathname.replace(/index\.html$/, ''), box: sessionStorage, route: location.hash, then, choose, hint: config?.account?.email, now: Date.now() });
     location.assign(url);
@@ -154,6 +187,51 @@ export function signIn() { if (config) syncNow(); else connect(false); }
 export function combineAccounts() { accepted = true; syncNow(); }
 export function otherAccount() { lapse(); set({ ask: null }); leaveForGoogle('sync', true); }
 /** Drops the name and email, for when progress is erased. */
+/** Answers to “this would erase progress”. */
+export async function keepProgress() {
+  if (status.ask?.kind !== 'erase') return;
+  broughtBack(Math.max(Date.now(), status.ask.mark));
+  await goOn();
+}
+export async function eraseToo() {
+  const { ask } = status;
+  if (ask?.kind !== 'erase') return;
+  if (ask.here) store.update(s => acceptErase(s, ask.mark), 'elsewhere'); else store.update(renewErase);
+  await goOn();
+}
+async function goOn() { const how = paused; set({ ask: null, asked: true }); await turn(); if (token.get()) await syncJob(how); else leaveForGoogle('sync'); }
+
+const NEXT_KEY = 'life-in-the-uk:sync-next';
+/** The page is about to reload at the person's request, and should then go on to sync. */
+export function syncAfterReload() { try { sessionStorage.setItem(NEXT_KEY, '1'); } catch { /* then they tap Sync again */ } }
+function takeNext(): boolean { try { const on = sessionStorage.getItem(NEXT_KEY) === '1'; sessionStorage.removeItem(NEXT_KEY); return on; } catch { return false; } }
+
+const setFind = (change: Partial<Find>) => set({ find: { busy: false, done: 0, total: 0, search: null, problem: null, account: null, returned: false, ...status.find, ...change } });
+/** Looks through what Drive has, by way of Google if need be. Never merges, writes or syncs. */
+export async function findInDrive(o: { choose?: boolean; returned?: boolean } = {}): Promise<void> {
+  if (status.find?.busy) return;
+  if (!token.get() || o.choose) return leaveForGoogle('restore', o.choose);
+  setFind({ busy: true, done: 0, total: 0, search: null, problem: null, returned: !!o.returned });
+  const mine = stop.signal, d = drive();
+  try {
+    const kept = await loadKey(), person = await d.about();
+    setFind({ account: person?.email ?? null });
+    const search = await findEarlier(d, [...keys, ...(kept ? [kept] : [])], (done, total) => { if (!mine.aborted) setFind({ done, total }); });
+    if (mine.aborted) set({ find: null }); else setFind({ busy: false, search });
+  } catch (e) {
+    if (mine.aborted) return set({ find: null });
+    setFind({ busy: false, problem: e instanceof DriveError ? (e.kind === 'signed-out' ? 'Google’s permission has run out. Tap the button to sign in again.' : TROUBLE[e.kind]) : 'Something went wrong while looking. Nothing was changed.' });
+  }
+}
+/** Tries a passphrase on what is still locked. It is not kept, and sync does not learn of it. */
+export async function openEarlier(phrase: string): Promise<string | null> {
+  const search = status.find?.search;
+  if (!search) return null;
+  const opened = await openShut(search, phrase);
+  if (!opened) return 'That passphrase does not open any of them.';
+  if (status.find?.search === search) setFind({ search: opened });
+  return null;
+}
 export function forgetPerson() { who = null; if (config) setConfig({ ...config, account: null }); else keepLabels([]); }
 const WANT_LOCK = 'life-in-the-uk:want-lock';
 function setConnecting(on: boolean) { try { if (on) sessionStorage.setItem(WANT_LOCK, '1'); else sessionStorage.removeItem(WANT_LOCK); } catch { /* sign-in will report it */ } }
@@ -214,18 +292,20 @@ export async function deleteCopy() {
     const right = await rightAccount(d), known = [...(config?.copies ?? []), ...lastCopies()];
     if (right === false || (right === null && known.length && !(await holdsCopy(d, known))))
       return set({ problem: { text: 'This Google account is not the one this device was syncing with, or its copy could not be recognised, so nothing was deleted. Sign in with the account you used before and try again.' } });
+    const mine = await loadKey();
+    for (const s of await readAll(d, [...keys, ...(mine ? [mine] : [])])) if (lost(s, store.state)) store.keep(s, 'drive');
     await deleteCopies(d);
     const t = token.get(), ended = t ? await revoke(t) : false;
     forgetAll([]);
     set({ note: ended ? 'The copy in Google Drive is deleted and the app’s access has ended.' : 'The copy in Google Drive is deleted. The app’s access could not be ended from here, but you can do it in your Google account.' });
   });
 }
-/** For a copy that cannot be opened: remove it, then upload what this device has. */
+/** For a copy that cannot be opened: set it aside in Drive, then upload what this device has. */
 export async function startAgain() {
   await turn();
   if (!token.get()) return syncNow();
   let gone = false;
-  await job(async d => { await deleteCopies(d); waiting = null; keys = []; remember = false; await forgetKey(); accepted = true; gone = true; });
+  await job(async d => { await setCopiesAside(d); waiting = null; keys = []; remember = false; await forgetKey(); accepted = true; gone = true; });
   await turn();
   if (gone && config) await syncJob();
 }
@@ -238,8 +318,10 @@ const REPLY: Record<Extract<Reply, { kind: 'failed' }>['reason'], string> = {
 };
 /** Picks up where the person left off before going to Google. Call once, after the first render. */
 export function resume() {
-  const r = claimReply();
-  if (!available || !r) return;
+  const r = claimReply(), next = takeNext();
+  if (!available) return;
+  if (!r) { if (next && config) { set({ asked: true }); leaveForGoogle('sync'); } return; }
+  if (r.kind === 'stray') return set({ stray: true });
   let wantLock = false;
   try { wantLock = sessionStorage.getItem(WANT_LOCK) === '1'; } catch { /* then no */ }
   setConnecting(false);
@@ -247,6 +329,7 @@ export function resume() {
   if (r.kind === 'failed') return set({ problem: { text: REPLY[r.reason] } });
   token.set(r.token, r.expiresAt);
   set({ signedIn: !!token.get() });
+  if (r.then === 'restore') return void findInDrive({ returned: true });
   if (r.then === 'delete') return void deleteCopy();
   if (!config) setConfig({ lastAt: null, locked: wantLock, copies: [], account: null });
   void syncJob();

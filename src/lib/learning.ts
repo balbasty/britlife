@@ -19,7 +19,8 @@ export function gradeFor(correct: boolean, confidence: Confidence, m?: Memory, o
   return confidence === 'sure' && options > 2 && m && m.reps >= 2 && m.lapses === 0 ? Rating.Easy : Rating.Good;
 }
 export function schedule(m: Memory | undefined, grade: Grade, now: number): Memory {
-  return fromCard(scheduler.next(m ? toCard(m) : createEmptyCard(now), now, grade).card, now);
+  const at = Math.max(now, m?.last ?? 0); // another device's clock may run ahead, and the scheduler refuses to go back in time
+  return fromCard(scheduler.next(m ? toCard(m) : createEmptyCard(at), at, grade).card, at);
 }
 export function recall(m: Memory | undefined, now: number): number {
   return m ? scheduler.get_retrievability(toCard(m), Math.max(now, m.last), false) : 0;

@@ -30,6 +30,12 @@ export const Emoji = ({ e, class: c = '' }: { e: string; class?: string }) => <s
 export const hue = (ch: ChapterId) => `ch${ch}`;
 export const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
+/** “12 facts, 40 answers and 1 practice test”, leaving out what there is none of. */
+export function amount({ facts, answers, mocks }: { facts: number; answers: number; mocks: number }): string {
+  const parts = [facts && plural(facts, 'fact'), answers && plural(answers, 'answer'), mocks && plural(mocks, 'practice test')].filter(Boolean);
+  return parts.length ? parts.join(', ').replace(/, ([^,]*)$/, ' and $1') : 'no answers yet';
+}
+
 export function Bar({ value, label }: { value: number; label: string }) {
   return <div class="bar" role="img" aria-label={label}><span style={{ width: `${Math.round(Math.min(1, Math.max(0, value)) * 100)}%` }} /></div>;
 }

@@ -10,11 +10,12 @@ const PENDING_MS = 10 * 60e3;
 export const validClientId = (id: string) => /^\d{6,30}-[a-z0-9]{10,64}\.apps\.googleusercontent\.com$/.test(id);
 
 /** What to do once Google sends the person back. */
-export type Then = 'sync' | 'delete';
+export type Then = 'sync' | 'delete' | 'restore'; // 'restore' only looks, and never syncs
 interface Pending { state: string; at: number; route: string; then: Then }
 export type Reply =
   | { kind: 'token'; token: string; expiresAt: number; then: Then }
-  | { kind: 'failed'; reason: 'denied' | 'scope' | 'mismatch' | 'other' };
+  | { kind: 'failed'; reason: 'denied' | 'scope' | 'mismatch' | 'other' }
+  | { kind: 'stray' }; // nobody asked in this window. Perhaps another one did, which on an iPhone has its own storage
 
 type Box = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;
 interface Place { hash: string; search: string; pathname: string }
@@ -39,9 +40,11 @@ function takePending(box: () => Box, now: number): Pending | null {
     box().removeItem(PENDING_KEY); // single use, whatever happens next
     const p = JSON.parse(raw ?? 'null') as Partial<Pending> | null;
     if (!p || typeof p.state !== 'string' || !/^[0-9a-f]{64}$/.test(p.state) || typeof p.at !== 'number' || now < p.at || now - p.at > PENDING_MS) return null;
-    return { state: p.state, at: p.at, route: safeRoute(p.route), then: p.then === 'delete' ? 'delete' : 'sync' };
+    return { state: p.state, at: p.at, route: safeRoute(p.route), then: p.then === 'delete' || p.then === 'restore' ? p.then : 'sync' };
   } catch { return null; }
 }
+
+const isAsked = (box: () => Box) => { try { return box().getItem(PENDING_KEY) !== null; } catch { return false; } };
 
 const MARKS = ['access_token', 'id_token', 'code', 'error', 'state'];
 
@@ -55,8 +58,8 @@ export function takeReply(place: Place, clean: (path: string) => void, box: () =
   const has = (p: URLSearchParams) => MARKS.some(m => p.has(m));
   if (!has(hash) && !has(query)) return null;
   clean(place.pathname); // before anything that could fail
-  const pending = takePending(box, now);
-  if (!pending) return null; // nobody here asked
+  const asked = isAsked(box), pending = takePending(box, now);
+  if (!pending) return asked ? { kind: 'failed', reason: 'mismatch' } : { kind: 'stray' };
   clean(place.pathname + pending.route);
   const one = (k: string) => { const all = hash.getAll(k); return all.length === 1 ? all[0]! : ''; };
   if (one('state') !== pending.state) return { kind: 'failed', reason: 'mismatch' };

@@ -50,7 +50,7 @@ async function steps(size, viewport) {
   for (const id of await pick.locator('option').evaluateAll(os => os.map(o => o.value))) { await pick.selectOption(id); assert.ok(await page.locator('.steps li').count() >= 2); await fits(`install steps ${id}`); if (['samsung', 'computer', 'computer-firefox', 'inside'].includes(id)) await shoot(page, `install-${id}-${size}`); }
   await page.evaluate(() => { document.documentElement.dataset.text = 'larger'; }); await fits('install steps in larger text'); await page.keyboard.press('Escape'); await page.locator('dialog').waitFor({ state: 'detached' });
   await page.getByRole('button', { name: 'Not now' }).click(); await page.reload(); await page.locator('.hero').waitFor(); assert.equal(await page.locator('.installcard').count(), 0, 'put away for good');
-  await context.addInitScript(() => { Object.defineProperty(navigator, 'standalone', { value: true }); }); await page.goto(`${base}#/settings`); await page.reload(); await page.locator('.offline').waitFor(); assert.equal(await page.locator('.install').count(), 0, 'nothing to install once installed'); await context.close();
+  await context.addInitScript(() => { Object.defineProperty(navigator, 'standalone', { value: true }); }); await page.goto(`${base}#/settings`); await page.reload(); await page.locator('.offline').waitFor(); assert.equal(await page.getByRole('button', { name: 'Show me how' }).count(), 0, 'nothing to install once installed'); assert.equal(await page.getByText('the progress kept in it is deleted').count(), ios ? 1 : 0, 'what removing it would do'); await fits('installed'); await context.close();
 }
 
 /** New versions arrive by themselves, at a moment when nobody is in the middle of something. */

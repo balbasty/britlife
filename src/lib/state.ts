@@ -256,3 +256,27 @@ export function summarise(s: State) {
     answers: Object.values(s.days).reduce((t, d) => t + d.n, 0), updatedAt: s.updatedAt,
   };
 }
+
+export interface Amount { facts: number; answers: number; mocks: number }
+const sum = <T>(xs: T[], f: (x: T) => number) => xs.reduce((t, x) => t + f(x), 0);
+/** What `before` holds and `after` does not, or null. Oldest tests falling off a full list are not counted. */
+export function lost(before: State, after: State): Amount | null {
+  const tests = new Set(after.mocks.map(m => m.id));
+  const facts = Object.keys(before.facts).filter(k => !Object.hasOwn(after.facts, k)).length;
+  const fewer = (a: Record<string, { n: number }>, b: Record<string, { n: number }>) => sum(Object.entries(a), ([k, x]) => Math.max(0, x.n - (Object.hasOwn(b, k) ? b[k]!.n : 0)));
+  const answers = Math.max(fewer(before.days, after.days), fewer(before.questions, after.questions));
+  const mocks = after.mocks.length >= MAX_MOCKS ? 0 : before.mocks.filter(m => !tests.has(m.id)).length;
+  return facts || answers || mocks ? { facts, answers, mocks } : null;
+}
+/** True when there is no progress at all, not even a single answer. */
+export const isBlank = (s: State) => !lost(s, newState());
+/** When something was last studied, 0 for never. */
+export const lastStudied = (s: State) => Math.max(0, ...Object.values(s.facts).flatMap(f => [f.m?.last ?? 0, f.learned ?? 0]), ...Object.values(s.questions).map(q => q.last), ...s.mocks.map(m => m.at));
+/** The same text for the same progress, whatever the settings, marks and order. */
+export function progressText({ facts, questions, days, mocks }: State): string {
+  return JSON.stringify({ facts, questions, days, mocks }, (_, v) => (v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort(([x], [y]) => (x < y ? -1 : 1))) : v));
+}
+/** Agreeing to an erase made on another device: takes its mark, so what is here from before it goes. */
+export const acceptErase = (s: State, mark: number): State => (mark > s.resetAt ? mergeStates(s, { ...erase(s), resetAt: mark }) : s);
+/** Says that an erase made here covers everything so far, wherever it was studied. What is on this device stays. */
+export const renewErase = (s: State): State => ({ ...s, resetAt: later(s.resetAt) });

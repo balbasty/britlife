@@ -71,10 +71,14 @@ For one person on their own devices, Testing is enough.
 - **Merging.** Each sync reads the copy, checks it as strictly as an imported file, merges, then writes. Merging takes a
   maximum or a union, never a sum, so order and repeats do not matter. If two devices were used on the same day before
   syncing, that day's count is the larger of the two, not the total.
-- **Erasing.** Erasing leaves a dated marker, so older progress does not return from Drive or another device. Anything studied
-  elsewhere before that device next syncs is cleared too. This applies only between devices that have already synced with the
+- **Erasing.** Erasing leaves a dated marker, so older progress does not return from Drive or another device. Another device
+  asks before it follows an erase, and keeping its progress puts it back everywhere. This applies only between devices that have already synced with the
   same copy, which carries a random label for the purpose. A device that is new to a copy, or was disconnected, or meets a
   replaced copy, combines instead: nothing is lost, but progress erased elsewhere can come back from it.
+- **Bringing progress back.** **Settings → Earlier progress** reads the copy in Drive and the earlier versions Drive keeps for
+  about 30 days (`revisions`), without syncing or writing. A chosen version is combined with what is on the device, and
+  erases made before that moment do not undo it. Each device also sets aside the last three states that a change removed
+  something from. A copy in Drive that cannot be opened is renamed (`progress-set-aside.json`) when replaced, not deleted.
 - **Clocks.** A copy with dates more than a day ahead is left alone, with a message to check the clock. **Repair** rewrites it
   with everything kept.
 - **Passphrase (optional).** AES-256-GCM, with a key from PBKDF2-SHA256 (600,000 iterations) and a new IV for each upload.
@@ -108,8 +112,7 @@ Access can also be ended at <https://myaccount.google.com/permissions>.
 - [Audience and testing limits](https://support.google.com/cloud/answer/15549945) and
   [clients](https://support.google.com/cloud/answer/15549257)
 
-## Known limit: erasing while another device joins
+## Removing the app
 
-If you erase progress on a connected device while it is offline, and a new device connects for the first time before
-the first one syncs again, the erase also clears the new device. To avoid it, tap **Sync now** straight after erasing,
-or save a backup copy of the new device's progress before connecting it.
+Removing the app from the Home Screen of an iPhone or iPad deletes the progress kept in it. Sync or save a copy first, and
+check that Settings says "Last synced just now".

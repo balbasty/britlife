@@ -5,14 +5,16 @@ import { createHash } from 'node:crypto';
 import { mkdirSync } from 'node:fs';
 import { SIZES, flag, launch, layoutFaults, option, serve } from './setup.mjs';
 
-const shots = option('--shots'), { server, base } = serve(flag('--content') ? 'stand-in' : 'fixture'), browser = await launch();
+const shots = option('--shots'), { server, site, base } = serve(flag('--content') ? 'stand-in' : 'fixture'), browser = await launch();
 const KEY = 'life-in-the-uk:state', SCOPE = 'https://www.googleapis.com/auth/drive.appdata', FAKE_CLIENT = /^123456789012-/;
 const PHRASE = 'four quiet otters swim', PHRASE2 = 'five loud badgers dig';
 let checks = 0;
 
 /** Google, as far as this app can see it. */
 class Google {
-  files = new Map(); tokens = new Set(); issued = []; n = 0; reply = 'ok'; life = 3599; fail = null; keep = false; asked = []; calls = []; revoked = 0; surprises = []; person = { displayName: 'Ada Example', emailAddress: 'ada@example.org' }; about = 200; lookups = 0;
+  files = new Map(); past = new Map(); aside = new Set(); tokens = new Set(); issued = []; n = 0; reply = 'ok'; life = 3599; fail = null; keep = false; asked = []; calls = []; revoked = 0; surprises = []; person = { displayName: 'Ada Example', emailAddress: 'ada@example.org' }; about = 200; lookups = 0;
+  /** Notes a version as Drive does. `ago` is in days. */
+  note(id, text, ago = 0) { this.past.set(id, [...(this.past.get(id) ?? []), { id: `${id}-r${(this.past.get(id)?.length ?? 0) + 1}`, at: Date.now() - ago * 864e5, text }]); }
   async attach(context) {
     await context.route(u => u.hostname !== 'localhost', async route => {
       const r = route.request(), u = new URL(r.url()), cors = { 'access-control-allow-origin': '*' };
@@ -34,12 +36,15 @@ class Google {
       if (!this.tokens.has((r.headers().authorization ?? '').replace('Bearer ', ''))) return json(401, {});
       if (u.pathname === '/drive/v3/about') { this.lookups++; assert.equal(u.searchParams.get('fields'), 'user(displayName,emailAddress)'); return json(this.about, { user: this.person }); }
       const id = u.pathname.split('/files/')[1], sum = t => createHash('md5').update(t).digest('hex');
-      if (r.method() === 'GET' && !id) { assert.equal(u.searchParams.get('spaces'), 'appDataFolder'); return json(200, { files: [...this.files].map(([k, t]) => ({ id: k, md5Checksum: sum(t), createdTime: `2026-01-01T00:00:${k.slice(-2)}Z`, size: String(Buffer.byteLength(t)) })) }); }
-      if (r.method() === 'POST') { const parts = r.postData().split('\r\n\r\n'); assert.match(parts[1], /"parents":\["appDataFolder"\]/); const k = `file${String(++this.n).padStart(2, '0')}`; this.files.set(k, parts[2].split('\r\n--')[0]); return json(200, { id: k }); }
+      if (r.method() === 'GET' && !id) { assert.equal(u.searchParams.get('spaces'), 'appDataFolder'); const q = u.searchParams.get('q'); return json(200, { files: [...this.files].filter(([k]) => q.includes('set-aside') || !this.aside.has(k)).map(([k, t]) => ({ id: k, md5Checksum: sum(t), createdTime: `2026-01-01T00:00:${k.slice(-2)}Z`, size: String(Buffer.byteLength(t)) })) }); }
+      const [file, revision] = (id ?? '').split('/revisions');
+      if (revision !== undefined) { const all = this.past.get(file) ?? []; if (!revision) { const page = Number(u.searchParams.get('pageToken') ?? 0); return json(200, { revisions: all.slice(page, page + 2).map(v => ({ id: v.id, modifiedTime: new Date(v.at).toISOString(), size: String(v.text.length), md5Checksum: sum(v.text) })), ...(page + 2 < all.length ? { nextPageToken: String(page + 2) } : {}) }); } return route.fulfill({ headers: cors, body: all.find(v => v.id === revision.slice(1)).text }); }
+      if (r.method() === 'POST') { const parts = r.postData().split('\r\n\r\n'); assert.match(parts[1], /"parents":\["appDataFolder"\]/); const k = `file${String(++this.n).padStart(2, '0')}`; this.files.set(k, parts[2].split('\r\n--')[0]); this.note(k, this.files.get(k)); return json(200, { id: k }); }
       if (!this.files.has(id)) return json(404, {});
       if (r.method() === 'GET') return route.fulfill({ headers: cors, body: this.files.get(id) });
-      if (r.method() === 'PATCH') { this.files.set(id, r.postData()); return json(200, { id }); }
-      if (r.method() === 'DELETE') { if (this.keep) return json(503, {}); this.files.delete(id); return route.fulfill({ status: 204, headers: cors }); }
+      if (r.method() === 'PATCH' && !u.pathname.startsWith('/upload')) { assert.deepEqual(JSON.parse(r.postData()), { name: 'progress-set-aside.json' }); this.aside.add(id); return json(200, { id }); }
+      if (r.method() === 'PATCH') { this.note(id, r.postData()); this.files.set(id, r.postData()); return json(200, { id }); }
+      if (r.method() === 'DELETE') { if (this.keep) return json(503, {}); this.files.delete(id); this.past.delete(id); return route.fulfill({ status: 204, headers: cors }); }
       return json(400, {});
     });
   }
@@ -73,8 +78,8 @@ for (const [size, width, height] of SIZES) {
         assert.deepEqual(await layoutFaults(page), [], `${size} ${name}`); checks++;
         if (!shots) return;
         mkdirSync(shots, { recursive: true });
-        const dialog = await page.locator('dialog[open]').count(), box = page.locator('.sync');
-        if (!dialog && await box.count()) await box.scrollIntoViewIfNeeded();
+        const dialog = await page.locator('dialog[open]').count(), box = page.locator(name.startsWith('earlier') ? '.earlier' : name === 'erased' ? '.data > section:last-of-type' : '.sync');
+        if (!dialog && await box.count()) await box.evaluate(e => e.scrollIntoView());
         for (const t of themes) { await page.evaluate(x => { document.documentElement.dataset.theme = x; }, t); await page.waitForTimeout(250); await page.screenshot({ path: `${shots}/${name}-${size}-${t}.png` }); }
       },
       /** The token must be nowhere a later visitor, script or page could find it. */
@@ -111,7 +116,7 @@ for (const [size, width, height] of SIZES) {
   // A reply nobody asked for, arriving fresh or in an open page.
   google.reply = 'ok';
   for (const h of ['#access_token=ya29.planted-token&token_type=Bearer&expires_in=3599&state=x', '#error=access_denied&state=x']) {
-    await a.page.goto('about:blank'); await a.page.goto(base + h); await a.page.locator('.title').waitFor(); assert.equal(a.page.url(), base);
+    await a.page.goto('about:blank'); await a.page.goto(base + h); await a.page.locator('.title').waitFor(); assert.equal(a.page.url(), base); await a.see(/This window did not ask to sign in/); await a.look('stray');
     await a.page.evaluate(x => { location.hash = x; }, h); await a.page.waitForTimeout(50); assert.equal(a.page.url(), base);
   }
   assert.equal(google.calls.length, 0);
@@ -188,7 +193,12 @@ for (const [size, width, height] of SIZES) {
 
   // Erased means erased, everywhere.
   await a.press('Erase my progress'); await a.look('sync-erase'); await a.press('Erase'); assert.deepEqual((await a.state()).facts, {}); await a.press('Sync now'); await a.page.waitForTimeout(400); assert.deepEqual(google.state.facts, {});
-  await b.press('Sync now'); await b.page.waitForFunction(k => !Object.keys(JSON.parse(localStorage.getItem(k)).facts).length, KEY);
+  { const was = await b.state(), copy = google.only, stale = () => google.past.get([...google.files.keys()][0]).length;
+    const n = stale(); await b.press('Sync now'); const box = b.page.locator('dialog'); await box.getByText('Progress was erased on another device').waitFor(); await b.look('erase-ask', ['light', 'dark']); assert.equal(await b.page.evaluate(() => document.activeElement.textContent), 'Keep my progress');
+    assert.deepEqual(await b.state(), was); assert.equal(google.only, copy); assert.equal(stale(), n); await b.page.keyboard.press('Escape'); await box.waitFor({ state: 'detached' }); await b.look('erase-later');
+    await b.press('Keep my progress'); await b.synced(); assert.deepEqual((await b.state()).facts, was.facts); assert.deepEqual(google.state.facts, was.facts); await a.press('Sync now'); await a.page.waitForFunction(k => Object.keys(JSON.parse(localStorage.getItem(k)).facts).length, KEY); assert.deepEqual((await a.state()).facts, was.facts);
+    await a.press('Erase my progress'); await a.press('Erase'); await a.press('Sync now'); await a.synced(); await a.page.waitForTimeout(300); await b.press('Sync now'); await box.getByRole('button', { name: 'Erase here too' }).click(); }
+  await b.page.waitForFunction(k => !Object.keys(JSON.parse(localStorage.getItem(k)).facts).length, KEY);
 
   // A device new to the copy keeps its progress, though the copy was erased since; and the others keep theirs.
   { const c = await device(['three-a.b']); await a.learn('three-a.a'); await a.press('Sync now'); await a.synced(); await a.page.waitForTimeout(300); await c.connect(); await c.synced();
@@ -232,6 +242,41 @@ for (const [size, width, height] of SIZES) {
     google.person = { displayName: 'Bob', emailAddress: 'bob@example.org' }; }
   // Erasing forgets the name and email too.
   await c.page.reload(); await c.press('Sync now'); await c.synced(); await c.press('Sign out'); await c.press('Stay signed in'); await c.press('Erase my progress'); await c.press('Erase'); assert.equal((await config()).account, null); await c.page.waitForTimeout(3800); assert.equal((await config()).account, null); await c.clean(); await c.context.close();
+
+  // A browser that never had any progress. Looking through Drive changes nothing and starts no sync.
+  { google.files.clear(); google.past.clear(); google.aside.clear(); google.person = { displayName: 'Ada Example', emailAddress: 'ada@example.org' };
+    const state = (n, more = {}) => ({ v: 3, createdAt: 1, updatedAt: 1, backupAt: null, resetAt: 0, prefsAt: 0, facts: Object.fromEntries(Array.from({ length: n }, (_, i) => [`three-a.f${i}`, { learned: 5, m: { due: 9e12, last: 5, s: 3, d: 5, reps: 1, lapses: 0, st: 2 } }])), questions: n ? { 'three-a.q1': { n: n * 2, right: n, last: 5 } } : {}, fresh: { n: 0, right: 0 }, days: n ? { '2026-01-01': { n: n * 2, right: n, learned: n } } : {}, mocks: n > 5 ? [{ id: 'm1', at: 5, secs: 60, score: 0, items: [{ q: 'three-a.q1', a: [] }] }] : [], active: null, settings: { testDate: null, goal: 20, session: 10, theme: 'system', text: 'normal', motion: 'system', shuffle: true }, ...more });
+    const file = (st, label = 'c') => JSON.stringify({ app: 'life-in-the-uk-progress', format: 1, exportedAt: '2026-01-01T00:00:00Z', copies: [label.repeat(32)], state: st }), count = async d => Object.keys((await d.state()).facts).length;
+    const put = (text) => { google.files = new Map([['file80', text]]); google.past.clear(); };
+    const now = file(state(0, { resetAt: 1000 })); put(now); for (const [t, ago] of [[file(state(12)), 9], [file(state(40)), 6.2], [file(state(40, { prefsAt: 1 })), 6], ['broken', 5], [now, 1]]) google.note('file80', t, ago);
+    const d = await device(), earlier = d.page.locator('.earlier'), find = () => earlier.getByRole('button', { name: 'Find earlier progress' }).click(); await find(); await earlier.getByText('Fullest').waitFor(); await d.look('earlier', ['light', 'dark']);
+    assert.deepEqual(await earlier.locator('li .grow > span').allTextContents(), ['40 facts, 80 answers, 1 practice test', '12 facts, 24 answers, 1 practice test']); assert.match(await earlier.textContent(), /1 could not be read/);
+    await earlier.locator('summary').click(); const told = await earlier.locator('.report').innerText(); for (const x of [/ada@example\.org/, /Files in Drive: 1/, /current copy, .* KB, 0 facts, 0 answers, 0 practice tests, erased on/, /could not be read/, /40 facts, 80 answers/]) assert.match(told, x); assert.ok(!/ya29|file80|cccc/.test(told)); await d.look('earlier-report'); await earlier.locator('summary').click();
+    assert.equal(await d.page.evaluate(() => localStorage.getItem('life-in-the-uk:sync')), null); assert.equal(google.only, now); assert.equal(await count(d), 0); await d.clean();
+    await earlier.getByRole('button', { name: /^Bring back/ }).first().click(); await d.look('earlier-confirm'); await d.press('Bring it back'); await d.see(/Your progress is back/); assert.equal(await count(d), 40); assert.equal(google.only, now); await d.look('earlier-back');
+    await d.connect(); await d.synced(); assert.equal(await count(d), 40); assert.equal(Object.keys(google.state.facts).length, 40); assert.equal(google.state.resetAt, 1000); await d.press('Sync now'); await d.synced(); assert.equal(await count(d), 40);
+    // Erased by mistake: it is kept here, until that is deleted too.
+    await d.press('Erase my progress'); await d.press('Erase'); await d.see(/You can bring it back under Earlier progress/); await d.page.getByText('Kept on this device').first().waitFor(); await d.page.getByText('Start over').scrollIntoViewIfNeeded(); await d.look('erased', ['light']); assert.equal(await count(d), 0);
+    await earlier.getByRole('button', { name: /^Bring back/ }).first().click(); await d.press('Bring it back'); await d.press('Sync now').catch(() => {}); await d.page.waitForTimeout(400); assert.equal(await count(d), 40);
+    await d.press('Erase my progress'); await d.press('Erase'); await earlier.getByRole('button', { name: 'Delete these copies too' }).click(); await d.look('delete-copies'); await d.press('Delete them'); await d.page.waitForTimeout(50); assert.ok(!(await d.page.evaluate(() => Object.keys(localStorage))).some(k => /kept|unreadable/.test(k))); await d.context.close();
+
+    // Which first sync brought what, and when it brought nothing.
+    put(file(state(12))); const e = await device(); await e.open('today'); await e.account.click(); if (size === 'phone') await e.page.locator('dialog').getByRole('button', { name: 'Sign in with Google' }).click();
+    await e.see(/12 facts and 1 practice test came from your Drive/); await e.look('came', ['light']); await e.context.close();
+    google.files.clear(); google.past.clear(); const f = await device(); await f.connect(); await f.see(/No saved progress was found in ada@example.org/); await f.look('came-nothing', ['light', 'dark']); await f.page.evaluate(() => { location.hash = '#/today'; }); await f.see(/No saved progress was found/); await f.look('came-nothing-today');
+    await f.page.evaluate(() => { location.hash = '#/settings'; }); await f.page.locator('.earlier').getByRole('button', { name: 'Find earlier progress' }).click(); await f.see(/No earlier progress was found in ada@example\.org/); await f.see('Files in Drive: 1'); await f.look('earlier-none', ['light']);
+    google.person = { displayName: 'Bob', emailAddress: 'bob@example.org' }; put(file(state(12))); await f.press('Try another Google account'); await f.see(/Found in bob@example\.org: 1/); assert.equal(google.asked.at(-1).prompt, 'select_account'); assert.equal(await count(f), 0); await f.context.close(); google.person = { displayName: 'Ada Example', emailAddress: 'ada@example.org' };
+
+    // A copy from a newer version: an empty Today says so, and one button updates and syncs again.
+    const newer = file({ ...state(12), v: 4 }); put(newer); const g = await device(); await g.connect(); await g.see(/saved by a newer version/); await g.page.getByRole('button', { name: 'Reload and sync again' }).waitFor(); site.worker = ++site.page; await g.page.evaluate(() => { location.hash = '#/today'; }); await g.see(/Your progress is not loaded yet/); await g.page.getByRole('button', { name: 'Update and sync again' }).waitFor({ timeout: 20000 }); await g.look('newer-today', ['light', 'dark']); assert.equal(google.only, newer);
+    put(file(state(12))); await g.page.getByRole('button', { name: 'Update and sync again' }).click(); await g.see(/12 facts and 1 practice test came from your Drive/); assert.equal(await count(g), 12); await g.clean(); await g.context.close();
+
+    // A question left open: an empty Today keeps saying so, after a reload too. Looking works meanwhile and leaves the question.
+    const h = await device(['three-a.a']); google.files.clear(); await h.page.getByText('Lock the copy with a passphrase').click(); await h.connect(); await h.page.getByLabel('New passphrase').fill(PHRASE); await h.press('Lock and sync'); await h.see(/, locked with a passphrase/); await h.context.close();
+    const i = await device(); await i.connect(); await i.see('The copy in Drive is locked'); await i.page.evaluate(() => { location.hash = '#/today'; }); await i.see(/Sync is not finished/); await i.look('unfinished', ['light', 'dark']); await i.page.locator('.unfinished').getByRole('link', { name: 'Go on' }).click();
+    const drawer = i.page.locator('.earlier'); await drawer.getByRole('button', { name: 'Find earlier progress' }).click(); await drawer.getByLabel('Passphrase for earlier progress').waitFor(); await i.see('The copy in Drive is locked'); await i.look('earlier-locked');
+    await drawer.getByLabel('Passphrase for earlier progress').fill('not this one'); await drawer.getByRole('button', { name: 'Open them' }).click(); await drawer.getByText(/does not open any/).waitFor(); await drawer.getByLabel('Passphrase for earlier progress').fill(PHRASE); await drawer.getByRole('button', { name: 'Open them' }).click(); await drawer.getByRole('button', { name: /^Bring back/ }).waitFor(); assert.equal(await count(i), 0); await i.see('The copy in Drive is locked');
+    await i.page.evaluate(() => { location.hash = '#/today'; }); await i.page.reload(); await i.see(/Sync is not finished/); await i.clean(); await i.context.close(); }
 
   assert.deepEqual(problems, []); assert.deepEqual(google.surprises, []);
   await a.context.close(); await b.context.close();
