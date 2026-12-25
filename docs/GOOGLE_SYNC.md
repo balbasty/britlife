@@ -10,15 +10,15 @@ You will never need a **client secret**. Google may offer one: do not copy it, c
 Google renames these pages from time to time. If a label differs, look for the nearest match.
 
 1. **Project.** Open <https://console.cloud.google.com/>. In the project menu at the top choose **New project**, name it
-   (for example "Life in the UK study"), **Create**, then make sure it is the selected project.
+   (for example "Britlife"), **Create**, then make sure it is the selected project.
 2. **Drive API.** **APIs & Services → Library**, search for **Google Drive API**, open it, **Enable**.
 3. **App details.** Menu **→ Google Auth Platform** (older name: OAuth consent screen).
    - New project: press **Get started** and fill in the app name and your own support email, audience **External**, and a
      contact email. Agree to the policy and **Create**.
    - No **Get started** button? The project already has these details. Check them under **Branding** and **Audience**.
-   - **Branding**, app domain: home page `https://balbasty.github.io/life-in-the-uk/`, privacy policy
-     `https://balbasty.github.io/life-in-the-uk/privacy.html`, terms of service
-     `https://balbasty.github.io/life-in-the-uk/terms.html`. Under **Authorised domains** add `balbasty.github.io`. **Save**.
+   - **Branding**, app domain: home page `https://balbasty.github.io/britlife/`, privacy policy
+     `https://balbasty.github.io/britlife/privacy.html`, terms of service
+     `https://balbasty.github.io/britlife/terms.html`. Under **Authorised domains** add `balbasty.github.io`. **Save**.
      Adding a logo can start Google's brand review, so leave it out unless you want that.
 4. **Audience.** Leave the publishing status on **Testing**. Under **Test users** choose **Add users** and add only the
    Google account you will sync with.
@@ -26,7 +26,7 @@ Google renames these pages from time to time. If a label differs, look for the n
    "Manually add scopes"), **Update**, **Save**. Add nothing else.
 6. **Clients.** **Create client**, application type **Web application**, any name, then:
    - **Authorised JavaScript origins:** `https://balbasty.github.io` (no slash at the end, no path)
-   - **Authorised redirect URIs:** `https://balbasty.github.io/life-in-the-uk/` (exactly this, with the slash at the end)
+   - **Authorised redirect URIs:** `https://balbasty.github.io/britlife/` (exactly this, with the slash at the end)
 
    Sign-in here is a plain redirect, which is checked against the redirect URI. Google's guide still asks browser apps to
    list their origin as well, so fill in both.

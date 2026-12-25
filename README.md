@@ -1,6 +1,6 @@
-# Life in the UK study companion
+# Britlife
 
-A free, unofficial web app for learning the *Life in the UK* test: short lessons, spaced review, map and timeline
+Britlife is a free, unofficial web app for learning the *Life in the UK* test: short lessons, spaced review, map and timeline
 practice, realistic 24-question practice tests, and progress tracking. It runs entirely in the browser, installs on a
 phone or tablet, and works offline after the first visit. It is not a substitute for the official handbook.
 

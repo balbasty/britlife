@@ -80,7 +80,11 @@ export function Today() {
       <SyncLine />
       {!isNew && !dueFacts(content, s).length && later && <p class="soft">Nothing to review right now. The next facts come back {new Date(later).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })}.</p>}
       {backupDue && <p class="strip-note"><Icon name="info" size={20} /> <span>Your progress lives only in this browser. <a href="#/settings">Save a copy</a> when you have a moment.</span></p>}
-      <Legal />
+      <section class="about" aria-label="About Britlife">
+        <p><b>Britlife</b> is a free, unofficial study companion for the Life in the UK test: short lessons, reviews, practice tests and progress tracking. You don’t need an account.</p>
+        <p>If you choose to sign in with Google, Britlife uses only its own hidden folder in your Google Drive, to save your progress and bring it to your other devices.</p>
+        <Legal />
+      </section>
     </div>
   );
 }

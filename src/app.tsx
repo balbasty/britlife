@@ -58,7 +58,7 @@ export function App() {
     const y = firstPlace(), lineups = page === 'mix-ups' || (page === 'explore' && a === 'line-ups'), set = lineups && sets.find(x => x.id === (page === 'explore' ? b : a));
     if (!lineups) forgetPlaces();
     if (page !== 'explore' || lineups) scrollTo(0, y || (set ? 0 : keptPlace(page === 'explore' ? `${page}/${a}` : page)));
-    document.title = `${set ? setName(set.id) : NAV.find(n => n.path === page)?.name ?? TITLES[page] ?? 'Life in the UK'} · Life in the UK study companion`;
+    document.title = `${set ? setName(set.id) : NAV.find(n => n.path === page)?.name ?? TITLES[page] ?? 'Today'} · Britlife`;
   }, [key]);
 
   switch (page) { // sessions fill the screen; everything else sits inside the navigation
