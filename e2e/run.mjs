@@ -1,4 +1,4 @@
-// Smoke tests against a production build served from a subpath, as GitHub Pages does.
+// Smoke tests against a production build served from a subpath, as some hosts do.
 // Playwright is not a dependency: install it (npm i --no-save playwright) or have it globally.
 // Usage: npm run test:e2e [-- --size phone|ipad|ipad-land|laptop] [--shots <dir>] [--content|--fixture] (--content uses content/ instead of the test fixture, and so do screenshots unless --fixture is given)
 import assert from 'node:assert/strict';

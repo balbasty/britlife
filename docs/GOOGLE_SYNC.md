@@ -16,17 +16,17 @@ Google renames these pages from time to time. If a label differs, look for the n
    - New project: press **Get started** and fill in the app name and your own support email, audience **External**, and a
      contact email. Agree to the policy and **Create**.
    - No **Get started** button? The project already has these details. Check them under **Branding** and **Audience**.
-   - **Branding**, app domain: home page `https://balbasty.github.io/britlife/`, privacy policy
-     `https://balbasty.github.io/britlife/privacy.html`, terms of service
-     `https://balbasty.github.io/britlife/terms.html`. Under **Authorised domains** add `balbasty.github.io`. **Save**.
+   - **Branding**, app domain: home page `https://britlife.pages.dev/`, privacy policy
+     `https://britlife.pages.dev/privacy`, terms of service
+     `https://britlife.pages.dev/terms`. Under **Authorised domains** add `britlife.pages.dev`. **Save**.
      Adding a logo can start Google's brand review, so leave it out unless you want that.
 4. **Audience.** Leave the publishing status on **Testing**. Under **Test users** choose **Add users** and add only the
    Google account you will sync with.
 5. **Data access.** **Add or remove scopes**, tick only `https://www.googleapis.com/auth/drive.appdata` (or paste it under
    "Manually add scopes"), **Update**, **Save**. Add nothing else.
 6. **Clients.** **Create client**, application type **Web application**, any name, then:
-   - **Authorised JavaScript origins:** `https://balbasty.github.io` (no slash at the end, no path)
-   - **Authorised redirect URIs:** `https://balbasty.github.io/britlife/` (exactly this, with the slash at the end)
+   - **Authorised JavaScript origins:** `https://britlife.pages.dev` (no slash at the end, no path)
+   - **Authorised redirect URIs:** `https://britlife.pages.dev/` (exactly this, with the slash at the end)
 
    Sign-in here is a plain redirect, which is checked against the redirect URI. Google's guide still asks browser apps to
    list their origin as well, so fill in both.
@@ -59,9 +59,9 @@ Under **Audience**, **Publish app** changes the status to **In production**. The
 
 For one person on their own devices, Testing is enough.
 
-## Moving to an address of your own
+## Moving to another address
 
-An address nobody else publishes under keeps other pages away from the app's storage. What has to change:
+Choose one that nobody else publishes under, which keeps other pages away from the app's storage. What has to change:
 
 - In the Google client, add the new address as a redirect URI, exactly as the app is opened, and its origin. Under
   **Branding**, change the home page, privacy and terms addresses and the authorised domain. Keep the same client ID: the
@@ -115,10 +115,10 @@ An address nobody else publishes under keeps other pages away from the app's sto
 - **The browser itself sees the reply.** The app clears the address it can reach, but the browser may keep the original in
   its own records, such as history or session restore files. Chromium does so for the tab. The token in it lasts about an
   hour and opens only the hidden folder. On a shared computer, do not connect, or use a private window.
-- **Shared address.** Every page under `balbasty.github.io` shares browser storage, whichever repository it comes from. Any of
-  them could read or change what is stored, use a remembered key, or interfere with the app. The service worker checks the
-  stored page, scripts and styles before using them, which stops one simple way of doing that and no others. Publish only code
-  you trust there, or [move to an address of your own](#moving-to-an-address-of-your-own).
+- **Its own address.** Browser storage is shared by everything published at one address. Here that is only this app. On an
+  address shared with other sites, such as `github.io`, any of them could read or change what is stored, use a remembered key,
+  or interfere with the app. The service worker checks the stored page, scripts and styles before using them, which stops one
+  simple way of doing that and no others.
 - **Writes can cross.** Drive cannot refuse a write made over another. The app compares just before writing; if two devices
   still collide, the overtaken one adds its progress again when it next syncs.
 

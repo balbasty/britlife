@@ -1,4 +1,4 @@
-// Builds the app into its own folder, serves it from a subpath as GitHub Pages does, and finds Playwright.
+// Builds the app into its own folder, serves it from a subpath as some hosts do, and finds Playwright.
 import { execFileSync } from 'node:child_process';
 import { readFileSync, rmSync } from 'node:fs';
 import { createServer } from 'node:http';

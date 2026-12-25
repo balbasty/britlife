@@ -21,16 +21,18 @@ Playwright: `npm i --no-save playwright && npx playwright install chromium`.
 
 ## Publish it
 
-1. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-2. Push to the default branch. `.github/workflows/deploy.yml` checks everything, builds and deploys.
+The app is at <https://britlife.pages.dev/>, on Cloudflare Pages, which builds and publishes every push to `main`. Its settings are: no
+framework preset, build command `npm run build`, output directory `dist`, and `NODE_VERSION` set to `22.18.0`. Leave Cloudflare
+Web Analytics off: it adds a script to the page, which the app would block and the privacy notice rules out.
 
-Other branches and pull requests are checked but not deployed. Paths are relative, so any subpath works.
+`.github/workflows/check.yml` checks every push and pull request. Cloudflare does not wait for it, so run the checks before
+pushing to `main`. Paths are relative, so any static host and any subpath works.
 
 ## Your data
 
 Progress is kept in the browser's local storage. There are no cookies, analytics or third-party requests, and nothing is
-sent anywhere unless you turn on sync or use **Find earlier progress**, which contacts Google even with sync off. Other pages
-on the same `github.io` address share that storage, so any of them could read and change it, and interfere with the app.
+sent anywhere unless you turn on sync or use **Find earlier progress**, which contacts Google even with sync off. The
+address is the app's own, so no other site shares that storage.
 Progress on the device, copies kept there included, is not encrypted, even when the copy in Drive is locked.
 
 **Settings → Keep a copy** saves a file, optionally encrypted with a passphrase (AES-256-GCM, key from PBKDF2-SHA256 with

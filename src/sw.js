@@ -140,9 +140,11 @@ self.addEventListener('fetch', e => {
   if (e.request.mode === 'navigate') {
     // Network first: anyone online gets the current page. Offline, or after 4 slow seconds, the stored one.
     // The terms and privacy pages are pages of their own; any other address is the app.
-    const page = () => stored(url.origin + url.pathname).then(r => r ?? stored(new URL('./index.html', location.href).href));
+    // The host may drop the .html from their addresses.
+    const here = url.origin + url.pathname;
+    const page = async () => (await stored(here)) ?? (await stored(`${here}.html`)) ?? stored(new URL('./index.html', location.href).href);
     const net = fetch(url.pathname, // never the query or fragment, which could carry a sign-in reply
-      { cache: 'no-cache' }).then(r => (r.ok ? r : Promise.reject(new Error(String(r.status)))));
+      { cache: 'no-cache' }).then(r => (!r.ok ? Promise.reject(new Error(String(r.status))) : r.redirected ? new Response(r.body, { headers: { 'content-type': r.headers.get('content-type') ?? TYPES.html } }) : r)); // browsers refuse a redirected answer here
     const slow = new Promise((resolve, reject) => setTimeout(() => page().then(r => (r ? resolve(r) : reject(new Error('not stored')))), 4000));
     e.respondWith(Promise.any([net, slow]).catch(() => page().then(r => r ?? Response.error())));
     return;
