@@ -130,6 +130,18 @@ export class Store {
       return true;
     } catch { return false; }
   }
+  /** Before a change that promises a way back: sets aside what is here now, and says whether that worked. */
+  setAside(why: Why): boolean { this.external(); return isBlank(this.state) || (this.keep(this.state, why) && this.holds(this.state)); }
+  /** Whether this would still be on the device after the page closes, as the progress itself or in a copy set aside. */
+  private safe(s: State): boolean { return isBlank(s) || (this.status === 'ok' && !lost(s, this.state)) || this.copies().some(k => !lost(s, k.state)); }
+  /** Sets aside whatever is not safe yet, as one copy so that they do not push each other out. Returns what could not be kept. */
+  keepAll(states: State[], why: Why): State[] {
+    this.external();
+    const need = states.filter(s => !this.safe(s));
+    if (!need.length) return [];
+    try { this.keep(need.reduce(combineWith), why); } catch { for (const s of need) this.keep(s, why); } // too much for one
+    return states.filter(s => !this.safe(s)); // all of them: keeping one can push out another
+  }
   /** For good: what was set aside goes too. */
   dropCopies(): void { for (const k of [...KEPT, ...RESCUES]) try { this.disk().removeItem(k); } catch { /* nothing there to reach */ } this.rescued = false; this.state = { ...this.state }; this.emit(); }
 

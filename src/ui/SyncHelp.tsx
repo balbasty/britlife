@@ -4,6 +4,7 @@ import { isBlank } from '../lib/state';
 import { useStore } from '../lib/store';
 import { eraseToo, findInDrive, keepProgress, otherAccount, syncAfterReload, syncNow, useSync, type Status } from '../lib/sync';
 import { useUpdates } from '../lib/update';
+import { NoRoom } from './NoRoom';
 import { Dialog, Icon, amount } from './bits';
 
 /** The copy in Drive needs a newer version of the app. Looks for it at once, then updates and carries on with one tap. */
@@ -30,6 +31,9 @@ export function Stray() {
   return <div class="strip-note" role="status"><Icon name="info" size={20} /><p class="grow"><b>This window did not ask to sign in, so nothing was synced.</b> It keeps its own progress. Go back to where you started, the app on your Home Screen or {browser}, and sign in there.</p></div>;
 }
 
+/** What an open question is about, in a line. */
+export const asks = (a: NonNullable<Status['ask']>) => ((a.kind === 'room' || a.kind === 'shut') && a.doing !== 'sync' ? 'Nothing has been deleted from Drive yet. There is a question first. ' : 'One more step before this device can sync. ');
+
 /** Above every page but Settings, which shows all of this in place. On an empty Today it is there until sync has finished. */
 export function SyncNotice({ page }: { page: string }) {
   const s = useSync(), empty = isBlank(useStore());
@@ -44,12 +48,16 @@ export function SyncNotice({ page }: { page: string }) {
   );
   if (s.asked && s.came && !s.busy) return <Came s={s} />;
   if (!s.asked || s.busy || !(s.ask || s.problem)) return null;
-  return <p class="strip-note" role="status"><Icon name="info" size={20} /> <span>{s.ask ? 'One more step before this device can sync. ' : `${s.problem!.text} `}{(s.ask || s.connected) && <a href="#/settings">Open Settings</a>}</span></p>;
+  return <p class="strip-note" role="status"><Icon name="info" size={20} /> <span>{s.ask ? asks(s.ask) : `${s.problem!.text} `}{(s.ask || s.connected) && <a href="#/settings">Open Settings</a>}</span></p>;
 }
 
 /** An erase is about to take progress away. The choice that keeps it comes first, and so has the focus. */
 export function EraseAsk({ ask, onClose }: { ask: Extract<NonNullable<Status['ask']>, { kind: 'erase' }>; onClose?: () => void }) {
   const title = ask.here ? 'Progress was erased on another device' : 'Drive has newer progress than your erase', what = amount(ask.gone);
+  if (ask.bare) {
+    const no = <NoRoom stay={['Keep my progress', () => void keepProgress()]} go={['Erase without a copy', () => void eraseToo(true)]}>This browser cannot keep a copy of <b>{what}</b>, so you could not bring it back on this device. Nothing has been erased here yet.</NoRoom>;
+    return onClose ? <Dialog title="No copy can be kept here" onClose={onClose}>{no}</Dialog> : <div class="preview"><h3>No copy can be kept here</h3>{no}</div>;
+  }
   const text = <>
     <p>{ask.here ? <>Syncing would remove it from this device too: <b>{what}</b>.</> : <>You erased your progress on this device, and more was saved in Drive after that: <b>{what}</b>.</>} Nothing has been changed yet.</p>
     <p class="btnrow stack-btns"><button type="button" class="btn main" onClick={() => void keepProgress()}>{ask.here ? 'Keep my progress' : 'Keep that progress'}</button><button type="button" class="btn danger" onClick={() => void eraseToo()}>{ask.here ? 'Erase here too' : 'Erase it in Drive too'}</button></p>

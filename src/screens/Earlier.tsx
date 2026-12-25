@@ -49,7 +49,7 @@ export function Earlier() {
       <p>If progress has gone missing, look for it here. Looking changes nothing.{available && ' Google Drive keeps earlier versions of your copy for about 30 days.'}</p>
       {available && <p class="btnrow"><button type="button" class="btn" disabled={find?.busy} onClick={() => { setSaid(null); void findInDrive(); }}>{find?.busy ? 'Looking…' : 'Find earlier progress'}</button>
         {(search || find?.problem) && !find?.busy && <button type="button" class="btn small" onClick={() => void findInDrive({ choose: true })}>Try another Google account</button>}</p>}
-      {available && !find && !sync.signedIn && <p class="soft">Google will ask you to sign in. This only looks, and does not start a sync.</p>}
+      {available && !find?.busy && !sync.signedIn && <p class="soft">Google will ask you to sign in. This only looks, does not start a sync, and signs out again when it is done.</p>}
       <div role="status" class="stacked">
         {find?.busy && <p>{find.total ? `Reading ${find.done} of ${plural(find.total, 'version')}…` : 'Asking Google Drive…'}</p>}
         {search && !find?.busy && <p>{search.versions.length ? `Found in ${find?.account ?? 'your Drive'}: ${plural(search.versions.length, 'different version')}.` : search.locked.length ? 'What was found is locked.' : `No earlier progress was found in ${find?.account ?? 'this Google account'}.`}
@@ -76,20 +76,20 @@ export function Earlier() {
 }
 
 const SAYS: Record<Seen['is'], string> = { open: '', locked: 'locked with a passphrase', unreadable: 'could not be read', newer: 'from a newer version of the app', unread: 'not read' };
-/** Everything there was to see, in words that can be read out or passed on. No file names, labels or keys. */
-function report(search: Search, account: string | null): string[] {
+/** Everything there was to see, in words that can be read out or passed on. No file names, labels, keys or email. */
+function report(search: Search): string[] {
   const at = built();
   return [
-    `Google account: ${account ?? 'not known'}`, `Files in Drive: ${search.files}`, `Versions looked at: ${search.seen.length}${search.left ? `, and ${search.left} older ones not` : ''}`,
+    `Files in Drive: ${search.files}`, `Versions looked at: ${search.seen.length}${search.left ? `, and ${search.left} older ones not` : ''}`,
     ...(search.noHistory ? [`Earlier versions could not be listed for ${plural(search.noHistory, 'file')}`] : []),
     ...search.seen.map(v => `${moment(v.at)}: ${[search.files > 1 && `file ${v.file}`, v.current && 'current copy', `${(v.size / 1000).toFixed(1)} KB`, SAYS[v.is], v.holds && `${plural(v.holds.facts, 'fact')}, ${plural(v.holds.answers, 'answer')}, ${plural(v.holds.mocks, 'practice test')}`, v.erased && `erased on ${moment(v.erased)}`].filter(Boolean).join(', ')}`),
     `App version: ${at ? moment(at) : 'in development'}`,
   ];
 }
 function Report({ search, account, open }: { search: Search; account: string | null; open: boolean }) {
-  const [copied, setCopied] = useState(''), lines = report(search, account);
-  const copy = () => { navigator.clipboard?.writeText(lines.join('\n')).then(() => setCopied('Copied.'), () => setCopied('That did not work. Take a screenshot instead.')) ?? setCopied('Take a screenshot instead.'); };
-  return <details class="report" open={open}><summary>What is in Drive, in detail</summary><ul>{lines.map((l, i) => <li key={i}>{l}</li>)}</ul>
+  const [copied, setCopied] = useState(''), lines = report(search);
+  const copy = () => { navigator.clipboard?.writeText(lines.join('\n')).then(() => setCopied('Copied, without your email.'), () => setCopied('That did not work. Take a screenshot instead.')) ?? setCopied('Take a screenshot instead.'); };
+  return <details class="report" open={open}><summary>What is in Drive, in detail</summary><ul><li>Google account: {account ?? 'not known'}</li>{lines.map((l, i) => <li key={i}>{l}</li>)}</ul>
     <p class="btnrow"><button type="button" class="btn small" onClick={copy}>Copy this list</button><span role="status">{copied}</span></p></details>;
 }
 

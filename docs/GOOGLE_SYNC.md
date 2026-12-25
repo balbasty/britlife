@@ -28,6 +28,9 @@ Google renames these pages from time to time. If a label differs, look for the n
    - **Authorised JavaScript origins:** `https://balbasty.github.io` (no slash at the end, no path)
    - **Authorised redirect URIs:** `https://balbasty.github.io/life-in-the-uk/` (exactly this, with the slash at the end)
 
+   Sign-in here is a plain redirect, which is checked against the redirect URI. Google's guide still asks browser apps to
+   list their origin as well, so fill in both.
+
    Press **Create**. Changes can take from a few minutes to a few hours to work.
 7. Copy the **Client ID**, which ends in `.apps.googleusercontent.com`, into `src/config.ts`. Leave the secret where it is.
 
@@ -56,6 +59,18 @@ Under **Audience**, **Publish app** changes the status to **In production**. The
 
 For one person on their own devices, Testing is enough.
 
+## Moving to an address of your own
+
+An address nobody else publishes under keeps other pages away from the app's storage. What has to change:
+
+- In the Google client, add the new address as a redirect URI, exactly as the app is opened, and its origin. Under
+  **Branding**, change the home page, privacy and terms addresses and the authorised domain. Keep the same client ID: the
+  hidden folder belongs to its project.
+- The privacy notice names the current address. The new host must send the files as they were built, because the app checks them.
+- Browser storage does not move. The app starts empty at the new address, and has to be installed on the Home Screen again.
+  Before leaving the old one, sync or save a copy there, then sign in or load the copy at the new one.
+- Afterwards, erase progress at the old address, or clear its site data, and take its redirect URI out of the client.
+
 ## How it works, and what it protects
 
 - **Permission.** One scope, `drive.appdata`: a hidden folder that only this app's client ID can open. No access to other
@@ -79,10 +94,17 @@ For one person on their own devices, Testing is enough.
   about 30 days (`revisions`), without syncing or writing. A chosen version is combined with what is on the device, and
   erases made before that moment do not undo it. Each device also sets aside the last three states that a change removed
   something from. A copy in Drive that cannot be opened is renamed (`progress-set-aside.json`) when replaced, not deleted.
+  The search contacts Google even with sync off. In that case the token is dropped as soon as the search is over.
+- **Nothing goes unseen.** Before the app erases, replaces or deletes progress, or a sync takes it out of Drive, a copy is set
+  aside on the device. If that fails, or a file about to be deleted cannot be opened, the app stops and asks. After an erase,
+  Drive still keeps earlier versions for about 30 days. **Delete the copy** removes them.
+- **Signing out** forgets the token, name, email and any remembered key. Another open tab drops its sign-in too.
 - **Clocks.** A copy with dates more than a day ahead is left alone, with a message to check the clock. **Repair** rewrites it
   with everything kept.
 - **Passphrase (optional).** AES-256-GCM, with a key from PBKDF2-SHA256 (600,000 iterations) and a new IV for each upload.
   "Remember on this device" stores a key that scripts can use but not read out. Changing the passphrase replaces the file.
+  Older copies set aside without a passphrase stay readable by Google, so the app asks whether to delete them.
+  Only the copy in Drive is locked: progress on the device, copies set aside there included, is not encrypted.
   A lost phrase makes the Drive copy unreadable. Devices keep their own progress and can start a new copy.
 
 ### Limits to know about
@@ -94,7 +116,9 @@ For one person on their own devices, Testing is enough.
   its own records, such as history or session restore files. Chromium does so for the tab. The token in it lasts about an
   hour and opens only the hidden folder. On a shared computer, do not connect, or use a private window.
 - **Shared address.** Every page under `balbasty.github.io` shares browser storage, whichever repository it comes from. Any of
-  them could read or change progress, or use a remembered key. Publish only code you trust there, or use a custom domain.
+  them could read or change what is stored, use a remembered key, or interfere with the app. The service worker checks the
+  stored page, scripts and styles before using them, which stops one simple way of doing that and no others. Publish only code
+  you trust there, or [move to an address of your own](#moving-to-an-address-of-your-own).
 - **Writes can cross.** Drive cannot refuse a write made over another. The app compares just before writing; if two devices
   still collide, the overtaken one adds its progress again when it next syncs.
 

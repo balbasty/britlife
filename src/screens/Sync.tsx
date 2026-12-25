@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'preact/hooks';
-import { PERMISSIONS, available, combineAccounts, connect, deleteCopy, disconnect, enterPassphrase, lockWith, otherAccount, relock, repair, startAgain, syncNow, unlock, useSync, type Status } from '../lib/sync';
+import { PERMISSIONS, available, combineAccounts, connect, deleteAside, deleteCopy, disconnect, enterPassphrase, goOnAnyway, keepAside, leaveInDrive, lockWith, otherAccount, relock, repair, startAgain, syncNow, unlock, useSync, type Status } from '../lib/sync';
 import { GoogleMark } from '../ui/Account';
 import { Came, EraseAsk, NewerHelp, Stray } from '../ui/SyncHelp';
-import { Dialog, Icon } from '../ui/bits';
+import { NoRoom } from '../ui/NoRoom';
+import { Dialog, Icon, amount, plural } from '../ui/bits';
 
 const when = (t: number) => {
   const d = new Date(t), time = d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
@@ -28,6 +29,18 @@ function PassForm({ label, isNew, button, wait, act }: { label: string; isNew: b
     <p class="msg bad" role="alert">{bad}</p>
     <p class="btnrow"><button type="submit" class="btn main" disabled={wait || busy || !phrase}>{wait ? 'Syncing…' : busy ? 'Working…' : button}</button></p>
   </form>;
+}
+
+/** Something is about to go from Drive that could not be opened, or could not be set aside here. */
+function DriveAsk({ ask }: { ask: Extract<NonNullable<Status['ask']>, { kind: 'room' | 'shut' }> }) {
+  if (ask.kind === 'room') return <div class="preview" role="alert"><h3>No copy can be kept here</h3>
+    {ask.doing === 'sync' ? <NoRoom spare={ask.spare} stay={['Keep that progress', () => void leaveInDrive()]} go={['Go on without it', () => void goOnAnyway()]}>This sync would remove <b>{amount(ask.gone)}</b> from Drive, and this browser cannot keep a copy of it. Drive has not been changed yet.</NoRoom>
+      : <NoRoom spare={ask.spare} stay={['Leave it in Drive', () => void leaveInDrive()]} go={['Delete it anyway', () => void goOnAnyway()]}>Drive holds <b>{amount(ask.gone)}</b> that this browser cannot keep a copy of, so nothing has been deleted. Bring it back first with Find earlier progress, or save it to a file.</NoRoom>}</div>;
+  const { locked, damaged } = ask, n = locked + damaged, are = (k: number) => (n === 1 ? 'It is' : `${k} ${k === 1 ? 'is' : 'are'}`);
+  return <div class="preview" role="alert"><h3>{n === 1 ? 'One file can’t be opened' : `${n} files can’t be opened`}</h3>
+    <p>{[locked && `${are(locked)} locked with a passphrase this device does not have.`, damaged && `${are(damaged)} damaged, or from a newer version of the app.`].filter(Boolean).join(' ')} Progress that is only in {n === 1 ? 'it' : 'them'} would be lost for good. Nothing has been deleted yet.</p>
+    <p class="btnrow stack-btns"><button type="button" class="btn main" onClick={() => void leaveInDrive()}>Leave everything in Drive</button><button type="button" class="btn danger" onClick={() => void goOnAnyway()}>{ask.doing === 'delete' ? 'Delete everything anyway' : 'Delete anyway'}</button></p>
+    {locked > 0 && <p class="soft">If you know the passphrase, Find earlier progress can open {locked === 1 ? 'it' : 'them'}.</p>}</div>;
 }
 
 type Open = 'lock' | 'disconnect' | 'again' | null;
@@ -74,6 +87,10 @@ export function SyncSection() {
         <p class="btnrow"><button type="button" class="btn main" onClick={otherAccount}>Choose another account</button><button type="button" class="btn" onClick={combineAccounts}>It’s mine, combine them</button></p>
         <p class="soft">Combining adds the progress on this device to that account, and the other way round. It can’t be undone. If this is someone else’s account, sign out.</p>
         <p><button type="button" class="btn small" onClick={disconnect}>Sign out</button></p></div>}
+      {(ask?.kind === 'room' || ask?.kind === 'shut') && <DriveAsk ask={ask} />}
+      {!ask && s.aside && <div class="preview"><h3>Older copies without a passphrase</h3>
+        <p>Drive still holds {plural(s.aside.length, 'older file')} that you replaced earlier. {s.aside.length === 1 ? 'It is' : 'They are'} not locked, so Google can still read {s.aside.length === 1 ? 'it' : 'them'}. Find earlier progress can look inside for as long as you keep {s.aside.length === 1 ? 'it' : 'them'}.</p>
+        <p class="btnrow"><button type="button" class="btn main" disabled={s.busy} onClick={keepAside}>{s.aside.length === 1 ? 'Keep it' : 'Keep them'}</button><button type="button" class="btn danger" disabled={s.busy} onClick={() => void deleteAside()}>{s.aside.length === 1 ? 'Delete it' : 'Delete them'}</button></p></div>}
       {ask?.kind === 'choose' && <div class="preview">
         <h3>{ask.found === 'open' ? 'The copy in Drive is not locked' : 'Choose a passphrase for the copy'}</h3>
         <p>{ask.found === 'open' ? 'This device expected it to be locked. Perhaps you turned that off on another device.' : 'There is no copy in Drive yet. Nothing is uploaded until you choose.'}</p>
@@ -93,7 +110,7 @@ export function SyncSection() {
       {open === 'disconnect' && <Dialog title="Sign out on this device?" onClose={close}>
         <p>Your progress stays here, and so does the copy in Drive for your other devices. Your name and email are forgotten.</p>
         <p class="btnrow"><button type="button" class="btn main" onClick={() => { close(); disconnect(); }}>Sign out</button></p>
-        <p>Or delete the copy, with its earlier versions, and end the app’s access to your Google account, which stops syncing on every device until you sign in again. Progress on each device stays. Anything that is only in Drive is kept on this device if it can be opened.</p>
+        <p>Or delete the copy, with its earlier versions, and end the app’s access to your Google account, which stops syncing on every device until you sign in again. Progress on each device stays. Anything that is only in Drive is kept on this device first. If that is not possible, you are asked.</p>
         <p class="btnrow"><button type="button" class="btn danger" onClick={() => { close(); void deleteCopy(); }}>Delete the copy and end access</button></p>
         <p class="btnrow"><button type="button" class="btn" onClick={close}>Stay signed in</button></p>
         <p class="soft">You can check or end access at any time in <a href={PERMISSIONS} target="_blank" rel="noopener noreferrer">your Google account</a>.</p>

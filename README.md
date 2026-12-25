@@ -29,8 +29,9 @@ Other branches and pull requests are checked but not deployed. Paths are relativ
 ## Your data
 
 Progress is kept in the browser's local storage. There are no cookies, analytics or third-party requests, and nothing is
-sent anywhere unless you turn on sync. Other pages on the same `github.io` address share that storage, so any of them could
-read it.
+sent anywhere unless you turn on sync or use **Find earlier progress**, which contacts Google even with sync off. Other pages
+on the same `github.io` address share that storage, so any of them could read and change it, and interfere with the app.
+Progress on the device, copies kept there included, is not encrypted, even when the copy in Drive is locked.
 
 **Settings → Keep a copy** saves a file, optionally encrypted with a passphrase (AES-256-GCM, key from PBKDF2-SHA256 with
 600,000 iterations). The passphrase is never stored, so a lost one cannot be recovered. Loading a copy can replace or
@@ -46,7 +47,7 @@ disturbs nobody, and otherwise offers a button.
 
 **Settings → Sync between devices** (optional) keeps a copy in a hidden folder of your own Google Drive, which is all the
 app can reach there, apart from the account's name and email, shown on the device and kept only there. The sign-in is held in memory for about an hour and never saved. Google can read the copy unless you
-lock it with a passphrase. **Earlier progress** below it brings back what Drive or the device still has from before. [docs/GOOGLE_SYNC.md](docs/GOOGLE_SYNC.md) covers the set-up, how it works and its limits.
+lock it with a passphrase. **Earlier progress** below it brings back what Drive or the device still has from before. Signing out forgets the sign-in, name, email and any remembered key. [docs/GOOGLE_SYNC.md](docs/GOOGLE_SYNC.md) covers the set-up, how it works and its limits.
 
 The [privacy notice](public/privacy.html) and [terms](public/terms.html) are published with the app.
 

@@ -1,5 +1,6 @@
 import { PERMISSIONS, available, disconnect, signIn, syncNow, useSync } from '../lib/sync';
 import { synced } from '../screens/Sync';
+import { asks } from './SyncHelp';
 import { Dialog } from './bits';
 
 /** Google's mark in its own colours, on white, as its guidelines for sign-in buttons ask. Drawn here, so nothing is fetched. */
@@ -41,7 +42,7 @@ export function AccountPanel({ onClose }: { onClose: () => void }) {
     <Dialog title="Your account" onClose={onClose}>
       <div class="account-panel">
         {s.account ? <p class="person"><b>{s.account.name}</b>{s.account.email !== s.account.name && <span>{s.account.email}</span>}</p> : <p>Signed in with Google.</p>}
-        <p class="soft" role="status">{s.ask ? 'There is one more step before this device can sync.' : s.problem ? s.problem.text : s.busy || s.signedIn ? `${synced(s)}.` : 'The sign-in has run out.'}</p>
+        <p class="soft" role="status">{s.ask ? asks(s.ask) : s.problem ? s.problem.text : s.busy || s.signedIn ? `${synced(s)}.` : 'The sign-in has run out.'}</p>
       </div>
       <p class="btnrow">{s.ask ? <a class="btn main" href="#/settings" onClick={onClose}>Continue in Settings</a> : <button type="button" class="btn main" disabled={s.busy} onClick={syncNow}>{s.busy ? 'Syncing…' : s.signedIn ? 'Sync now' : 'Sign in again'}</button>}
         <button type="button" class="btn" onClick={() => { onClose(); disconnect(); }}>Sign out</button></p>

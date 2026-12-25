@@ -117,8 +117,8 @@ export function startUpdates() {
   const u = updates = new Updates({
     controller: () => sw.controller, ask: () => sw.controller?.postMessage({ app: 'which' }), assets: here, moment, now: Date.now, reload: () => location.reload(),
     look: async () => {
-      const r = await sw.ready;
-      await r.update();
+      const had = !!(await sw.getRegistration())?.active, r = had ? await sw.ready : await sw.register('./sw.js', { updateViaCache: 'none' }); // a first one can fail while the site is being published
+      if (had) await r.update();
       const next = r.installing ?? r.waiting;
       next?.addEventListener('statechange', () => { if (next.state === 'redundant') u.dropped(); });
       return { installing: !!next };
@@ -138,6 +138,6 @@ export function startUpdates() {
 /** Null where the browser will not run a service worker: there, every opening of the page brings the newest version. */
 export function useUpdates(): Updates | null {
   const [, redraw] = useState(0);
-  useEffect(() => updates?.subscribe(() => redraw(n => n + 1)), []);
+  useEffect(() => { redraw(n => n + 1); return updates?.subscribe(() => redraw(n => n + 1)); }, []); // it starts just after the first drawing
   return updates;
 }

@@ -329,7 +329,7 @@ describe('bringing progress back', () => {
     await run(c, b, { rejoin: { at: Date.now(), mark: 1000 } }); expect(facts(b)).toContain('n.n'); await run(c, a); expect(facts(a)).toContain('n.n');
   });
   it('hands over what a sync takes out of Drive', async () => {
-    const c = new Cloud(), a = device(studied('a.x', 5)); await run(c, a); a.s = erase(a.s); const kept: State[] = []; a.local.keep = s => { kept.push(s); }; await run(c, a); expect(kept).toHaveLength(1); expect(Object.keys(kept[0]!.facts)).toEqual(['a.x']);
+    const c = new Cloud(), a = device(studied('a.x', 5)); await run(c, a); a.s = erase(a.s); const kept: State[] = []; a.local.keep = s => { kept.push(...s); }; await run(c, a); expect(kept).toHaveLength(1); expect(Object.keys(kept[0]!.facts)).toEqual(['a.x']);
   });
 });
 

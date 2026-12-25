@@ -15,8 +15,14 @@ export class OtherCopy extends Error { constructor() { super('another copy'); } 
 /** Following an erase would remove progress: from this device (`here`) for one made elsewhere, or from Drive for one made here, when things were studied since. Nothing has been changed. */
 export class EraseAhead extends Error { constructor(readonly here: boolean, readonly mark: number, readonly gone: Amount) { super('erase ahead'); } }
 
-/** `keep` sets aside, on this device, what a copy in Drive holds and the result will not. */
-export interface Local { get: () => State; merge: (change: (s: State) => State) => void; keep?: (s: State) => void }
+/** This device could not set aside progress that is about to go from Drive. Nothing in Drive has been changed. */
+export class CannotKeep extends Error { constructor(readonly spare: State[]) { super('cannot keep'); } }
+/** Some files about to be deleted cannot be opened, so nobody knows what goes with them. `files` stands for exactly these. */
+export class Unopened extends Error { constructor(readonly files: string, readonly locked: number, readonly damaged: number) { super('unopened'); } }
+
+/** Sets aside, on this device, what will no longer be in Drive. Returns what it could not. */
+export type Keep = (s: State[]) => State[] | void;
+export interface Local { get: () => State; merge: (change: (s: State) => State) => void; keep?: Keep }
 export interface Plan {
   locks: Lock[]; // every key this device has, newest first
   expectLock: boolean; // whether it believes the Drive copy is locked
@@ -125,7 +131,8 @@ export async function syncOnce(drive: Drive, local: Local, plan: Plan): Promise<
 
     const text = await exportState(snapshot, lock, copies);
     if (text.length > MAX_FILE) throw new DriveError('large');
-    if (local.keep) for (const f of found) if (lost(f.state, snapshot)) local.keep(f.state);
+    const left = local.keep?.(found.map(f => f.state).filter(s => lost(s, snapshot)));
+    if (left?.length) throw new CannotKeep(left);
     if (signature(await drive.list()) !== signature(files)) { if (round < 3) continue; throw new DriveError('busy'); }
 
     // A new key gets a new file: Drive keeps earlier versions of a file, and those would still be readable with the old key or none.
@@ -150,16 +157,46 @@ export async function holdsCopy(drive: Drive, labels: string[]): Promise<boolean
   }
   return false;
 }
-export async function deleteCopies(drive: Drive): Promise<void> {
-  for (const f of await drive.list(true)) await drive.remove(f.id);
+/**
+ * Deletes every copy, the ones set aside included, or `only` some. First each is read and handed to `keep`, and nothing is
+ * deleted unless all of that worked. `agreed` names the unopened files the person has said may go; `begin` is called once deleting starts.
+ */
+export async function deleteCopies(drive: Drive, locks: Lock[], o: { keep: Keep; agreed?: string | null; only?: string[]; begin?: () => void }): Promise<void> {
+  const list = async () => (await drive.list(true)).filter(f => !o.only || o.only.includes(f.id));
+  for (let round = 0; ; round++) {
+    const files = await list(), states: State[] = [], shut: RemoteFile[] = [];
+    let gone = false, locked = 0;
+    for (const f of files) {
+      let text = '';
+      try { if (f.size > MAX_FILE) throw new DriveError('large'); text = await drive.read(f.id); } catch (e) {
+        if (e instanceof DriveError && e.kind === 'gone') { gone = true; break; }
+        if (!(e instanceof DriveError && e.kind === 'large')) throw e; // it may work later
+      }
+      try {
+        const x = openFile(text), key = x.locked && locks.find(l => x.fits(l));
+        if (!x.locked) states.push(x.state); else if (key) states.push(await x.open(key)); else { locked++; shut.push(f); }
+      } catch { shut.push(f); }
+    }
+    if (!gone) {
+      if (shut.length && signature(shut) !== o.agreed) throw new Unopened(signature(shut), locked, shut.length - locked);
+      const left = o.keep(states);
+      if (left?.length) throw new CannotKeep(left);
+      if (signature(await list()) === signature(files)) {
+        o.begin?.();
+        for (const f of files) await drive.remove(f.id);
+        return;
+      }
+    }
+    if (round >= 3) throw new DriveError('busy'); // another device keeps writing
+  }
 }
-/** Before a deletion: hands over whatever can be opened, so that progress only Drive has is not lost with it. */
-export async function readAll(drive: Drive, locks: Lock[]): Promise<State[]> {
-  const out: State[] = [];
-  for (const f of await drive.list()) {
-    if (f.size > MAX_FILE) continue;
+/** Files set aside that Google can read, because they are not locked. */
+export async function openAside(drive: Drive): Promise<string[]> {
+  const main = (await drive.list()).map(f => f.id), out: string[] = [];
+  for (const f of await drive.list(true)) {
+    if (main.includes(f.id) || f.size > MAX_FILE) continue;
     const text = await drive.read(f.id);
-    try { const o = openFile(text), key = o.locked && locks.find(l => o.fits(l)); if (!o.locked) out.push(o.state); else if (key) out.push(await o.open(key)); } catch { /* it cannot be opened here */ }
+    try { if (!openFile(text).locked) out.push(f.id); } catch { if (!text.includes('"sealed"')) out.push(f.id); }
   }
   return out;
 }

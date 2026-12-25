@@ -9,7 +9,7 @@ vi.mock('../src/lib/sync/keys', () => ({ loadKey: async () => null, saveKey: asy
 vi.mock('../src/lib/sync/engine', async original => ({
   ...(await original<object>()),
   syncOnce: (_: unknown, __: unknown, plan: Plan) => new Promise(ok => { log.push('sync'); held.plans.push(plan); held.open.push(() => ok({ lock: plan.switchTo ?? null, copies: ['x'], first: false })); }),
-  setCopiesAside: async () => { log.push('aside'); }, deleteCopies: async () => { log.push('delete'); },
+  setCopiesAside: async () => { log.push('aside'); }, deleteCopies: async () => { log.push('delete'); }, openAside: async () => [],
 }));
 vi.mock('../src/lib/sync/earlier', () => ({ findEarlier: async () => { log.push('look'); return { files: 0, seen: [], noHistory: 0, versions: [], locked: [], skipped: 0, left: 0 }; } }));
 const settle = () => new Promise(r => setTimeout(r, 5));
@@ -18,7 +18,7 @@ const next = async () => { await vi.waitFor(() => expect(held.open.length).toBeG
 beforeEach(() => {
   vi.resetModules(); log.length = 0; held.plans.length = 0; held.open.length = 0; held.then = 'sync';
   const data = new Map<string, string>(), box = { getItem: (k: string) => data.get(k) ?? null, setItem: (k: string, v: string) => void data.set(k, v), removeItem: (k: string) => void data.delete(k) };
-  vi.stubGlobal('localStorage', box); vi.stubGlobal('sessionStorage', box); vi.stubGlobal('window', { localStorage: box, addEventListener: () => {} }); vi.stubGlobal('addEventListener', () => {});
+  vi.stubGlobal('localStorage', box); vi.stubGlobal('sessionStorage', box); vi.stubGlobal('window', { localStorage: box, addEventListener: () => {} }); vi.stubGlobal('addEventListener', () => {}); vi.stubGlobal('document', { addEventListener: () => {} });
 });
 it('replacing the copy waits for a running sync, then really replaces it', async () => {
   const sync = await import('../src/lib/sync'); sync.resume(); await settle(); expect(log).toEqual(['sync']);

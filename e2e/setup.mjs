@@ -5,6 +5,7 @@ import { createServer } from 'node:http';
 import { createRequire } from 'node:module';
 import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { sum } from '../scripts/worker.ts';
 
 export const root = fileURLToPath(new URL('..', import.meta.url));
 const args = process.argv.slice(2);
@@ -29,6 +30,7 @@ export function serve(mode) {
     try { const file = p === '/' ? '/index.html' : p; let body = readFileSync(join(root, out, file));
       if (file === '/index.html') body = named(String(body), site.page).replace(/(name="built" content=")[^"]*/, (all, a) => (site.page === 1 ? all : `${a}2031-02-0${site.page}T10:00:00Z`));
       if (file === '/sw.js' && site.down) return res.writeHead(503).end();
+      if (file === '/sw.js') { const page = String(readFileSync(join(root, out, '/index.html'))); body = String(body).replaceAll(sum('index.html', page), sum('index.html', named(page, site.worker))); }
       if (file === '/sw.js') body = named(String(body), site.worker).replace(/VERSION = '(\w+)'/, `VERSION = '$1${site.worker === 1 ? '' : `e${site.worker}`}'`);
       res.writeHead(200, { 'content-type': TYPES[extname(file)] ?? 'application/octet-stream' }).end(body); } catch { res.writeHead(404).end(); }
   }).listen(0);

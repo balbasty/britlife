@@ -53,6 +53,17 @@ async function steps(size, viewport) {
   await context.addInitScript(() => { Object.defineProperty(navigator, 'standalone', { value: true }); }); await page.goto(`${base}#/settings`); await page.reload(); await page.locator('.offline').waitFor(); assert.equal(await page.getByRole('button', { name: 'Show me how' }).count(), 0, 'nothing to install once installed'); assert.equal(await page.getByText('the progress kept in it is deleted').count(), ios ? 1 : 0, 'what removing it would do'); await fits('installed'); await context.close();
 }
 
+/** Another page on this address swaps the stored script. The app does not run it, and mends its store. */
+async function swapped(viewport) {
+  const context = await browser.newContext({ viewport }), page = await context.newPage(); await page.goto(base); await page.waitForFunction(() => navigator.serviceWorker.controller);
+  const swap = () => page.evaluate(async () => { const c = await caches.open((await caches.keys()).find(k => !k.endsWith('pictures'))); for (const r of await c.keys()) if (/assets\/index.*\.js$/.test(r.url)) await c.put(r, new Response('window.swapped = true;', { headers: { 'content-type': 'text/javascript' } })); });
+  await swap(); await page.reload(); await page.locator('.title').first().waitFor(); assert.equal(await page.evaluate(() => window.swapped), undefined);
+  await context.setOffline(true); await page.reload(); await page.locator('.title').first().waitFor(); assert.equal(await page.evaluate(() => window.swapped), undefined); await context.close(); checks++;
+  // A first visit while the site is being published: nothing is stored yet, and asking again once it is all there works without a reload.
+  const early = await browser.newContext({ viewport }), first = await early.newPage(); site.worker = 2; await first.goto(`${base}#/settings`); await first.waitForTimeout(1500); assert.equal(await first.evaluate(() => !!navigator.serviceWorker.controller), false);
+  site.worker = 1; await first.locator('.version').getByRole('button').click(); await first.waitForFunction(() => navigator.serviceWorker.controller); await first.locator('.version').getByText('Up to date').waitFor(); await early.close(); checks++;
+}
+
 /** New versions arrive by themselves, at a moment when nobody is in the middle of something. */
 async function updates(size, viewport) {
   const context = await browser.newContext({ viewport }), topic = real ? 'early-britain' : 'three-a';
@@ -75,8 +86,9 @@ async function updates(size, viewport) {
   // Coming back to a plain page: it reloads itself, once, and stays where it was.
   await b.page.goto(`${base}#/lesson/${topic}/0`); await b.page.locator('.session').waitFor(); await a.page.bringToFront(); await a.page.goto(`${base}#/how`); await a.page.locator('.how').waitFor(); await a.page.mouse.move(300, 400); await a.page.mouse.wheel(0, 300); await a.page.waitForFunction(() => scrollY > 100); await a.page.waitForTimeout(500); const y = await a.page.evaluate(() => scrollY); await back(a.page);
   await Promise.all([a.page.waitForEvent('load'), publish(a.page, 3).catch(() => { /* the page went away under it */ })]); await a.page.locator('.title').waitFor(); assert.equal(await edition(a.page), 3); await a.page.waitForFunction(y => Math.abs(scrollY - y) < 150, y); await a.page.waitForTimeout(2500); assert.deepEqual([a.loads, b.loads], [3, 1]); assert.equal(await b.page.locator('.session').count(), 1);
-  // A server that still sends the old page does not make it go round in circles.
-  await back(a.page); await Promise.all([a.page.waitForEvent('load'), publish(a.page, 4, true).catch(() => { /* as above */ })]); await a.page.waitForTimeout(3500); assert.equal(a.loads, 4); assert.equal(await note(a.page).count(), 0); await a.page.goto(`${base}#/today`); await a.page.waitForTimeout(1500); assert.equal(a.loads, 4);
+  // While the server still sends the old page, the new version is not taken: what is stored stays whole. It comes once the page has arrived too.
+  await back(a.page); site.worker = 4; await a.page.evaluate(() => navigator.serviceWorker.getRegistration().then(r => r.update())); await a.page.waitForTimeout(3500); assert.equal(a.loads, 3); assert.equal(await note(a.page).count(), 0); assert.ok(!(await a.page.evaluate(() => caches.keys())).some(k => k.endsWith('e4')));
+  await Promise.all([a.page.waitForEvent('load'), publish(a.page, 4).catch(() => { /* as above */ })]); await a.page.locator('.title').waitFor(); assert.equal(await edition(a.page), 4); await a.page.waitForTimeout(2500); assert.equal(a.loads, 4); assert.equal(await note(a.page).count(), 0); await a.page.goto(`${base}#/today`); await a.page.waitForTimeout(1500); assert.equal(a.loads, 4);
   assert.deepEqual([...a.errors, ...b.errors], []); await context.close(); site.page = site.worker = 1; checks++;
 }
 
@@ -328,7 +340,7 @@ for (const [size, width, height] of SIZES) {
   // Two tabs add to each other.
   const other = await context.newPage(); await other.goto(`${base}#/settings`); await other.getByRole('button', { name: '40', exact: true }).click(); await open('settings'); await press('Fixed'); { const s = await state(); assert.equal(s.settings.goal, 40); assert.equal(s.settings.shuffle, false); }
   assert.deepEqual(problems, []);
-  await everything(size, { width, height }); await steps(size, { width, height }); await updates(size, { width, height });
+  await everything(size, { width, height }); await steps(size, { width, height }); await swapped({ width, height }); await updates(size, { width, height });
   console.log(`ok ${size} ${width}x${height}`);
   await context.close();
 }

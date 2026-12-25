@@ -75,10 +75,16 @@ export async function findEarlier(drive: Drive, locks: Lock[], tell: (done: numb
 /** Opens what this passphrase fits. Null if it fits nothing. */
 export async function openShut(search: Search, phrase: string): Promise<Search | null> {
   const versions: Version[] = [], still: Shut[] = [], locks = new Map<string, Lock | null>();
+  const opens = (f: Locked, l: Lock) => f.open(l).then(() => true, e => !(e instanceof PassphraseError));
   let skipped = 0;
   for (const s of search.locked) {
     const { seal } = s.file;
-    if (!locks.has(seal)) { const l = await s.file.lockFor(phrase); locks.set(seal, await s.file.open(l).then(() => l, e => (e instanceof PassphraseError ? null : l))); }
+    if (!locks.has(seal)) { // one version may be damaged, which looks like a wrong passphrase, so any that opens will do
+      const l = await s.file.lockFor(phrase);
+      let fits = false;
+      for (const o of search.locked) if (!fits && o.file.seal === seal) fits = await opens(o.file, l);
+      locks.set(seal, fits ? l : null);
+    }
     const lock = locks.get(seal);
     if (!lock) still.push(s); else try { versions.push({ id: s.id, at: s.at, state: await s.file.open(lock) }); } catch { skipped++; }
   }

@@ -3,13 +3,14 @@ import { openFile, type Opened } from '../lib/backup';
 import { MAX_FILE, StateError, changeSettings, combineWith, dayKey, erase, isBlank, replaceWith, summarise, type Settings as Prefs, type State } from '../lib/state';
 import { saveCopy } from '../lib/save';
 import { store, useStore } from '../lib/store';
-import { available, broughtBack, deleteCopy, forgetPerson, nudge, useSync } from '../lib/sync';
+import { available, broughtBack, deleteCopy, forgetPerson, goWithout, nudge, useSync } from '../lib/sync';
 import { built, useUpdates } from '../lib/update';
 import { DropCopies, Earlier } from './Earlier';
 import { OfflineSection } from './Offline';
 import { SyncSection } from './Sync';
 import { Legal } from '../ui/Account';
 import { InstallSection } from '../ui/Install';
+import { NoRoom } from '../ui/NoRoom';
 import { Dialog, Icon, Title, plural } from '../ui/bits';
 
 const date = (t: number) => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -61,7 +62,7 @@ function VersionRow() {
 
 function Data({ s }: { s: State }) {
   const [pass, setPass] = useState(''), [lock, setLock] = useState(false), [busy, setBusy] = useState(false), [msg, setMsg] = useState<{ bad?: boolean; text: string } | null>(null);
-  const [opened, setOpened] = useState<Opened | null>(null), [found, setFound] = useState<State | null>(null), [ask, setAsk] = useState(false), [key, setKey] = useState(''), sync = useSync(), [alsoDrive, setAlsoDrive] = useState(false), [erased, setErased] = useState<'kept' | 'gone' | null>(null);
+  const [opened, setOpened] = useState<Opened | null>(null), [found, setFound] = useState<State | null>(null), [ask, setAsk] = useState(false), [key, setKey] = useState(''), sync = useSync(), [alsoDrive, setAlsoDrive] = useState(false), [erased, setErased] = useState<'kept' | 'gone' | null>(null), [bare, setBare] = useState<'erase' | 'load' | null>(null); // bare: no copy can be kept first
   const mine = summarise(s), empty = !mine.facts && !mine.mocks;
   const save = async () => {
     if (lock && pass.length < 10) return setMsg({ bad: true, text: 'Use at least 10 characters. A few unrelated words work well.' });
@@ -76,7 +77,7 @@ function Data({ s }: { s: State }) {
   const choose = async (input: HTMLInputElement) => {
     const file = input.files?.[0];
     input.value = '';
-    setFound(null); setOpened(null); setMsg(null);
+    setFound(null); setOpened(null); setMsg(null); setBare(null);
     if (!file) return;
     try {
       if (file.size > MAX_FILE) throw new StateError('That file is too large to be a progress file.');
@@ -91,8 +92,21 @@ function Data({ s }: { s: State }) {
     try { setFound(await opened.unlock(key)); setKey(''); } catch (e) { fail(e); }
     setBusy(false);
   };
-  const load = (merge: boolean) => {
+  /** Whether to go on: only with a copy kept here, or without one if the person says so. */
+  const ready = (why: 'erase' | 'load', anyway: boolean) => {
+    if (anyway) goWithout([store.state]); else if (!store.setAside(why === 'load' ? 'file' : why)) { setBare(why); return false; }
+    setBare(null);
+    return true;
+  };
+  const wipe = (anyway = false) => {
+    if (!ready('erase', anyway)) return;
+    setErased(store.update(erase, 'erase') && !anyway ? 'kept' : 'gone'); setAsk(false); setMsg(null);
+    if (alsoDrive) void deleteCopy(); else nudge();
+    forgetPerson();
+  };
+  const load = (merge: boolean, anyway = false) => {
     const f = found!;
+    if (!merge && !ready('load', anyway)) return;
     try { store.update(x => (merge ? combineWith(x, f) : replaceWith(x, f)), 'file'); } catch (e) { return fail(e); }
     if (merge || empty) broughtBack(); // this is the person's latest word, so an earlier erase elsewhere does not undo it
     nudge();
@@ -115,16 +129,18 @@ function Data({ s }: { s: State }) {
         {opened?.locked && !found && <form onSubmit={e => { e.preventDefault(); void unlock(); }}><label class="field"><span>Passphrase for this file</span><input type="password" autocomplete="off" value={key} onInput={e => setKey(e.currentTarget.value)} /></label><button type="submit" class="btn main" disabled={busy || !key}>{busy ? 'Opening…' : 'Open'}</button></form>}
         {found && got && <div class="preview"><h3>In this file</h3><ul class="bullets"><li>{plural(got.facts, 'fact')} in review</li><li>{plural(got.answers, 'answer')} given</li><li>{plural(got.mocks, 'practice test')}</li><li>Last used {date(got.updatedAt)}</li></ul>
           {!empty && <p>On this device you have {plural(mine.facts, 'fact')} and {plural(mine.mocks, 'practice test')}. Combining keeps the most recent record of each. Replacing sets aside what is here{sync.connected && ', and your other devices ask before they follow'}.</p>}
-          <p class="btnrow"><button type="button" class="btn" onClick={() => load(false)}>{empty ? 'Load it' : 'Replace mine'}</button>{!empty && <button type="button" class="btn main" onClick={() => load(true)}>Combine</button>}</p></div>}
+          {bare === 'load' ? <NoRoom stay={['Keep mine', () => setBare(null)]} go={['Replace without a copy', () => load(false, true)]}>This browser cannot keep a copy of your progress, so you could not bring it back later. Nothing has been replaced yet.</NoRoom> : <p class="btnrow"><button type="button" class="btn" onClick={() => load(false)}>{empty ? 'Load it' : 'Replace mine'}</button>{!empty && <button type="button" class="btn main" onClick={() => load(true)}>Combine</button>}</p>}</div>}
         <p class={`msg ${msg?.bad ? 'bad' : ''}`} role="status">{msg && <><Icon name={msg.bad ? 'info' : 'tick'} size={20} /> {msg.text}</>}</p>
       </section>
-      <section><h2>Start over</h2><button type="button" class="btn" onClick={() => { setAlsoDrive(false); setAsk(true); }}>Erase my progress</button>
+      <section><h2>Start over</h2><button type="button" class="btn" onClick={() => { setAlsoDrive(false); setBare(null); setAsk(true); }}>Erase my progress</button>
         <div role="status" class="stacked">{erased && isBlank(s) && <p>{erased === 'kept' ? 'Erased. You can bring it back under Earlier progress, from a copy kept on this device.' : 'Erased.'}</p>}</div>
         {erased === 'kept' && isBlank(s) && <p><DropCopies onDone={() => setErased('gone')} /></p>}</section>
-      {ask && <Dialog title="Erase your progress?" onClose={() => setAsk(false)}><p>This removes {plural(mine.facts, 'fact')} in review and {plural(mine.mocks, 'practice test')}. Your settings stay. A copy is kept on this device, so you can bring it back until you delete that too.</p>
-        {sync.connected && <>{sync.lastAt && <p>The next sync clears the copy in Drive too. Each of your other devices asks before it erases anything there.</p>}
+      {ask && bare === 'erase' && <Dialog key="bare" title="No copy can be kept here" onClose={() => setAsk(false)}>
+        <NoRoom stay={['Keep my progress', () => setAsk(false)]} go={['Erase without a copy', () => wipe(true)]}>This browser cannot keep a copy of your progress, so you could not bring it back on this device. Nothing has been erased yet.</NoRoom></Dialog>}
+      {ask && bare !== 'erase' && <Dialog title="Erase your progress?" onClose={() => setAsk(false)}><p>This removes {plural(mine.facts, 'fact')} in review and {plural(mine.mocks, 'practice test')}. Your settings stay. A copy is kept on this device, so you can bring it back until you delete that too.</p>
+        {sync.connected && <>{sync.lastAt && <p>The next sync clears the copy in Drive too, but Drive keeps earlier versions for about 30 days. Deleting the copy removes those as well. Each of your other devices asks before it erases anything there.</p>}
           <label class="check"><input type="checkbox" checked={alsoDrive} onChange={e => setAlsoDrive(e.currentTarget.checked)} /> <span>Also delete the copy in Google Drive now and stop syncing</span></label></>}
-        <p class="btnrow"><button type="button" class="btn main" onClick={() => setAsk(false)}>Keep it</button><button type="button" class="btn danger" onClick={() => { setErased(store.update(erase, 'erase') ? 'kept' : 'gone'); setAsk(false); setMsg(null); if (alsoDrive) void deleteCopy(); else nudge(); forgetPerson(); }}>Erase</button></p></Dialog>}
+        <p class="btnrow"><button type="button" class="btn main" onClick={() => setAsk(false)}>Keep it</button><button type="button" class="btn danger" onClick={() => wipe()}>Erase</button></p></Dialog>}
     </div>
   );
 }
