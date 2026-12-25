@@ -1,6 +1,6 @@
 import type { ChapterId } from '../lib/types';
 
-export type Scene = ChapterId | 'viaduct';
+export type Scene = ChapterId | 'viaduct' | 'welcome';
 const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 
 function Lighthouse() {
@@ -76,7 +76,37 @@ function Viaduct() {
     <path class="p-near" d="M0 214c60-16 110-6 170 2s150 4 230-14v38H0Z" />
   </>;
 }
-const SCENES = { 1: Lighthouse, 2: Islands, 3: Stones, 4: City, 5: Westminster, viaduct: Viaduct };
+/** Westminster Bridge from the South Bank. What matters stays between x = 70 and 330, as the sides are cut on narrow screens. */
+function London() {
+  const flag = (i: number) => { const u = (i % 4) / 4 + 0.125; return { x: i * 50 - 151, y: 2 + 72 * u * (1 - u), turn: 20 * (1 - 2 * u) }; };
+  return <>
+    <path class="p-far" d="M0 172v-34h30v-10h26v14h30v-20h22v16h40v34ZM300 172v-30h26v-12h30v16h20v-10h24v36Z" />
+    <path class="p-mid" d="M126 172v-58h6v-14l6-13 6 13v14h17v-9l4-8 4 8v9h17v-9l4-8 4 8v9h17v-9l4-8 4 8v9h31v58Z" />
+    <g transform="translate(0 7)"><path class="p-stone" d="M256 172V92h36v80ZM252 60h44v32h-44Z" />
+    <path class="p-shade" d="M282 172V92h10v80ZM286 60h10v32h-10ZM252 91h44v3h-44Z" />
+    <path class="p-ink" d="M251 57h46v4h-46ZM255 57l7-13h24l7 13ZM264 44v-6h20v6ZM264 38l10-24 10 24Z" />
+    <path class="p-shade" d="M262 98h3v74h-3ZM270 98h3v74h-3ZM278 98h3v74h-3Z" />
+    <circle class="p-ink" cx="274" cy="76" r="14.500" /><circle class="p-lit" cx="274" cy="76" r="12.500" /><path class="p-hand" d="M274 76v-9M274 76l6 3" /></g>
+    <path class="p-sea" d="M0 172h400v68H0Z" />
+    <path class="p-foam" d="M150 206h44M212 214h70M300 204h60M170 222h30M20 208h40M244 200h28" />
+    <path class="p-bridge" fill-rule="evenodd" d={`M0 170h400v34H0Z${range(5).map(i => `M${i * 92 - 26} 204c4-32 72-32 76 0Z`).join('')}`} />
+    <path class="p-ink" d="M0 168h400v4H0Z" />
+    <path class="p-red" d="M150 126q0-6 6-6h76q6 0 6 6v38h-82v-1h-6Z" />
+    <path class="p-paper" d="M150 142h88v3h-88Z" />
+    {range(6).map(i => <path key={i} class="p-lit" d={`M${155 + i * 13.500} 127h11v11h-11Z`} />)}{range(5).map(i => <path key={i} class="p-lit" d={`M${155 + i * 13.500} 148h11v8h-11Z`} />)}
+    <path class="p-ink" d="M226 148h9v16h-9Z" />
+    {[168, 217].map(x => <g key={x}><circle class="p-ink" cx={x} cy="163" r="6.500" /><circle class="p-paper" cx={x} cy="163" r="2.500" /></g>)}
+    <path class="p-near" d="M0 219h400v21H0Z" />
+    <g transform="translate(4 0)"><path class="p-red" d="M82 110c8-14 42-14 50 0v3h4v10h-3v103h3v7H78v-7h3V123h-3v-10h4Z" />
+    <path class="p-lit" d="M86 114h42v7H86Z" />
+    {range(5).map(i => <path key={i} class="p-lit" d={`M88 ${129 + i * 15}h7v12h-7ZM98 ${129 + i * 15}h18v12H98ZM119 ${129 + i * 15}h7v12h-7Z`} />)}
+    <path class="p-shade" d="M81 123h52v2H81ZM88 207h38v13H88ZM78 226h58v7H78Z" /></g>
+    <clipPath id="counterchange"><path d="M30 15h30v15ZM30 15v15H0ZM30 15H0V0ZM30 15V0h30Z" /></clipPath>
+    <path class="p-string" d="M-176 2q100 36 200 0q100 36 200 0q100 36 200 0" />
+    {range(12).slice(3).map(flag).map(({ x, y, turn }) => <g key={x} transform={`translate(${x} ${y}) rotate(${turn})`}><svg x="-17" y="0" width="34" height="17" viewBox="0 0 60 30"><path class="p-flag" d="M0 0h60v30H0Z" /><path class="p-white" d="M0 0l60 30M60 0 0 30" /><path class="p-cross" clip-path="url(#counterchange)" d="M0 0l60 30M60 0 0 30" /><path class="p-white wide" d="M30 0v30M0 15h60" /><path class="p-cross wide" d="M30 0v30M0 15h60" /></svg></g>)}
+  </>;
+}
+const SCENES = { 1: Lighthouse, 2: Islands, 3: Stones, 4: City, 5: Westminster, viaduct: Viaduct, welcome: London };
 
 /** Flat-colour landscapes in the manner of 1930s railway posters: one place per chapter, as a memory cue. */
 export function Poster({ scene, class: c = '' }: { scene: Scene; class?: string }) {
@@ -85,7 +115,7 @@ export function Poster({ scene, class: c = '' }: { scene: Scene; class?: string 
     <svg class={`poster scene-${scene} ${c}`} viewBox="0 0 400 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <path class="p-sky" d="M0 0h400v240H0Z" />
       <path class="p-haze" d="M0 92h400v90H0Z" />
-      <circle class="p-sun" cx="72" cy="66" r="26" />
+      {scene === 'welcome' ? <circle class="p-sun" cx="190" cy="88" r="30" /> : <circle class="p-sun" cx="72" cy="66" r="26" />}
       <Art />
     </svg>
   );

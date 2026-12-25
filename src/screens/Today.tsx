@@ -49,7 +49,7 @@ export function Today() {
     <div class="today">
       <Title sub={isNew ? 'A few facts at a time, each with a picture, a place or a date to hang it on.' : undefined}>{isNew ? 'Welcome. Let’s start small.' : 'Today'}</Title>
       <a class={`hero ${typeof first.scene === 'number' ? hue(first.scene) : ''}`} href={first.href}>
-        <Poster scene={first.scene} />
+        <Poster scene={!done && !s.mocks.length ? 'welcome' : first.scene} />
         <div class="hero-text">
           <p class="kicker">{first.kicker}</p>
           <h2>{first.title}</h2>

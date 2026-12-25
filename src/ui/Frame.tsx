@@ -17,7 +17,7 @@ export function Frame({ page, children }: { page: string; children: ComponentChi
   return (
     <div class="frame">
       <nav class="nav" aria-label="Main">
-        <a class="brand" href="#/today"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" class="b-sky" /><circle cx="14" cy="14" r="5" class="b-sun" /><path class="b-far" d="M1.500 24c7-7 13-7 19-2s12 3 18.200-2A19 19 0 0 1 2 26Z" /><path class="b-near" d="M3 28c9-5 22-4 34 1A19 19 0 0 1 3 28Z" /></svg><span>Life in the UK<small>study companion</small></span></a>
+        <a class="brand" href="#/today"><img src="./icon.svg" alt="" width="45" height="45" /><span>Life in the UK<small>study companion</small></span></a>
         <ul>{NAV.map(n => <Fragment key={n.path}>{n.path === 'settings' && <li class="extra account"><AccountButton onOpen={open} /></li>}<li class={`${n.extra ? 'extra' : ''} nav-${n.path}`}><a href={`#/${n.path}`} aria-current={page === n.path || n.also?.includes(page) ? 'page' : undefined}><Icon name={n.icon} /><span>{n.name}</span></a></li></Fragment>)}</ul>
       </nav>
       <div class="gear"><AccountButton small onOpen={open} /><a class="iconbtn" href="#/settings" aria-label="Settings" aria-current={page === 'settings' ? 'page' : undefined}><Icon name="settings" /></a></div>
