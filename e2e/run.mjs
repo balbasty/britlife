@@ -326,7 +326,7 @@ for (const [size, width, height] of SIZES) {
   for (const [name, h1] of [['privacy', 'Privacy'], ['terms', 'Terms']]) {
     await open('settings'); await page.locator('.legal a', { hasText: h1 }).first().click(); await page.getByRole('heading', { level: 1, name: h1 }).waitFor();
     assert.equal(page.url(), `${base}${name}.html`); assert.equal(await page.locator('script').count(), 0); assert.match(await page.locator('meta[http-equiv=Content-Security-Policy]').getAttribute('content'), /default-src 'none'/); assert.notEqual(await page.evaluate(() => getComputedStyle(document.body).backgroundColor), 'rgba(0, 0, 0, 0)');
-    assert.doesNotMatch(await page.content(), /[\w.]+@[\w.]+/, 'no email address that a robot could collect'); assert.match(await page.locator('main').innerText(), /balbasty\.web _at_ gmail\.com/, 'a private contact'); await fits(name);
+    assert.doesNotMatch(await page.content(), /[\w.]+@[\w.]+/, 'no email address that a robot could collect'); assert.match(await page.locator('main').innerText(), /balbasty\.web at gmail\.com/, 'a private contact'); await fits(name);
     if (shots) for (const colorScheme of ['light', 'dark']) { await page.emulateMedia({ colorScheme }); await page.screenshot({ path: `${shots}/${name}-${size}-${colorScheme}.png`, fullPage: true }); }
     await page.emulateMedia({ colorScheme: 'light' }); await page.locator('.home').click(); await page.locator('.hero, .title').first().waitFor();
   }
