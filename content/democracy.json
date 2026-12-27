@@ -173,7 +173,7 @@
   {
    "id": "democracy.vote-1928",
    "title": "1928: women at 21",
-   "text": "In **1928** **women over 21** gained the vote, the **same as men**.",
+   "text": "In **1928** **women over 21** gained the vote, the **same as men**. The UK has been **fully democratic** in its voting since then.",
    "hook": "Ten years on, nine years off: 1918 to 1928, and 30 down to 21.",
    "emoji": "⚖️",
    "importance": 3,
@@ -198,7 +198,7 @@
   {
    "id": "democracy.constitution",
    "title": "An unwritten constitution",
-   "text": "The British constitution is **not written down in a single document**, so it is called **\"unwritten\"**. The UK has never had a revolution that permanently replaced its whole system of government.",
+   "text": "The UK has no **single document** that sets out its constitution, so the constitution is called **\"unwritten\"**. The UK has never had a revolution that permanently replaced its whole system of government. Some people want one document; others think the present way is **more flexible**.",
    "emoji": "📚",
    "importance": 3,
    "image": {"file":"democracy.constitution.svg","alt":"A dusty attic under a pointed roof, piled high with scrolls, old books, chests and bundles of letters. In the middle a grand gold picture frame leans there completely empty, with a cobweb in its corner.","look":"The frame for one single document hangs empty: the UK’s rules lie in a heap of laws, habits and agreements."}
@@ -269,7 +269,7 @@
   {
    "id": "democracy.anthem",
    "title": "The national anthem",
-   "text": "The national anthem is **\"God Save the King\"**. It is played at important national occasions and events attended by the monarch.",
+   "text": "The national anthem is **\"God Save the King\"**. You hear it at major national occasions, and at events where the monarch is present.",
    "emoji": "🎶",
    "importance": 2,
    "note": "It was \"God Save the Queen\" until September 2022, and older material uses that title.",
@@ -291,7 +291,7 @@
   {
    "id": "democracy.forming-government",
    "title": "Forming a government",
-   "text": "The party with a **majority** of MPs forms the **government**. If no party has one, two or more may join in a **coalition**.",
+   "text": "When one party has a **majority** of MPs, it forms the **government**. If no party has one, two or more may join in a **coalition**.",
    "emoji": "🚣",
    "importance": 3,
    "image": {"file":"democracy.forming-government.svg","alt":"A long rowing boat on blue water. Its crew of four in teal has been joined by three rowers in pink stripes, who have left their own small boat empty behind. On the bank ahead stands a shiny black front door.","look":"One crew was too small to reach the door, so two crews climbed into the same boat: a coalition."}
@@ -340,7 +340,7 @@
   {
    "id": "democracy.lords",
    "title": "The House of Lords",
-   "text": "Members of the **House of Lords** are called **peers**. They are **not elected** and **do not represent a constituency**.",
+   "text": "Members of the **House of Lords** are called **peers**. No one votes for them: they are **not elected** and **do not represent a constituency**. Several **Church of England bishops** have seats there.",
    "emoji": "🟥",
    "importance": 3,
    "place": {
@@ -364,7 +364,7 @@
   {
    "id": "democracy.life-peers",
    "title": "Life peers",
-   "text": "Since **1958** **life peers** have been **appointed by the monarch** on the **advice of the Prime Minister**. Their titles last only for **their own lifetime**. Other party leaders and an independent commission can also recommend people.",
+   "text": "Since **1958** there have been **life peers**. The **Prime Minister advises** on who they should be and the **monarch appoints** them. Their titles last only for **their own lifetime**. Other party leaders and an independent commission can also recommend people.",
    "emoji": "🎖️",
    "importance": 2,
    "year": 1958,
@@ -383,7 +383,7 @@
   {
    "id": "democracy.lords-role",
    "title": "What the Lords do",
-   "text": "The Lords **check laws** passed by the Commons, **suggest amendments** and **propose new laws**. The Commons can **overrule** them, but rarely does. The Lords is normally **more independent of the government** than the Commons.",
+   "text": "The Lords **check laws** passed by the Commons, **suggest amendments** and **propose new laws**. The Commons can **overrule** them, but rarely does. The government usually has **less influence** over the Lords, which is **more independent**, than over the Commons.",
    "emoji": "🖍️",
    "importance": 2,
    "image": {"file":"democracy.lords-role.svg","alt":"A big sheet of paper lies on a green desk. A hand with a white fur cuff corrects its lines with an enormous red pencil. Below, a second hand in a plain green sleeve holds a rubber stamp and has the last word with a big tick.","look":"The Lords are the careful editor with a red pencil. The author, the Commons, still stamps the final version."}
@@ -438,7 +438,7 @@
   {
    "id": "democracy.pm-homes",
    "title": "Where the PM lives",
-   "text": "The PM's official home is **10 Downing Street** in central London. The PM also has a **country house, Chequers**, in Buckinghamshire.",
+   "text": "In central London, the PM officially lives at **10 Downing Street**. The PM also has a **country house, Chequers**, in Buckinghamshire.",
    "hook": "Number 10 for the working week, a game of Chequers at the weekend.",
    "emoji": "🚪",
    "importance": 3,
@@ -487,7 +487,7 @@
   {
    "id": "democracy.civil-service",
    "title": "The civil service",
-   "text": "**Civil servants** support the government in developing and carrying out its policies. They are **chosen on merit**, are **politically neutral** and are not political appointees. Their values are **integrity, honesty, objectivity** and **impartiality**.",
+   "text": "The government relies on **civil servants** to help it develop its policies and put them into practice. They are **chosen on merit**, not for political reasons, and must stay **politically neutral**. Their values are **integrity, honesty, objectivity** and **impartiality**.",
    "emoji": "🗂️",
    "importance": 3,
    "image": {"file":"democracy.civil-service.svg","alt":"Backstage in a theatre. One costumed actor leaves the bright spotlight while another walks in. On both sides four stagehands in plain grey keep pulling the ropes that hold up the scenery.","look":"Ministers are actors who come and go. The civil servants in grey stay and work the ropes, whichever show is on."}
@@ -636,7 +636,7 @@
   {
    "id": "democracy.welsh-senedd",
    "title": "The Welsh Parliament",
-   "text": "The Welsh Parliament, or **Senedd**, is in **Cardiff**. It was set up in **1999** as the National Assembly for Wales. Members can speak in **Welsh or English**, and its publications are in both.",
+   "text": "The Welsh Parliament, or **Senedd**, is in **Cardiff**. It was set up in **1999** as the National Assembly for Wales. Its members may use **Welsh or English** when they speak, and it publishes in both languages.",
    "emoji": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
    "importance": 3,
    "year": 1999,
@@ -667,7 +667,7 @@
   {
    "id": "democracy.ni-parliament",
    "title": "Northern Ireland's first parliament",
-   "text": "A **Northern Ireland Parliament** was set up in **1922**, when Northern Ireland was established. It was **abolished in 1972**, soon after the **Troubles** broke out in **1969**.",
+   "text": "A **Northern Ireland Parliament** was set up in **1922**, when Northern Ireland was established. The **Troubles** began in **1969**, and not long afterwards the parliament was **abolished in 1972**.",
    "hook": "Fifty years from opening to closing: 22 to 72.",
    "emoji": "🔥",
    "importance": 2,
@@ -732,7 +732,7 @@
   {
    "id": "democracy.media-balance",
    "title": "A free press, balanced broadcasts",
-   "text": "The UK has a **free press**: what newspapers print is **free from government control**. By law, **radio and TV** coverage of political parties must be **balanced**.",
+   "text": "The UK has a **free press**: what newspapers print is **free from government control**. **Radio and TV** are different: the law says they must cover political parties in a **balanced** way.",
    "emoji": "📰",
    "importance": 2,
    "image": {"file":"democracy.media-balance.svg","alt":"On the left a newspaper with arms and legs wears a striped football scarf, shouts and waves a flag. On the right a television in a plain grey suit and tie stands quite still and holds up two speech bubbles of exactly the same size.","look":"The newspaper may wear its team’s scarf. The television must wear a grey suit and give both sides equal time."}
@@ -751,7 +751,7 @@
   {
    "id": "democracy.registering",
    "title": "Registering to vote",
-   "text": "You register with your **local council's electoral registration office**. **Northern Ireland** has its own system, in which each person completes an **individual** registration.",
+   "text": "You register with your **local council's electoral registration office**. **Northern Ireland** has its own system, in which each person completes an **individual** registration. Anyone may **look at the electoral register**, but only under **supervision**.",
    "emoji": "🖊️",
    "importance": 2,
    "note": "Individual registration is now used across the UK, and you can register online on GOV.UK.",
@@ -1396,7 +1396,7 @@
     3
    ],
    "level": 2,
-   "explain": "The monarch appoints them on the advice of the Prime Minister. The Speaker has no such role."
+   "explain": "The Prime Minister suggests the names, and the monarch then appoints them. The Speaker has no such role."
   },
   {
    "id": "democracy.q33",
@@ -2850,7 +2850,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "It is played at important national occasions and at events that the monarch attends."
+   "explain": "The anthem is for events where the monarch is present and for big national occasions."
   },
   {
    "id": "democracy.t21",
@@ -3145,7 +3145,7 @@
    ],
    "level": 2,
    "test": true,
-   "explain": "Until 1958, peers were hereditary, senior judges or bishops of the Church of England."
+   "explain": "Before 1958 there were three kinds of peer: hereditary peers, senior judges and Church of England bishops."
   },
   {
    "id": "democracy.t35",
@@ -3448,7 +3448,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "The Prime Minister appoints about 20 senior MPs to the cabinet. Civil servants help to carry out its decisions."
+   "explain": "The cabinet is a group of about 20 senior MPs, chosen by the Prime Minister. Civil servants help to carry out its decisions."
   },
   {
    "id": "democracy.t49",
@@ -3907,7 +3907,7 @@
    ],
    "level": 2,
    "test": true,
-   "explain": "The Troubles broke out in 1969 and the parliament was abolished in 1972."
+   "explain": "The Troubles began in 1969. Three years later, in 1972, the parliament was abolished."
   },
   {
    "id": "democracy.t70",
@@ -4211,7 +4211,7 @@
    "stem": "Which of these statements is correct?",
    "options": [
     "Life peers are elected by the public on the same day as members of Parliament.",
-    "Life peers are appointed by the monarch on the advice of the Prime Minister.",
+    "Life peers are chosen on the Prime Minister's advice and appointed by the monarch.",
     "Life peers are appointed by the Speaker on the advice of local councils.",
     "Life peers are chosen by the judges of the Supreme Court in a secret ballot."
    ],
@@ -4326,7 +4326,7 @@
     "democracy.lords-role"
    ],
    "type": "tf",
-   "stem": "The House of Lords is normally more independent of the government than the House of Commons.",
+   "stem": "Of the two Houses of Parliament, the Lords is usually the more independent of the government.",
    "options": [
     "True",
     "False"
@@ -4496,7 +4496,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "The Prime Minister is the leader of the party in power. The Speaker is the one who chairs debates."
+   "explain": "Whoever leads the party in power is the Prime Minister. The Speaker is the one who chairs debates."
   },
   {
    "id": "democracy.t95",

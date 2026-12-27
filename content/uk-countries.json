@@ -40,7 +40,7 @@
   {
    "id": "uk-countries.four-countries",
    "title": "The four countries",
-   "text": "The UK has **four** countries: **England, Scotland, Wales** and **Northern Ireland**.",
+   "text": "The UK lies in the **north-west of Europe**. It has **four** countries: **England, Scotland, Wales** and **Northern Ireland**.",
    "hook": "First letters: Scotland, England, Wales, Northern Ireland are SEWN together.",
    "emoji": "🧵",
    "importance": 3,
@@ -608,7 +608,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "The full name is the United Kingdom of Great Britain and Northern Ireland. Wales is already part of Great Britain."
+   "explain": "Officially, the country is called the United Kingdom of Great Britain and Northern Ireland. Wales is already part of Great Britain."
   },
   {
    "id": "uk-countries.t4",
@@ -930,7 +930,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "The full name is the United Kingdom of Great Britain and Northern Ireland."
+   "explain": "Officially, the country is called the United Kingdom of Great Britain and Northern Ireland."
   },
   {
    "id": "uk-countries.t19",
@@ -1183,7 +1183,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "The UK is governed by the parliament in Westminster, in London."
+   "explain": "Westminster, in London, is home to the parliament that governs the UK."
   }
  ]
 }

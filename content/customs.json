@@ -97,7 +97,7 @@
     {
       "id": "customs.father-christmas",
       "title": "Father Christmas",
-      "text": "Young children believe that **Father Christmas**, also called **Santa Claus**, brings presents in the **night before** Christmas Day.",
+      "text": "For young children, the presents come from **Father Christmas** (or **Santa Claus**), who visits during the **night before** Christmas Day.",
       "emoji": "🎅",
       "importance": 1,
       "image": {"file":"customs.father-christmas.svg","alt":"By firelight, a white-bearded man in a red suit and fur-trimmed hat slips a wrapped present into an enormous striped stocking hanging from a mantelpiece. The stocking is already lumpy. Outside the window are a moon and stars, and a child is fast asleep.","look":"Night before Christmas: while the child sleeps, Father Christmas fills the empty stocking until it is lumpy."}
@@ -141,7 +141,7 @@
     {
       "id": "customs.shrove-tuesday",
       "title": "Pancake Day",
-      "text": "**Shrove Tuesday**, or **Pancake Day**, is the day **before Lent starts**. People eat pancakes, traditionally to use up **eggs, fat and milk** before fasting.",
+      "text": "**Pancake Day** is another name for **Shrove Tuesday**, which comes just **before Lent starts**. Making pancakes was a traditional way to finish the **eggs, fat and milk** in the house before fasting.",
       "emoji": "🥞",
       "importance": 3,
       "contrast": "festivals",
@@ -204,7 +204,7 @@
     {
       "id": "customs.hanukkah",
       "title": "Hanukkah",
-      "text": "**Hanukkah** is a **Jewish** festival in **November or December**, lasting **eight days**. It remembers the Jews' struggle for **religious freedom**. One candle a day is lit on a stand called a **menorah**.",
+      "text": "**Hanukkah** is a **Jewish** festival in **November or December**, lasting **eight days**. It remembers the Jews' struggle for **religious freedom**. One candle a day is lit on a stand called a **menorah**, because **oil** for just one day is said to have burned for **eight**.",
       "note": "The stand has nine holders: eight for the days, and one for the candle that lights the others.",
       "hook": "The oil in the story should have burned for one day but lasted eight: eight days, eight candles.",
       "emoji": "🕎",
@@ -259,7 +259,7 @@
     {
       "id": "customs.april-fools",
       "title": "April Fool's Day",
-      "text": "On **1 April** people play **jokes** on each other **until midday**. TV and newspapers often carry a fake story too.",
+      "text": "People trick each other with **jokes** on the morning of **1 April**, but only **until midday**. TV and newspapers often carry a fake story too.",
       "emoji": "🃏",
       "importance": 3,
       "contrast": "festivals",
@@ -853,7 +853,7 @@
         3
       ],
       "level": 2,
-      "explain": "It celebrates the founding of the Sikh community called the Khalsa. The end of Ramadan is Eid al-Fitr."
+      "explain": "Vaisakhi marks the start of the Khalsa, a Sikh community. The end of Ramadan is Eid al-Fitr."
     },
     {
       "id": "customs.q24",
@@ -1780,7 +1780,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "Diwali is normally in October or November and lasts for five days."
+      "explain": "The five days of Diwali normally fall in October or November."
     },
     {
       "id": "customs.t17",
@@ -1849,7 +1849,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "Hanukkah is in November or December and lasts for eight days."
+      "explain": "Hanukkah's eight days fall in November or December."
     },
     {
       "id": "customs.t20",

@@ -112,7 +112,7 @@
   {
    "id": "community.school-governors",
    "title": "School governors",
-   "text": "**School governors** (**school boards** in **Scotland**) are people from the **local community**. They set the school's **direction**, make sure of **accountability**, and **monitor its performance**.",
+   "text": "People from the **local community** serve as **school governors**, or on **school boards** in **Scotland**. They set the school's **direction**, make sure of **accountability**, and **monitor its performance**.",
    "emoji": "🧭",
    "importance": 3,
    "note": "In Scotland, school boards have since been replaced by parent councils.",
@@ -1244,7 +1244,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "The main parties actively look for members of the public to join. It is a free choice, unlike jury service."
+   "explain": "The main parties are keen to recruit new members. Joining is a free choice, unlike jury service."
   },
   {
    "id": "community.t26",

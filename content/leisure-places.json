@@ -42,23 +42,30 @@
           "leisure-places.first-films",
           "leisure-places.chaplin",
           "leisure-places.ealing",
-          "leisure-places.hitchcock"
+          "leisure-places.hitchcock",
+          "leisure-places.wartime-films"
         ]
       },
       {
-        "title": "Later film and awards",
+        "title": "Later British films",
         "facts": [
           "leisure-places.lean",
           "leisure-places.film-titles",
           "leisure-places.film-franchises",
-          "leisure-places.nick-park",
+          "leisure-places.nick-park"
+        ]
+      },
+      {
+        "title": "Film stars and awards",
+        "facts": [
+          "leisure-places.classic-actors",
+          "leisure-places.oscar-actors",
           "leisure-places.bafta"
         ]
       },
       {
         "title": "Laughing in Britain",
         "facts": [
-          "leisure-places.oscar-actors",
           "leisure-places.satire",
           "leisure-places.music-hall",
           "leisure-places.python",
@@ -195,7 +202,7 @@
     {
       "id": "leisure-places.gardens-wales-ni",
       "title": "Bodnant and Mount Stewart",
-      "text": "**Bodnant Garden** is in **Wales** and **Mount Stewart** is in **Northern Ireland**.",
+      "text": "**Wales** is home to **Bodnant Garden**, and **Northern Ireland** to **Mount Stewart**.",
       "emoji": "🌿",
       "importance": 2,
       "place": {
@@ -326,7 +333,7 @@
     {
       "id": "leisure-places.shopping",
       "title": "Shops and Sundays",
-      "text": "Most shops open **seven days a week**, with shorter hours on **Sundays and public holidays**. Many towns also have a **market** on one or more days.",
+      "text": "You can shop **seven days a week** in most places, but opening hours are shorter on **Sundays and public holidays**. In many towns there is also a **market** on at least one day.",
       "emoji": "🛍️",
       "importance": 1,
       "image": {"file":"leisure-places.shopping.svg","alt":"A street of seven little shops in a row. Six have bright awnings and open doors. The seventh is still half hidden behind its metal shutter, with a small, low sun above it. In front, a striped market stall is piled with fruit.","look":"Seven shops for seven days. The last one is Sunday: shutter up late, down early."}
@@ -348,7 +355,7 @@
     {
       "id": "leisure-places.chaplin",
       "title": "Charlie Chaplin",
-      "text": "**Sir Charles (Charlie) Chaplin** became famous in **silent films** for his **tramp** character. He was one of many British actors who made a career in **Hollywood**.",
+      "text": "Playing a **tramp** in **silent films** made **Sir Charles (Charlie) Chaplin** famous. He was one of many British actors who made a career in **Hollywood**.",
       "emoji": "🎩",
       "importance": 3,
       "year": 1914,
@@ -382,6 +389,16 @@
       "image": {"file":"leisure-places.hitchcock.svg","alt":"A spiral staircase seen from the very top, turning down and down through sickly green light into blackness. It has exactly thirty-nine steps. A man in a hat stands on the top step, his long shadow falling ahead of him, and far below one small door glows.","look":"Count them if you dare: 39 steps winding down into the dark, one creak each."}
     },
     {
+      "id": "leisure-places.wartime-films",
+      "title": "Wartime films and film comedies",
+      "text": "In the Second World War, films such as **In Which We Serve** helped to keep spirits up. British film comedy was at its best in the **1950s and 1960s**. Famous comedies include **Passport to Pimlico**, **The Ladykillers** and the **Carry On** films.",
+      "emoji": "🎞️",
+      "importance": 2,
+      "year": 1942,
+      "yearLabel": "1940s to 1960s",
+      "image": {"file":"leisure-places.wartime-films.svg","alt":"A packed cinema seen from the back row. A grey warship ploughs through waves on the big screen. The audience, in a steel helmet, a sailor’s cap, an officer’s cap and headscarves, watches from below. Over the stage a golden mask laughs.","look":"Soldiers, sailors and families cheer up at a wartime sea film. The laughing mask is for the great comedies that came later."}
+    },
+    {
       "id": "leisure-places.lean",
       "title": "Sir David Lean",
       "text": "**Sir David Lean** directed **Brief Encounter** (1945) and **Lawrence of Arabia** (1962). **The Third Man** (1949) was directed by **Carol Reed**. **Ridley Scott** is another British film director.",
@@ -394,7 +411,7 @@
     {
       "id": "leisure-places.film-titles",
       "title": "British film classics",
-      "text": "Other famous British films include **Chariots of Fire** (1981), **The Killing Fields** (1984), **Four Weddings and a Funeral** (1994) and **Touching the Void** (2003).",
+      "text": "Other famous British films include **The Belles of St Trinian's** (1954), **Women in Love** (1969), **Don't Look Now** (1973), **Chariots of Fire** (1981), **The Killing Fields** (1984), **Four Weddings and a Funeral** (1994) and **Touching the Void** (2003).",
       "emoji": "🍿",
       "importance": 1,
       "year": 1981,
@@ -415,6 +432,14 @@
         "lon": -0.419
       },
       "image": {"file":"leisure-places.film-franchises.svg","alt":"Two raised arms meet in the middle, side by side. One, in a wide black robe with a striped cuff, holds a wand that throws golden sparks into a starry purple sky. The other, in a dinner jacket and white cuff, lifts a martini glass with an olive. Below them lies a hill of gold coins.","look":"A wand in one hand and a martini in the other: the boy wizard and Ian Fleming’s spy, sitting on a pile of ticket money."}
+    },
+    {
+      "id": "leisure-places.classic-actors",
+      "title": "Classic film actors",
+      "text": "**Richard Burton**, **David Niven**, **Sir Laurence Olivier** and **Sir Rex Harrison** were British actors who starred in many popular films.",
+      "emoji": "🌟",
+      "importance": 1,
+      "image": {"file":"leisure-places.classic-actors.svg","alt":"Four men in evening suits, seen from behind, walk up a red carpet towards a glowing cinema. A white spotlight falls on each of them, and a large gold star shines above each head. Crowds with cameras flash on both sides.","look":"Four suits, four spotlights, four stars: Burton, Niven, Olivier and Harrison."}
     },
     {
       "id": "leisure-places.nick-park",
@@ -454,7 +479,7 @@
     {
       "id": "leisure-places.satire",
       "title": "Jesters, Punch and Private Eye",
-      "text": "Laughing at the powerful is an old tradition. Medieval kings had **jesters**, the magazine **Punch** began in the **1840s**, and **Private Eye** continues **satire** today.",
+      "text": "Laughing at the powerful is an old tradition. Medieval kings had **jesters**, **political cartoons** became popular in the **18th century**, and the magazine **Punch** began in the **1840s**. **Private Eye** continues **satire** today. On TV came **That Was The Week That Was** (1960s) and **Spitting Image** (1980s and 1990s).",
       "emoji": "🃏",
       "importance": 2,
       "year": 1841,
@@ -485,7 +510,7 @@
     {
       "id": "leisure-places.double-acts",
       "title": "Morecambe and Wise",
-      "text": "Television made stars of comedy double acts such as **Morecambe and Wise**. **Stand-up** comedy, a solo comedian talking to a live audience, has become popular in recent years.",
+      "text": "Television made stars of comedy double acts such as **Morecambe and Wise**. In recent years many people have come to enjoy **stand-up**, where one comedian performs alone to a live audience.",
       "emoji": "👓",
       "importance": 2,
       "year": 1968,
@@ -509,7 +534,7 @@
     {
       "id": "leisure-places.soaps",
       "title": "Popular programmes",
-      "text": "**EastEnders** and **Coronation Street** are popular British soap operas, shown regularly on TV.",
+      "text": "**EastEnders** and **Coronation Street** are popular British soap operas, shown regularly on TV. **Wales** has a channel in **Welsh**, and **Scotland** has one with **Gaelic** programmes. Northern Ireland has some programmes in **Irish Gaelic**.",
       "emoji": "📺",
       "importance": 1,
       "year": 1960,
@@ -614,7 +639,7 @@
     {
       "id": "leisure-places.vets",
       "title": "Vets and charities",
-      "text": "**Vaccinations** and medical treatment for pets come from **veterinary surgeons (vets)**. **Charities** can help people who cannot pay a vet.",
+      "text": "Pet owners go to **veterinary surgeons (vets)** for **vaccinations** and when an animal needs treatment. **Charities** can help people who cannot pay a vet.",
       "emoji": "💉",
       "importance": 1,
       "image": {"file":"leisure-places.vets.svg","alt":"On a mint green treatment table sits a giant hamster with a bandaged ear, bravely holding out one coin. A gloved hand in a white sleeve brings a syringe from the right. On the left a stethoscope hangs, and a kind hand drops coins into a charity tin with a paw print on it.","look":"No NHS for hamsters: the vet has to be paid. If you cannot, a charity’s tin may help."}
@@ -668,7 +693,7 @@
     {
       "id": "leisure-places.london-eye",
       "title": "The London Eye",
-      "text": "The **London Eye** is a **Ferris wheel** on the **southern bank of the Thames**, **443 feet (135 m)** tall. It was built to mark the **new millennium** and is part of the New Year celebrations.",
+      "text": "On the **southern bank of the Thames** stands the **London Eye**, a **Ferris wheel** that is **443 feet (135 m)** high. It was built to mark the **new millennium** and is part of the New Year celebrations.",
       "emoji": "🎡",
       "importance": 3,
       "year": 2000,
@@ -748,7 +773,7 @@
     {
       "id": "leisure-places.snowdonia",
       "title": "Snowdonia",
-      "text": "**Snowdonia** is a national park in **North Wales** (838 square miles). Its best-known landmark is **Snowdon**, the **highest mountain in Wales**.",
+      "text": "The national park of **Snowdonia** covers 838 square miles of **North Wales**. Its most famous sight is **Snowdon**, the **highest mountain in Wales**.",
       "emoji": "⛰️",
       "importance": 3,
       "place": {
@@ -2349,7 +2374,7 @@
         1
       ],
       "level": 1,
-      "explain": "Big Ben is the nickname of the great bell at the Houses of Parliament."
+      "explain": "The great bell at the Houses of Parliament has a nickname: Big Ben."
     },
     {
       "id": "leisure-places.q83",
@@ -2962,7 +2987,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "Nick Park has won four Oscars for his animated films."
+      "explain": "The animated films of Nick Park have brought him four Oscars."
     },
     {
       "id": "leisure-places.t20",
@@ -3256,7 +3281,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "At 16, people may drink wine or beer with a meal when they are with someone over 18. Spirits are not allowed."
+      "explain": "A 16-year-old may have wine or beer if it is with a meal and someone over 18 is there too. Spirits are not allowed."
     },
     {
       "id": "leisure-places.t34",
@@ -3486,7 +3511,7 @@
       ],
       "level": 3,
       "test": true,
-      "explain": "The London Eye is a Ferris wheel 443 feet, or 135 metres, tall."
+      "explain": "The London Eye is a Ferris wheel that rises to 443 feet (135 metres)."
     },
     {
       "id": "leisure-places.t45",
@@ -4008,6 +4033,168 @@
       "level": 1,
       "test": true,
       "explain": "The Lake District is England's largest national park."
+    },
+    {
+      "id": "leisure-places.q93",
+      "facts": [
+        "leisure-places.wartime-films"
+      ],
+      "type": "single",
+      "stem": "Which of these British films is a comedy?",
+      "options": [
+        "Lawrence of Arabia",
+        "Brief Encounter",
+        "The Ladykillers",
+        "In Which We Serve"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 2,
+      "explain": "The Ladykillers is a famous British comedy. In Which We Serve is a film from the Second World War."
+    },
+    {
+      "id": "leisure-places.q94",
+      "facts": [
+        "leisure-places.wartime-films"
+      ],
+      "type": "tf",
+      "stem": "British film comedy was at its best in the 1950s and 1960s.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "explain": "The Carry On films and The Ladykillers are among the best-known comedies."
+    },
+    {
+      "id": "leisure-places.t69",
+      "facts": [
+        "leisure-places.wartime-films"
+      ],
+      "type": "single",
+      "stem": "Which of these films helped to keep people’s spirits up during the Second World War?",
+      "options": [
+        "In Which We Serve",
+        "Chariots of Fire",
+        "The Killing Fields",
+        "Lawrence of Arabia",
+        "Four Weddings and a Funeral",
+        "Touching the Void"
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "In Which We Serve was made during the war. All the others are later films."
+    },
+    {
+      "id": "leisure-places.t70",
+      "facts": [
+        "leisure-places.wartime-films"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these are British film comedies?",
+      "options": [
+        "The Killing Fields",
+        "Passport to Pimlico",
+        "Lawrence of Arabia",
+        "The Ladykillers",
+        "In Which We Serve",
+        "Touching the Void"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Passport to Pimlico and The Ladykillers are both famous comedies."
+    },
+    {
+      "id": "leisure-places.q95",
+      "facts": [
+        "leisure-places.classic-actors"
+      ],
+      "type": "multi",
+      "stem": "Which TWO of these people were British film actors?",
+      "options": [
+        "David Niven",
+        "Henry Moore",
+        "Richard Burton",
+        "Sir William Walton"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "level": 2,
+      "explain": "David Niven and Richard Burton starred in many popular films. Henry Moore was a sculptor and Sir William Walton a composer."
+    },
+    {
+      "id": "leisure-places.q96",
+      "facts": [
+        "leisure-places.classic-actors"
+      ],
+      "type": "tf",
+      "stem": "Sir Rex Harrison was a famous British painter.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "explain": "He was an actor who starred in many popular films."
+    },
+    {
+      "id": "leisure-places.t71",
+      "facts": [
+        "leisure-places.classic-actors"
+      ],
+      "type": "single",
+      "stem": "What were Richard Burton and David Niven famous for?",
+      "options": [
+        "Painting portraits",
+        "Writing novels",
+        "Designing buildings",
+        "Acting in films",
+        "Playing football",
+        "Composing music"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "They were both British film stars."
+    },
+    {
+      "id": "leisure-places.t72",
+      "facts": [
+        "leisure-places.classic-actors"
+      ],
+      "type": "single",
+      "stem": "Which of these people was a British actor?",
+      "options": [
+        "Sir Edward Elgar",
+        "Sir Laurence Olivier",
+        "John Constable",
+        "Sir Christopher Wren",
+        "Thomas Hardy",
+        "Henry Purcell"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 1,
+      "test": true,
+      "explain": "Sir Laurence Olivier starred in many popular films."
     }
   ]
 }

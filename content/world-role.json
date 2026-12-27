@@ -69,7 +69,7 @@
   {
    "id": "world-role.commonwealth-power",
    "title": "Commonwealth powers and values",
-   "text": "The Commonwealth has **no power over its members**, but it can **suspend** them. Its values are **democracy, good government** and the **rule of law**.",
+   "text": "The Commonwealth can **suspend** a member country, but it has **no power over its members**. It stands for **democracy, good government** and the **rule of law**.",
    "emoji": "⏸️",
    "importance": 2,
    "image": {"file":"world-role.commonwealth-power.svg","alt":"In a rosy pink room a row of chairs with cheerful emblems stands at a long table held up by three sturdy columns. One chair, with a golden sun on its back, has been hoisted high into the air on a rope and hook and dangles over its empty place.","look":"The table has no power over the chairs, but it can suspend one. Three columns carry it: democracy, good government, rule of law."}
@@ -715,7 +715,7 @@
    ],
    "level": 2,
    "test": true,
-   "explain": "Its values are democracy, good government and the rule of law. Members keep their own parliaments and currencies."
+   "explain": "The Commonwealth stands for democracy, good government and the rule of law. Members keep their own parliaments and currencies."
   },
   {
    "id": "world-role.t7",

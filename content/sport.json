@@ -100,7 +100,7 @@
     {
       "id": "sport.olympics-host",
       "title": "Three London Olympics",
-      "text": "The UK has hosted the Olympic Games three times: **1908, 1948 and 2012**.",
+      "text": "The Olympic Games have come to the UK three times, in **1908, 1948 and 2012**.",
       "emoji": "🔥",
       "importance": 3,
       "year": 1908,
@@ -130,7 +130,7 @@
     {
       "id": "sport.guttmann",
       "title": "Origin of the Paralympics",
-      "text": "The Paralympics have their origins in the work of **Dr Sir Ludwig Guttmann**, a **German refugee**, at **Stoke Mandeville** hospital in Buckinghamshire. He encouraged patients with **spinal injuries** to exercise and play sport.",
+      "text": "The Paralympics grew out of the work of **Dr Sir Ludwig Guttmann**, who came to Britain as a **German refugee** and worked at **Stoke Mandeville** hospital in Buckinghamshire. He encouraged patients with **spinal injuries** to exercise and play sport.",
       "emoji": "♿",
       "importance": 3,
       "year": 1948,
@@ -145,7 +145,7 @@
     {
       "id": "sport.famous-exports",
       "title": "Sports born in Britain",
-      "text": "**Cricket, football, lawn tennis, golf and rugby** all began in Britain.",
+      "text": "Britain is the birthplace of **cricket, football, lawn tennis, golf and rugby**.",
       "emoji": "🎽",
       "importance": 2,
       "image": {"file":"sport.famous-exports.svg","alt":"An open sea trunk on a quay, its lid lined with the Union Flag. Out of it stick a cricket bat, a wooden tennis racket, a golf club, a football and a rugby ball. A steamship waits behind.","look":"Britain packed a trunk for the world: cricket, tennis, golf, football and rugby."}
@@ -219,7 +219,7 @@
     {
       "id": "sport.six-nations",
       "title": "The Six Nations",
-      "text": "The **Six Nations Championship** is a **rugby union** competition between **England, Ireland, Scotland, Wales, France and Italy**.",
+      "text": "**England, Ireland, Scotland, Wales, France and Italy** play **rugby union** against each other in the **Six Nations Championship**.",
       "emoji": "6️⃣",
       "importance": 3,
       "place": {
@@ -270,7 +270,7 @@
     {
       "id": "sport.horse-racing",
       "title": "Racing and royalty",
-      "text": "Horse racing in Britain goes back to **Roman times** and has a long link with royalty. Members of the Royal Family go to **Royal Ascot**, a five-day meeting in **Berkshire**.",
+      "text": "Horse racing in Britain goes back to **Roman times** and has a long link with royalty. **Royal Ascot** in **Berkshire** lasts five days, and members of the Royal Family attend.",
       "emoji": "🏇",
       "importance": 3,
       "place": {
@@ -367,7 +367,7 @@
     {
       "id": "sport.wimbledon",
       "title": "Wimbledon",
-      "text": "The world's **oldest tennis tournament** is the **Wimbledon Championships**, which is also the one **Grand Slam** played on **grass**. The host is the All England Lawn Tennis and Croquet Club.",
+      "text": "The world's **oldest tennis tournament** is the **Wimbledon Championships**, which is also the one **Grand Slam** played on **grass**. The All England Lawn Tennis and Croquet Club organises it.",
       "emoji": "🍓",
       "importance": 3,
       "year": 1877,
@@ -396,7 +396,7 @@
     {
       "id": "sport.chichester",
       "title": "Chichester sails alone",
-      "text": "**Sir Francis Chichester** sailed **single-handed around the world** in **1966/67**.",
+      "text": "In **1966/67** **Sir Francis Chichester** sailed a boat **single-handed around the world**.",
       "hook": "He set sail in 1966, the summer England won the World Cup.",
       "emoji": "⛵",
       "importance": 2,
@@ -481,7 +481,7 @@
     {
       "id": "sport.motor-racing",
       "title": "Motor racing",
-      "text": "Motor racing in the UK started in **1902**. A **Formula 1 Grand Prix** is held in the UK every year. British Formula 1 champions include **Damon Hill, Lewis Hamilton and Jenson Button**.",
+      "text": "Motor racing in the UK started in **1902**. Every year the UK hosts a **Formula 1 Grand Prix**. British Formula 1 champions include **Damon Hill, Lewis Hamilton and Jenson Button**.",
       "emoji": "🏎️",
       "importance": 2,
       "year": 1902,
@@ -497,7 +497,7 @@
     {
       "id": "sport.stewart",
       "title": "Jackie Stewart",
-      "text": "**Sir Jackie Stewart**, a Scottish racing driver, won the **Formula 1** world championship **three times**.",
+      "text": "The Scottish racing driver **Sir Jackie Stewart** was **Formula 1** world champion **three times**.",
       "emoji": "🏁",
       "importance": 2,
       "year": 1969,
@@ -663,7 +663,7 @@
     {
       "id": "sport.murray",
       "title": "Andy Murray",
-      "text": "**Sir Andy Murray**, a **Scottish** tennis player, won the **US Open** in **2012**. He was the first British man to win a **Grand Slam singles** title **since 1936**. He also won Olympic gold and silver that year.",
+      "text": "**Sir Andy Murray**, a **Scottish** tennis player, won the **US Open** in **2012**. No British man had won a **Grand Slam singles** title **since 1936**. He also won Olympic gold and silver that year.",
       "emoji": "🎾",
       "importance": 3,
       "year": 2012,
@@ -1038,7 +1038,7 @@
         3
       ],
       "level": 1,
-      "explain": "The six are England, Ireland, Scotland, Wales, France and Italy."
+      "explain": "France and Italy play against England, Ireland, Scotland and Wales."
     },
     {
       "id": "sport.q18",
@@ -1057,7 +1057,7 @@
         0
       ],
       "level": 1,
-      "explain": "Royal Ascot is a five-day race meeting in Berkshire. The famous sailing event is at Cowes."
+      "explain": "Horses race at Royal Ascot, in Berkshire, for five days. The famous sailing event is at Cowes."
     },
     {
       "id": "sport.q19",
@@ -1160,7 +1160,7 @@
         "sport.golf"
       ],
       "type": "single",
-      "stem": "The modern game of golf can be traced back to which country in the 15th century?",
+      "stem": "In which country did modern golf begin, in the 15th century?",
       "options": [
         "England",
         "Wales",
@@ -1228,7 +1228,7 @@
         2
       ],
       "level": 1,
-      "explain": "Wimbledon is the only Grand Slam event played on grass."
+      "explain": "Grass is used at Wimbledon and at no other Grand Slam event."
     },
     {
       "id": "sport.q28",
@@ -1245,7 +1245,7 @@
         0
       ],
       "level": 1,
-      "explain": "It is the oldest, and the only Grand Slam event on grass."
+      "explain": "No other tennis tournament is older, and no other Grand Slam is played on grass."
     },
     {
       "id": "sport.q29",
@@ -1283,7 +1283,7 @@
         2
       ],
       "level": 2,
-      "explain": "He sailed single-handed around the world in 1966/67."
+      "explain": "In 1966/67 he sailed around the world with nobody else on board."
     },
     {
       "id": "sport.q31",
@@ -1926,7 +1926,7 @@
         0
       ],
       "level": 1,
-      "explain": "The six are England, Ireland, Scotland, Wales, France and Italy."
+      "explain": "France and Italy play against England, Ireland, Scotland and Wales."
     },
     {
       "id": "sport.q65",
@@ -2446,7 +2446,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "The six teams are England, Ireland, Scotland, Wales, France and Italy."
+      "explain": "Ireland and Italy complete the six, with England, Scotland, Wales and France."
     },
     {
       "id": "sport.t16",
@@ -2829,7 +2829,7 @@
       ],
       "level": 3,
       "test": true,
-      "explain": "It began in 1902. A Formula 1 Grand Prix is held in the UK every year."
+      "explain": "It began in 1902. Every year the UK hosts a Formula 1 Grand Prix."
     },
     {
       "id": "sport.t34",
@@ -3126,7 +3126,7 @@
         "sport.simmonds"
       ],
       "type": "single",
-      "stem": "Who was the youngest member of the British team at the 2008 Paralympic Games?",
+      "stem": "At the 2008 Paralympic Games, who was the youngest athlete competing for Britain?",
       "options": [
         "Ellie Simmonds",
         "Tanni Grey-Thompson",
@@ -3467,7 +3467,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "The UK has hosted the Games in 1908, 1948 and 2012."
+      "explain": "The Games came to the UK in 1908, 1948 and 2012."
     },
     {
       "id": "sport.t63",
@@ -3511,7 +3511,7 @@
       ],
       "level": 1,
       "test": true,
-      "explain": "Wembley Stadium is in London and the Millennium Stadium is in Cardiff."
+      "explain": "London has Wembley Stadium, and Cardiff has the Millennium Stadium."
     },
     {
       "id": "sport.t65",

@@ -51,7 +51,7 @@
   {
    "id": "values.five-principles",
    "title": "Five fundamental principles",
-   "text": "British life rests on **five** principles: **democracy**, **individual liberty**, the **rule of law**, **tolerance** of other faiths and beliefs, and **participation in community life**. They are based on **history and traditions**, and protected by law, customs and expectations.",
+   "text": "British life rests on **five** principles: **democracy**, **individual liberty**, the **rule of law**, **tolerance** of other faiths and beliefs, and **participation in community life**. These come from **history and traditions**, and laws, customs and expectations protect them.",
    "emoji": "🖐️",
    "importance": 3,
    "image": {"file":"values.five-principles.svg","alt":"A giant open hand rises in front of green rays. A round badge sits on each of its five fingertips: a voting paper with a cross, a judge’s hammer, a white bird in flight, two clasped hands of different skin colours, and a party cake under bunting.","look":"Five principles, five fingers: vote on the thumb, then the law’s hammer, a free bird, clasped hands for tolerance, and a street party cake."}
@@ -107,7 +107,7 @@
   {
    "id": "values.area",
    "title": "Look after your area",
-   "text": "You should look after **the area where you live** and **the environment**.",
+   "text": "Take care of **the area where you live** and of **the environment**.",
    "emoji": "🌳",
    "importance": 2,
    "image": {"file":"values.area.svg","alt":"A small green and blue planet with a whole street wrapped round the top: houses, trees and a lamp post. A neighbour sweeps the pavement, another picks up litter, and a giant hand waters it all from a red watering can.","look":"Care for your street and you care for the planet it stands on."}
@@ -170,7 +170,7 @@
   {
    "id": "values.test-language",
    "title": "Language of the test",
-   "text": "The test is normally taken in **English**. Special arrangements can be made to take it in **Welsh** or **Scottish Gaelic**.",
+   "text": "The test is normally taken in **English**. If you ask for special arrangements, you may be able to do it in **Welsh** or **Scottish Gaelic**.",
    "emoji": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
    "importance": 2,
    "image": {"file":"values.test-language.svg","alt":"Three animals sit a computer test wearing headsets. A big golden lion with a rose in its speech bubble sits in front. Behind it a red dragon has a daffodil in its bubble and a white unicorn has a thistle.","look":"The lion’s English is the usual voice; the Welsh dragon and Scottish unicorn may use Welsh or Scottish Gaelic by arrangement."}
@@ -713,7 +713,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "Everybody living in the UK should respect the rights of others, including their right to their own opinions."
+   "explain": "People here are free to hold their own opinions, and the rest of us are expected to respect that."
   },
   {
    "id": "values.t7",
@@ -1350,7 +1350,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "English is usual. Special arrangements can be made to take it in Welsh or Scottish Gaelic."
+   "explain": "English is usual. Taking it in Welsh or Scottish Gaelic is possible, but needs special arrangements."
   }
  ]
 }

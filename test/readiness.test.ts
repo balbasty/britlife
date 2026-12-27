@@ -73,7 +73,7 @@ describe('the pass estimate', () => {
     const real = (a: number) => ([1, 2, 3] as const).reduce((t, l) => t + REAL_LEVELS[l] * know(a, l), 0), rows: string[] = [];
     for (const tests of [1, 4, 8]) {
       const bias: number[] = [], miss: number[] = [], brier: number[] = [];
-      for (let j = 0; j < (process.env.SHOW ? 60 : 24); j++) {
+      for (let j = 0; j < (tests === 1 ? 96 : process.env.SHOW ? 60 : 24); j++) { // one test each says little, so it takes more people to see past chance
         const rng = seeded(j * 7919 + tests), study = [0, 0.3, 0.6, 1][j % 4]!, unmet = -3 + 5 * rng(), kept = 1 + 2.5 * rng(), ids = [...c.facts.keys()].filter(() => rng() < study), known = new Set(ids);
         let s = completeLesson(newState(NOW - 9 * DAY), ids, NOW - 9 * DAY); for (const id of ids) s.facts[id] = { ...s.facts[id], m: schedule(s.facts[id]!.m, 3, NOW - 6 * DAY) };
         for (let i = 0; i < tests; i++) {

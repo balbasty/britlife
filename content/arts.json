@@ -63,21 +63,27 @@
         ]
       },
       {
-        "title": "From Pre-Raphaelites to portraits",
+        "title": "From Pre-Raphaelites to stained glass",
         "facts": [
           "arts.pre-raphaelites",
           "arts.lavery",
           "arts.moore",
-          "arts.petts",
-          "arts.freud-hockney"
+          "arts.petts"
         ]
       },
       {
-        "title": "Galleries and buildings",
+        "title": "Modern art and galleries",
         "facts": [
-          "arts.galleries",
+          "arts.freud-hockney",
           "arts.turner-prize",
+          "arts.galleries"
+        ]
+      },
+      {
+        "title": "Buildings, Middle Ages to 17th century",
+        "facts": [
           "arts.medieval-buildings",
+          "arts.country-houses",
           "arts.inigo-jones",
           "arts.wren"
         ]
@@ -132,13 +138,19 @@
         ]
       },
       {
-        "title": "Romantics to modern poets",
+        "title": "Romantic poets",
         "facts": [
           "arts.wordsworth",
           "arts.blake-byron",
-          "arts.scott",
+          "arts.scott"
+        ]
+      },
+      {
+        "title": "Later poets and famous lines",
+        "facts": [
           "arts.war-poets",
-          "arts.later-poets"
+          "arts.later-poets",
+          "arts.first-lines"
         ]
       }
     ]
@@ -235,7 +247,7 @@
     {
       "id": "arts.walton",
       "title": "Sir William Walton",
-      "text": "**Sir William Walton** (1902–83) wrote film scores, opera and marches for the **coronations** of George VI and Elizabeth II. His best-known works include **Façade** and **Belshazzar's Feast**.",
+      "text": "**Sir William Walton** (1902–83) wrote film scores, opera and marches for the **coronations** of George VI and Elizabeth II. His best-known works include **Façade**, later made into a **ballet**, and **Belshazzar's Feast**, written for a **large choir**.",
       "emoji": "🎬",
       "importance": 2,
       "year": 1902,
@@ -247,7 +259,7 @@
     {
       "id": "arts.britten",
       "title": "Benjamin Britten",
-      "text": "**Peter Grimes** and **Billy Budd** are **operas** by **Benjamin Britten** (1913–76), and opera is what he is best known for. **A Young Person's Guide to the Orchestra** is another of his works. He founded the **Aldeburgh** festival in Suffolk.",
+      "text": "**Peter Grimes** and **Billy Budd** are **operas** by **Benjamin Britten** (1913–76), and opera is what made his name. His **A Young Person's Guide to the Orchestra** uses a tune by **Purcell** to show what each section of an orchestra sounds like. The **Aldeburgh** festival in Suffolk was his creation.",
       "hook": "Peter Grimes the fisherman, Billy Budd the sailor, a festival by the sea: Britten smells of salt water.",
       "emoji": "⚓",
       "importance": 3,
@@ -339,7 +351,7 @@
     {
       "id": "arts.music-awards",
       "title": "Mercury Prize and Brit Awards",
-      "text": "Each year the **Mercury Music Prize** picks the **best album** made in the UK and Ireland. The **Brit Awards**, also yearly, have categories such as best British group and solo artist.",
+      "text": "Every **September** the **Mercury Music Prize** picks the **best album** made in the UK and Ireland. The yearly **Brit Awards** have several categories, including best British group and solo artist.",
       "emoji": "🏆",
       "importance": 2,
       "image": {"file":"arts.music-awards.svg","alt":"On a glowing stage one single planet, wearing a small winged helmet and circled by a black vinyl record like a ring, stands on a tall gold plinth. To the right is a shelf crowded with eight small golden statuettes holding shields.","look":"Mercury is one planet: one best album wins. The Brits hand out a whole shelf of statuettes."}
@@ -463,7 +475,7 @@
     {
       "id": "arts.allan",
       "title": "David Allan",
-      "text": "**David Allan** (1744–96) was a **Scottish** painter, best known for portraits. One of his most famous works is **The Origin of Painting**.",
+      "text": "The **Scottish** artist **David Allan** (1744–96) is remembered mainly for his portraits. **The Origin of Painting** is among his most famous pictures.",
       "emoji": "🏴",
       "importance": 1,
       "year": 1744,
@@ -493,7 +505,7 @@
     {
       "id": "arts.constable",
       "title": "John Constable",
-      "text": "**John Constable** (1776–1837) was a landscape painter best known for scenes of **Dedham Vale**, on the **Suffolk–Essex border**.",
+      "text": "The landscapes of **John Constable** (1776–1837) are famous, above all his paintings of **Dedham Vale**, on the **Suffolk–Essex border**.",
       "hook": "A constable on his quiet country beat: Dedham Vale.",
       "emoji": "🌾",
       "importance": 3,
@@ -569,7 +581,7 @@
     {
       "id": "arts.freud-hockney",
       "title": "Freud and Hockney",
-      "text": "**Lucian Freud** (1922–2011), born in **Germany**, is best known for **portraits**. **David Hockney** (1937–2026) was an important part of the **pop art** movement of the **1960s**.",
+      "text": "**Lucian Freud** (1922–2011), born in **Germany**, is best known for **portraits**. In the **1960s**, **David Hockney** (1937–2026) was a major figure in the **pop art** movement.",
       "hook": "Freud stares hard at a face, like his grandfather Sigmund studying a mind. Hockney makes a splash in a bright blue pool.",
       "emoji": "🏊",
       "importance": 2,
@@ -683,6 +695,21 @@
       "contrast": "landmarks",
       "image": {"file":"arts.medieval-buildings.svg","alt":"Two medieval buildings side by side. On the left a thick, square white fortress with four capped corner turrets; on the right a cathedral whose needle-thin spire soars right up out of the picture among clouds.","look":"Norman castle builders went thick and square, to frighten. Cathedral builders went up and up, to amaze.","quiz":true},
       "cue": "Square keep, tall spire"
+    },
+    {
+      "id": "arts.country-houses",
+      "title": "Country houses",
+      "text": "**Country houses**: as the countryside grew more peaceful, rich landowners built grander homes. **Hardwick Hall** in **Derbyshire** is a well-known example.",
+      "emoji": "🏰",
+      "importance": 2,
+      "place": {
+        "name": "Hardwick Hall",
+        "lat": 53.1688,
+        "lon": -1.3086
+      },
+      "contrast": "landmarks",
+      "image": {"file":"arts.country-houses.svg","alt":"A tall, perfectly even stone mansion with six square towers glows in evening light. Rows of enormous windows cover almost the whole front. Sheep and a deer graze by open gates, while a ruined castle crumbles on a distant hill.","look":"Peace in the countryside: the old castle falls to ruin, the gates stand open, and the new house has great windows in place of thick walls."},
+      "cue": "Grand house, many windows"
     },
     {
       "id": "arts.inigo-jones",
@@ -902,7 +929,7 @@
     {
       "id": "arts.fashion",
       "title": "Fashion designers",
-      "text": "Leading British fashion designers include **Mary Quant**, **Alexander McQueen** and **Vivienne Westwood**.",
+      "text": "**Mary Quant**, **Alexander McQueen** and **Vivienne Westwood** are among Britain's leading fashion designers.",
       "emoji": "👗",
       "importance": 2,
       "year": 1965,
@@ -929,7 +956,7 @@
     {
       "id": "arts.dickens",
       "title": "Charles Dickens",
-      "text": "**Charles Dickens** (1812–70) wrote **Oliver Twist** and **Great Expectations**. His characters entered everyday language: a mean person is a **Scrooge**, and a hopeful one is like **Mr Micawber**.",
+      "text": "**Oliver Twist** and **Great Expectations** are novels by **Charles Dickens** (1812–70). His characters entered everyday language: a mean person is a **Scrooge**, and a hopeful one is like **Mr Micawber**.",
       "emoji": "🎩",
       "importance": 3,
       "year": 1812,
@@ -1086,7 +1113,7 @@
     {
       "id": "arts.poets-corner",
       "title": "Poets' Corner",
-      "text": "Some poets are buried or remembered in **Poets' Corner** in **Westminster Abbey**.",
+      "text": "**Westminster Abbey** has an area called **Poets' Corner**, with graves of some poets and memorials to others.",
       "emoji": "🪦",
       "importance": 2,
       "place": {
@@ -1101,7 +1128,7 @@
     {
       "id": "arts.early-poetry",
       "title": "Beowulf to Chaucer",
-      "text": "The oldest poetry includes the **Anglo-Saxon** poem **Beowulf**, about a hero's battles against **monsters**. From the Middle Ages come **Chaucer's Canterbury Tales** and **Sir Gawain and the Green Knight**.",
+      "text": "The oldest poetry includes the **Anglo-Saxon** poem **Beowulf**, about a hero's battles against **monsters**. Two works of the Middle Ages are **Chaucer's Canterbury Tales** and **Sir Gawain and the Green Knight**, about one of **King Arthur's knights**.",
       "emoji": "🐉",
       "importance": 2,
       "year": 1000,
@@ -1177,7 +1204,7 @@
     {
       "id": "arts.war-poets",
       "title": "Owen and Sassoon",
-      "text": "**Wilfred Owen** and **Siegfried Sassoon** wrote about their experiences in the **First World War**. Owen wrote **Anthem for Doomed Youth**.",
+      "text": "The poets **Wilfred Owen** and **Siegfried Sassoon** fought in the **First World War** and described it in their work. Owen wrote **Anthem for Doomed Youth**.",
       "emoji": "🪖",
       "importance": 3,
       "year": 1914,
@@ -1198,6 +1225,16 @@
       "contrast": "poets",
       "image": {"file":"arts.later-poets.svg","alt":"Two hands with gold wedding rings, one in a lace cuff and one in a dark sleeve, write with feather pens on the same large heart. Behind them stand a pot of four feather quills and a pot of four modern pens.","look":"Elizabeth Barrett Browning and Robert Browning, two poets in one marriage. Four quills for the 1800s, four pens for the 1900s."},
       "cue": "Two poets, one marriage"
+    },
+    {
+      "id": "arts.first-lines",
+      "title": "Famous lines of poetry",
+      "text": "“**I wander'd lonely as a cloud**” is by **Wordsworth**. “**Tyger! Tyger! Burning bright**” is by **Blake**. “**She walks in beauty**” is by **Byron**. “**Oh to be in England**” is by **Robert Browning**. “**What passing-bells**” opens **Wilfred Owen's** poem about the First World War dead.",
+      "emoji": "🔖",
+      "importance": 2,
+      "contrast": "poets",
+      "image": {"file":"arts.first-lines.svg","alt":"Five long bookmarks hang side by side over an open book. On them are a single white cloud over daffodils, a burning orange tiger, a woman in a dark gown under the stars, a branch of blossom over white cliffs, and a tolling bell above red poppies.","look":"Five bookmarks, five first lines: Wordsworth’s lonely cloud, Blake’s burning tyger, Byron’s beauty in the night, Browning’s England in blossom and Owen’s bells for the war dead."},
+      "cue": "Five opening lines"
     }
   ],
   "questions": [
@@ -1294,7 +1331,7 @@
         1
       ],
       "level": 3,
-      "explain": "It was for George I. The Music for the Royal Fireworks was for his son, George II."
+      "explain": "It was for George I. Handel wrote the Music for the Royal Fireworks for George II, the son of George I."
     },
     {
       "id": "arts.q6",
@@ -1939,7 +1976,7 @@
         1
       ],
       "level": 2,
-      "explain": "They painted detailed, brightly coloured pictures on religious or literary themes."
+      "explain": "Their paintings were full of detail and bright colour, and showed scenes from religion or literature."
     },
     {
       "id": "arts.q40",
@@ -3419,7 +3456,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "It is the first of the Pomp and Circumstance Marches, and is usually played at the Last Night of the Proms."
+      "explain": "Elgar called the set the Pomp and Circumstance Marches. This one is a favourite of the Last Night of the Proms."
     },
     {
       "id": "arts.t10",
@@ -3549,7 +3586,7 @@
       ],
       "level": 1,
       "test": true,
-      "explain": "Both groups led British pop music in the 1960s. Punk came in the late 1970s, and boy and girl bands in the 1990s."
+      "explain": "Both groups led British pop music in the 1960s. Punk belongs to the late 1970s, and the boy and girl bands to the 1990s."
     },
     {
       "id": "arts.t16",
@@ -4213,7 +4250,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "Inigo Jones designed the Queen's House at Greenwich in the 17th century."
+      "explain": "The Queen's House at Greenwich is a 17th-century design by Inigo Jones."
     },
     {
       "id": "arts.t46",
@@ -4520,7 +4557,7 @@
       ],
       "level": 1,
       "test": true,
-      "explain": "Austen's novels include Pride and Prejudice and Sense and Sensibility."
+      "explain": "Pride and Prejudice and Sense and Sensibility are two of Austen's novels."
     },
     {
       "id": "arts.t60",
@@ -5097,7 +5134,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "He is best known for portraits. One of his most famous works is The Origin of Painting."
+      "explain": "He is best known for portraits. The Origin of Painting is among his most famous pictures."
     },
     {
       "id": "arts.t86",
@@ -5391,6 +5428,166 @@
       "level": 2,
       "test": true,
       "explain": "His best-known novel is Lucky Jim."
+    },
+    {
+      "id": "arts.q108",
+      "facts": [
+        "arts.country-houses"
+      ],
+      "type": "single",
+      "stem": "In which county is Hardwick Hall?",
+      "options": [
+        "Cornwall",
+        "Derbyshire",
+        "Kent",
+        "Suffolk"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 3,
+      "explain": "Hardwick Hall is a famous country house in Derbyshire."
+    },
+    {
+      "id": "arts.q109",
+      "facts": [
+        "arts.country-houses"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "Rich landowners built grander homes as the countryside became more peaceful.",
+        "Rich landowners stopped building in the countryside when it became more peaceful."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 1,
+      "explain": "In more peaceful times rich landowners could build grand country houses, such as Hardwick Hall."
+    },
+    {
+      "id": "arts.t100",
+      "facts": [
+        "arts.country-houses"
+      ],
+      "type": "single",
+      "stem": "What is Hardwick Hall?",
+      "options": [
+        "A cathedral",
+        "A concert hall",
+        "A football ground",
+        "A country house",
+        "A railway station",
+        "A university"
+      ],
+      "answer": [
+        3
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "Hardwick Hall is a country house in Derbyshire."
+    },
+    {
+      "id": "arts.t101",
+      "facts": [
+        "arts.country-houses"
+      ],
+      "type": "single",
+      "stem": "How was the countryside changing when rich landowners began to build grander homes there?",
+      "options": [
+        "It was becoming more dangerous",
+        "It was becoming more peaceful",
+        "It was being taken over by the Church",
+        "Its farms were closing",
+        "Its people were moving to America",
+        "It was being divided into new counties"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 2,
+      "test": true,
+      "explain": "The countryside was more peaceful, so landowners could build grand homes."
+    },
+    {
+      "id": "arts.q110",
+      "facts": [
+        "arts.first-lines"
+      ],
+      "type": "single",
+      "stem": "Which poet wrote the line “Oh to be in England”?",
+      "options": [
+        "William Blake",
+        "Wilfred Owen",
+        "Robert Browning",
+        "Robert Burns"
+      ],
+      "answer": [
+        2
+      ],
+      "level": 3,
+      "explain": "It is the opening of Robert Browning’s poem about missing England."
+    },
+    {
+      "id": "arts.q111",
+      "facts": [
+        "arts.first-lines"
+      ],
+      "type": "statement",
+      "stem": "Which of these statements is correct?",
+      "options": [
+        "The line “I wander’d lonely as a cloud” was written by William Wordsworth.",
+        "The line “I wander’d lonely as a cloud” was written by Lord Byron."
+      ],
+      "answer": [
+        0
+      ],
+      "level": 2,
+      "explain": "It is from Wordsworth’s poem about daffodils. Byron wrote “She walks in beauty”."
+    },
+    {
+      "id": "arts.t102",
+      "facts": [
+        "arts.first-lines"
+      ],
+      "type": "single",
+      "stem": "Which poet wrote the line “She walks in beauty”?",
+      "options": [
+        "William Wordsworth",
+        "William Blake",
+        "Robert Burns",
+        "Wilfred Owen",
+        "Lord Byron",
+        "Robert Browning"
+      ],
+      "answer": [
+        4
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "The line is by Lord Byron."
+    },
+    {
+      "id": "arts.t103",
+      "facts": [
+        "arts.first-lines"
+      ],
+      "type": "single",
+      "stem": "Which poet wrote the poem that opens with the words “What passing-bells”?",
+      "options": [
+        "Robert Browning",
+        "Wilfred Owen",
+        "William Blake",
+        "Lord Byron",
+        "William Wordsworth",
+        "John Milton"
+      ],
+      "answer": [
+        1
+      ],
+      "level": 3,
+      "test": true,
+      "explain": "It opens Wilfred Owen’s poem about soldiers who died in the First World War."
     }
   ]
 }

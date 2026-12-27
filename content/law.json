@@ -134,7 +134,7 @@
   {
    "id": "law.weapons-drugs",
    "title": "Weapons, drugs, racial crime",
-   "text": "It is a crime to **carry a weapon** of any kind, **even for self-defence**. Selling or buying **illegal drugs** is a crime, and so is causing **harassment or alarm** because of someone's **religion or ethnic origin**.",
+   "text": "You must not **carry a weapon** of any kind. This is a crime **even for self-defence**. Selling or buying **illegal drugs** is a crime, and so is causing **harassment or alarm** because of someone's **religion or ethnic origin**.",
    "emoji": "🔪",
    "importance": 3,
    "image": {"file":"law.weapons-drugs.svg","alt":"Three clear evidence bags with red seals hang in a row on an orange wall. The first holds a pocket knife, the second some pills, the third a jagged black speech bubble. A hand in a blue glove is hanging up the knife.","look":"Three bags, three crimes: carrying a knife even “for protection”, dealing in drugs, and abuse about race or religion."}
@@ -142,7 +142,7 @@
   {
    "id": "law.smoking-alcohol",
    "title": "Tobacco and alcohol rules",
-   "text": "It is illegal to sell **tobacco** or **alcohol** to anyone **under 18**, or to **buy alcohol for** someone under 18. **Smoking** is banned in nearly all **enclosed public places**.",
+   "text": "It is illegal to sell **tobacco** or **alcohol** to anyone **under 18**. **Buying alcohol for** someone under 18 is also a crime. **Smoking** is banned in nearly all **enclosed public places**. Some areas are **alcohol-free zones**: drinking in public there can lead to a **fine or arrest**, and police can take the alcohol away.",
    "emoji": "🚭",
    "importance": 3,
    "contrast": "ages",
@@ -169,7 +169,7 @@
   {
    "id": "law.pcc",
    "title": "Police and Crime Commissioners",
-   "text": "Since **November 2012** the public in **England and Wales** has elected **Police and Crime Commissioners (PCCs)**. They set local police **priorities** and the **budget**, and **appoint the Chief Constable**.",
+   "text": "People in **England and Wales** have voted for their **Police and Crime Commissioners (PCCs)** since **November 2012**. They set local police **priorities** and the **budget**, and **appoint the Chief Constable**.",
    "emoji": "🗳️",
    "importance": 2,
    "year": 2012,
@@ -204,7 +204,7 @@
   {
    "id": "law.judiciary",
    "title": "Independent judges",
-   "text": "**Judges** (together, the **judiciary**) **interpret the law** and make sure that **trials are fair**. The **government cannot interfere**. Judges can order a **public body** to change its ways or **pay compensation**.",
+   "text": "**Judges** (together, the **judiciary**) **interpret the law** and make sure that **trials are fair**. The **government cannot interfere**. If they rule that a government action is **illegal**, it must **change its policy** or ask **Parliament to change the law**. Judges can order a **public body** to change its ways or **pay compensation**.",
    "emoji": "👨‍⚖️",
    "importance": 3,
    "contrast": "courts",
@@ -398,7 +398,7 @@
   {
    "id": "law.forced-marriage",
    "title": "Forced marriage",
-   "text": "**Forced marriage**, where one or both people **do not or cannot consent**, is a **crime**. An **arranged marriage**, where **both agree**, is **legal**. **Forced Marriage Protection Orders** began in **2008** (Scotland: **2011**).",
+   "text": "**Forced marriage**, where one or both people **do not or cannot consent**, is a **crime**. An **arranged marriage**, where **both agree**, is **legal**. **Forced Marriage Protection Orders** began in **2008** (Scotland: **2011**). Breaking one can mean up to **two years in prison**.",
    "emoji": "💍",
    "importance": 3,
    "year": 2008,
@@ -440,7 +440,7 @@
   {
    "id": "law.national-insurance",
    "title": "National Insurance",
-   "text": "**National Insurance Contributions** are paid by almost everyone in **paid work**. **Self-employed** people pay their own. The money helps to fund the **state retirement pension** and the **NHS**.",
+   "text": "**National Insurance Contributions** are paid by almost everyone in **paid work**. **Self-employed** people pay their own. The money helps to fund the **state retirement pension** and the **NHS**. People who pay too little may lose some benefits, including a **full state pension**.",
    "emoji": "🐷",
    "importance": 3,
    "image": {"file":"law.national-insurance.svg","alt":"Two china pigs with coin slots stand nose to nose, and a gold coin drops towards each. The purple one has a white bun of hair, glasses, a shawl and a walking stick; the turquoise one has a bandaged head, a thermometer in its mouth and a hot-water bottle.","look":"One pig for when you are old (the state pension), one for when you are ill (the NHS). National Insurance feeds both."}
@@ -485,7 +485,7 @@
   {
    "id": "law.licence-70",
    "title": "Licences after 70",
-   "text": "A driving licence can be used until the age of **70**. After that it is valid for **three years** at a time.",
+   "text": "A driving licence can be used until the age of **70**. Older drivers must renew it every **three years**.",
    "hook": "At 70 the count changes to threes: 70, 73, 76.",
    "emoji": "🧓",
    "importance": 3,
@@ -540,7 +540,7 @@
    "hook": "30 past the houses. Double it to 60 once the fields start. Add 10 when the road gets a barrier down the middle.",
    "emoji": "🛣️",
    "importance": 3,
-   "note": "These are the handbook's figures for cars. In Wales, most roads that were 30 mph have been 20 mph since September 2023.",
+   "note": "These figures are for cars. In Wales, most roads that were 30 mph have been 20 mph since September 2023.",
    "image": {"file":"law.speed-limits.svg","alt":"Three strips of road, one above the other. On the lowest strip a car passes three houses. On the middle one it runs past six trees. On the top one, with a barrier down the middle, it streaks past seven tall lamp posts.","look":"Count in tens: three houses, 30 in town. Six trees, 60 out in the country. Seven lamps along the barrier, 70 on the motorway."}
   },
   {
@@ -2299,7 +2299,7 @@
    ],
    "level": 2,
    "test": true,
-   "explain": "Judges are together called the judiciary. A jury is made up of members of the public."
+   "explain": "Judges are together called the judiciary. Ordinary members of the public sit on a jury."
   },
   {
    "id": "law.t18",
@@ -2455,7 +2455,7 @@
    ],
    "level": 2,
    "test": true,
-   "explain": "A jury has 12 members in England, Wales and Northern Ireland. It has 15 in Scotland."
+   "explain": "In England, Wales and Northern Ireland, 12 people sit on a jury. It has 15 in Scotland."
   },
   {
    "id": "law.t25",
@@ -2654,7 +2654,7 @@
    ],
    "level": 2,
    "test": true,
-   "explain": "The UK was among the first to sign the Convention, in 1950. The others are from other years."
+   "explain": "In 1950 the UK became one of the first countries to sign the Convention. The others are from other years."
   },
   {
    "id": "law.t34",
@@ -2998,7 +2998,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "Almost everybody in paid work pays National Insurance, including self-employed people."
+   "explain": "If you do paid work, you almost certainly pay National Insurance, even if you are self-employed."
   },
   {
    "id": "law.t50",
@@ -3629,7 +3629,7 @@
    ],
    "level": 2,
    "test": true,
-   "explain": "A licence can be used until the age of 70. After that it is valid for three years at a time."
+   "explain": "A licence can be used until the age of 70. Drivers older than that must renew it every three years."
   },
   {
    "id": "law.t78",

@@ -283,7 +283,7 @@
     {
       "id": "uk-today.pop-2010",
       "title": "Population of the UK",
-      "text": "The UK population was just over **62 million** in **2010**.",
+      "text": "The UK population was **57 million in 1998**, just under **60 million in 2005** and just over **62 million** in **2010**.",
       "emoji": "👥",
       "importance": 2,
       "year": 2010,
@@ -336,7 +336,7 @@
     {
       "id": "uk-today.ethnic-diversity",
       "title": "A diverse population",
-      "text": "Because of post-war immigration, almost **10%** of people in the UK have a **parent or grandparent who was born abroad**. Diversity is greatest in **large cities**, especially London.",
+      "text": "Because of post-war immigration, almost **10%** of people in the UK have a **parent or grandparent who was born abroad**. Diversity is greatest in **large cities**, especially London. In surveys, **white** is the ethnic group people choose most; other large groups are **Asian, black and mixed**.",
       "emoji": "🌍",
       "importance": 2,
       "contrast": "population",
@@ -368,7 +368,7 @@
     {
       "id": "uk-today.gaelic",
       "title": "Gaelic speakers",
-      "text": "**Gaelic** is spoken in parts of the **Highlands and Islands of Scotland**. In Northern Ireland some people speak **Irish Gaelic**.",
+      "text": "Some people in the **Highlands and Islands of Scotland** speak **Gaelic**. In Northern Ireland some people speak **Irish Gaelic**.",
       "emoji": "🏔️",
       "importance": 3,
       "place": {
@@ -430,7 +430,7 @@
     {
       "id": "uk-today.women-work",
       "title": "Women at work",
-      "text": "Women make up about **half of the workforce**. On average, girls leave school with **better qualifications** than boys, and more women than men study at university. Women now work in all sectors and in more senior jobs than before.",
+      "text": "**Half of the workforce**, roughly, are women. Girls tend to finish school with **better qualifications** than boys, and more women than men study at university. Women now work in all sectors and in more senior jobs than before.",
       "emoji": "👩‍💼",
       "importance": 2,
       "image": {"file":"uk-today.women-work.svg","alt":"Two rows of desks, six women in front and six men behind, exactly the same length. The workers wear all sorts of hats: hard hats, chef’s hats, a pilot’s cap. Four of the women and three of the men have a graduation cap by their computer.","look":"Six and six: the two rows are equally long, because women are about half the workforce. Count the graduation caps: four for the women, three for the men."}
@@ -518,7 +518,7 @@
     {
       "id": "uk-today.archbishop",
       "title": "Spiritual leader",
-      "text": "The **Archbishop of Canterbury** is the Church of England's spiritual leader. The monarch may select the Archbishop, but the choice is usually made by the **Prime Minister** and a Church committee.",
+      "text": "In the Church of England, the spiritual leader is the **Archbishop of Canterbury**. The monarch may select the Archbishop, but the choice is usually made by the **Prime Minister** and a Church committee.",
       "hook": "Crown for the head, mitre for the spirit.",
       "emoji": "⛪",
       "importance": 3,
@@ -1810,7 +1810,7 @@
         3
       ],
       "level": 2,
-      "explain": "On average, girls leave school with better qualifications than boys."
+      "explain": "Girls tend to finish school with better qualifications than boys."
     },
     {
       "id": "uk-today.t1",
@@ -1832,7 +1832,7 @@
       ],
       "level": 1,
       "test": true,
-      "explain": "Land's End is in the south-west corner of England. John O'Groats is at the other end, in the north of Scotland."
+      "explain": "You find Land's End at the far south-west of England. John O'Groats is at the other end, in the north of Scotland."
     },
     {
       "id": "uk-today.t2",
@@ -2121,7 +2121,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "Gaelic is spoken in parts of the Highlands and Islands. Welsh is the language of Wales."
+      "explain": "Some people in the Highlands and Islands speak Gaelic. Welsh is the language of Wales."
     },
     {
       "id": "uk-today.t15",
@@ -2396,7 +2396,7 @@
       ],
       "level": 3,
       "test": true,
-      "explain": "In Scotland and the United States it is called the Episcopal Church. The Church of Scotland is a separate, Presbyterian Church."
+      "explain": "The Anglican Church has another name in Scotland and the United States: the Episcopal Church. The Church of Scotland is a separate, Presbyterian Church."
     },
     {
       "id": "uk-today.t28",
@@ -2481,7 +2481,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "The monarch has the right to select the Archbishop, but the choice is usually made by the Prime Minister and a Church committee."
+      "explain": "Although the monarch has the right to choose the Archbishop, the Prime Minister and a Church committee usually do so."
     },
     {
       "id": "uk-today.t32",
@@ -2522,7 +2522,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "There is no established Church in Wales or in Northern Ireland."
+      "explain": "Neither Wales nor Northern Ireland has an established Church."
     },
     {
       "id": "uk-today.t34",
@@ -2697,7 +2697,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "Only Scotland and Northern Ireland have an official holiday on their patron saint's day."
+      "explain": "The patron saint's day is an official holiday in Scotland and in Northern Ireland, but not in Wales or England."
     },
     {
       "id": "uk-today.t42",
