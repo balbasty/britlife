@@ -56,7 +56,7 @@ export function MapQuiz() {
 
 const EVENTS = 6;
 /** Says what the event was without saying when. */
-const hideDates = (t: string) => t.replace(/\b(AD )?\d{1,4}(st|nd|rd|th) centur(y|ies)|\bAD \d+|\b\d+ (BC|AD)\b|\b\d{4}s?\b([-–/]\d{2,4})?|\b\d{3}\b/g, '____');
+const hideDates = (t: string) => t.replace(/\b(AD )?(\d{1,2}(st|nd|rd|th)( and |[-–]))?\d{1,2}(st|nd|rd|th)[- ]centur(y|ies)( (BC|AD)\b)?|\bAD \d+|\b\d+ (BC|AD)\b|\b\d{1,2},\d{3}(?= years ago)|(?<![,.£])\b\d{4}s?\b([-–/]\d{2,4})?(?! m\b)/g, '____');
 export function TimelineQuiz() {
   const s = useStore(), [run, setRun] = useState(0);
   const round = useMemo(() => { // favour dates already met; fall back to all of them

@@ -612,7 +612,7 @@
         "customs.shrove-tuesday"
       ],
       "type": "single",
-      "stem": "Shrove Tuesday falls on the day before what begins?",
+      "stem": "Shrove Tuesday is the day before which of these begins?",
       "options": [
         "Easter Sunday",
         "Ramadan",
@@ -918,14 +918,14 @@
       "type": "statement",
       "stem": "Which of these statements is correct?",
       "options": [
-        "If an animal is sacrificed for Eid ul-Adha in Britain, it must be done in a slaughterhouse.",
-        "If an animal is sacrificed for Eid ul-Adha in Britain, it must be done in the family home."
+        "If an animal is sacrificed for Eid ul-Adha in Britain, the sacrifice must take place in a slaughterhouse.",
+        "If an animal is sacrificed for Eid ul-Adha in Britain, the sacrifice must take place in the family home."
       ],
       "answer": [
         0
       ],
       "level": 1,
-      "explain": "British law requires it to be done in a slaughterhouse."
+      "explain": "British law requires the sacrifice to be done in a slaughterhouse."
     },
     {
       "id": "customs.q28",
@@ -1077,7 +1077,7 @@
         1
       ],
       "level": 1,
-      "explain": "It recalls the failed plot of 1605. The Great Fire of London was a real fire, in 1666, and has no such night."
+      "explain": "It recalls the failed plot of 1605. The Great Fire of London was in 1666 and has no night of its own."
     },
     {
       "id": "customs.q36",
@@ -1901,7 +1901,7 @@
         "customs.eid-fitr"
       ],
       "type": "single",
-      "stem": "At the end of which month do Muslims celebrate Eid al-Fitr?",
+      "stem": "Eid al-Fitr marks the end of which month?",
       "options": [
         "Muharram",
         "Rajab",

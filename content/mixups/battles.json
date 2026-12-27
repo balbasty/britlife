@@ -115,8 +115,8 @@
           "fact": "world-wars.dunkirk",
           "label": "Dunkirk",
           "clues": [
-            "Civilian volunteers in small boats helped the Navy in it.",
-            "More than 300,000 men were rescued from the beaches in it."
+            "Civilian volunteers in small boats helped the Navy to carry it out.",
+            "It was the rescue of more than 300,000 men from the beaches."
           ]
         },
         {
@@ -139,7 +139,7 @@
           "fact": "world-wars.d-day",
           "label": "D-Day",
           "clues": [
-            "Allied forces landed in Normandy in it.",
+            "It was the landing of Allied forces in Normandy.",
             "It took place in June 1944, and was followed by a push through France into Germany."
           ]
         }

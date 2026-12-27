@@ -900,7 +900,7 @@
     "democracy.vote-1918"
    ],
    "type": "tf",
-   "stem": "When women first won the vote in 1918, it was given to women over the age of 21.",
+   "stem": "When women first won the vote in 1918, all women over the age of 21 could vote.",
    "options": [
     "True",
     "False"
@@ -967,7 +967,7 @@
     0
    ],
    "level": 3,
-   "explain": "It was 1969. In 1918 and 1928 women first gained the vote at 30 and then at 21."
+   "explain": "It was 1969. Women first gained the vote at 30 in 1918, and then at 21 in 1928."
   },
   {
    "id": "democracy.q10",
@@ -1056,7 +1056,7 @@
     1
    ],
    "level": 1,
-   "explain": "In a constitutional monarchy, the elected Prime Minister and cabinet make the decisions."
+   "explain": "In a constitutional monarchy, the Prime Minister and cabinet make the decisions."
   },
   {
    "id": "democracy.q15",
@@ -1083,7 +1083,7 @@
     "democracy.king-appoints"
    ],
    "type": "multi",
-   "stem": "Which TWO may the monarch do in meetings with the Prime Minister?",
+   "stem": "Which TWO things may the monarch do in meetings with the Prime Minister?",
    "options": [
     "Overrule the cabinet",
     "Encourage",
@@ -1234,7 +1234,7 @@
     "democracy.by-election"
    ],
    "type": "single",
-   "stem": "What is the longest normal gap between UK general elections?",
+   "stem": "What is the longest time normally allowed between UK general elections?",
    "options": [
     "Five years",
     "Three years",
@@ -2856,7 +2856,7 @@
     "democracy.parliamentary-democracy"
    ],
    "type": "single",
-   "stem": "What are the areas called into which the UK is divided for general elections?",
+   "stem": "For general elections, the UK is divided into areas that each elect one MP. What are these areas called?",
    "options": [
     "Constituencies",
     "Counties",
@@ -3363,7 +3363,7 @@
     "democracy.prime-minister"
    ],
    "type": "multi",
-   "stem": "Which TWO does the Prime Minister do?",
+   "stem": "Which TWO of these things does the Prime Minister do?",
    "options": [
     "Appoints the members of the cabinet",
     "Controls many public appointments",
@@ -3566,7 +3566,7 @@
     "democracy.standing-mp"
    ],
    "type": "multi",
-   "stem": "As well as UK citizens, citizens of which TWO can normally stand for public office in the UK?",
+   "stem": "As well as UK citizens, citizens of which TWO of these can normally stand for public office in the UK?",
    "options": [
     "The Republic of Ireland",
     "The United States",
@@ -3980,7 +3980,7 @@
     "democracy.hansard"
    ],
    "type": "single",
-   "stem": "Where can you read an official report of what was said in a debate in Parliament?",
+   "stem": "In which publication can you read an official report of what was said in a debate in Parliament?",
    "options": [
     "The Times",
     "Hansard",
@@ -4143,7 +4143,7 @@
     "democracy.contact-mp"
    ],
    "type": "single",
-   "stem": "What are the regular local sessions called at which people can talk to their MP in person?",
+   "stem": "MPs hold regular local sessions where people can talk to them in person. What are these sessions called?",
    "options": [
     "Galleries",
     "Hearings",
@@ -4187,7 +4187,7 @@
     "democracy.life-peers"
    ],
    "type": "single",
-   "stem": "On the advice of the Prime Minister, who appoints life peers?",
+   "stem": "Who appoints life peers, on the advice of the Prime Minister?",
    "options": [
     "The monarch",
     "The Speaker",
@@ -4870,7 +4870,7 @@
     "democracy.media-balance"
    ],
    "type": "tf",
-   "stem": "What newspapers in the UK print is free from government control.",
+   "stem": "The government does not control what newspapers in the UK print.",
    "options": [
     "True",
     "False"

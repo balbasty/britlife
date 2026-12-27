@@ -657,7 +657,7 @@
     "world-role.commonwealth-head"
    ],
    "type": "single",
-   "stem": "Of which international organisation is the King the ceremonial head?",
+   "stem": "The King is the ceremonial head of which international organisation?",
    "options": [
     "The United Nations",
     "NATO",
@@ -780,7 +780,7 @@
    ],
    "level": 2,
    "test": true,
-   "explain": "Despite the similar names they are separate organisations, and the UK belongs only to the Council of Europe."
+   "explain": "Despite the similar names they are separate organisations. The UK belongs to the Council of Europe but not to the European Union."
   },
   {
    "id": "world-role.t10",
@@ -855,7 +855,7 @@
     "world-role.un"
    ],
    "type": "single",
-   "stem": "Approximately how many countries belong to the United Nations?",
+   "stem": "How many countries belong to the United Nations?",
    "options": [
     "About 15",
     "About 30",

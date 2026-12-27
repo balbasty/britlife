@@ -839,7 +839,7 @@
       "stem": "What is Kew, in London, famous for?",
       "options": [
         "Its gardens",
-        "Its race course",
+        "Its racecourse",
         "Its film studio",
         "Its castle"
       ],
@@ -1423,7 +1423,7 @@
         "leisure-places.satire"
       ],
       "type": "single",
-      "stem": "Which magazine published satirical cartoons from the 1840s?",
+      "stem": "Which magazine began publishing satirical cartoons in the 1840s?",
       "options": [
         "Private Eye",
         "Punch",
@@ -1620,7 +1620,7 @@
         1
       ],
       "level": 1,
-      "explain": "One licence covers all the equipment in one home, but separate tenants of rooms each need their own."
+      "explain": "One licence covers all the equipment in one home, but people renting separate rooms each need their own."
     },
     {
       "id": "leisure-places.q44",
@@ -2268,16 +2268,16 @@
       "type": "single",
       "stem": "Where is the Giant's Causeway?",
       "options": [
-        "The west coast of Scotland",
-        "The north-east coast of Northern Ireland",
-        "The south coast of Wales",
-        "The north coast of Cornwall"
+        "On the west coast of Scotland",
+        "On the north-east coast of Northern Ireland",
+        "On the south coast of Wales",
+        "On the north coast of Cornwall"
       ],
       "answer": [
         1
       ],
       "level": 2,
-      "explain": "It is on the coast of Northern Ireland. Similar rock can be seen in Scotland, which is where the legend of the giant's path comes from."
+      "explain": "It is on the coast of Northern Ireland. There is similar rock across the sea in Scotland, which gave rise to the legend of a giant's path between the two."
     },
     {
       "id": "leisure-places.q79",
@@ -3827,7 +3827,7 @@
       "options": [
         "Public footpaths are found only in UK cities.",
         "Many public footpaths cross the UK countryside.",
-        "Public footpaths may be used only by land owners.",
+        "Public footpaths may be used only by landowners.",
         "Walkers need a licence to use public footpaths."
       ],
       "answer": [

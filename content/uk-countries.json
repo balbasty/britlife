@@ -494,7 +494,7 @@
     "uk-countries.overseas-territories"
    ],
    "type": "multi",
-   "stem": "Which TWO of these places belong to the British overseas territories?",
+   "stem": "Which TWO of these places are British overseas territories?",
    "options": [
     "The Channel Islands",
     "St Helena",

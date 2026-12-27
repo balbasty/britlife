@@ -1406,7 +1406,7 @@
         "uk-today.kirk"
       ],
       "type": "single",
-      "stem": "The national Church of Scotland is of which type?",
+      "stem": "What type of Church is the national Church of Scotland?",
       "options": [
         "Anglican",
         "Presbyterian",
@@ -1475,7 +1475,7 @@
         3
       ],
       "level": 3,
-      "explain": "St David's Day is 1 March. 17 March is St Patrick, 23 April St George and 30 November St Andrew."
+      "explain": "St David's Day is 1 March. 17 March is St Patrick's Day, 23 April St George's and 30 November St Andrew's."
     },
     {
       "id": "uk-today.q46",
@@ -1773,7 +1773,7 @@
         2
       ],
       "level": 2,
-      "explain": "St David's Day is 1 March and St Patrick's Day is 17 March. St George is in April and St Andrew in November."
+      "explain": "St David's Day is 1 March and St Patrick's Day is 17 March. St George's Day is in April and St Andrew's Day in November."
     },
     {
       "id": "uk-today.q62",
@@ -2426,7 +2426,7 @@
         "uk-today.church-head"
       ],
       "type": "single",
-      "stem": "Of which Church is the monarch the head?",
+      "stem": "The monarch is the head of which Church?",
       "options": [
         "The Church of England",
         "The Church of Scotland",
@@ -2553,7 +2553,7 @@
         "uk-today.saint-patrick"
       ],
       "type": "single",
-      "stem": "The patron saint of Northern Ireland has his day on which date?",
+      "stem": "On which date is the day of the patron saint of Northern Ireland?",
       "options": [
         "1 March",
         "17 March",

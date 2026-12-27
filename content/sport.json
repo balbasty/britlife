@@ -1160,7 +1160,7 @@
         "sport.golf"
       ],
       "type": "single",
-      "stem": "In which country can the modern game of golf be traced back to the 15th century?",
+      "stem": "The modern game of golf can be traced back to which country in the 15th century?",
       "options": [
         "England",
         "Wales",
@@ -1183,7 +1183,7 @@
       "options": [
         "It is played at St Andrews every year",
         "It is only open to British players",
-        "It is played twice in every year",
+        "It is played twice every year",
         "It is the only Major held outside the USA"
       ],
       "answer": [
@@ -3211,7 +3211,7 @@
         "sport.murray"
       ],
       "type": "multi",
-      "stem": "Which TWO did Andy Murray win in 2012?",
+      "stem": "Which TWO of these did Andy Murray win in 2012?",
       "options": [
         "The US Open",
         "An Olympic gold medal",
@@ -3454,7 +3454,7 @@
       "stem": "Which TWO of these Olympic Games were held in the UK?",
       "options": [
         "1936",
-        "1966",
+        "1960",
         "1948",
         "1984",
         "2012",

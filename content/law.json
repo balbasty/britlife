@@ -652,12 +652,12 @@
     "law.weapons-drugs"
    ],
    "type": "single",
-   "stem": "Causing someone alarm or distress because of their religion or ethnic origin is what?",
+   "stem": "What is the legal position if someone causes another person alarm or distress because of that person's religion or ethnic origin?",
    "options": [
-    "Legal if no one is hurt",
-    "A civil dispute only",
-    "Legal if done in private",
-    "A criminal offence"
+    "It is legal if no one is hurt",
+    "It is only a civil dispute",
+    "It is legal if done in private",
+    "It is a criminal offence"
    ],
    "answer": [
     3
@@ -750,7 +750,7 @@
    "stem": "Who leads each police force?",
    "options": [
     "A Lord Mayor",
-    "A Home Secretary",
+    "The Home Secretary",
     "A magistrate",
     "A Chief Constable"
    ],
@@ -857,7 +857,7 @@
     "law.magistrates"
    ],
    "type": "single",
-   "stem": "Where are minor criminal cases dealt with in England and Wales?",
+   "stem": "Which type of court deals with minor criminal cases in England and Wales?",
    "options": [
     "The Court of Session",
     "A Justice of the Peace Court",
@@ -1043,7 +1043,7 @@
     "law.county-court"
    ],
    "type": "single",
-   "stem": "Where are most ordinary civil disputes heard in Scotland?",
+   "stem": "Which court hears most ordinary civil disputes in Scotland?",
    "options": [
     "The Crown Court",
     "The Sheriff Court",
@@ -1213,7 +1213,7 @@
     "law.equality-law"
    ],
    "type": "multi",
-   "stem": "Which TWO are protected by UK law against unfair discrimination?",
+   "stem": "On which TWO of these grounds does UK law protect people from unfair discrimination?",
    "options": [
     "Level of education",
     "Age",
@@ -1567,7 +1567,7 @@
     "law.licence-70"
    ],
    "type": "single",
-   "stem": "Until what age can a UK driving licence normally be used before shorter renewals begin?",
+   "stem": "Until what age can a UK driving licence normally be used before it has to be renewed?",
    "options": [
     "60",
     "80",
@@ -1880,7 +1880,7 @@
     "law.arrest"
    ],
    "type": "multi",
-   "stem": "Someone is arrested and taken to a police station. Which TWO things are they entitled to?",
+   "stem": "Someone is arrested and taken to a police station. Which TWO rights do they have?",
    "options": [
     "To choose which officer questions them",
     "To know the reason for the arrest",

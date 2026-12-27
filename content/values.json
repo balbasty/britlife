@@ -434,7 +434,7 @@
     3
    ],
    "level": 1,
-   "explain": "A right to join in electing the government is one of the freedoms. Neither the monarch nor the civil service chooses it."
+   "explain": "People in the UK have a right to take part in electing the government. Neither the monarch nor the civil service chooses it."
   },
   {
    "id": "values.q14",
@@ -805,7 +805,7 @@
     "values.fair-trial"
    ],
    "type": "multi",
-   "stem": "Which TWO is everyone living in the UK entitled to?",
+   "stem": "Which TWO things is everyone living in the UK entitled to?",
    "options": [
     "Freedom of belief",
     "A guaranteed job",
@@ -870,7 +870,7 @@
     "values.join-election"
    ],
    "type": "tf",
-   "stem": "Taking part in the election of a government is one of the rights offered by life in the UK.",
+   "stem": "People living in the UK have a right to take part in electing a government.",
    "options": [
     "True",
     "False"
@@ -880,7 +880,7 @@
    ],
    "level": 1,
    "test": true,
-   "explain": "Joining in the election of a government is one of the rights that the UK offers."
+   "explain": "Taking part in electing a government is one of the rights that people have in the UK."
   },
   {
    "id": "values.t15",
@@ -1163,7 +1163,7 @@
     "values.fairness"
    ],
    "type": "multi",
-   "stem": "Which TWO is everyone living in the UK expected to do?",
+   "stem": "Which TWO things is everyone living in the UK expected to do?",
    "options": [
     "Obey the law",
     "Join a political party",

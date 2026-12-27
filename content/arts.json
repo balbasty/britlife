@@ -1076,7 +1076,7 @@
     {
       "id": "arts.booker",
       "title": "The Booker Prize",
-      "text": "Since **1968** the yearly **Booker Prize for Fiction** has gone to the best **fiction novel** whose author is from **Ireland, Zimbabwe or the Commonwealth**. **Hilary Mantel, Julian Barnes and Ian McEwan** have all won it.",
+      "text": "Since **1968** the yearly **Booker Prize for Fiction** has gone to the best **novel** whose author is from **Ireland, Zimbabwe or the Commonwealth**. **Hilary Mantel, Julian Barnes and Ian McEwan** have all won it.",
       "emoji": "📚",
       "importance": 3,
       "year": 1968,
@@ -1321,7 +1321,7 @@
         "arts.holst"
       ],
       "type": "single",
-      "stem": "Music from which piece by Holst became the tune of the hymn I vow to thee my country?",
+      "stem": "The tune of the hymn I vow to thee my country comes from which piece of music?",
       "options": [
         "Jupiter",
         "Messiah",
@@ -1723,7 +1723,7 @@
         "arts.fringe"
       ],
       "type": "single",
-      "stem": "In which city does the Fringe, the largest event of its kind for theatre and comedy, take place?",
+      "stem": "In which city does the Fringe, a summer showcase of theatre and comedy, take place?",
       "options": [
         "Cardiff",
         "Glasgow",
@@ -1742,7 +1742,7 @@
         "arts.fringe"
       ],
       "type": "single",
-      "stem": "Which of these is mostly shown at the Edinburgh Festival Fringe?",
+      "stem": "What is mainly shown at the Edinburgh Festival Fringe?",
       "options": [
         "Theatre and comedy",
         "Folk music and dancing",
@@ -1797,7 +1797,7 @@
         "arts.gainsborough"
       ],
       "type": "single",
-      "stem": "Thomas Gainsborough is best known for which type of painting?",
+      "stem": "Which type of work is Thomas Gainsborough best known for?",
       "options": [
         "Abstract bronze figures",
         "Portraits in country scenery",
@@ -1901,7 +1901,7 @@
         2
       ],
       "level": 2,
-      "explain": "Dedham Vale, on the Suffolk–Essex border, is Constable's subject. Turner was also a landscape painter, which is the trap."
+      "explain": "Constable is best known for scenes of Dedham Vale, on the Suffolk–Essex border. Turner was also a landscape painter, but he is not linked with this place."
     },
     {
       "id": "arts.q38",
@@ -2755,7 +2755,7 @@
       "options": [
         "A work of modern art",
         "A book of poetry",
-        "A fiction novel",
+        "A novel",
         "A stage play"
       ],
       "answer": [
@@ -2770,7 +2770,7 @@
         "arts.booker"
       ],
       "type": "single",
-      "stem": "Who among these has won the Booker Prize?",
+      "stem": "Which of these people has won the Booker Prize?",
       "options": [
         "Hilary Mantel",
         "Damien Hirst",
@@ -3007,7 +3007,7 @@
         1
       ],
       "level": 1,
-      "explain": "A booker writes books. Turner was a painter."
+      "explain": "The Booker Prize goes to a novel. The Turner Prize is named after the painter Joseph Turner."
     },
     {
       "id": "arts.q96",
@@ -3557,7 +3557,7 @@
         "arts.pop-1960s"
       ],
       "type": "single",
-      "stem": "Which style of British music appeared in the late 1970s?",
+      "stem": "Which style of music appeared in Britain in the late 1970s?",
       "options": [
         "Punk",
         "Ragtime",
@@ -3667,7 +3667,7 @@
         "arts.mousetrap"
       ],
       "type": "single",
-      "stem": "What kind of play is The Mousetrap?",
+      "stem": "What kind of show is The Mousetrap?",
       "options": [
         "A comic opera",
         "A murder mystery",
@@ -4235,7 +4235,7 @@
       ],
       "level": 2,
       "test": true,
-      "explain": "Wren designed it later in the 17th century, in an ornate style."
+      "explain": "Wren designed it after the Great Fire of 1666, in an ornate style."
     },
     {
       "id": "arts.t47",
@@ -4243,7 +4243,7 @@
         "arts.adam"
       ],
       "type": "single",
-      "stem": "The influence of the architect Robert Adam can be seen in the Royal Crescent. In which city is it?",
+      "stem": "In which city is the Royal Crescent, which shows the influence of the architect Robert Adam?",
       "options": [
         "Oxford",
         "Bath",
@@ -4528,7 +4528,7 @@
         "arts.dickens"
       ],
       "type": "single",
-      "stem": "If someone is described as being like Mr Micawber, what are they like?",
+      "stem": "If someone is described as being like Mr Micawber, what does this mean?",
       "options": [
         "They are mean with money",
         "They are often late",
@@ -4745,15 +4745,15 @@
         "arts.tolkien"
       ],
       "type": "single",
-      "stem": "In a 2003 vote, The Lord of the Rings was chosen as the country's best-loved what?",
+      "stem": "What was The Lord of the Rings voted in 2003?",
       "options": [
-        "Novel",
-        "Poem",
-        "Stage play",
-        "Musical",
-        "Television series",
-        "Opera",
-        "Biography"
+        "The country's best-loved novel",
+        "The country's best-loved poem",
+        "The country's best-loved stage play",
+        "The country's best-loved musical",
+        "The country's best-loved television series",
+        "The country's best-loved opera",
+        "The country's best-loved biography"
       ],
       "answer": [
         0
@@ -4853,7 +4853,7 @@
       ],
       "level": 3,
       "test": true,
-      "explain": "It dates from 1968 and is given each year for a fiction novel."
+      "explain": "It dates from 1968 and is given each year for a novel."
     },
     {
       "id": "arts.t75",
@@ -5004,14 +5004,14 @@
         "The Turner Prize is awarded for contemporary art.",
         "The Mercury Music Prize is awarded for theatre.",
         "The Booker Prize is awarded for contemporary art.",
-        "The Laurence Olivier Awards are awarded for fiction."
+        "The Laurence Olivier Awards are given for fiction."
       ],
       "answer": [
         0
       ],
       "level": 1,
       "test": true,
-      "explain": "The Mercury is for a music album, the Booker for a fiction novel and the Olivier Awards for theatre."
+      "explain": "The Mercury is for a music album, the Booker for a novel and the Olivier Awards for theatre."
     },
     {
       "id": "arts.t82",
