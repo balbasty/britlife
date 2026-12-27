@@ -266,7 +266,7 @@
     {
       "id": "leisure-places.food-england",
       "title": "Roast beef and Yorkshire pudding",
-      "text": "**Roast beef** with potatoes, vegetables and **Yorkshire puddings** is a traditional dish of **England**. **Fish and chips** are also popular.",
+      "text": "**Roast beef** with potatoes, vegetables and **Yorkshire puddings** (baked batter) is a traditional dish of **England**. **Fish and chips** are also popular.",
       "contrast": "foods",
       "emoji": "🍖",
       "importance": 3,
@@ -579,7 +579,7 @@
     {
       "id": "leisure-places.betting",
       "title": "Betting and gambling: 18",
-      "text": "You must be **18 or over** to enter **betting shops or gambling clubs**. The **National Lottery**, with draws every week, is also only for people aged 18 or over.",
+      "text": "You must be **18 or over** to enter **betting shops or gambling clubs**. The **National Lottery**, with draws every week, is also only for people aged 18 or over (it was 16 until **2021**).",
       "emoji": "🎰",
       "importance": 3,
       "contrast": "ages",
@@ -622,7 +622,7 @@
     {
       "id": "leisure-places.national-parks",
       "title": "Fifteen national parks",
-      "text": "**England, Scotland and Wales** have **15 national parks** between them. These areas are protected, but people also **live and work** in them.",
+      "text": "**England, Scotland and Wales** have **15 national parks** between them. These areas are protected and everyone can visit them, but people also **live and work** in them.",
       "hook": "10 in England, 3 in Wales, 2 in Scotland: 10 + 3 + 2 = 15.",
       "emoji": "🏞️",
       "importance": 3,
@@ -2087,7 +2087,7 @@
         0
       ],
       "level": 1,
-      "explain": "The Crown Jewels are at the Tower. Westminster Abbey is where coronations take place."
+      "explain": "The Crown Jewels are on display at the Tower of London, where the Yeoman Warders give tours."
     },
     {
       "id": "leisure-places.q69",

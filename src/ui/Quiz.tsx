@@ -17,10 +17,11 @@ import { Session } from './Session';
 
 export interface Outcome { factId: string; first: boolean }
 
-/** What to take away from a question: verdict, reason, and the fact with its picture, place and date. */
+/** What to take away from a question: verdict, reason, and the fact with its picture, place and date. Other facts the question draws on follow in words. */
 export function Feedback({ q, chosen, fact, correct, again }: { q: Item['q']; chosen: number[]; fact: Fact; correct: boolean; again?: boolean }) {
   const pins = usePins(fact), set = setOf(fact.id);
   const other = !correct && set ? confusedWith(set.facts, fact, chosen.filter(i => !q.answer.includes(i)).map(i => q.options[i]!)) : null;
+  const also = q.facts.flatMap(id => (id === fact.id ? [] : content.facts.get(id) ?? []));
   return (
     <section class={`feedback ${correct ? 'good' : 'miss'} ${factHue(fact)}`}>
       <h3 class="verdict-line"><Icon name={correct ? 'tick' : 'cross'} /> {correct ? 'That’s right' : 'Not this time'}</h3>
@@ -32,6 +33,7 @@ export function Feedback({ q, chosen, fact, correct, again }: { q: Item['q']; ch
         <div><h4>{fact.title}</h4><p><FactText fact={fact} pins={pins} /></p></div>
       </div>
       <Hook fact={fact} />
+      {also.map(f => <div key={f.id} class={`also ${factHue(f)}`}><h4>{f.title}</h4><p><Rich text={f.text} /></p></div>)}
       {other && <MixedUp fact={fact} other={other} />}
       {fact.note && <Note text={fact.note} />}
       <Visuals fact={fact} pins={pins} />

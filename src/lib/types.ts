@@ -18,8 +18,10 @@ export interface Question {
   level?: Level; test?: true;
 }
 /** Hand-written material for "Tell them apart", one file for each set of look-alikes: see docs/CONTENT.md. */
-export interface MixFile { set: string; groups: { ask: string; items: { fact: string; label: string; clues: string[] }[] }[] }
-/** One of several answers to the same question. `label` is its short name, not the fact's title. */
-export interface MixItem { fact: Fact; label: string; clues: string[] }
+export interface MixFile { set: string; groups: { ask: string; items: { fact: string; label: string; clues: MixClue[] }[] }[] }
+/** A clue that another card explains better than the item's own names that card, which may be from outside the set. */
+export type MixClue = string | { text: string; fact: string };
+/** One of several answers to the same question. `label` is its short name, not the fact's title, and `why` holds the cards of clues that name one. */
+export interface MixItem { fact: Fact; label: string; clues: string[]; why?: Map<string, Fact> }
 export interface MixGroup { ask: string; items: MixItem[] }
 export interface TopicFile { topic: Topic; facts: Fact[]; questions: Question[] }

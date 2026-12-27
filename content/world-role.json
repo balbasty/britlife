@@ -204,7 +204,7 @@
   {
    "id": "world-role.nato",
    "title": "NATO",
-   "text": "**NATO** links **European and North American** countries that have promised to **help each other if attacked**. It also aims to keep peace between its own members.",
+   "text": "**NATO** links **European and North American** countries, including the **UK**, that have promised to **help each other if attacked**. It also aims to keep peace between its own members.",
    "contrast": "world-bodies", "hook": "The first letters give the members away: North Atlantic, so countries on both sides of that ocean.",
    "emoji": "🛡️",
    "importance": 3,
@@ -236,7 +236,7 @@
     2
    ],
    "level": 1,
-   "explain": "Most, though not all, were once in the empire. Many are now republics with their own head of state and currency."
+   "explain": "Most, though not all, were once in the empire. The Commonwealth has no power over its members."
   },
   {
    "id": "world-role.q2",
@@ -308,7 +308,7 @@
     3
    ],
    "level": 3,
-   "explain": "There are 56. NATO has 32, the UN has 193, and 15 is the size of the UN Security Council."
+   "explain": "There are 56. The UN has more than 190 members, and 15 is the size of the UN Security Council."
   },
   {
    "id": "world-role.q6",
@@ -346,7 +346,7 @@
     2
    ],
    "level": 3,
-   "explain": "The Treaty of Rome was signed in March 1957. Versailles followed the First World War."
+   "explain": "The Treaty of Rome was signed on 25 March 1957. It set up the European Economic Community, which later became the EU."
   },
   {
    "id": "world-role.q8",

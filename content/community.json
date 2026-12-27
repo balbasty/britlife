@@ -104,7 +104,7 @@
   {
    "id": "community.school-help",
    "title": "Helping in schools",
-   "text": "Parents can help in **classrooms**, for example by listening to children read, or raise money at events run by **parent-teacher associations (PTAs)**.",
+   "text": "Parents can help in **classrooms**, for example by listening to children read, or raise money for things such as extra equipment at events run by **parent-teacher associations (PTAs)**.",
    "emoji": "🧁",
    "importance": 2,
    "image": {"file":"community.school-help.svg","alt":"In a sunny yellow classroom a grown man squeezes on to a tiny red chair with his knees up by his ears. A small girl beside him reads from an open book and a green dragon rises out of its pages. Through the window there is a stall of cakes.","look":"Knees by his ears on a tiny chair, a parent listens to a child read; outside, cakes raise money for the school."}
@@ -140,7 +140,7 @@
   {
    "id": "community.party-support",
    "title": "Supporting a political party",
-   "text": "You can **join a political party** to support its views, and the main parties **actively look for new members**. At election time members **hand out leaflets** or **knock on doors** to ask for support, which is called **canvassing**.",
+   "text": "You can **join a political party** to support its views, and the main parties **actively look for new members**. At election time members **hand out leaflets** or **knock on doors** to ask for support, which is called **canvassing**. You need not tell them **how you will vote**.",
    "emoji": "🚪",
    "importance": 2,
    "image": {"file":"community.party-support.svg","alt":"A smiling man in a grey coat wears a giant brown and cream rosette. He knocks on a green front door with one hand and holds a fan of leaflets in the other. A leaflet pokes through the letterbox and a woman at the window keeps a finger to her lips.","look":"Knock, rosette, leaflet: that is canvassing. The voter indoors need not say a word about her choice."}

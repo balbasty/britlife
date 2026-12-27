@@ -122,7 +122,8 @@ name to the answer. Leave it out when the fact is basic, or when the tip restate
 `content/mixups/<set>.json` holds the hand-written material for "Tell them apart", one file for each `contrast` set. Nothing is made by blanking out words.
 
 ```ts
-interface MixUps { set: string; groups: { ask: string; items: { fact: string; label: string; clues: string[] }[] }[] }
+interface MixUps { set: string; groups: { ask: string; items: { fact: string; label: string; clues: Clue[] }[] }[] }
+type Clue = string | { text: string; fact: string };
 ```
 
 - A **group** holds things of one kind that could all answer the same question, and `ask` is that question: "Which king or queen?", "Which battle?".
@@ -135,4 +136,6 @@ interface MixUps { set: string; groups: { ask: string; items: { fact: string; la
   - contains no word of any label in the group, nor a give-away form of one ("Scottish" where a label is "Scotland");
   - reads naturally with every label in the group: neutral openings ("This king", "It"), and no number, gender, or tense that only one could fit,
     unless that is the very thing to learn;
-  - gives the thing worth remembering: what sets it apart from its look-alikes. No trivia and no hint about spelling.
+  - gives the thing worth remembering: what sets it apart from its look-alikes. No trivia and no hint about spelling;
+  - is borne out by the card shown after the answer. That is the item's own `fact`, unless the clue names a better one:
+    `{ "text": "A Scottish army rose up against his Prayer Book.", "fact": "<fact id>" }`. That fact may be from any topic and need not belong to the set.

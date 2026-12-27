@@ -9,8 +9,8 @@
      "label": "Daffodil",
      "clues": [
       "It is the flower of Wales.",
-      "It belongs to the country whose patron saint is St David.",
-      "It stands for the country whose capital is Cardiff."
+      { "text": "It belongs to the country whose patron saint is St David.", "fact": "uk-today.saint-david" },
+      { "text": "It stands for the country whose capital is Cardiff.", "fact": "uk-countries.cardiff" }
      ]
     },
     {
@@ -18,8 +18,8 @@
      "label": "Shamrock",
      "clues": [
       "It is the flower of Northern Ireland.",
-      "It belongs to the country whose patron saint is St Patrick.",
-      "It stands for the country whose capital is Belfast."
+      { "text": "It belongs to the country whose patron saint is St Patrick.", "fact": "uk-today.saint-patrick" },
+      { "text": "It stands for the country whose capital is Belfast.", "fact": "uk-countries.belfast" }
      ]
     },
     {
@@ -27,8 +27,8 @@
      "label": "Rose",
      "clues": [
       "It is the flower of England.",
-      "It belongs to the country whose patron saint is St George.",
-      "It stands for the country whose capital is London."
+      { "text": "It belongs to the country whose patron saint is St George.", "fact": "uk-today.saint-george" },
+      { "text": "It stands for the country whose capital is London.", "fact": "uk-countries.london" }
      ]
     },
     {
@@ -36,8 +36,8 @@
      "label": "Thistle",
      "clues": [
       "It is the flower of Scotland.",
-      "It belongs to the country whose patron saint is St Andrew.",
-      "It stands for the country whose capital is Edinburgh."
+      { "text": "It belongs to the country whose patron saint is St Andrew.", "fact": "uk-today.saint-andrew" },
+      { "text": "It stands for the country whose capital is Edinburgh.", "fact": "uk-countries.edinburgh" }
      ]
     }
    ]

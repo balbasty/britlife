@@ -17,7 +17,7 @@
           "label": "Edinburgh",
           "clues": [
             "It is the capital of Scotland.",
-            "It is where the Scottish Parliament meets."
+            { "text": "It is where the Scottish Parliament meets.", "fact": "democracy.scottish-parliament" }
           ]
         },
         {
@@ -25,7 +25,7 @@
           "label": "Cardiff",
           "clues": [
             "It is the capital of Wales.",
-            "It is where the Senedd, the Welsh Parliament, meets."
+            { "text": "It is where the Senedd, the Welsh Parliament, meets.", "fact": "democracy.welsh-senedd" }
           ]
         },
         {
@@ -33,7 +33,7 @@
           "label": "Belfast",
           "clues": [
             "It is the capital of Northern Ireland.",
-            "It is where the Northern Ireland Assembly meets, at Stormont."
+            { "text": "It is where the Northern Ireland Assembly meets, at Stormont.", "fact": "democracy.ni-mlas" }
           ]
         }
       ]

@@ -235,21 +235,30 @@ for (const [size, width, height] of SIZES) {
       for (let i = 0; i < 30 && await main.textContent() === 'Continue'; i++) {
         if (await page.locator('.match').count()) {
           const n = await page.locator('.clue-card').count(); assert.ok(n === 4 || n === 5); clues.push(...await page.locator('.clue-card').allTextContents()); await fits('match'); await snap('mix-match', ['light', 'dark']);
-          for (let a = 0; a < n; a++) { await page.locator('.name').nth(a).click(); for (let b = 0; b < n; b++) await page.locator('.clue-card').nth(b).click({ force: true }); } await fits('match done'); await snap('mix-match-done'); kinds.add('match');
+          for (let a = 0; a < n; a++) {
+            await page.locator('.name').first().click(); // a name goes once it is matched
+            for (let b = 0; b < n; b++) {
+              const card = page.locator('.clue-card').nth(b); if (await card.evaluate(c => c.classList.contains('right'))) continue;
+              await card.click(); const right = await card.evaluate(c => c.classList.contains('right')); assert.match(await page.locator('.say').textContent(), right ? /^That’s right/ : /^Not /);
+              assert.ok(await page.locator('.say').evaluate(e => { const r = e.getBoundingClientRect(), v = document.querySelector('.session-body').getBoundingClientRect(); return r.top >= v.top && r.bottom <= v.bottom; }), 'the verdict is in view');
+              if (right) { assert.equal(await page.locator('.match li').nth(b).locator('.recap').count(), 1); break; } assert.equal(await page.locator('.clue-card.wrong').count(), 1);
+            }
+          } await fits('match done'); await snap('mix-match-done'); kinds.add('match');
         } else {
           const pic = await page.locator('.picture-q').count(), gallery = await page.locator('.gallery').count(), kind = gallery ? 'picture' : pic ? 'name' : 'which', title = await page.locator('.question h2').textContent(), options = page.locator('.option');
-          assert.ok(await page.locator('.question h2').evaluate(h => h === document.activeElement), 'the question has the focus'); assert.equal(await page.locator('.tell, .hook, .feedback').count(), 0);
+          await page.waitForFunction(() => document.activeElement?.matches('.question h2'), null, { timeout: 3000 }).catch(() => assert.fail('the question has the focus')); assert.equal(await page.locator('.tell, .hook, .feedback').count(), 0);
           if (pic) {
             assert.equal(await page.locator('.option img').count(), gallery ? 4 : 0); assert.ok(await page.locator('.picture-q img').evaluateAll(is => is.every(x => x.alt && !x.title)));
             if (gallery) for (const alt of await page.locator('.option img').evaluateAll(is => is.map(x => x.alt))) assert.ok(!title.includes(alt));
           } else { const clue = await page.locator('.clue').textContent(); assert.ok(!clues.includes(clue), `asked twice: ${clue}`); clues.push(clue); assert.equal(await page.locator('.gap').count(), 0); }
           if (!kinds.has(`${kind}${run}`)) { await page.waitForTimeout(80); await fits(`${kind} question`); await snap(`mix-${kind}`, ['light', 'dark']); }
           const right = async () => (await page.locator('.option.right .label').textContent()).trim(); let at = 0;
-          if (run === 1 && real && kind === 'which') { const clue = clues.at(-1), wrong = await options.locator('.label').evaluateAll((ls, own) => ls.findIndex(l => l.textContent !== own), groups.flatMap(g => g.items).find(x => x.clues.includes(clue)).label); at = wrong; }
+          if (run === 1 && real && kind === 'which') { const clue = clues.at(-1), wrong = await options.locator('.label').evaluateAll((ls, own) => ls.findIndex(l => l.textContent !== own), groups.flatMap(g => g.items).find(x => x.clues.some(c => (c.text ?? c) === clue)).label); at = wrong; }
           if (size === 'laptop') await page.keyboard.press(String(at + 1)); else await options.nth(at).click();
           await page.locator('.feedback').waitFor(); const labels = (await options.locator('.label').allTextContents()).map(l => l.trim());
           assert.ok(groups.some(g => labels.every(l => g.items.some(x => x.label === l)) && (gallery || title === g.ask)), `answers of one group: ${labels.join(', ')}`);
           const wrongly = await page.locator('.mixed').count(); assert.equal((await page.locator('.verdict-line').textContent()).trim(), wrongly ? `It’s ${(await right()).replace(/^The /, 'the ')}` : 'That’s right'); assert.equal(await page.locator('.feedback .visuals').count(), 0);
+          if (kind === 'which') assert.equal(await page.locator('.asked').textContent(), `${await right()}: ${clues.at(-1)}`);
           if (wrongly) { missed++; assert.ok((await page.locator('.mixed p').textContent()).startsWith(`You chose ${labels[at].replace(/^The /, 'the ')}. `)); }
           if (!kinds.has(`${kind}${wrongly ? 'wrong' : 'right'}`)) { kinds.add(`${kind}${wrongly ? 'wrong' : 'right'}`); await fits(`${kind} answer`); await page.waitForTimeout(400); await snap(`mix-${kind}-${wrongly ? 'wrong' : 'right'}`, ['light', 'dark']); }
           if (Number((await page.locator('.count').textContent()).split('/')[1]) > start) back = true;

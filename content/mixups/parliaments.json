@@ -55,7 +55,7 @@
      "clues": [
       "Its members are elected by the people.",
       "The Prime Minister and almost all of the cabinet belong to it.",
-      "No monarch has entered it since Charles I came to arrest five men."
+      { "text": "No monarch has entered it since Charles I came to arrest five men.", "fact": "tudors-stuarts.five-members" }
      ]
     },
     {
@@ -64,7 +64,7 @@
      "clues": [
       "Its members do not represent a constituency.",
       "Its members are called peers.",
-      "In the Middle Ages, bishops and great landowners sat in it."
+      { "text": "In the Middle Ages, bishops and great landowners sat in it.", "fact": "middle-ages.lords-and-commons" }
      ]
     }
    ]
@@ -76,7 +76,7 @@
      "fact": "democracy.commons",
      "label": "MPs",
      "clues": [
-      "Each is elected to a seat at Westminster.",
+      { "text": "Each is elected to a seat at Westminster.", "fact": "democracy.first-past-post" },
       "The Prime Minister and almost all of the cabinet are among them."
      ]
     },
@@ -138,7 +138,7 @@
      "label": "Act for the Government of Wales",
      "clues": [
       "It was passed in the reign of Henry VIII.",
-      "It joined to England the country with a red dragon on its flag."
+      { "text": "It joined to England the country with a red dragon on its flag.", "fact": "global-power.union-flag" }
      ]
     }
    ]

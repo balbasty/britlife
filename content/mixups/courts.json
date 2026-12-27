@@ -91,7 +91,7 @@
      "fact": "law.jury-size",
      "label": "Jurors",
      "clues": [
-      "They are picked at random from the electoral register.",
+      { "text": "They are picked at random from the electoral register.", "fact": "community.jury-selection" },
       "There are 12 of them at a trial in England, but 15 in Scotland."
      ]
     },
@@ -101,7 +101,7 @@
      "clues": [
       "They interpret the law, and the government cannot interfere.",
       "They can order a public body to change its ways.",
-      "They decide the penalty, after others have decided the verdict."
+      { "text": "They decide the penalty, after others have decided the verdict.", "fact": "law.jury-size" }
      ]
     }
    ]

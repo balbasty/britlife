@@ -73,7 +73,7 @@
           "clues": [
             "This monarch re-established the Church of England.",
             "This monarch kept a balance between Catholics and more extreme Protestants.",
-            "The next on the throne was a cousin who was already King of Scotland."
+            { "text": "The next on the throne was a cousin who was already King of Scotland.", "fact": "tudors-stuarts.james-i" }
           ]
         }
       ]
@@ -93,9 +93,9 @@
           "fact": "tudors-stuarts.charles-i-execution",
           "label": "Charles I",
           "clues": [
-            "He ruled without Parliament for 11 years.",
+            { "text": "He ruled without Parliament for 11 years.", "fact": "tudors-stuarts.charles-i-causes" },
             "After his execution, England became a republic.",
-            "A Scottish army rose up against his Prayer Book."
+            { "text": "A Scottish army rose up against his Prayer Book.", "fact": "tudors-stuarts.charles-i-causes" }
           ]
         },
         {
@@ -104,7 +104,7 @@
           "clues": [
             "Parliament invited him back from exile in 1660.",
             "His return to the throne is known as the Restoration.",
-            "The Royal Society was formed during his reign."
+            { "text": "The Royal Society was formed during his reign.", "fact": "tudors-stuarts.royal-society-newton" }
           ]
         },
         {
@@ -150,9 +150,9 @@
           "fact": "tudors-stuarts.elizabeth-religion",
           "label": "Elizabeth I",
           "clues": [
-            "She held her own cousin prisoner for 20 years, then had her executed.",
+            { "text": "She held her own cousin prisoner for 20 years, then had her executed.", "fact": "tudors-stuarts.mary-queen-of-scots" },
             "She re-established the Church of England.",
-            "She died in 1603 without children, and a cousin inherited the throne."
+            { "text": "She died in 1603 without children, and a cousin inherited the throne.", "fact": "tudors-stuarts.james-i" }
           ]
         },
         {

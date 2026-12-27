@@ -10,7 +10,7 @@
      "clues": [
       "He is the patron saint of Wales.",
       "His day is 1 March.",
-      "He is the only one of the four with no cross on the Union Flag."
+      { "text": "He is the only one of the four with no cross on the Union Flag.", "fact": "global-power.union-flag" }
      ]
     },
     {
@@ -19,7 +19,7 @@
      "clues": [
       "He is the patron saint of Northern Ireland.",
       "His day is 17 March.",
-      "His red diagonal cross was added to the Union Flag in 1801."
+      { "text": "His red diagonal cross was added to the Union Flag in 1801.", "fact": "global-power.union-flag" }
      ]
     },
     {
@@ -28,7 +28,7 @@
      "clues": [
       "He is the patron saint of England.",
       "His day is 23 April.",
-      "His cross is the red one on white, upright and not diagonal."
+      { "text": "His cross is the red one on white, upright and not diagonal.", "fact": "global-power.union-flag" }
      ]
     },
     {
@@ -37,7 +37,7 @@
      "clues": [
       "He is the patron saint of Scotland.",
       "His day is 30 November.",
-      "His cross is the white diagonal one on blue."
+      { "text": "His cross is the white diagonal one on blue.", "fact": "global-power.union-flag" }
      ]
     }
    ]

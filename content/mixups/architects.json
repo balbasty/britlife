@@ -17,7 +17,7 @@
           "label": "Christopher Wren",
           "clues": [
             "It includes St Paul's Cathedral.",
-            "It includes the cathedral that replaced one lost in the Great Fire of London."
+            { "text": "It includes the cathedral that replaced one lost in the Great Fire of London.", "fact": "tudors-stuarts.plague-and-fire" }
           ]
         },
         {

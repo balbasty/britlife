@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import files, { mixups } from './fixture';
 import { buildContent } from '../src/lib/content';
-import { buildMixUps, clueFor, comeBack, planRun, type Round } from '../src/lib/drill';
+import { buildMixUps, clueFor, comeBack, factFor, planRun, type Round } from '../src/lib/drill';
 import { describesAnswer, givenAway } from '../src/lib/giveaway';
 import { seeded } from '../src/lib/random';
 import type { MixFile, MixItem } from '../src/lib/types';
@@ -30,6 +30,13 @@ describe('tell them apart', () => {
     const bad = structuredClone(mixups.at(-1)!), [a, b, d] = bad.groups[0]!.items; a!.fact = 'one.fact-0'; b!.clues = []; d!.label = ' ';
     expect(buildMixUps([null, 3, {}, { set: 'four' }, { set: 'two', groups: [null, { ask: 'x' }, { ask: 'x', items: [null, {}] }] }, bad], c)).toEqual(new Map([['four', [{ ask: 'Which tree?', items: four[0]!.items.slice(3) }]]]));
     expect([...sets.keys()]).toEqual(['two', 'three-a', 'three-b', 'four']);
+  });
+  it('takes the card that explains a clue from the clue, or else from the item', () => {
+    const file = structuredClone(mixups.at(-1)!), item = file.groups[0]!.items[0]!, own = c.facts.get(item.fact)!;
+    item.clues = ['Plain.', { text: 'Elsewhere.', fact: 'one.fact-1' }, { text: 'Unknown.', fact: 'no.such' }, { text: 'Plain.', fact: 'one.fact-1' }, null, 7, { fact: 'one.fact-1' }, { text: ' ', fact: 'one.fact-1' }, { text: 'No fact.' }] as typeof item.clues;
+    const got = buildMixUps([file], c).get('four')![0]!.items[0]!;
+    expect(got.clues).toEqual(['Plain.', 'Elsewhere.', 'Unknown.', 'No fact.']); expect(got.fact).toBe(own);
+    expect(got.clues.map(x => factFor(got, x).id)).toEqual([own.id, 'one.fact-1', own.id, own.id]);
   });
   it('makes a varied run in which no clue comes twice and answers stay in one group', () => {
     const runs = seeds.map(r => planRun(four, r));

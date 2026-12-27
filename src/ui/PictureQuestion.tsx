@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { factFor } from '../lib/drill';
 import { firstSentence, type PictureQ } from '../lib/pictures';
-import type { MixItem } from '../lib/types';
+import type { Fact, MixItem } from '../lib/types';
 import { Icon, Rich, calm, useKeys } from './bits';
 import { LineupButton, factHue } from './FactView';
 import { Clue, Thumb } from './Picture';
@@ -16,7 +17,7 @@ export function PictureQuestion({ p, onDone, clueFor }: { p: PictureQ; onDone: (
         {p.ask === 'name' && <Clue fact={p.item.fact} />}
         <Options options={p.options} right={p.item} chosen={chosen} choose={choose} gallery={p.ask === 'picture'} />
       </div>
-      <div class="feedback-slot" ref={feedback} aria-live="polite">{chosen && <Told item={p.item} chosen={chosen} look clueFor={clueFor} />}</div>
+      <div class="feedback-slot" ref={feedback} aria-live="polite">{chosen && <Told item={p.item} chosen={chosen} clueFor={clueFor} />}</div>
     </div>
   );
 }
@@ -40,12 +41,14 @@ export function Options({ options, right, chosen, choose, gallery }: { options: 
   })}</div>;
 }
 
-/** The answer in a line or two and, after a miss, what the chosen one is known for. */
-export function Told({ item, chosen, look, clueFor = i => i.clues[0]! }: { item: MixItem; chosen: MixItem; look?: boolean; clueFor?: (i: MixItem) => string }) {
+export const Card = ({ fact }: { fact: Fact }) => <div class="recap"><Thumb fact={fact} /><div><h4>{fact.title}</h4><p><Rich text={fact.text} /></p></div></div>;
+/** The answer in a line or two and, after a miss, what the chosen one is known for. A clue is repeated beside its answer, above the card that explains it; without one it was about a picture. */
+export function Told({ item, chosen, clue, clueFor = i => i.clues[0]! }: { item: MixItem; chosen: MixItem; clue?: string; clueFor?: (i: MixItem) => string }) {
   const { fact } = item, right = chosen === item, [other] = useState(() => clueFor(chosen));
   return <section class={`feedback ${right ? 'good' : 'miss'} ${factHue(fact)}`}>
     <h3 class="verdict-line"><Icon name={right ? 'tick' : 'cross'} /> {right ? 'That’s right' : `It’s ${item.label.replace(/^The /, 'the ')}`}</h3>
-    <div class="recap"><Thumb fact={fact} /><div><p><Rich text={look ? firstSentence(fact.text) : fact.text} /></p>{look && <p class="soft">{fact.image?.look}</p>}</div></div>
+    {clue ? <><p class="asked"><b>{item.label}</b>: {clue}</p><Card fact={factFor(item, clue)} /></>
+      : <div class="recap"><Thumb fact={fact} /><div><p><Rich text={firstSentence(fact.text)} /></p><p class="soft">{fact.image?.look}</p></div></div>}
     {!right && <div class="mixed"><Thumb fact={chosen.fact} /><p>You chose <b>{chosen.label.replace(/^The /, 'the ')}</b>. {other}</p>{chosen.fact !== fact && <LineupButton fact={fact} other={chosen.fact} />}</div>}
   </section>;
 }

@@ -25,7 +25,7 @@
      "label": "1918",
      "clues": [
       "Women over 30 gained the vote.",
-      "Women could stand for Parliament for the first time.",
+      { "text": "Women could stand for Parliament for the first time.", "fact": "global-power.women-vote" },
       "Women's work in a world war helped them to win their first votes."
      ]
     },

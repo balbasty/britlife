@@ -9,14 +9,14 @@
           "label": "Cavaliers",
           "clues": [
             "This side supported the king.",
-            "This side was defeated at Marston Moor and Naseby."
+            { "text": "This side was defeated at Marston Moor and Naseby.", "fact": "tudors-stuarts.marston-naseby" }
           ]
         },
         {
           "fact": "tudors-stuarts.lord-protector",
           "label": "Roundheads",
           "clues": [
-            "This side supported Parliament.",
+            { "text": "This side supported Parliament.", "fact": "tudors-stuarts.civil-war-sides" },
             "Oliver Cromwell, the future Lord Protector, was on this side."
           ]
         }

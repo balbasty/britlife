@@ -9,7 +9,7 @@
           "label": "Francis Chichester",
           "clues": [
             "This sailor went round the world alone in 1966/67.",
-            "This sailor’s solo voyage came two years before the first non-stop one."
+            { "text": "This sailor’s solo voyage came two years before the first non-stop one.", "fact": "sport.knox-johnston" }
           ]
         },
         {

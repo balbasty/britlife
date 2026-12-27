@@ -1,7 +1,7 @@
 import type { Content } from './content';
 import { pictureQuestion, type PictureQ } from './pictures';
 import { shuffle, type Rng } from './random';
-import type { MixFile, MixGroup, MixItem } from './types';
+import type { Fact, MixFile, MixGroup, MixItem } from './types';
 
 const said = (x: unknown): x is string => typeof x === 'string' && x.trim() !== '';
 /** Set id to its groups. What is not in order is left out, and a group needs two left to choose between. */
@@ -13,8 +13,13 @@ export function buildMixUps(files: unknown[], c: Content): Map<string, MixGroup[
       if (!said(g?.ask) || !Array.isArray(g.items)) return [];
       const items: MixItem[] = [];
       for (const x of g.items) {
-        const fact = c.facts.get(x?.fact), clues = Array.isArray(x?.clues) ? [...new Set(x.clues.filter(said))] : [];
-        if (fact?.contrast === file.set && said(x.label) && clues.length && !items.some(i => i.label === x.label)) items.push({ fact, label: x.label, clues });
+        const fact = c.facts.get(x?.fact), clues: string[] = [], why = new Map<string, Fact>();
+        for (const clue of Array.isArray(x?.clues) ? x.clues : []) {
+          const text = typeof clue === 'string' ? clue : clue?.text, card = typeof clue === 'string' ? undefined : c.facts.get(clue?.fact);
+          if (!said(text) || clues.includes(text)) continue;
+          clues.push(text); if (card && card !== fact) why.set(text, card);
+        }
+        if (fact?.contrast === file.set && said(x.label) && clues.length && !items.some(i => i.label === x.label)) items.push({ fact, label: x.label, clues, ...(why.size ? { why } : {}) });
       }
       return items.length > 1 ? [{ ask: g.ask, items }] : [];
     });
@@ -22,6 +27,9 @@ export function buildMixUps(files: unknown[], c: Content): Map<string, MixGroup[
   }
   return out;
 }
+
+/** The card that explains a clue: the one it names, or else the item's own. */
+export const factFor = (item: MixItem, clue: string): Fact => item.why?.get(clue) ?? item.fact;
 
 export interface Asked { item: MixItem; clue: string }
 export type Round = { kind: 'match'; pairs: Asked[] } | ({ kind: 'which'; group: MixGroup; options: MixItem[]; back?: true } & Asked) | { kind: 'picture'; p: PictureQ };

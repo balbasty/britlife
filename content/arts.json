@@ -409,7 +409,7 @@
     {
       "id": "arts.fringe",
       "title": "Edinburgh Festival Fringe",
-      "text": "The **Edinburgh Festival** takes place every **summer**. Its biggest part is the **Edinburgh Festival Fringe**, a showcase of mainly **theatre and comedy**, often **experimental**.",
+      "text": "The **Edinburgh Festival**, a group of arts festivals, takes place every **summer**. Its biggest part is the **Edinburgh Festival Fringe**, a showcase of mainly **theatre and comedy**, often **experimental**.",
       "emoji": "🎪",
       "importance": 3,
       "place": {
@@ -432,7 +432,7 @@
     {
       "id": "arts.art-foreign",
       "title": "After the Reformation",
-      "text": "In the Middle Ages most art was **religious**; much was destroyed at the Reformation. Later, painters from abroad such as **Holbein** and **Van Dyck** painted **portraits** of the powerful.",
+      "text": "In the Middle Ages most art was **religious**, such as **church wall paintings** and pictures in religious books; much was destroyed at the Reformation. Later, painters from abroad such as **Holbein** and **Van Dyck** painted **portraits** of the powerful.",
       "emoji": "🖼️",
       "importance": 2,
       "year": 1530,
@@ -630,7 +630,7 @@
     {
       "id": "arts.turner-prize",
       "title": "The Turner Prize",
-      "text": "The **Turner Prize**, set up in **1984**, celebrates **contemporary art**. Four works are chosen for show each year. Past winners include **Damien Hirst** and **Richard Wright**.",
+      "text": "The **Turner Prize**, set up in **1984**, celebrates **contemporary art**. It is named after the painter **Joseph Turner**. Four works are chosen for show each year. Past winners include **Damien Hirst** and **Richard Wright**.",
       "emoji": "🖌️",
       "importance": 3,
       "year": 1984,
@@ -1467,7 +1467,7 @@
         3
       ],
       "level": 1,
-      "explain": "The Sex Pistols were a punk band of the 1970s, and the Spice Girls a girl group of the 1990s."
+      "explain": "The Beatles and The Rolling Stones were both British bands of the 1960s."
     },
     {
       "id": "arts.q15",
@@ -2322,7 +2322,7 @@
         3
       ],
       "level": 2,
-      "explain": "“Capability” Brown said land had capabilities. Repton followed him, and Jekyll worked later, with Lutyens."
+      "explain": "Brown told clients that their land had “capabilities”, so he became “Capability” Brown."
     },
     {
       "id": "arts.q60",
@@ -2647,7 +2647,7 @@
         3
       ],
       "level": 2,
-      "explain": "It is Amis's best-known novel, published in 1954."
+      "explain": "Lucky Jim is Kingsley Amis's best-known novel."
     },
     {
       "id": "arts.q77",

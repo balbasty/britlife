@@ -128,7 +128,7 @@
           "label": "The Bronze Age",
           "clues": [
             "This period began about 4,000 years ago.",
-            "People in this period built roundhouses, and round barrows for their dead."
+            { "text": "People in this period built roundhouses, and round barrows for their dead.", "fact": "early-britain.round-barrows" }
           ]
         },
         {

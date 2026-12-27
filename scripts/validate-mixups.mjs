@@ -21,8 +21,9 @@ for (const file of files) {
       const fact = facts.get(i.fact);
       check(fact, `unknown fact ${i.fact}`); check(!fact || fact.contrast === data.set, `${i.fact} belongs to ${fact?.contrast ?? 'no set'}`);
       check(said(i.label) && i.label.length <= LABEL, `label of ${i.fact}: "${i.label}"`); check(list(i.clues).length >= 2, `${i.label} needs 2 clues`);
-      for (const c of list(i.clues).map(String)) {
-        clues++;
+      for (const x of list(i.clues)) {
+        const named = x !== null && typeof x === 'object', c = String(named ? x.text : x);
+        clues++; check(!named || facts.has(x.fact), `${i.label}: unknown fact ${x?.fact} for the clue: ${c}`); check(!named || Object.keys(x).every(k => k === 'text' || k === 'fact'), `${i.label}: a clue has only text and fact: ${c}`);
         check(said(c) && /[.!?]$/.test(c) && !c.includes('__'), `${i.label}: not a whole sentence: ${c}`); check(c.length <= CLUE, `${i.label}: ${c.length} characters, at most ${CLUE}: ${c}`);
         check(!seen.has(c), `${i.label}: clue used twice: ${c}`); seen.add(c);
         const word = givenAway(c, labels); check(!word, `${i.label}: "${word}" is in a label of ${name}: ${c}`);

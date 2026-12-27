@@ -10,7 +10,7 @@
      "clues": [
       "It lasts five days and is celebrated by both Hindus and Sikhs.",
       "Its theme is good defeating evil.",
-      "Leicester is famous for its celebration of it."
+      { "text": "Leicester is famous for its celebration of it.", "fact": "customs.diwali-leicester" }
      ]
     },
     {
@@ -80,7 +80,7 @@
      "label": "Easter Sunday",
      "clues": [
       "It celebrates Jesus rising from the dead.",
-      "It comes when the 40 days of Lent are over, in March or April."
+      { "text": "It comes when the 40 days of Lent are over, in March or April.", "fact": "customs.lent" }
      ]
     }
    ]

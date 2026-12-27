@@ -1,14 +1,15 @@
-import { useMemo, useRef, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { mixGroups, sets } from '../app-content';
-import { clueFor, comeBack, planRun, type Asked, type Round } from '../lib/drill';
+import { clueFor, comeBack, factFor, planRun, type Asked, type Round } from '../lib/drill';
 import { setName } from '../lib/mixups';
 import { shuffle } from '../lib/random';
 import type { MixGroup, MixItem } from '../lib/types';
-import { Icon, Title, useKeys } from '../ui/bits';
+import { Icon, Title, calm, useKeys } from '../ui/bits';
+import { factHue } from '../ui/FactView';
 import { Frame } from '../ui/Frame';
 import { Lineup } from '../ui/Lineup';
 import { LineupList } from '../ui/LineupList';
-import { Options, PictureQuestion, Told, useChoice } from '../ui/PictureQuestion';
+import { Card, Options, PictureQuestion, Told, useChoice } from '../ui/PictureQuestion';
 import { Session } from '../ui/Session';
 import { NotFound } from './NotFound';
 import { PracticeQuiz } from './Review';
@@ -68,28 +69,38 @@ function Which({ w, onDone, clueFor }: { w: Extract<Round, { kind: 'which' }>; o
     <div class={`quiz ${chosen ? 'revealed' : ''}`}>
       <div class="question which-q"><h2 ref={heading} tabIndex={-1} aria-describedby="clue">{w.group.ask}</h2><p class="clue" id="clue">{w.clue}</p>
         <Options options={w.options} right={w.item} chosen={chosen} choose={choose} /></div>
-      <div class="feedback-slot" ref={feedback} aria-live="polite">{chosen && <Told item={w.item} chosen={chosen} clueFor={clueFor} />}</div>
+      <div class="feedback-slot" ref={feedback} aria-live="polite">{chosen && <Told item={w.item} chosen={chosen} clue={w.clue} clueFor={clueFor} />}</div>
     </div>
   );
 }
 
+/** Every try is judged and explained on the spot: in the clue that was tapped, and in the line that stays in view with the names. */
 function Match({ pairs, onDone }: { pairs: Asked[]; onDone: (missed: MixItem[]) => void }) {
-  const names = useMemo(() => shuffle(pairs), []), missed = useRef(new Set<MixItem>());
-  const [held, setHeld] = useState<Asked | null>(null), [solved, setSolved] = useState<Asked[]>([]), [say, setSay] = useState('Choose one from the row above, then what it goes with.');
+  const names = useMemo(() => shuffle(pairs), []), missed = useRef(new Set<MixItem>()), list = useRef<HTMLUListElement>(null);
+  const [held, setHeld] = useState<Asked | null>(null), [solved, setSolved] = useState<Asked[]>([]), [tried, setTried] = useState<{ p: Asked; held: Asked } | null>(null), [hint, setHint] = useState('Choose one from the row above, then what it goes with.');
+  const left = pairs.length - solved.length, ok = tried?.p === tried?.held, low = (i: MixItem) => i.label.replace(/^The /, 'the ');
+  const hold = (n: Asked) => { setHeld(n); setTried(null); setHint(`Now choose what ${low(n.item)} goes with.`); };
   const place = (p: Asked) => {
-    if (!held || solved.includes(p)) return;
-    if (held !== p) { missed.current.add(held.item); return setSay(`Not that one. ${held.item.label} belongs somewhere else.`); }
-    const now = [...solved, p];
-    setSolved(now); setHeld(null);
-    setSay(now.length === pairs.length ? 'All matched.' : `Yes, ${p.item.label}. ${pairs.length - now.length} to go.`);
-    if (now.length === pairs.length) onDone([...missed.current]);
+    if (solved.includes(p)) return;
+    if (!held) { setTried(null); return setHint('First choose one from the row above.'); }
+    setTried({ p, held });
+    if (held !== p) return void missed.current.add(held.item);
+    setSolved([...solved, p]); setHeld(null);
+    if (left === 1) onDone([...missed.current]);
   };
+  useEffect(() => { if (tried) list.current?.children[pairs.indexOf(tried.p)]?.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }); }, [tried]);
   return (
     <div class="match">
       <p class="kicker">Match them up</p>
-      <div class="names" role="group" aria-label="Names">{names.map(n => <button key={n.item.label} type="button" class="name" aria-pressed={held === n} disabled={solved.includes(n)} onClick={() => setHeld(n)}>{n.item.label}</button>)}</div>
-      <p class="say" role="status">{say}</p>
-      <ul>{pairs.map(p => { const done = solved.includes(p); return <li key={p.item.label}><button type="button" class={`clue-card ${done ? 'right' : ''}`} aria-disabled={done || !held} onClick={() => place(p)}>{done && <b><Icon name="tick" size={18} /> {p.item.label}</b>}<span>{p.clue}</span></button></li>; })}</ul>
+      <div class="match-top">
+        <div class="names" role="group" aria-label="Names">{names.map(n => !solved.includes(n) && <button key={n.item.label} type="button" class="name" aria-pressed={held === n} onClick={() => hold(n)}>{n.item.label}</button>)}</div>
+        <div role="status">{!tried ? <p class="say">{hint}</p>
+          : ok ? <p class="say verdict-line good"><Icon name="tick" /><span>That’s right. {left ? `${left} to go.` : 'All matched.'}<span class="sr"> {tried.p.item.label}: {tried.p.clue} {factFor(tried.p.item, tried.p.clue).text.replaceAll('**', '')}</span></span></p>
+          : <p class="say verdict-line bad"><Icon name="cross" /><span>Not {low(tried.held.item)}<span class="sr">: {tried.p.clue} That goes with another one.</span></span></p>}</div>
+      </div>
+      <ul ref={list}>{pairs.map(p => { const done = solved.includes(p), wrong = tried?.p === p && !ok, fact = factFor(p.item, p.clue); return <li key={p.item.label} class={factHue(fact)}>
+        <button type="button" class={`clue-card ${done ? 'right' : wrong ? 'wrong' : ''}`} aria-disabled={done || !held} onClick={() => place(p)}>{done && <b><Icon name="tick" size={18} /> {p.item.label}</b>}<span>{p.clue}</span>{wrong && <b><Icon name="cross" size={18} /> This goes with another one, not {low(tried.held.item)}.</b>}</button>
+        {done && <Card fact={fact} />}</li>; })}</ul>
     </div>
   );
 }
